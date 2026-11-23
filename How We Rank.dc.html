@@ -70,7 +70,7 @@
     </div>
   </section>
 
-  <section style="background:#121212;color:#fff">
+  <section id="vendor-policy" style="background:#121212;color:#fff">
     <div style="max-width:1100px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px">
       <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;color:#b5b89a">// VENDOR RELATIONSHIP POLICY</span>
       <h2 style="margin:0;font-size:44px;line-height:1.08;font-weight:500;letter-spacing:-.04em;max-width:760px">How we make money, <span style="color:#7f806f">and what it can't buy.</span></h2>
@@ -110,7 +110,7 @@
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   state = { d: null };
-  componentDidMount() { import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m })); }
+  componentDidMount() { import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => { const el = location.hash && document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); })); }
   renderVals(){
     const d = this.state.d;
     return {

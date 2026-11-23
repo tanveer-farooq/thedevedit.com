@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms and conditions | TheDevEdit</title>
+<meta name="description" content="The terms that apply when you use thedevedit.com, including accuracy, affiliate links, copyright and liability.">
+<link rel="canonical" href="https://thedevedit.com/terms-and-conditions/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
+  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Terms and conditions" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// LEGAL</span>
+    <h1>Terms and <span style="color:#6b6c5d">conditions</span></h1>
+    <p class="in-dek">These terms apply when you use thedevedit.com. Last updated Nov 23, 2026.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#agree">Agreement</a><a href="#info">Information, not advice</a><a href="#accuracy">Accuracy and prices</a><a href="#affiliate">Affiliate links and sponsors</a><a href="#third">Other sites and products</a><a href="#copyright">Copyright and trademarks</a><a href="#use">Acceptable use</a><a href="#send">What you send us</a><a href="#warranty">No warranties</a><a href="#liability">Limit of liability</a><a href="#changes">Changes</a><a href="#law">Governing law</a><a href="#contact">Contact</a></nav>
+    <main class="in-card">
+<section id="agree"><h2>Agreement</h2>
+<p>The site is run by {{ s.legalName }}, {{ s.address }} (“we”, “us”). By using it you agree to these terms. If you do not agree, please do not use the site.</p></section>
+<section id="info"><h2>Information, not advice</h2>
+<p>Our content is general information to help you compare software. It is not legal, financial, security or other professional advice. Check that a tool fits your needs before you buy or deploy it.</p></section>
+<section id="accuracy"><h2>Accuracy and prices</h2>
+<p>We work to keep pages correct, but prices, plans and features change and we may make mistakes. The vendor’s own site is the final word. Scores and rankings are our opinion.</p></section>
+<section id="affiliate"><h2>Affiliate links and sponsors</h2>
+<p>Some links earn us a commission, and some slots are sponsored and labelled. Neither changes a rank, a score or a review. See the <a href="/how-we-test/#vendor-policy">vendor relationship policy</a>.</p></section>
+<section id="third"><h2>Other sites and products</h2>
+<p>We link to sites and products we do not control and are not responsible for them. Anything you buy is a contract between you and the vendor.</p></section>
+<section id="copyright"><h2>Copyright and trademarks</h2>
+<p>We or our licensors own our text, rankings, scores, tables and design. You may link to pages and quote short extracts with credit and a link. You may not copy whole pages or substantial parts of our data without written permission. Product names, logos and screenshots belong to their owners, and using them does not mean they endorse us. To report infringement, see <a href="/contact/#legal">Contact us</a>.</p></section>
+<section id="use"><h2>Acceptable use</h2>
+<ul><li>Do not break the law or infringe anyone’s rights.</li><li>Do not disrupt the site, probe it for weaknesses without permission or overload it.</li><li>Do not present our content as your own or suggest that we endorse you when we do not.</li></ul></section>
+<section id="send"><h2>What you send us</h2>
+<p>If you send corrections, submissions or feedback, we may use them to improve the site without payment. Do not send confidential information. Our <a href="/privacy-policy/">privacy policy</a> covers personal data.</p></section>
+<section id="warranty"><h2>No warranties</h2>
+<p>To the extent the law allows, the site is provided “as is” and “as available”, without warranties of any kind, express or implied.</p></section>
+<section id="liability"><h2>Limit of liability</h2>
+<p>To the extent the law allows, we are not liable for indirect or consequential loss, or for loss of profit, revenue, data or business, arising from your use of the site. Nothing here limits liability that cannot be limited by law, or takes away rights you have as a consumer.</p></section>
+<section id="changes"><h2>Changes</h2>
+<p>We may change the site or these terms. The date at the top shows the latest version, which applies from when it is posted.</p></section>
+<section id="law"><h2>Governing law</h2>
+<p>These terms are governed by {{ s.law }}. Mandatory consumer protections where you live still apply. If part of these terms cannot be enforced, the rest still applies.</p></section>
+<section id="contact"><h2>Contact</h2>
+<p>Questions about these terms: <a href="{{ s.mail }}">{{ s.email }}</a>.</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('legalName', 'address', 'email', 'law') : {},
+      authors: d ? d.AUTHORS.map(a => ({ name: a.name, card: a.card, href: d.authorUrl(a) })) : []
+    };
+  }
+}
+</script>
+</body>
+</html>

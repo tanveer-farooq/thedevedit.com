@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advertise with us | TheDevEdit</title>
+<meta name="description" content="Sponsored slots on TheDevEdit: what you can buy, what you cannot buy and how to ask for availability.">
+<link rel="canonical" href="https://thedevedit.com/advertise/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
+  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Advertise with us" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// ADVERTISE</span>
+    <h1>Advertise <span style="color:#6b6c5d">with us</span></h1>
+    <p class="in-dek">Reach people while they compare software for their team. Sponsors get a labelled slot. They never get a say in the rankings.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#slots">What you can buy</a><a href="#never">What you cannot buy</a><a href="#standards">What we accept</a><a href="#affiliate">Affiliate programs</a><a href="#listing">Only want to be listed?</a><a href="#start">Ask about a slot</a></nav>
+    <main class="in-card">
+<section id="slots"><h2>What you can buy</h2>
+<p>A sponsored slot on a <a href="/tools/">Tools</a> list, next to the rankings. Tell us which category or list fits your product.</p>
+<ul><li>Every slot is labelled as sponsored.</li><li>Links in a sponsored slot are marked as sponsored for search engines.</li><li>The slot is separate from the ranking and the comparison table.</li></ul></section>
+<section id="never"><h2>What you cannot buy</h2>
+<ul><li>A rank, a score or a place on a list.</li><li>A review, or a look at one before it goes live.</li><li>The removal of a limitation or criticism.</li><li>A sponsored post presented as editorial.</li></ul>
+<p>The full rules are in our <a href="/how-we-test/#vendor-policy">vendor relationship policy</a>.</p></section>
+<section id="standards"><h2>What we accept</h2>
+<p>We take ads for software and services that fit our readers. We turn down ads that mislead, imitate our editorial content, make claims you cannot support, or lead to malware or a deceptive sign-up.</p></section>
+<section id="affiliate"><h2>Affiliate programs</h2>
+<p>If you run an affiliate or partner program, send us the terms. Joining one does not affect how a tool scores.</p></section>
+<section id="listing"><h2>Only want to be listed?</h2>
+<p>Listing is free and separate from advertising. <a href="/contact/#list-a-tool">Submit your tool</a>.</p></section>
+<section id="start"><h2>Ask about a slot</h2>
+<p>Email <a href="{{ s.adsMail }}">{{ s.adsEmail }}</a> with your product, the category or list you want, your dates and your budget.</p>
+<a class="in-btn" href="{{ s.adsMail }}">Email us about advertising</a></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('adsEmail') : {},
+      authors: d ? d.AUTHORS.map(a => ({ name: a.name, card: a.card, href: d.authorUrl(a) })) : []
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | TheDevEdit</title>
+<meta name="description" content="This page does not exist on TheDevEdit.">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
+  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Page not found" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// 404</span>
+    <h1>Page <span style="color:#6b6c5d">not found</span></h1>
+    <p class="in-dek">The address may be wrong, or the page may have moved.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#browse">Try one of these</a><a href="#categories">Or a category</a><a href="#report">Followed a broken link?</a></nav>
+    <main class="in-card">
+<section id="browse"><h2>Try one of these</h2>
+<ul><li><a href="/">Home</a></li><li><a href="/tools/">Tools</a>: ranked lists</li><li><a href="/reviews/">Reviews</a></li><li><a href="/compare/">Compare</a></li><li><a href="/alternatives/">Alternatives</a></li></ul></section>
+<section id="categories"><h2>Or a category</h2>
+<ul><li><a href="/ai/">AI &amp; LLMs</a></li><li><a href="/dev-tools/">Developer Tools</a></li><li><a href="/testing/">Testing &amp; QA</a></li><li><a href="/devops/">DevOps &amp; Observability</a></li><li><a href="/data/">Data &amp; Databases</a></li><li><a href="/security/">Security</a></li><li><a href="/it-management/">IT Management</a></li><li><a href="/productivity/">Productivity &amp; Collaboration</a></li></ul></section>
+<section id="report"><h2>Followed a broken link?</h2>
+<p><a href="/contact/#corrections">Tell us where you found it</a>.</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts() : {},
+      authors: d ? d.AUTHORS.map(a => ({ name: a.name, card: a.card, href: d.authorUrl(a) })) : []
+    };
+  }
+}
+</script>
+</body>
+</html>

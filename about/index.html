@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us | TheDevEdit</title>
+<meta name="description" content="What TheDevEdit publishes, who writes it, how scores work, how the site makes money and where it is based.">
+<link rel="canonical" href="https://thedevedit.com/about/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
+  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="About us" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// ABOUT</span>
+    <h1>About <span style="color:#6b6c5d">TheDevEdit</span></h1>
+    <p class="in-dek">TheDevEdit compares the software that engineering, security and IT teams buy. This page covers who we are, how we score tools and how we make money.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#what">What we publish</a><a href="#score">How we score tools</a><a href="#who">Who writes here</a><a href="#money">How we make money</a><a href="#where">Where we are</a><a href="#fix">Corrections</a></nav>
+    <main class="in-card">
+<section id="what"><h2>What we publish</h2>
+<p>We cover eight categories: <a href="/ai/">AI &amp; LLMs</a>, <a href="/dev-tools/">developer tools</a>, <a href="/testing/">testing &amp; QA</a>, <a href="/devops/">DevOps &amp; observability</a>, <a href="/data/">data &amp; databases</a>, <a href="/security/">security</a>, <a href="/it-management/">IT management</a> and <a href="/productivity/">productivity &amp; collaboration</a>.</p>
+<p>We publish four kinds of page:</p>
+<ul><li><a href="/tools/">Tools</a>: ranked lists of the options for one job.</li><li><a href="/reviews/">Reviews</a>: one tool in depth, with a score out of 10.</li><li><a href="/compare/">Compare</a>: two tools side by side.</li><li><a href="/alternatives/">Alternatives</a>: ranked replacements for a tool you want to leave.</li></ul></section>
+<section id="score"><h2>How we score tools</h2>
+<p>We score tools against written criteria, and every tool on a list gets the same ones. Where scores come from official documentation and pricing pages rather than hands-on use, the page says so. Our <a href="/editorial-policy/">editorial policy</a> has the details.</p></section>
+<section id="who"><h2>Who writes here</h2>
+<sc-for list="{{ authors }}" as="a" hint-placeholder-count="2"><p><a href="{{ a.href }}">{{ a.name }}</a>. {{ a.card }}</p></sc-for>
+<p>TheDevEdit Editorial Team researches tools from vendor documentation, pricing pages and changelogs.</p></section>
+<section id="money"><h2>How we make money</h2>
+<p>Some links earn us a commission if you buy. We also offer sponsored slots, which are always labelled. Neither changes a rank, a score or a review. Read the <a href="/how-we-test/#vendor-policy">vendor relationship policy</a>.</p></section>
+<section id="where"><h2>Where we are</h2>
+<p>TheDevEdit is based in {{ s.address }}.</p></section>
+<section id="fix"><h2>Corrections</h2>
+<p>If a price, feature or claim is wrong, email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address and a source. We check it, and if you are right we fix the page. Vendors can send corrections too, with evidence.</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('address', 'email') : {},
+      authors: d ? d.AUTHORS.map(a => ({ name: a.name, card: a.card, href: d.authorUrl(a) })) : []
+    };
+  }
+}
+</script>
+</body>
+</html>

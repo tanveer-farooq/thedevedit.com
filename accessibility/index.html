@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility statement | TheDevEdit</title>
+<meta name="description" content="The accessibility standard TheDevEdit aims for, what falls short today and how to report a problem.">
+<link rel="canonical" href="https://thedevedit.com/accessibility/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
+  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Accessibility statement" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// ACCESSIBILITY</span>
+    <h1>Accessibility <span style="color:#6b6c5d">statement</span></h1>
+    <p class="in-dek">We want everyone to be able to use TheDevEdit. Here is the standard we aim for and where we fall short. Last updated Nov 23, 2026.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#standard">Our target</a><a href="#known">Known problems</a><a href="#tested">How we checked</a><a href="#report">Report a problem</a></nav>
+    <main class="in-card">
+<section id="standard"><h2>Our target</h2>
+<p>We aim to meet WCAG 2.1 level AA. The site does not fully meet it yet.</p></section>
+<section id="known"><h2>Known problems</h2>
+<ul><li><strong>Contrast.</strong> Some small grey text is too faint against its background. This affects labels and secondary text across the site.</li><li><strong>Page language.</strong> Some pages, including the homepage and category pages, do not declare that they are in English, which can affect screen reader pronunciation.</li><li><strong>Newsletter form.</strong> The email field in the footer has placeholder text but no visible label.</li><li><strong>JavaScript.</strong> Pages need JavaScript to display.</li></ul></section>
+<section id="tested"><h2>How we checked</h2>
+<p>On Nov 23, 2026 we ran axe-core, an automated checker, on 11 pages covering our main page types. Automated checks find only some problems. We have not yet tested with screen readers or with disabled users.</p></section>
+<section id="report"><h2>Report a problem</h2>
+<p>Email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address, what went wrong, and the browser or assistive technology you use. If you need something from this site in another format, ask us.</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('email') : {},
+      authors: d ? d.AUTHORS.map(a => ({ name: a.name, card: a.card, href: d.authorUrl(a) })) : []
+    };
+  }
+}
+</script>
+</body>
+</html>

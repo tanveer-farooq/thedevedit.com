@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us | TheDevEdit</title>
+<meta name="description" content="How to reach TheDevEdit about corrections, listing a tool, advertising, privacy requests or anything else.">
+<link rel="canonical" href="https://thedevedit.com/contact/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
+  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Contact us" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// CONTACT</span>
+    <h1>Contact <span style="color:#6b6c5d">us</span></h1>
+    <p class="in-dek">Email is the best way to reach us. Pick the topic that fits so your message has what we need to act on it.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#general">General questions</a><a href="#corrections">Report a mistake</a><a href="#list-a-tool">Get your tool listed</a><a href="#advertising">Advertising</a><a href="#privacy">Privacy requests</a><a href="#legal">Legal and copyright</a><a href="#post">Where we are</a></nav>
+    <main class="in-card">
+<section id="general"><h2>General questions</h2>
+<p>Email <a href="{{ s.mail }}">{{ s.email }}</a>.</p></section>
+<section id="corrections"><h2>Report a mistake</h2>
+<p>Email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address, what is wrong and a link to a source. An official pricing page, document or changelog works best.</p></section>
+<section id="list-a-tool"><h2>Get your tool listed</h2>
+<p>Listing is free. Every submission is reviewed against the same rubric as the rest of the list, and not every tool makes the cut. Email <a href="{{ s.mail }}">{{ s.email }}</a> with:</p>
+<ul><li>The tool’s name and website.</li><li>The list or category you think it fits.</li><li>Links to public pricing and documentation.</li><li>Your role at the company, if you work there.</li></ul></section>
+<section id="advertising"><h2>Advertising</h2>
+<p>See <a href="/advertise/">Advertise with us</a>, or email <a href="{{ s.adsMail }}">{{ s.adsEmail }}</a>.</p></section>
+<section id="privacy"><h2>Privacy requests</h2>
+<p>To see, correct or delete personal data we hold about you, email <a href="{{ s.mail }}">{{ s.email }}</a>. Our <a href="/privacy-policy/">privacy policy</a> explains your rights.</p></section>
+<section id="legal"><h2>Legal and copyright</h2>
+<p>If you think something here infringes your rights, email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address, the material involved, proof that you own it or act for the owner, and your contact details.</p></section>
+<section id="post"><h2>Where we are</h2>
+<p>{{ s.legalName }}<br>{{ s.address }}</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('legalName', 'address', 'email', 'adsEmail') : {},
+      authors: d ? d.AUTHORS.map(a => ({ name: a.name, card: a.card, href: d.authorUrl(a) })) : []
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cookie policy | TheDevEdit</title>
+<meta name="description" content="What TheDevEdit stores in your browser, which services its pages contact and how to change your choice.">
+<link rel="canonical" href="https://thedevedit.com/cookie-policy/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
+  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Cookie policy" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// LEGAL</span>
+    <h1>Cookie <span style="color:#6b6c5d">policy</span></h1>
+    <p class="in-dek">We set no cookies today. This page covers the one item we save in your browser and how to change your choice. Last updated Nov 23, 2026.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#what">What cookies are</a><a href="#stored">What we store</a><a href="#optional">Optional cookies</a><a href="#others">Other services</a><a href="#choice">Change your choice</a><a href="#gpc">Global Privacy Control</a><a href="#contact">Contact</a></nav>
+    <main class="in-card">
+<section id="what"><h2>What cookies are</h2>
+<p>Cookies are small files a site saves in your browser. Local storage is similar. This policy covers both.</p></section>
+<section id="stored"><h2>What we store</h2>
+<p>One item, in local storage. It stays on your device and is not sent to us.</p>
+<ul><li><strong>Name:</strong> tde-consent</li><li><strong>Purpose:</strong> remembers your answer to the cookie banner, so we do not ask on every page.</li><li><strong>Contains:</strong> your choice, the date, and the version of the banner you answered.</li><li><strong>Lasts:</strong> we ask again after 12 months, or sooner if we add an optional service. It stays until you replace it or clear your browser’s site data.</li><li><strong>Type:</strong> necessary.</li></ul></section>
+<section id="optional"><h2>Optional cookies</h2>
+<p>We use none: no analytics, advertising or social media cookies. If we add any, we will list them here and ask you again. They will run only if you accept.</p></section>
+<section id="others"><h2>Other services</h2>
+<p>Our pages load fonts, code and a few screenshots from other services, which receive your IP address. We saw no cookies from them when we checked on Nov 23, 2026. They are listed in the <a href="/privacy-policy/#third">privacy policy</a>. If you follow a link to a vendor, that site may set its own cookies.</p></section>
+<section id="choice"><h2>Change your choice</h2>
+<p>You can change your answer at any time, here or from the link at the bottom of every page. You can also clear this site’s data in your browser settings.</p>
+<a class="in-btn" href="/cookie-policy/" role="button" data-cookie-settings="1">Open cookie settings</a></section>
+<section id="gpc"><h2>Global Privacy Control</h2>
+<p>If your browser sends a Global Privacy Control signal, we treat it as a rejection of optional cookies and do not show the banner.</p></section>
+<section id="contact"><h2>Contact</h2>
+<p>Questions: <a href="{{ s.mail }}">{{ s.email }}</a>.</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('email') : {},
+      authors: d ? d.AUTHORS.map(a => ({ name: a.name, card: a.card, href: d.authorUrl(a) })) : []
+    };
+  }
+}
+</script>
+</body>
+</html>

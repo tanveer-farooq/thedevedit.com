@@ -1,0 +1,91 @@
+# TheDevEdit
+
+> TheDevEdit compares the software that engineering, security and IT teams buy: ranked lists, reviews, comparisons and alternatives.
+
+Scores are editorial. Each article states what its scores are based on and when prices were checked. Please cite the page URL and its updated date.
+
+## Categories
+
+- [AI & LLMs](https://thedevedit.com/ai/)
+- [Developer Tools](https://thedevedit.com/dev-tools/)
+- [Testing & QA](https://thedevedit.com/testing/)
+- [DevOps & Observability](https://thedevedit.com/devops/)
+- [Data & Databases](https://thedevedit.com/data/)
+- [Security](https://thedevedit.com/security/)
+- [IT Management](https://thedevedit.com/it-management/)
+- [Productivity & Collaboration](https://thedevedit.com/productivity/)
+
+## Tools lists
+
+- [Best agentic AI platforms](https://thedevedit.com/agentic-ai-platforms/): The 7 best agentic AI platforms for 2026, from Microsoft Foundry to LangChain, scored on building blocks, governance and cost. Prices checked Nov 14, 2026.
+- [Best AI agents](https://thedevedit.com/ai-agents/): The 7 best AI agents for work in 2026, scored from vendor docs on what they can do, the approvals and logs they offer, and price. Prices checked Nov 14, 2026.
+- [Best AI automation tools](https://thedevedit.com/ai-automation-tools/): The 7 best AI automation tools for 2026, from Zapier and n8n to UiPath and Power Automate, scored on AI, run controls and pricing. Prices checked Nov 14, 2026.
+- [Best AI coding assistants](https://thedevedit.com/ai-coding-assistants/): The 7 best AI coding assistants for 2026, scored from vendor docs on agent features, editor coverage, admin controls and price. Prices checked Nov 15, 2026.
+- [Best AI governance tools](https://thedevedit.com/ai-governance-tools/): The 7 best AI governance tools for 2026, scored from vendor docs on AI inventory, risk workflow, EU AI Act, NIST and ISO 42001 coverage, and audit evidence.
+- [Best AI productivity tools](https://thedevedit.com/ai-productivity-tools/): The 7 best AI productivity tools for meetings, docs, calendars and tasks in 2026, scored from vendor docs on AI, integrations, price and admin controls.
+- [Best AI tools](https://thedevedit.com/ai-tools/): The top 7 AI tools for work in 2026, scored from official docs and pricing: ChatGPT, Claude, Gemini, Copilot, Cursor and more, prices checked Nov 14, 2026.
+- [Best AI tools like ChatGPT](https://thedevedit.com/ai-tools-like-chatgpt/): The 7 best AI tools like ChatGPT for chat, research, files, data, images and voice, scored from vendor docs and pricing pages. Prices checked Nov 14, 2026.
+- [Best application security tools](https://thedevedit.com/application-security-tools/): The 7 best application security tools for 2026, scored from vendor docs on scan coverage, deployment, pricing and admin controls. Prices checked Nov 15, 2026.
+- [Best cloud security tools](https://thedevedit.com/cloud-security-tools/): The 7 best cloud security tools for 2026, scored from vendor docs on coverage, deployment, pricing and compliance controls. Prices checked Nov 15, 2026.
+- [Best computer security software](https://thedevedit.com/computer-security-software/): The 7 best computer security software for business in 2026, scored from vendor docs on protection, tests, deployment, pricing and admin controls.
+- [Best CSPM tools](https://thedevedit.com/cspm-tools/): The 7 best CSPM tools for 2026, scored from vendor docs on posture coverage, cloud coverage, deployment, pricing and workflow. Prices checked Nov 15, 2026.
+- [Best cyber security tools](https://thedevedit.com/cyber-security-tools/): The 7 best cyber security tools for 2026, from endpoint protection to password management, scored from vendor docs and pricing. Prices checked Nov 15, 2026.
+- [Best DAST tools](https://thedevedit.com/dast-tools/): The 7 best DAST tools for web app and API security in 2026, scored from vendor docs on scan coverage, deployment, pricing and admin controls.
+- [Best DevOps security tools](https://thedevedit.com/devops-security-tools/): Seven DevOps security tools scored from vendor docs on scan coverage, pipeline fit, deployment, pricing and admin controls. Prices checked Nov 15, 2026.
+- [Best endpoint security software](https://thedevedit.com/endpoint-security-software/): The 7 best endpoint security software tools for 2026, scored from vendor docs on protection, OS coverage, pricing and deployment. Prices checked Nov 15, 2026.
+- [Best free AI tools](https://thedevedit.com/free-ai-tools/): The 7 best free AI tools for 2026, ranked by what each free plan includes: usage limits, card rules, ads and training on your data. Checked Nov 14, 2026.
+- [Best mobile security software](https://thedevedit.com/mobile-security-software/): The 7 best mobile security software tools for 2026, scored from vendor docs on threat coverage, platforms, BYOD, pricing and admin controls. Prices checked Nov 15, 2026.
+- [Best network security tools](https://thedevedit.com/network-security-tools/): The 7 best network security tools in 2026, scored from vendor docs on protection coverage, deployment, pricing and admin controls. Prices checked Nov 15, 2026.
+- [Best open source LLMs](https://thedevedit.com/open-source-llms/): The 7 best open source LLMs for 2026, scored from publisher model cards on license terms, capability evidence, sizes, local footprint and availability. Checked Nov 15, 2026.
+- [Best penetration testing tools](https://thedevedit.com/penetration-testing-tools/): The 7 best penetration testing tools in 2026, scored from vendor docs on testing coverage, automation, pricing and team controls. Prices checked Nov 15, 2026.
+- [Best SIEM tools](https://thedevedit.com/siem-tools/): The 7 best SIEM tools for security teams in 2026, scored from vendor docs on detection, deployment, pricing and admin controls. Prices checked Nov 15, 2026.
+- [Best vector databases](https://thedevedit.com/vector-databases/): The 7 best vector databases for RAG and semantic search in 2026, scored from vendor docs on search features, deployment, pricing and data controls. Prices checked Nov 15, 2026.
+
+## Reviews
+
+- [Bitwarden Review 2026: Pricing, SSO, Self-Hosting and Score](https://thedevedit.com/bitwarden-review/): Our Bitwarden review covers the free plan, Teams and Enterprise pricing, SSO, SCIM, self-hosting and Secrets Manager, scored from official docs.
+- [Claude Code review 2026](https://thedevedit.com/claude-code-review/): Claude Code review 2026: what the coding agent does, which plans include it, prices from $17 a month, and who should pick it. Checked Nov 15, 2026.
+- [CrowdStrike Falcon review 2026](https://thedevedit.com/crowdstrike-falcon-review/): CrowdStrike Falcon review from official docs: EDR, threat hunting, MDR and pricing. Falcon Go starts at $7.99 per device a month. Checked Nov 2026.
+- [Cursor review 2026](https://thedevedit.com/cursor-review/): Cursor review 2026: plans from $0 to $200, cloud agents, Bugbot PR review and SSO on Teams, scored 8.4/10 from vendor docs. Checked Nov 15, 2026.
+- [GitHub Copilot review 2026](https://thedevedit.com/github-copilot-review/): GitHub Copilot review 2026: plans from $0 to $100, agent features, editor support and admin limits, scored 8.5/10 from vendor docs.
+- [Jamf review](https://thedevedit.com/jamf-review/): Jamf review from official docs: Apple device management, zero-touch setup, security bundles and pricing. Jamf for Mac is $12.50 per device a month. Nov 2026.
+- [LangChain review 2026: LangGraph, LangSmith and pricing](https://thedevedit.com/langchain-review/): LangChain review 2026 from official docs: LangGraph orchestration, LangSmith tracing and evals, pricing from $0, SSO and self-hosting on Enterprise.
+- [Microsoft Sentinel review 2026](https://thedevedit.com/microsoft-sentinel-review/): Microsoft Sentinel review from official docs: SIEM features, data lake, Logic Apps playbooks and per-GB pricing from $4.30 in US East. Checked Nov 2026.
+- [Tenable Nessus Review 2026: Pricing, Features and Score](https://thedevedit.com/nessus-review/): Our Tenable Nessus review covers Essentials, Professional and Expert pricing, plugin coverage, compliance audits and who should buy it, scored from docs.
+- [Ollama Review 2026: Local LLMs, Pricing and Verdict](https://thedevedit.com/ollama-review/): Ollama review 2026: how it runs open models locally, what the cloud plans cost, integrations, pros, cons and our docs-based score.
+- [Pinecone review 2026: pricing, features and verdict](https://thedevedit.com/pinecone-review/): Pinecone review 2026: plans from free to a $500/month minimum, hybrid search in one index, integrated embedding, SSO and BYOC, scored from docs.
+- [PostgreSQL review (2026): features, cost, limits](https://thedevedit.com/postgresql-review/): PostgreSQL review from the official docs: features, reliability, extensions, version support and real cost, plus where it falls short. Scored 9.7. Nov 2026.
+- [VS Code review](https://thedevedit.com/vs-code-review/): Docs-based VS Code review: extensions, languages, remote work, AI agents, enterprise policies and cost. Scored 9.1/10 from official docs, Nov 2026.
+
+## Comparisons
+
+- [Burp Suite vs OWASP ZAP](https://thedevedit.com/burp-suite-vs-owasp-zap/): Burp Suite vs OWASP ZAP compared from official docs: pricing, manual tools, CI automation and SSO. Burp Suite 8.8, ZAP 8.3. Nov 2026.
+- [Chroma vs Pinecone 2026](https://thedevedit.com/chroma-vs-pinecone/)
+- [CrowdStrike Falcon vs SentinelOne](https://thedevedit.com/crowdstrike-vs-sentinelone/): CrowdStrike Falcon vs SentinelOne compared from official pricing and product pages: per-device prices, deployment, AI analysts and rollback. Nov 2026.
+- [Cursor vs GitHub Copilot 2026](https://thedevedit.com/cursor-vs-github-copilot/)
+- [Cypress vs Playwright](https://thedevedit.com/cypress-vs-playwright/): Cypress vs Playwright compared from official docs: browsers, languages, parallel runs and Cypress Cloud pricing. Playwright 9.7, Cypress 7.6. Nov 2026.
+- [Microsoft Entra ID vs Okta](https://thedevedit.com/microsoft-entra-id-vs-okta/): Microsoft Entra ID vs Okta compared from official docs: SSO, Conditional Access, hybrid sync and per-user pricing. Entra ID 8.8, Okta 8.4. Nov 2026.
+- [Microsoft Sentinel vs Splunk](https://thedevedit.com/microsoft-sentinel-vs-splunk/): Microsoft Sentinel vs Splunk compared from official docs: deployment, pricing models, automation and SSO. Sentinel 8.4, Splunk 8.3. Nov 2026.
+
+## Alternatives
+
+- [Best CrowdStrike alternatives](https://thedevedit.com/crowdstrike-alternatives/): The 7 best CrowdStrike Falcon alternatives in 2026, scored from vendor docs on protection, platforms, pricing and deployment. Prices checked Nov 15, 2026.
+- [Best GitHub Copilot alternatives](https://thedevedit.com/github-copilot-alternatives/): The 7 best GitHub Copilot alternatives in 2026, scored from vendor docs on agent features, surfaces, pricing and admin controls. Prices checked Nov 15, 2026.
+- [Best LangChain alternatives](https://thedevedit.com/langchain-alternatives/): The 7 best LangChain alternatives for building AI agents in 2026, scored from vendor docs on orchestration, languages, RAG, evals and pricing (Nov 2026).
+- [Best LastPass alternatives](https://thedevedit.com/lastpass-alternatives/): The 7 best LastPass alternatives in 2026, scored from vendor docs on security evidence, admin controls, deployment and pricing. Prices checked Nov 15, 2026.
+- [Best Okta alternatives](https://thedevedit.com/okta-alternatives/): The 7 best Okta alternatives for 2026, scored from vendor docs on SSO and MFA features, deployment, entry price and integrations. Prices checked Nov 15, 2026.
+- [Best Pinecone alternatives](https://thedevedit.com/pinecone-alternatives/): The 7 best Pinecone alternatives in 2026, scored from vendor docs on search features, deployment, pricing and admin controls. Prices checked Nov 15, 2026.
+- [Best Splunk alternatives](https://thedevedit.com/splunk-alternatives/): The 7 best Splunk alternatives in 2026, scored from vendor docs on detection, deployment, pricing and data controls. Prices checked Nov 15, 2026.
+
+## About the site
+
+- [About us](https://thedevedit.com/about/)
+- [How we test](https://thedevedit.com/how-we-test/)
+- [Editorial policy](https://thedevedit.com/editorial-policy/)
+- [Authors](https://thedevedit.com/authors/)
+- [Contact us](https://thedevedit.com/contact/)
+- [Advertise with us](https://thedevedit.com/advertise/)
+- [Privacy policy](https://thedevedit.com/privacy-policy/)
+- [Cookie policy](https://thedevedit.com/cookie-policy/)
+- [Terms and conditions](https://thedevedit.com/terms-and-conditions/)
+- [Accessibility statement](https://thedevedit.com/accessibility/)

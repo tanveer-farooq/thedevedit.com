@@ -19,10 +19,16 @@ Every URL is lowercase, hyphenated and ends in a slash. Posts sit at the root, n
 | Review | `/playwright-review/` | `Review.dc.html` |
 | Alternatives | `/browserstack-alternatives/` | `Alternatives.dc.html` |
 | Comparison | `/cypress-vs-playwright/` (tools in alphabetical order) | none yet |
-| Info pages | `/how-we-test/`, later `/about/`, `/contact/` | `How We Rank.dc.html` |
+| How we test | `/how-we-test/` | `How We Rank.dc.html` |
+| Info pages | `/about/`, `/contact/`, `/advertise/`, `/editorial-policy/`, `/privacy-policy/`, `/cookie-policy/`, `/terms-and-conditions/`, `/accessibility/`, plus `404.html` | none: static page in its folder, styled by `info.css`. Names, emails and legal facts come from `SITE` in `content.js` |
 | Authors | `/authors/` and `/authors/zaid-bin-ashraf/` (`author="<slug>"` on the import; data in `AUTHORS` in `content.js`) | `Author.dc.html` |
 
 Each clean URL is a folder holding a small `index.html` that imports its template with `<dc-import>` and sets the page `<title>`. To add a page, copy one of those folders and change the title and import. The old `.dc.html` addresses redirect to their clean URLs.
+
+## Cookies and llms.txt
+
+- `consent.js` (loaded by `Site Footer.dc.html`) shows the cookie banner. The site has no optional services yet. Load any analytics, ad or embed script only through `window.tdeConsent.onAccept(...)`, raise `VERSION` in that file, and update `/cookie-policy/` and `/privacy-policy/`.
+- `llms.txt` lists every published page except samples and previews. Add a line when you publish a page.
 
 ## Category hubs
 
