@@ -257,6 +257,8 @@ There is no "how to choose" section. Buying guidance goes in the short answer ("
 
 Reference: `/playwright-review/`, template `Review.dc.html`.
 
+**Visual update (user, 2026-11-23): the "Split" look.** All 14 published reviews use it: a white card on the left that stays in view (logo, score ring, key facts, Visit button) and the review as one white sheet on the right, with serif headings. The 13 docs-based reviews are static pages (reference: `/claude-code-review/`); `/playwright-review/` keeps its four tabs through `Review.dc.html`. Anything that builds review pages must output this markup, or a rebuilt page goes back to the old look.
+
 **Purpose**: one tool, tested hands-on, with a score you can trust.
 
 ### Page title and meta
