@@ -350,6 +350,8 @@ Then:
 
 Example URL: `/cypress-vs-playwright/`. No template exists yet.
 
+**Visual update (user, 2026-11-23): the "Duel" look.** All 7 published comparisons use it (reference: `/crowdstrike-vs-sentinelone/`): a centred header, a card with the two tools face to face (logo, score ring, review link, feature wins), then the comparison as one white sheet. Feature wins are counted from the page's own `Winner:` lines. They are static pages, so anything that builds them must output this markup, or a rebuilt page goes back to the old look.
+
 > **Source note.** You asked for CTO Club's fixed structure from https://thectoclub.com/tools/testmu-ai-vs-browserstack/. That page blocks automated access, so I could not read it directly. The layout below follows the standard CTO Club "X vs Y: Comparison & Expert Reviews" format, adapted to TheDevEdit's blocks. **Check it against the real page before building the template.** If you save that page from your browser (Ctrl+S) into the repo, the section list can be matched exactly.
 
 **Purpose**: two tools, same tests, one verdict per use case.
