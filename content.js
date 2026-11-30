@@ -144,6 +144,9 @@ export const LOGOS = {
   Playwright: '/logos/playwright.svg', 'Claude Code': '/logos/claude.svg', Claude: '/logos/claude.svg', PostgreSQL: '/logos/postgresql.svg', 'VS Code': '/logos/vscode.svg',
   Cursor: '/logos/cursor.svg', 'GitHub Copilot': '/logos/github-copilot.svg', Docker: '/logos/docker.svg', Podman: '/logos/podman.svg', Cypress: '/logos/cypress.svg',
   Datadog: '/logos/datadog.svg', 'New Relic': '/logos/new-relic.svg', Airbyte: '/logos/airbyte.svg', '1Password': '/logos/1password.svg', Bitwarden: '/logos/bitwarden.svg',
+  CrowdStrike: '/logos/crowdstrike-icon.svg', 'CrowdStrike Falcon': '/logos/crowdstrike-icon.svg', 'Microsoft Defender': '/logos/microsoft-defender.svg',
+  'Microsoft Defender for Business': '/logos/microsoft-defender.svg', SentinelOne: '/logos/sentinelone-icon.svg', 'SentinelOne Singularity': '/logos/sentinelone-icon.svg',
+  'Sophos Endpoint': '/logos/sophos.svg', 'ESET PROTECT': '/logos/eset.svg', Wazuh: '/logos/wazuh.svg', 'Bitdefender GravityZone': '/logos/bitdefender.svg',
 };
 
 // Category hub copy. The hub owns the broad category; it never publishes a full ranking of its own.
