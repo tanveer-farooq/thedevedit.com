@@ -457,6 +457,8 @@ Price note under the table.
 
 Reference: `/browserstack-alternatives/`, template `Alternatives.dc.html`.
 
+**Visual update (user, 2026-11-30): the "Switch" look.** Seven alternatives pages use it (reference: `/github-copilot-alternatives/`); `/browserstack-alternatives/` still uses the old template. A centred header and a card that sets the tool you are leaving against the ranked alternatives, then the short answer, picks, why teams switch, how we evaluated and the comparison table. Each reviewed tool is an open list entry (big rank number, name, score) with a **70 to 90 word opening summary in two paragraphs of up to 45 words**, written to be quoted on its own: what the tool is, that it is an alternative to the original, who it suits, its score and rank, then one price or capability fact and one limitation, all taken from that tool's own fields. Then Switch if / Stay with, the Visit button, and the full review folded as a fact sheet (labels left, text right). These are static pages, so anything that builds them must output this markup, or a rebuilt page goes back to the old look.
+
 **Purpose**: help someone leaving one tool pick the right replacement, and tell them honestly when to stay.
 
 ### Page title and meta
