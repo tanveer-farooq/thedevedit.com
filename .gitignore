@@ -1,8 +1,11 @@
 # Local secrets: never commit
 .env
 
-# Writing pipeline agents: local only
-.claude/
+# Pipeline agents and the /devedit-tech-listicle-writer command are shared (user, 2026-12-01);
+# personal Claude Code settings stay local
+.claude/*
+!.claude/agents/
+!.claude/commands/
 
 # Pipeline team folder is shared in the repo (user, 2026-12-01), except the page cache:
 # copies of vendor web pages that source-check.mjs rebuilds on its own
