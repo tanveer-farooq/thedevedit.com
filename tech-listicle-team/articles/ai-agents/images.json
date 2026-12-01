@@ -1,0 +1,47 @@
+{
+ "perplexity-computer": {
+  "type": "screenshot",
+  "src": "/images/ai-agents/perplexity-computer.webp",
+  "alt": "Perplexity Computer homepage",
+  "caption": "Perplexity Computer homepage on perplexity.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.perplexity.ai/"
+ },
+ "manus": {
+  "type": "screenshot",
+  "src": "/images/ai-agents/manus.webp",
+  "alt": "Manus product page",
+  "caption": "Manus page on manus.im, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://manus.im/team"
+ },
+ "microsoft-copilot-cowork": {
+  "type": "screenshot",
+  "src": "/images/ai-agents/microsoft-copilot-cowork.webp",
+  "alt": "Microsoft Copilot Cowork product page",
+  "caption": "Microsoft Copilot Cowork page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/copilot/pricing/business"
+ },
+ "notion-custom-agents": {
+  "type": "screenshot",
+  "src": "/images/ai-agents/notion-custom-agents.webp",
+  "alt": "Notion Custom Agents homepage",
+  "caption": "Notion Custom Agents homepage on notion.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 500,
+  "page": "https://www.notion.com/"
+ },
+ "zapier-agents": {
+  "type": "screenshot",
+  "src": "/images/ai-agents/zapier-agents.webp",
+  "alt": "Zapier Agents product page",
+  "caption": "Zapier Agents page on zapier.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://zapier.com/agents"
+ }
+}

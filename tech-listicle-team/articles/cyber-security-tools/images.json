@@ -1,0 +1,65 @@
+{
+ "wazuh": {
+  "type": "screenshot",
+  "src": "/images/cyber-security-tools/wazuh.webp",
+  "alt": "Wazuh product page",
+  "caption": "Wazuh page on wazuh.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://wazuh.com/cloud/"
+ },
+ "bitwarden": {
+  "type": "screenshot",
+  "src": "/images/cyber-security-tools/bitwarden.webp",
+  "alt": "Bitwarden homepage",
+  "caption": "Bitwarden homepage on bitwarden.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://bitwarden.com/"
+ },
+ "microsoft-defender-for-business": {
+  "type": "screenshot",
+  "src": "/images/cyber-security-tools/microsoft-defender-for-business.webp",
+  "alt": "Microsoft Defender for Business product page",
+  "caption": "Microsoft Defender for Business page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business"
+ },
+ "crowdstrike-falcon": {
+  "type": "screenshot",
+  "src": "/images/cyber-security-tools/crowdstrike-falcon.webp",
+  "alt": "CrowdStrike Falcon homepage",
+  "caption": "CrowdStrike Falcon homepage on crowdstrike.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.crowdstrike.com/en-us/"
+ },
+ "okta": {
+  "type": "screenshot",
+  "src": "/images/cyber-security-tools/okta.webp",
+  "alt": "Okta homepage",
+  "caption": "Okta homepage on okta.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.okta.com/"
+ },
+ "tenable-nessus": {
+  "type": "screenshot",
+  "src": "/images/cyber-security-tools/tenable-nessus.webp",
+  "alt": "Tenable Nessus product page",
+  "caption": "Tenable Nessus page on tenable.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.tenable.com/buy"
+ },
+ "burp-suite": {
+  "type": "screenshot",
+  "src": "/images/cyber-security-tools/burp-suite.webp",
+  "alt": "Burp Suite product page",
+  "caption": "Burp Suite page on portswigger.net, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://portswigger.net/burp/pro"
+ }
+}

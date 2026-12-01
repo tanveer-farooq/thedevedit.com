@@ -1,0 +1,70 @@
+--- articles/free-ai-tools/final-pre-fixes.md	2026-11-15 01:17:40.947668300 +0530
++++ articles/free-ai-tools/final.md	2026-11-15 01:17:41.064761700 +0530
+@@ -130,11 +130,11 @@
+ 
+ [NEEDS HUMAN INPUT: ChatGPT homepage screenshot, caption "ChatGPT homepage, captured <date>", domain chatgpt.com shown]
+ 
+-- **WHY WE PICKED IT:** It is the only tool here with full marks for free-plan features, free allowance and upgrade cost. Its [free plan](https://chatgpt.com/pricing/) meets all five feature checks: agent modes, uploads, plugins, two named models and several client apps.
++- **WHY WE PICKED IT:** It is the only tool here with full marks on all three of free-plan features, free allowance and upgrade cost. Its [free plan](https://chatgpt.com/pricing/) meets all five feature checks: agent modes, uploads, plugins, two named models and several client apps.
+ - **WHO IT'S FOR:** Anyone who wants one free assistant for writing, questions, files and light coding, with a business plan to move to later.
+ - **STANDOUT FEATURES:**
+   - **Plugins on Free:** [OpenAI says](https://learn.chatgpt.com/docs/plugins) plugins "bundle capabilities into reusable workflows in ChatGPT and Codex."
+-  - **Temporary Chat:** OpenAI says these chats ["are not used to improve OpenAI models"](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt).
++  - **Temporary Chat:** chats ["are not used to improve OpenAI models"](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt) but "may be retained for up to 30 days."
+   - **No sign-up to start:** [the logged-out page](https://chatgpt.com/) lets you chat; images and uploads need a login.
+ - **INTEGRATIONS:** Integrations include Gmail, Google Drive, Google Docs, Google Sheets, Google Slides and Slack, through [ChatGPT plugins](https://learn.chatgpt.com/docs/plugins).
+ - **FREE PLAN:** Projects are included; uploads, image creation, voice chats, deep research, memory, Codex and ChatGPT Work on desktop are each [listed as "Limited"](https://chatgpt.com/pricing/).
+@@ -178,7 +178,7 @@
+   - A public [SOC 3 report](https://n8n.io/legal/security/); its security program "aligns" to SOC 2.
+   - [Business and Enterprise add SSO](https://n8n.io/pricing/).
+ - **CONS:**
+-  - Only the owner and creator [can access workflows and credentials](https://docs.n8n.io/deploy/host-n8n/community-edition-features).
++  - Only the instance owner and their creators [can access workflows and credentials](https://docs.n8n.io/deploy/host-n8n/community-edition-features).
+   - Self-hosters must [set up TLS and encrypt data at rest](https://n8n.io/legal/security/) themselves.
+   - [Usage telemetry is on by default](https://docs.n8n.io/privacy-and-security) until you switch it off.
+ - **SCORE BREAKDOWN:** Free-plan features 9 · Free allowance 10 · Access terms 9 · Upgrade cost 8 · Data controls 10
+@@ -200,7 +200,7 @@
+ - **STANDOUT FEATURES:**
+   - **Compatible API:** you can ["use Ollama's API or compatible OpenAI and Anthropic clients"](https://docs.ollama.com/).
+   - **File input:** the desktop app ["supports file drag and drop"](https://ollama.com/blog/new-app) for text or PDFs.
+-  - **Terminal launch:** you can ["launch a coding agent from your terminal"](https://docs.ollama.com/) with open models.
++  - **Terminal launch:** you can ["launch a coding agent from your terminal"](https://docs.ollama.com/), such as Claude Code, with open models.
+ - **INTEGRATIONS:** Integrations include Claude Code, Codex CLI, VS Code, Xcode, Zed, n8n and marimo ([Ollama integrations](https://docs.ollama.com/integrations)).
+ - **FREE PLAN:**
+   - **Local use:** runs [on macOS, Windows and Linux](https://ollama.com/download); we found no account step for it.
+@@ -245,7 +245,7 @@
+   - Free includes two named models: [Claude Haiku 4.5 and GPT-5 mini](https://github.com/features/copilot/plans).
+ - **CONS:**
+   - [Since April 24, 2026](https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies), Free use may train AI models unless disabled.
+-  - We found no Copilot certification or retention setting for individuals.
++  - We found no Copilot Free certification or individual retention setting.
+   - Code review and the cloud coding agent need a paid plan.
+ - **SCORE BREAKDOWN:** Free-plan features 10 · Free allowance 8 · Access terms 9 · Upgrade cost 10 · Data controls 6
+ 
+@@ -267,7 +267,7 @@
+   - **Connected Apps:** the apps named below [list no required Google AI subscription](https://support.google.com/gemini/table/17434654?hl=en).
+   - **Gemini Notebook:** a ["Research and writing assistant"](https://gemini.google/us/subscriptions/?hl=en) included on the free plan.
+   - **Temporary chats:** Google says ["Temporary chats are not used to train Google's AI models."](https://support.google.com/gemini/answer/13594961?hl=en)
+-- **INTEGRATIONS:** Integrations include Gmail, Google Drive, Google Calendar, WhatsApp, Spotify, Dropbox, Airtable and Linear ([Connected Apps](https://support.google.com/gemini/table/17434654?hl=en)).
++- **INTEGRATIONS:** Integrations include Gmail, Google Drive, Google Calendar, WhatsApp, Spotify, Dropbox, Airtable and Linear ([Connected Apps](https://support.google.com/gemini/table/17434654?hl=en)); Dropbox, Airtable and Linear are US-only, English-only and for personal accounts.
+ - **FREE PLAN:**
+   - **Model and storage:** ["Access to our Flash-Lite model"](https://gemini.google/us/subscriptions/?hl=en) and 15 GB of storage.
+   - **Limits:** ["Standard limits"](https://support.google.com/gemini/answer/16275805?hl=en) with no numbers, which [refresh every 5 hours](https://gemini.google/us/subscriptions/?hl=en) until a weekly cap.
+@@ -330,7 +330,7 @@
+ 
+ [NEEDS HUMAN INPUT: Perplexity homepage screenshot, caption "Perplexity homepage, captured <date>", domain perplexity.ai shown]
+ 
+-- **WHY WE PICKED IT:** It scores 8 or more on every criterion, including full marks for access terms, where we found no ads and no account requirement. Its free caps [are published as numbers](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you), which lifts free allowance to 8.
++- **WHY WE PICKED IT:** It scores 8 or more on every criterion, including full marks for access terms, where we found no ads and no account requirement. Its Pro Search and Research caps [are published as numbers](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you), which lifts free allowance to 8.
+ - **WHO IT'S FOR:** Analysts, students and anyone who needs a few answers a day that they can check against the sources.
+ - **STANDOUT FEATURES:**
+   - **Incognito sessions:** ["private conversations that expire after 24 hours"](https://www.perplexity.ai/help-center/en/articles/12637451-where-did-my-threads-go).
+@@ -345,7 +345,7 @@
+ - **PROS:**
+   - [Perplexity Enterprise](https://www.perplexity.ai/enterprise) lists SSO and no training on enterprise data.
+   - [Perplexity's security page](https://www.perplexity.ai/hub/security) says it is "SOC 2 Type 2 certified".
+-  - Every plan, up to [Enterprise Max at $325/seat/mo](https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack), has a published price.
++  - Even [Enterprise Max has a published price](https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack): $325/seat/mo.
+ - **CONS:**
+   - ["AI Data Retention is enabled by default"](https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity) for Free users.
+   - Logged-out sessions ["expire after 14 days and are not recoverable"](https://www.perplexity.ai/help-center/en/articles/12637451-where-did-my-threads-go).

@@ -1,0 +1,65 @@
+--- draft-v1.md	2026-11-15 01:14:23.198069800 +0530
++++ draft.md	2026-11-15 01:14:43.808602200 +0530
+@@ -17,9 +17,9 @@
+ target_audience: engineering leads, backend developers and platform teams choosing a primary database (proposed)
+ last_updated: 2026-11-15
+ item_count: 1
+-word_count: 1290
++word_count: 1340
+ author: TheDevEdit Editorial Team
+-revision: 0
++revision: 1
+ research: research.md
+ ---
+ 
+@@ -64,7 +64,7 @@
+ - \+ Document, range, geometry and custom types sit beside standard SQL types, with JSON/JSONB and full-text search built in
+ - \+ Write-ahead logging, synchronous and logical replication, and point-in-time recovery are all core features
+ - \+ Extensions, foreign data wrappers and procedural languages let you add features without forking the database
+-- \+ PostgreSQL 18 added asynchronous I/O, which the project says showed "performance gains of up to 3x in certain scenarios"
++- \+ PostgreSQL 18 added asynchronous I/O, which the project says benchmarks showed "performance gains of up to 3x in certain scenarios"
+ 
+ `WHAT HELD IT BACK`
+ 
+@@ -74,7 +74,7 @@
+ 
+ `// SCORE BREAKDOWN`
+ 
+-Scores come from a documentation rubric, not hands-on tests. Each criterion awards 2 points per documented capability, and the full sheet with sources is in our research notes.
++Scores come from a documentation rubric, not hands-on tests. Four criteria award 2 points for each of 5 documented capabilities; cost and licensing awards 5 points for a $0 license and 5 for a permissive license. The full sheet with sources is in our research notes.
+ 
+ | Criterion | Weight | Score |
+ |---|---|---|
+@@ -85,10 +85,12 @@
+ | Cost and licensing | 15% | 10 |
+ | **Overall** | 100% | **9.7** |
+ 
+-- **Data model and SQL features:** the [feature list](https://www.postgresql.org/about/) names JSON/JSONB, full-text search, table partitioning, geometry types and "All transaction isolation levels defined in the SQL standard, including Serializable."
+-- **Reliability and recovery:** the same list covers write-ahead logging, asynchronous, synchronous and logical replication, and "Point-in-time-recovery (PITR), active standbys."
+-- **Extensibility:** custom types, foreign data wrappers, a customizable table storage interface and extensions such as PostGIS are all listed.
+-- **Operations and upgrades:** 4 of 5 checks pass; we found no built-in connection pooler in the core docs we checked.
++This is a capability checklist from documentation; it does not measure performance or operational difficulty.
++
++- **Data model and SQL features (5 of 5):** JSON/JSONB, full-text search, partitioning, geometry types and "All transaction isolation levels defined in the SQL standard, including Serializable," per the [feature list](https://www.postgresql.org/about/).
++- **Reliability and recovery (5 of 5):** WAL, sync replication, logical replication and "Point-in-time-recovery (PITR), active standbys."
++- **Extensibility (5 of 5):** custom types, procedural languages, FDWs, extensions and custom table storage.
++- **Operations and upgrades (4 of 5):** 5-year support, quarterly minors, pg_upgrade and minor-release storage compatibility pass; no built-in pooler on the pages we checked.
+ - **Cost and licensing:** $0 to use, under a permissive license.
+ 
+ ### What PostgreSQL does well
+@@ -98,6 +100,7 @@
+ **Extensions and other languages.** The about page says you can "define your own data types, build out custom functions, even write code from different programming languages without recompiling your database." Core procedural languages are "PL/pgSQL, Perl, Python, and Tcl."
+ 
+ **Foreign data.** [PostgreSQL's foreign data wrappers](https://www.postgresql.org/about/) "connect to other databases or streams with a standard SQL interface."
++
+ **Security.** The feature list names SCRAM-SHA-256, LDAP, certificate and OAuth 2.0 authentication, plus "Column and row-level security." [PostgreSQL 18's release notes](https://www.postgresql.org/about/news/postgresql-18-released-3142/) say it "introduces oauth authentication."
+ 
+ ### What's new in PostgreSQL 18
+@@ -197,4 +200,6 @@
+ 
+ Reviewed from documentation by TheDevEdit Editorial Team. Updated Nov 15, 2026.
+ 
+-**About the author:** TheDevEdit Editorial Team. {{author_bio}}
++**About the author**
++
++TheDevEdit Editorial Team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.

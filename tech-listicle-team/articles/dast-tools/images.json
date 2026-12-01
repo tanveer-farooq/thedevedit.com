@@ -1,0 +1,65 @@
+{
+ "burp-suite": {
+  "type": "screenshot",
+  "src": "/images/dast-tools/burp-suite.webp",
+  "alt": "Burp Suite product page",
+  "caption": "Burp Suite page on portswigger.net, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://portswigger.net/burp"
+ },
+ "pentest-tools-com": {
+  "type": "screenshot",
+  "src": "/images/dast-tools/pentest-tools-com.webp",
+  "alt": "Pentest-Tools.com homepage",
+  "caption": "Pentest-Tools.com homepage on pentest-tools.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://pentest-tools.com/"
+ },
+ "beagle-security": {
+  "type": "screenshot",
+  "src": "/images/dast-tools/beagle-security.webp",
+  "alt": "Beagle Security homepage",
+  "caption": "Beagle Security homepage on beaglesecurity.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://beaglesecurity.com/"
+ },
+ "detectify": {
+  "type": "screenshot",
+  "src": "/images/dast-tools/detectify.webp",
+  "alt": "Detectify homepage",
+  "caption": "Detectify homepage on detectify.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://detectify.com/"
+ },
+ "zap": {
+  "type": "screenshot",
+  "src": "/images/dast-tools/zap.webp",
+  "alt": "ZAP homepage",
+  "caption": "ZAP homepage on zaproxy.org, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.zaproxy.org/"
+ },
+ "rapid7-insightappsec": {
+  "type": "screenshot",
+  "src": "/images/dast-tools/rapid7-insightappsec.webp",
+  "alt": "Rapid7 InsightAppSec homepage",
+  "caption": "Rapid7 InsightAppSec homepage on rapid7.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 600,
+  "page": "https://www.rapid7.com/"
+ },
+ "tenable-web-app-scanning": {
+  "type": "screenshot",
+  "src": "/images/dast-tools/tenable-web-app-scanning.webp",
+  "alt": "Tenable Web App Scanning product page",
+  "caption": "Tenable Web App Scanning page on tenable.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.tenable.com/products/web-app-scanning"
+ }
+}

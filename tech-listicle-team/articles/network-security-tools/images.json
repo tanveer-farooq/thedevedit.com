@@ -1,0 +1,65 @@
+{
+ "netbird": {
+  "type": "screenshot",
+  "src": "/images/network-security-tools/netbird.webp",
+  "alt": "NetBird homepage",
+  "caption": "NetBird homepage on netbird.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 470,
+  "page": "https://netbird.io/"
+ },
+ "tailscale": {
+  "type": "screenshot",
+  "src": "/images/network-security-tools/tailscale.webp",
+  "alt": "Tailscale homepage",
+  "caption": "Tailscale homepage on tailscale.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://tailscale.com/"
+ },
+ "pfsense": {
+  "type": "screenshot",
+  "src": "/images/network-security-tools/pfsense.webp",
+  "alt": "pfSense product page",
+  "caption": "pfSense page on netgate.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.netgate.com/pfsense-plus-software/software-types"
+ },
+ "twingate": {
+  "type": "screenshot",
+  "src": "/images/network-security-tools/twingate.webp",
+  "alt": "Twingate homepage",
+  "caption": "Twingate homepage on twingate.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.twingate.com/"
+ },
+ "opnsense": {
+  "type": "screenshot",
+  "src": "/images/network-security-tools/opnsense.webp",
+  "alt": "OPNsense homepage",
+  "caption": "OPNsense homepage on opnsense.org, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://opnsense.org/"
+ },
+ "zscaler": {
+  "type": "screenshot",
+  "src": "/images/network-security-tools/zscaler.webp",
+  "alt": "Zscaler homepage",
+  "caption": "Zscaler homepage on zscaler.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.zscaler.com/"
+ },
+ "tenable-nessus": {
+  "type": "screenshot",
+  "src": "/images/network-security-tools/tenable-nessus.webp",
+  "alt": "Tenable Nessus product page",
+  "caption": "Tenable Nessus page on tenable.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.tenable.com/buy"
+ }
+}

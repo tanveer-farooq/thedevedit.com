@@ -1,6 +1,9 @@
 # Local secrets: never commit
 .env
 
-# Internal writing pipeline: local only, never publish
+# Writing pipeline agents: local only
 .claude/
-tech-listicle-team/
+
+# Pipeline team folder is shared in the repo (user, 2026-12-01), except the page cache:
+# copies of vendor web pages that source-check.mjs rebuilds on its own
+tech-listicle-team/cache/

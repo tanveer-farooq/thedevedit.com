@@ -1,0 +1,24 @@
+# Facts from huggingface.co
+
+18 claim rows from 3 article(s). Source map only: fetch the page again and confirm the quote today before using any of these facts. Nothing here counts as verified.
+
+| Article | ID | Claim | Source URL | Accessed | Evidence |
+|---|---|---|---|---|---|
+| ai-tools | C160 | Restyle (INTEGRATIONS, Hugging Face): Hub-supported libraries include spaCy, Keras, fastai, Flair | https://huggingface.co/docs/hub/models-libraries | 2026-11-15 | "The Hub has support for dozens of libraries in the Open Source ecosystem." Table rows: "spaCy", "Keras", "fastai", "Flair" |
+| ai-tools | C40 | HF Hub counts, libraries, MCP | https://huggingface.co/docs/hub/index | 2026-11-14 | "It hosts over 3M models, 1M datasets, and 2M AI apps (Spaces)" |
+| ai-tools | C41 | HF pricing and plan controls | https://huggingface.co/pricing | 2026-11-14 | "SSO support (SAML & OIDC)" / "Automated user management with SCIM provisioning" / "$288" |
+| ai-tools | C42 | HF GDPR, SOC2 Type 2 | https://huggingface.co/docs/hub/security | 2026-11-14 | "Hugging Face is also SOC2 Type 2 certified" |
+| ai-tools | C43 | HuggingChat exists as a separate chat app | https://huggingface.co/chat/ | 2026-11-14 | title "HuggingChat - Chat with AI models"; "the chat app powered by open source AI models" |
+| ai-tools | C144 | Hugging Face Inference Providers: no user data stored for training (admin: no training) | https://huggingface.co/docs/inference-providers/security | 2026-11-14 | "Hugging Face does not store any user data for training purposes. We do not store the request body or response when routing requests through Hugging Face." |
+| ai-tools | C145 | Hugging Face names no business-app connectors on its own pages (integrations a not found) | https://huggingface.co/pricing | 2026-11-14 | Pricing page names AWS, Azure, GCP only as Inference Endpoints hosts; no Slack or similar connectors. App connectors appear only on third-party automation sites (not used) |
+| ai-tools | C161 | Restyle (INTEGRATIONS, Hugging Face): Inference Endpoints instances on AWS, Azure and Google Cloud | https://huggingface.co/pricing | 2026-11-14 | "Inference Endpoints Dedicated inference, starting at $0.033/hour." / "Intel Sapphire Rapids aws" / "Intel Xeon azure" / "Intel Sapphire Rapids gcp" / "NVIDIA T4 aws 1 14GB $0.50" |
+| ai-tools | C168 | Restyle (STANDOUT, Hugging Face): Inference Providers serverless API; ZeroGPU | https://huggingface.co/docs/hub/index | 2026-11-14 | "a serverless API is provided by Inference Providers" / "it dynamically provides NVIDIA RTX Pro 6000 Blackwell GPUs, in real-time, only when needed" |
+| ai-tools-like-chatgpt | L110 | HuggingChat page (count drifts; draft says "more than 120", audit-1 R18) | https://huggingface.co/chat/ | 2026-11-14 | "Welcome to HuggingChat, the chat app powered by open source AI models." / "Models 128" on first read, "Models 129" on the revision-1 re-check / Omni "automatically picks the best AI model" |
+| free-ai-tools | F30 | Hugging Face free hardware, PRO, Team SSO | https://huggingface.co/pricing | 2026-11-14 | 16 GB ... FREE" / ZeroGPU "FREE" / "$9 /month" / "$2 of included inference credits monthly" / "8× ZeroGPU quota and highest queue priority" / "$20 /month per user" / "SSO support (SAML & OIDC)" |
+| free-ai-tools | F31 | Free users get no inference credits | https://huggingface.co/docs/inference-providers/pricing | 2026-11-14 | Free Users monthly credits "None" / "Free users can use Inference Providers by purchasing credits, or by upgrading to PRO" |
+| free-ai-tools | F32 | ZeroGPU quotas and hosting | https://huggingface.co/docs/hub/spaces-zerogpu | 2026-11-14 | "ZeroGPU Spaces are available to use for free to all users." / Unauthenticated "2 minutes"; Free account "5 minutes"; PRO "40 minutes" / "can host up to 2 ZeroGPU Spaces for free" / "Included daily quota resets exactly 24 hours after your first GPU usage." / "$1 per 10 minutes" |
+| free-ai-tools | F33 | Hub size | https://huggingface.co/docs/hub/index | 2026-11-14 | "It hosts over 3M models, 1M datasets, and 2M AI apps (Spaces)" |
+| free-ai-tools | F34 | Download and run locally | https://huggingface.co/docs/hub/models-downloading | 2026-11-14 | "hf download HuggingFaceH4/zephyr-7b-beta" / "you can clone the models locally" |
+| free-ai-tools | F35 | Hugging Face MCP Server | https://huggingface.co/docs/hub/agents-mcp | 2026-11-14 | "connects your MCP‑compatible AI assistant (for example Codex, Cursor, VS Code extensions, Zed, ChatGPT or Claude Desktop) directly to the Hugging Face Hub" |
+| free-ai-tools | F36 | SOC 2 Type 2 | https://huggingface.co/docs/hub/security | 2026-11-14 | "Hugging Face is also SOC2 Type 2 certified" |
+| free-ai-tools | F37 | No training statement in privacy policy | https://huggingface.co/privacy | 2026-11-14 | No statement on training with user content; no opt-out; "Effective Date: March 28, 2023" |

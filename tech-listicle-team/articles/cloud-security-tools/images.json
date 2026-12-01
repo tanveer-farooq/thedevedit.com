@@ -1,0 +1,65 @@
+{
+ "google-security-command-center": {
+  "type": "screenshot",
+  "src": "/images/cloud-security-tools/google-security-command-center.webp",
+  "alt": "Google Security Command Center product page",
+  "caption": "Google Security Command Center page on cloud.google.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://cloud.google.com/security/products/security-command-center"
+ },
+ "microsoft-defender-for-cloud": {
+  "type": "screenshot",
+  "src": "/images/cloud-security-tools/microsoft-defender-for-cloud.webp",
+  "alt": "Microsoft Defender for Cloud product page",
+  "caption": "Microsoft Defender for Cloud page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/security/business/cloud-security/microsoft-defender-cloud/"
+ },
+ "prowler": {
+  "type": "screenshot",
+  "src": "/images/cloud-security-tools/prowler.webp",
+  "alt": "Prowler homepage",
+  "caption": "Prowler homepage on prowler.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://prowler.com/"
+ },
+ "aws-security-hub": {
+  "type": "screenshot",
+  "src": "/images/cloud-security-tools/aws-security-hub.webp",
+  "alt": "AWS Security Hub product page",
+  "caption": "AWS Security Hub page on aws.amazon.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://aws.amazon.com/security-hub/"
+ },
+ "crowdstrike-falcon-cloud-security": {
+  "type": "screenshot",
+  "src": "/images/cloud-security-tools/crowdstrike-falcon-cloud-security.webp",
+  "alt": "CrowdStrike Falcon Cloud Security product page",
+  "caption": "CrowdStrike Falcon Cloud Security page on crowdstrike.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.crowdstrike.com/en-us/platform/cloud-security/"
+ },
+ "sysdig-secure": {
+  "type": "screenshot",
+  "src": "/images/cloud-security-tools/sysdig-secure.webp",
+  "alt": "Sysdig Secure homepage",
+  "caption": "Sysdig Secure homepage on sysdig.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.sysdig.com/"
+ },
+ "upwind": {
+  "type": "screenshot",
+  "src": "/images/cloud-security-tools/upwind.webp",
+  "alt": "Upwind homepage",
+  "caption": "Upwind homepage on upwind.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.upwind.io/"
+ }
+}

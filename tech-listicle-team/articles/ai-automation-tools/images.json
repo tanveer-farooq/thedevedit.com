@@ -1,0 +1,56 @@
+{
+ "zapier": {
+  "type": "screenshot",
+  "src": "/images/ai-automation-tools/zapier.webp",
+  "alt": "Zapier homepage",
+  "caption": "Zapier homepage on zapier.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://zapier.com/"
+ },
+ "uipath": {
+  "type": "screenshot",
+  "src": "/images/ai-automation-tools/uipath.webp",
+  "alt": "UiPath homepage",
+  "caption": "UiPath homepage on uipath.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.uipath.com/"
+ },
+ "n8n": {
+  "type": "screenshot",
+  "src": "/images/ai-automation-tools/n8n.webp",
+  "alt": "n8n homepage",
+  "caption": "n8n homepage on n8n.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 700,
+  "page": "https://n8n.io/"
+ },
+ "activepieces": {
+  "type": "screenshot",
+  "src": "/images/ai-automation-tools/activepieces.webp",
+  "alt": "Activepieces homepage",
+  "caption": "Activepieces homepage on activepieces.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.activepieces.com/"
+ },
+ "microsoft-power-automate": {
+  "type": "screenshot",
+  "src": "/images/ai-automation-tools/microsoft-power-automate.webp",
+  "alt": "Microsoft Power Automate product page",
+  "caption": "Microsoft Power Automate page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/power-platform/products/power-automate"
+ },
+ "make": {
+  "type": "screenshot",
+  "src": "/images/ai-automation-tools/make.webp",
+  "alt": "Make homepage",
+  "caption": "Make homepage on make.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.make.com/"
+ }
+}

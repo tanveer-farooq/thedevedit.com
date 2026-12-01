@@ -1,0 +1,47 @@
+{
+ "microsoft-defender-for-endpoint": {
+  "type": "screenshot",
+  "src": "/images/mobile-security-software/microsoft-defender-for-endpoint.webp",
+  "alt": "Microsoft Defender for Endpoint product page",
+  "caption": "Microsoft Defender for Endpoint page on learn.microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://learn.microsoft.com/en-us/defender-endpoint/mtd"
+ },
+ "zimperium": {
+  "type": "screenshot",
+  "src": "/images/mobile-security-software/zimperium.webp",
+  "alt": "Zimperium product page",
+  "caption": "Zimperium page on zimperium.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://zimperium.com/mtd/mobile-threat-defense"
+ },
+ "crowdstrike-falcon-for-mobile": {
+  "type": "screenshot",
+  "src": "/images/mobile-security-software/crowdstrike-falcon-for-mobile.webp",
+  "alt": "CrowdStrike Falcon for Mobile product page",
+  "caption": "CrowdStrike Falcon for Mobile page on crowdstrike.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.crowdstrike.com/en-us/platform/endpoint-security/falcon-for-mobile/"
+ },
+ "jamf-for-mobile": {
+  "type": "screenshot",
+  "src": "/images/mobile-security-software/jamf-for-mobile.webp",
+  "alt": "Jamf for Mobile homepage",
+  "caption": "Jamf for Mobile homepage on jamf.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.jamf.com/"
+ },
+ "ivanti-mobile-threat-defense": {
+  "type": "screenshot",
+  "src": "/images/mobile-security-software/ivanti-mobile-threat-defense.webp",
+  "alt": "Ivanti Mobile Threat Defense product page",
+  "caption": "Ivanti Mobile Threat Defense page on ivanti.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.ivanti.com/autonomous-endpoint-management/mobile-threat-defense"
+ }
+}

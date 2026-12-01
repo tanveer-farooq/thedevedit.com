@@ -1,0 +1,56 @@
+{
+ "microsoft-copilot": {
+  "type": "screenshot",
+  "src": "/images/ai-tools-like-chatgpt/microsoft-copilot.webp",
+  "alt": "Microsoft Copilot homepage",
+  "caption": "Microsoft Copilot homepage on copilot.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://copilot.com/"
+ },
+ "gemini": {
+  "type": "screenshot",
+  "src": "/images/ai-tools-like-chatgpt/gemini.webp",
+  "alt": "Gemini product page",
+  "caption": "Gemini page on gemini.google, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://gemini.google/us/subscriptions/?hl=en"
+ },
+ "perplexity": {
+  "type": "screenshot",
+  "src": "/images/ai-tools-like-chatgpt/perplexity.webp",
+  "alt": "Perplexity homepage",
+  "caption": "Perplexity homepage on perplexity.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.perplexity.ai/"
+ },
+ "grok": {
+  "type": "screenshot",
+  "src": "/images/ai-tools-like-chatgpt/grok.webp",
+  "alt": "Grok homepage",
+  "caption": "Grok homepage on grok.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://grok.com/"
+ },
+ "mistral-vibe": {
+  "type": "screenshot",
+  "src": "/images/ai-tools-like-chatgpt/mistral-vibe.webp",
+  "alt": "Mistral Vibe homepage",
+  "caption": "Mistral Vibe homepage on mistral.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 660,
+  "page": "https://mistral.ai/"
+ },
+ "duck-ai": {
+  "type": "screenshot",
+  "src": "/images/ai-tools-like-chatgpt/duck-ai.webp",
+  "alt": "Duck.ai homepage",
+  "caption": "Duck.ai homepage on duck.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://duck.ai/"
+ }
+}

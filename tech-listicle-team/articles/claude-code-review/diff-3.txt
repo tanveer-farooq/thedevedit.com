@@ -1,0 +1,29 @@
+--- draft-v2.md	2026-11-15 01:22:37.192412500 +0530
++++ draft.md	2026-11-15 01:22:42.597205400 +0530
+@@ -17,9 +17,9 @@
+ target_audience: Engineering leads and developers deciding whether to roll out an agentic coding tool (proposed)
+ last_updated: 2026-11-15
+ item_count: 1
+-word_count: 1437
++word_count: 1607
+ author: TheDevEdit Editorial Team
+-revision: 1
++revision: 2
+ research: research.md
+ ---
+ 
+@@ -121,7 +121,13 @@
+ 
+ ## Score breakdown
+ 
+-Scores come from a documentation rubric, not hands-on tests. Each criterion has a literal rule, listed in our research notes with its sources.
++Scores come from a documentation rubric, not hands-on tests. Each criterion has a literal rule:
++
++- **Agent capability (30%):** 10 if all seven are documented, minus 1 for each one missing. The seven: multi-file edits, runs commands or tests, git and PR workflow, parallel or background agents, MCP or an equivalent tool protocol, choice of non-Anthropic models, self-hosted or bring-your-own-model deployment.
++- **Oversight and safety (20%):** start at 10, minus 1 per missing control: approval-based permission modes, sandboxed commands, undo or checkpoints (minus 0.5 if documented to miss some changes), deterministic hooks, organization-level mode restrictions.
++- **Surfaces and platforms (15%):** 2.5 points each for a terminal tool, an IDE extension, web or cloud sessions, and the main surface on macOS, Windows and Linux.
++- **Pricing clarity and entry (15%):** start at 10, minus 2 if no free plan includes the tool, minus 1 for usage billed on top of a seat price, minus 1 if limits are stated only as multiples.
++- **Admin and data controls (20%):** start at 10, minus 1 for each of these missing from a business plan that includes the tool: SSO, SCIM, audit logs, no training by default, retention controls, a compliance certification.
+ 
+ | Criterion | Weight | Score |
+ |---|---|---|

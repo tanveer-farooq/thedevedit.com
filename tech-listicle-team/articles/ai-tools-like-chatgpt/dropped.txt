@@ -1,0 +1,3 @@
+Left out (pending links):
+ - how to choose: Will company data go in?: "If you are leaving ChatGPT altogether, our ChatGPT alternatives guide  covers the switch." -> [LINK PENDING: /chatgpt-alternatives/]
+ - FAQ: ChatGPT or Claude?: "Read the full comparison." -> [LINK PENDING: /chatgpt-vs-claude/]

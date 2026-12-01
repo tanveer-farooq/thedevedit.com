@@ -1,0 +1,65 @@
+{
+ "gitlab": {
+  "type": "screenshot",
+  "src": "/images/devops-security-tools/gitlab.webp",
+  "alt": "GitLab homepage",
+  "caption": "GitLab homepage on about.gitlab.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://about.gitlab.com/"
+ },
+ "jfrog": {
+  "type": "screenshot",
+  "src": "/images/devops-security-tools/jfrog.webp",
+  "alt": "JFrog homepage",
+  "caption": "JFrog homepage on jfrog.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://jfrog.com/"
+ },
+ "doppler": {
+  "type": "screenshot",
+  "src": "/images/devops-security-tools/doppler.webp",
+  "alt": "Doppler homepage",
+  "caption": "Doppler homepage on doppler.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.doppler.com/"
+ },
+ "infisical": {
+  "type": "screenshot",
+  "src": "/images/devops-security-tools/infisical.webp",
+  "alt": "Infisical homepage",
+  "caption": "Infisical homepage on infisical.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 600,
+  "page": "https://infisical.com/"
+ },
+ "gitguardian": {
+  "type": "screenshot",
+  "src": "/images/devops-security-tools/gitguardian.webp",
+  "alt": "GitGuardian homepage",
+  "caption": "GitGuardian homepage on gitguardian.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.gitguardian.com/"
+ },
+ "docker-scout": {
+  "type": "screenshot",
+  "src": "/images/devops-security-tools/docker-scout.webp",
+  "alt": "Docker Scout homepage",
+  "caption": "Docker Scout homepage on docker.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.docker.com/"
+ },
+ "amazon-inspector": {
+  "type": "screenshot",
+  "src": "/images/devops-security-tools/amazon-inspector.webp",
+  "alt": "Amazon Inspector product page",
+  "caption": "Amazon Inspector page on aws.amazon.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://aws.amazon.com/inspector/"
+ }
+}

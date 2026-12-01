@@ -1,0 +1,24 @@
+Topic: Top 10 AI tools for work (B2B listicle, documentation-based review)
+Date of check: 2026-11-14
+Audit cycle: 3. Claims below are quoted from the article; the section each comes from is in brackets. Only claims added or changed in revision 2 are sent.
+
+C1 [ChatGPT PRICING] "ChatGPT costs $0 (Free), $8/mo (Go), $20/mo (Plus) and from $100/mo (Pro, with $100, $200 and $500 tiers)." (Is the $200 Pro tier open to new subscribers as of November 2026?)
+C2 [Claude] "Anthropic says Claude 'now lists over 950 MCP servers in the connectors directory' (July 28, 2026)."
+C3 [Claude LIMITATIONS] "On Free, Pro, Max and Ultra, model training is listed as 'Opt-out', so individual users have to turn it off themselves."
+C4 [Gemini PRICING] Google lists Free, Google AI Plus ($4.99/mo), Google AI Pro ($19.99/mo) and Google AI Ultra (from $99.99/mo), "and says you can extend usage limits by purchasing AI credits."
+C5 [Gemini] "Gemini Enterprise can also reach other data sources through a custom MCP server."
+C6 [Perplexity] "Beyond the built-in connectors, you can add custom remote connectors through MCP; in an organization, an admin has to allow it first."
+C7 [Cursor PRICING] "When included usage runs out, Cursor offers top-offs, and third-party models are billed separately by usage."
+C8 [Cursor] "With Privacy Mode on, Cursor says 'your code is never used for training'; its help center says Privacy Mode 'is enabled by default for all team members' and is on by default for Enterprise teams, while individual users can turn it on in settings."
+C9 [Cursor LIMITATIONS] "SCIM seat management and audit logs are Enterprise-only; Teams gets SSO and custom chat data retention."
+C10 [Hugging Face] "For its Inference Providers API, Hugging Face states that it 'does not store any user data for training purposes.' We found no customer retention control in the pages we read."
+C11 [GitHub Copilot] "you can define custom agents, 'specialized versions of the Copilot agent that you tailor to particular tasks and workflows.'"
+C12 [GitHub Copilot] "Copilot Business can be managed through an enterprise account, with users provisioned from your identity provider through SCIM and optional SAML single sign-on."
+C13 [GitHub Copilot] "admins can review events in the audit log, which keeps the last 180 days. We found no customer retention control in the Copilot pages we read."
+C14 [n8n PRICING] "n8n prices by 'monthly workflow executions, regardless of complexity'; overage charges may apply above the execution quota (capped on Starter and Pro)."
+C15 [n8n] "Workflow context that n8n sends to its AI Assistant 'is not used to train the AI services' models', according to n8n's privacy docs." (Is the AI Assistant on by default for n8n Cloud?)
+C16 [Claude Code] "Its MCP docs say you can add any remote server listed in the Anthropic Directory with `claude mcp add`."
+C17 [Claude Code] "Claude Code ... connects to tools such as Google Drive, Jira and Slack through MCP, an open standard for connecting AI tools to outside data."
+C18 [Also considered] "Notion AI: Full AI starts on the $20 per member Business plan"; "Replit Agent builds and publishes apps from a prompt, with a free Starter plan."
+C19 [How to choose step 4] "At list prices as of November 2026: ChatGPT Business $200, Claude Team Standard $200, GitHub Copilot Business $190, Gemini Enterprise Business $210, Microsoft 365 Copilot Business $210 on top of the Microsoft 365 plan itself, Cursor Teams from $300 and Perplexity Enterprise Pro $400" (for 10 seats per month).
+C20 [Comparison] "Cursor ... its $8 Plus plan is the cheapest paid plan among the three coding tools here" and GitHub Copilot "has the lowest published business seat price among the coding tools here: Copilot Business is $19 per granted seat per month."

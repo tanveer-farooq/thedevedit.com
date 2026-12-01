@@ -1,0 +1,16 @@
+# Facts from crewai.com
+
+10 claim rows from 1 article(s). Source map only: fetch the page again and confirm the quote today before using any of these facts. Nothing here counts as verified.
+
+| Article | ID | Claim | Source URL | Accessed | Evidence |
+|---|---|---|---|---|---|
+| agentic-ai-platforms | AP60 | CrewAI pricing: Basic free, 50 executions, Enterprise custom, SSO (MS Entra, Okta), RBAC, workload identity, deployment options, tracing, additional executions | https://www.crewai.com/pricing | 2026-11-14 | "Free" / "50 workflow executions/month" / "Custom" / "SSO, RBAC, workload identity, PII redaction, and policies" / SSO "(MS Entra, Okta)" (paraphrase of table) / "CrewAI cloud, your own VPC, or your own infrastructure" / Tracing listed on Basic and Enterprise; "Additional executions" with no price (paraphrase) |
+| agentic-ai-platforms | AP61 | CrewAI open source; crews and flows | https://docs.crewai.com/en/introduction | 2026-11-14 | "open-source framework for orchestrating autonomous AI agents and building complex workflows" / Flows hold structure, state and logic; Crews are teams of autonomous agents (paraphrase) |
+| agentic-ai-platforms | AP62 | CrewAI memory | https://docs.crewai.com/en/concepts/memory | 2026-11-14 | "a single `Memory` class that replaces separate short-term, long-term, entity, and external memory types" |
+| agentic-ai-platforms | AP63 | CrewAI human-in-the-loop | https://docs.crewai.com/en/learn/human-in-the-loop | 2026-11-14 | "The system will pause in the `Pending Human Input` state" / "Call the resume endpoint of your crew" |
+| agentic-ai-platforms | AP64 | CrewAI MCP | https://docs.crewai.com/en/mcp/overview | 2026-11-14 | "offers two approaches for MCP integration" (the `mcps` field and `MCPServerAdapter`) |
+| agentic-ai-platforms | AP65 | CrewAI tracing on AMP | https://docs.crewai.com/en/observability/tracing | 2026-11-14 | "CrewAI provides built-in tracing capabilities that allow you to monitor and debug your Crews and Flows in real-time." / "all accessible through the CrewAI AMP platform" |
+| agentic-ai-platforms | AP66 | CrewAI testing | https://docs.crewai.com/en/concepts/testing | 2026-11-14 | "With crewAI, you can easily test your crew and evaluate its performance using the built-in testing capabilities." |
+| agentic-ai-platforms | AP67 | CrewAI model providers | https://docs.crewai.com/en/concepts/llms | 2026-11-14 | "CrewAI integrates with multiple LLM providers through providers native sdks" / OpenAI, Anthropic, Google (Gemini API), Azure, AWS Bedrock; Ollama via LiteLLM (paraphrase; excluded providers on the page not named) |
+| agentic-ai-platforms | AP68 | CrewAI app integrations | https://docs-platform.crewai.com/platform/en/features/tools-and-integrations | 2026-11-14 | Gmail, Google Drive, HubSpot, Slack, Jira, Notion, Linear, Salesforce listed (paraphrase of list) |
+| agentic-ai-platforms | AP69 | CrewAI trust center did not render | https://trust.crewai.com/resources | 2026-11-14 | heading "CrewAI Trust Center" only; no claim made |

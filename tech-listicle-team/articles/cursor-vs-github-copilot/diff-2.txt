@@ -1,0 +1,118 @@
+--- draft-v1.md	2026-11-15 01:09:21.465323600 +0530
++++ draft.md	2026-11-15 01:09:55.902538300 +0530
+@@ -17,9 +17,9 @@
+ target_audience: engineering leads and developers choosing a paid AI coding tool (proposed)
+ last_updated: 2026-11-15
+ item_count: 2
+-word_count: 1880
++word_count: 1900
+ author: TheDevEdit Editorial Team
+-revision: 0
++revision: 1
+ research: research.md
+ ---
+ 
+@@ -39,11 +39,11 @@
+ 
+ `// THE SHORT ANSWER`
+ 
+-Cursor is a standalone AI editor; GitHub Copilot adds AI to the IDEs you already use. Choose Cursor if your team will switch editors and pay $30 a month for cloud agents. Choose GitHub Copilot to keep your IDE and get cloud agents and PR review from $10.
++Cursor is a standalone AI editor, and GitHub Copilot adds AI to the IDEs you already use. Pick Cursor if your team will switch editors and pay $30 a month for cloud agents; pick Copilot for cloud agents and PR review from $10.
+ 
+ | | Cursor | GitHub Copilot |
+ |---|---|---|
+-| Score | 7.9 /10 | 9.6 /10 |
++| Score | 8.3 /10 | 9.6 /10 |
+ | Best for | Developers who will move to an AI-first editor | Teams that want AI in the IDEs they already run |
+ | Links | Visit site ↗ · Read review [LINK PENDING: /cursor-review/] | Visit site ↗ · Read review [LINK PENDING: /github-copilot-review/] |
+ 
+@@ -55,7 +55,7 @@
+ 
+ | Row | Cursor | GitHub Copilot |
+ |---|---|---|
+-| Our score | 7.9 /10 (docs-based) | 9.6 /10 (docs-based) |
++| Our score | 8.3 /10 (docs-based) | 9.6 /10 (docs-based) |
+ | Best for | An agent-first editor | AI in your existing IDE |
+ | Starting price | Plus $8/month, Grok models only (as of Nov 2026) | Pro $10/month (as of Nov 2026) |
+ | Free plan / free trial | Free plan, "Limited agent requests" | Free plan, 2,000 completions a month |
+@@ -76,7 +76,7 @@
+ 
+ Cursor also runs agents outside the editor, through a terminal CLI and cloud agents. You adopt Cursor by moving your daily editing into its app.
+ 
+-**GitHub Copilot.** Copilot's docs define it plainly: ["GitHub Copilot is an AI assistant that helps you write, understand, and ship software."](https://docs.github.com/en/copilot/get-started/about-github-copilot) Microsoft is the parent company.
++**GitHub Copilot.** Copilot's docs define it plainly: ["GitHub Copilot is an AI assistant that helps you write, understand, and ship software."](https://docs.github.com/en/copilot/get-started/about-github-copilot)
+ 
+ Copilot does not replace your editor. It runs as an extension in the IDEs your team already uses, and also in the terminal, on the web and on mobile.
+ 
+@@ -93,14 +93,14 @@
+ | Agent features | 25% | 10 | 10 | Tie |
+ | Editor reach | 20% | 7 | 10 | Copilot |
+ | Price for full agent stack | 20% | 6 | 10 | Copilot |
+-| Team admin and data | 20% | 8 | 8 | Tie |
++| Team admin and data | 20% | 10 | 8 | Cursor |
+ | Free plan | 15% | 8 | 10 | Copilot |
+-| **Total** | 100% | **7.9** | **9.6** | Copilot |
++| **Total** | 100% | **8.3** | **9.6** | Copilot |
+ 
+ - **Agent features:** both document a local agent, a cloud agent, PR code review, MCP support and a CLI, so both score full marks.
+ - **Editor reach:** Copilot's docs list 5 IDE families, while Cursor is its own editor plus one third-party IDE family in its integrations list.
+ - **Price for full agent stack:** cloud agents and PR review start at $10 a month on Copilot Pro and at $30 on Cursor Premium.
+-- **Team admin and data:** each documents 4 of our 5 controls; Cursor lacks a checked audit log, Copilot a readable certification page.
++- **Team admin and data:** Cursor documents all 5 controls, with audit logs on Enterprise. Copilot documents 4; its trust page showed no readable certification list when we checked.
+ - **Free plan:** Copilot states a number (2,000 completions a month), while Cursor's free plan says only "Limited agent requests."
+ 
+ <!-- 3.6 FEATURE BY FEATURE -->
+@@ -111,15 +111,15 @@
+ 
+ ### Code completion
+ 
+-[Cursor's Tab docs](https://cursor.com/docs/tab/overview) say "Tab is Cursor's AI-powered autocomplete." It "suggests code as you type, based on your recent edits, surrounding code, and linter errors."
++[Cursor's Tab docs](https://cursor.com/help/ai-features/tab) say "Tab is Cursor's AI-powered autocomplete." It "suggests code as you type, based on your recent edits, surrounding code, and linter errors."
+ 
+ Copilot's [plans page](https://docs.github.com/en/copilot/get-started/plans) caps the free tier: "Limited to 2000 completions per month on Copilot Free." Paid plans lift that cap.
+ 
+-**Winner: Cursor**, because its docs tie suggestions to your recent edits and linter errors, which the Copilot pages we checked don't describe.
++**Winner: Cursor**, narrowly. Its docs describe edit-aware suggestions; the Copilot pages we checked don't say how suggestions are chosen.
+ 
+ ### Agents in the editor and the cloud
+ 
+-Cursor's [cloud agents](https://cursor.com/docs/cloud-agent) "run in isolated VMs in the cloud with full development environments." Copilot's [cloud agent](https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent) "can edit files and run tests and linters in a cloud development environment, rather than your local IDE."
++Cursor's [cloud agents](https://cursor.com/docs/cloud-agent) "run in isolated VMs in the cloud with full development environments." Copilot's [cloud agent](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github) "can edit files and run tests and linters in a cloud development environment, rather than your local IDE."
+ 
+ Both also run an agent locally in the editor. On Cursor, cloud agents start on Premium; on Copilot, the cloud experience is "available to users with a paid Copilot plan."
+ 
+@@ -129,7 +129,7 @@
+ 
+ [Cursor's Bugbot](https://cursor.com/docs/bugbot) "reviews pull requests and identifies bugs, security issues, and code quality problems." Its docs list GitLab, Bitbucket and Azure DevOps Services among supported code hosts.
+ 
+-[Copilot code review](https://docs.github.com/en/copilot/concepts/agents/code-review) says "Copilot reviews your pull requests, identifies issues, and suggests fixes you can apply in a couple of clicks." On Copilot Free, review is limited to a selection in Visual Studio Code.
++[Copilot code review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) says "Copilot reviews your pull requests, identifies issues, and suggests fixes you can apply in a couple of clicks." Copilot Free does not include Copilot code review.
+ 
+ **Winner: Cursor** for teams on GitLab, Bitbucket or Azure DevOps, since Bugbot's docs name those hosts.
+ 
+@@ -224,7 +224,7 @@
+ - Your team uses Visual Studio, Eclipse or Xcode and won't change editors
+ - You want cloud agents and PR review on a $10 individual budget
+ - You are buying 10 or more seats and the $19 Business seat matters
+-- Your admins need a documented 180-day audit log
++- Your admins want a documented 180-day audit log retention period
+ 
+ <!-- 3.11 ALTERNATIVES -->
+ 
+@@ -251,7 +251,7 @@
+ ## FAQs about Cursor vs GitHub Copilot
+ 
+ **Is Cursor better than GitHub Copilot?**
+-Not on our documentation rubric: Copilot scored 9.6 and Cursor 7.9. Cursor leads on completion and PR review across more code hosts, while Copilot wins on editor reach and price.
++Not on our documentation rubric: Copilot scored 9.6 and Cursor 8.3. Cursor leads on completion, team controls and PR review across more code hosts, while Copilot wins on editor reach and price.
+ 
+ **Is Cursor cheaper than GitHub Copilot?**
+ Only at the entry level. Cursor Plus costs $8 a month but is limited to Grok models, and Copilot Pro costs $10 with cloud agent and code review included (as of Nov 2026).
+@@ -270,4 +270,6 @@
+ 
+ **Related:** [Cursor review] [LINK PENDING: /cursor-review/] · [GitHub Copilot review] [LINK PENDING: /github-copilot-review/] · [Cursor alternatives] [LINK PENDING] · [GitHub Copilot alternatives] [LINK PENDING] · [AI coding assistants] [LINK PENDING: /ai-coding-assistants/] · [Top AI tools](/ai-tools/) · [Free AI tools](/free-ai-tools/)
+ 
+-**About the author:** TheDevEdit Editorial Team. {{author_bio}}
++**About the author**
++
++TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.

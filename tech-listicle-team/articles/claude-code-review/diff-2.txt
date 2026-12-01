@@ -1,0 +1,92 @@
+--- draft-v1.md	2026-11-15 01:20:58.821085800 +0530
++++ draft.md	2026-11-15 01:21:26.761175600 +0530
+@@ -1,7 +1,7 @@
+ ---
+ title: "Claude Code review"
+ seo_title: "Claude Code review | TheDevEdit"
+-meta_description: "Claude Code review from official docs: what it does, which Claude plan includes it, safety controls, real cost and alternatives. Score 9.3/10. Nov 2026."
++meta_description: "Claude Code review from official docs: what it does, which Claude plan includes it, safety controls, real cost and alternatives. Score 8.7/10. Nov 2026."
+ slug: claude-code-review
+ url: /claude-code-review/
+ canonical: https://thedevedit.com/claude-code-review/
+@@ -17,9 +17,9 @@
+ target_audience: Engineering leads and developers deciding whether to roll out an agentic coding tool (proposed)
+ last_updated: 2026-11-15
+ item_count: 1
+-word_count: 1407
++word_count: 1437
+ author: TheDevEdit Editorial Team
+-revision: 0
++revision: 1
+ research: research.md
+ ---
+ 
+@@ -35,7 +35,7 @@
+ 
+ Claude Code is Anthropic's agentic coding tool for the terminal, IDEs, desktop and web. We reviewed it from official docs, pricing and security pages only; nothing was tested hands-on.
+ 
+-**Score:** 9.3 /10 (docs-based)
++**Score:** 8.7 /10 (docs-based)
+ 
+ Visit claude.com ↗ · Compare with others
+ 
+@@ -66,7 +66,7 @@
+ 
+ **WHAT WE LIKED**
+ - \+ Starts read-only, with sandboxed Bash and an undo menu
+-- \+ Subagents, MCP servers and hooks extend it without plugins
++- \+ Subagents, MCP servers and hooks extend it
+ - \+ Same agent in the terminal, VS Code, Cursor, desktop and a cloud VM
+ - \+ Team plan adds SSO and no training on your content by default
+ 
+@@ -125,18 +125,18 @@
+ 
+ | Criterion | Weight | Score |
+ |---|---|---|
+-| Agent capability | 30% | 10 |
++| Agent capability | 30% | 8 |
+ | Oversight and safety | 20% | 9.5 |
+ | Surfaces and platforms | 15% | 10 |
+ | Pricing clarity and entry | 15% | 6 |
+ | Admin and data controls | 20% | 10 |
+-| **Total** | 100% | **9.3** |
++| **Total** | 100% | **8.7** |
+ 
+-- **Agent capability:** all six jobs documented: file edits, shell commands, git work, subagents, MCP and cloud sessions.
++- **Agent capability:** five of seven jobs documented; it runs Claude models only, and we found no self-hosted model option.
+ - **Oversight and safety:** half a point off because checkpoints don't track Bash-only file changes.
+-- **Surfaces and platforms:** terminal, IDE, desktop and web, on macOS, Windows and Linux.
++- **Surfaces and platforms:** terminal, IDE extension and web, with the CLI on macOS, Windows and Linux.
+ - **Pricing clarity and entry:** no free plan, Enterprise usage billed at API rates, and limits given as multiples.
+-- **Admin and data controls:** SSO, SCIM, audit logs, no training by default, retention controls and ISO 27001 all documented.
++- **Admin and data controls:** SSO, SCIM, audit logs, no training by default, retention controls, and ISO 27001 for its commercial products (Team, Enterprise, API).
+ 
+ <!-- 2.4 PRICING -->
+ 
+@@ -147,7 +147,7 @@
+ | Plan | Price (as of Nov 2026) | What it includes |
+ |---|---|---|
+ | PRO | $17/month billed annually, $20 monthly | Cheapest plan with Claude Code; Free shows "Claude Code No" |
+-| MAX / ULTRA | $100 / $200 a month | "5x Pro usage every 5 hours and every week"; Ultra adds "10x Pro usage every week" |
++| MAX / ULTRA | $100 / $200 a month | Max: "5x Pro usage every 5 hours and every week"; Ultra: "10x Pro usage every week" with no 5-hour limit |
+ | TEAM / ENTERPRISE | Team $20 standard, $100 premium per seat (annual); Enterprise US$20/seat plus usage | Team lists "Claude Code and Claude Cowork" |
+ 
+ Source: [Claude pricing](https://claude.com/pricing), checked Nov 15, 2026. Team is "For teams of 2 to 150"; Enterprise is "US$20/seat/month, billed annually, 20 seat minimum." with usage at API rates.
+@@ -202,13 +202,15 @@
+ No. The Claude pricing table marks Claude Code "No" on Free and "Yes" from Pro, which costs $17 a month billed annually (as of Nov 2026).
+ 
+ **Is my code used for training?**
+-On Free, Pro, Max and Ultra, only when the training setting is on. Team lists no model training on your content by default.
++Yes, by default on consumer plans. [Claude's pricing table](https://claude.com/pricing) lists model training as "Opt-out" on Free, Pro, Max and Ultra, including Claude Code use from those accounts.
++
++Team and Enterprise list "None by default".
+ 
+ **Does Claude Code work on Windows?**
+ Yes. Without Git for Windows, the [overview](https://code.claude.com/docs/en/overview) says "Claude Code uses PowerShell as the shell tool instead."
+ 
+ **Is Anthropic certified?**
+-Yes. [Anthropic's certifications page](https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained) lists "ISO 27001:2022" and SOC 2 Type I and Type II.
++Yes. [Anthropic's certifications page](https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained) lists "ISO 27001:2022" and SOC 2 Type I and Type II for its commercial products (Team, Enterprise, API).
+ 
+ ## Bottom line
+ 

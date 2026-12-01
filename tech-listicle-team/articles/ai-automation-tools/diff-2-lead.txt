@@ -1,0 +1,61 @@
+--- articles/ai-automation-tools/draft-v2.md	2026-11-15 00:24:38.237525200 +0530
++++ articles/ai-automation-tools/draft.md	2026-11-15 00:24:38.349718800 +0530
+@@ -70,7 +70,7 @@
+ 
+ ## Seven automation platforms, six criteria, one rubric.
+ 
+-On November 14, 2026 we read each platform's docs, pricing, help center and trust pages, without installing or running any tool, and no vendor saw this article first. One pricing gap: we found no published prices for Automation Anywhere's paid plans.
++On November 14, 2026 we read each platform's docs, pricing, help center and trust pages, without installing or running any tool, and no vendor saw this article first.
+ 
+ We took candidates from 2026 "best AI automation tools" lists, keeping platforms whose free plan or edition doesn't expire and whose triggered, multi-step workflows have documented AI steps. Tools are ranked by score, with ties at one decimal broken by the unrounded total.
+ 
+@@ -79,7 +79,7 @@
+ | AI in workflows | 25% | Five elements: AI step, agent, plain-language building, MCP, model choice. Minus 1 per one not found, from 10 to 6. |
+ | Run controls | 20% | Starts at 10, minus 1 per element not found: triggers and schedules, error handling, approval step, run history, versions. |
+ | Integrations | 15% | 6, plus 1 each for a stated 1,000+ app catalogue, an HTTP step, a code step and custom connectors. |
+-| Free and entry access | 10% | Free plan with no end date plus paid entry at or under $25 (€25) a month: 10. Otherwise lower. |
++| Free and entry access | 10% | 10: free plan or edition with no end date and paid entry at or under $25 (€25) a month. 8: free plan, but pricier or unpublished paid entry. 6: trial only, public price. 4: trial only, no public price. |
+ | Pricing clarity | 10% | Starts at 10; minus 1 each: sales-only plans, overage, pricier or separate AI billing, promo or regional prices, unclear billing. |
+ | Admin and data controls | 20% | Starts at 10, minus 1 per element not found: SSO, SCIM, audit logs, roles, no-training statement, compliance report. |
+ 
+@@ -169,8 +169,8 @@
+   - **Agent tools:** an agent's tools can run your existing automations, call APIs and work with robots ([UiPath docs](https://docs.uipath.com/agents/automation-cloud/latest/user-guide/about-uipath-agents)).
+   - **MCP Servers:** [UiPath MCP Servers](https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/creating-uipath-mcp-servers) in Orchestrator expose your automations and agents as tools for MCP clients.
+   - **Automation Suite:** a [self-hosted deployment](https://docs.uipath.com/automation-suite/automation-suite/2.2510/installation-guide/automation-suite-overview) for data that must stay in-house.
+-- **INTEGRATIONS:** Integrations include Salesforce, Slack, Microsoft Teams, Google Sheets, ServiceNow and Workday ([UiPath Integration Service](https://docs.uipath.com/integration-service/automation-cloud/latest/user-guide/)).
+-- **PRICING:** Community "Free forever"; Basic from $25 a month (2 robots); Standard and Enterprise via sales, and [agent runs consume units](https://docs.uipath.com/agents/automation-cloud/latest/user-guide/licensing) ([pricing](https://www.uipath.com/pricing), as of November 2026).
++- **INTEGRATIONS:** Integrations include Salesforce, Slack, Microsoft Teams, Google Sheets, ServiceNow and Workday ([UiPath Integration Service](https://docs.uipath.com/integration-service/automation-cloud/latest/user-guide/connectors)).
++- **PRICING:** Community "Free forever"; Basic from $25 a month (up to 2 robots); Standard and Enterprise via sales, and [agent runs consume units](https://docs.uipath.com/agents/automation-cloud/latest/user-guide/licensing) ([pricing](https://www.uipath.com/pricing), as of November 2026).
+ - **PROS:**
+   - Starts automations from time, queue, event and API [triggers](https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/about-triggers).
+   - Agents: ["We do not use enterprise customers' data to train models."](https://docs.uipath.com/overview/other/latest/overview/use-of-customer-data-with-agents)
+@@ -229,7 +229,7 @@
+ - **STANDOUT FEATURES:**
+   - **AI piece:** [asks, summarizes or extracts](https://www.activepieces.com/pieces/ai), and Run Agent lets an agent "use tools and work step by step".
+   - **Build with Chat:** you ["describe the outcome you want"](https://www.activepieces.com/docs/ai/chat), and it picks the pieces and wires the steps.
+-  - **Your own AI keys:** [admins connect](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers) Anthropic, OpenAI, Google Gemini, Mistral AI, AWS Bedrock or OpenAI-compatible endpoints.
++  - **Your own AI keys:** from Plus, [connect keys](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers) for Anthropic, OpenAI, Google Gemini, Mistral AI, AWS Bedrock or OpenAI-compatible endpoints.
+   - **One credit per run:** [a run costs one credit](https://www.activepieces.com/pricing) however many steps it has.
+ - **INTEGRATIONS:** Integrations include Google Sheets, Gmail, Slack, Microsoft Teams, HubSpot and Notion ([Activepieces pieces](https://www.activepieces.com/pieces)).
+ - **PRICING:** Free ($0, 1,000 credits a month); Plus $20 and Team $200 a month, flat; Ultimate custom; overage $0.007 a credit ([pricing](https://www.activepieces.com/pricing), as of November 2026).
+@@ -286,7 +286,7 @@
+ 
+ [NEEDS HUMAN INPUT: Make homepage screenshot, caption "Make homepage, captured <date>", domain make.com shown]
+ 
+-- **WHY WE PICKED IT:** Make earns full marks on AI and integrations, with [Make AI Agents](https://help.make.com/introduction-to-ai-agents), Make AI Tools and a [Make MCP server](https://help.make.com/make-mcp-server). It drops points on run controls and admin because we found no approval step or SCIM.
++- **WHY WE PICKED IT:** Make earns full marks on AI and integrations, with [Make AI Agents](https://help.make.com/make-ai-agent-new), Make AI Tools and a [Make MCP server](https://help.make.com/make-mcp-server). It drops points on run controls and admin because we found no approval step or SCIM.
+ - **WHO IT'S FOR:** Operations and marketing teams that build branching, multi-app workflows and want a low entry price.
+ - **STANDOUT FEATURES:**
+   - **Error handlers:** attach [Skip, Retry, Resume, Commit or Rollback](https://help.make.com/error-handlers) to a module; Retry stores incomplete executions.
+@@ -343,9 +343,9 @@
+ ## Reviewed, but not in the top 7
+ 
+ - `Wo` **Workato**: No free plan. Its [pricing page](https://www.workato.com/pricing) offers a "Start for free" trial and quotes every edition through sales.
+-- `Tr` **Tray.ai**: A 30-day free trial; Pro, Team and Enterprise are "Sized to your needs" and quoted by sales ([pricing](https://tray.ai/pricing/)).
++- `Tr` **Tray.ai**: No free plan, only a 30-day trial. Tray ["starts at $50 a month"](https://tray.ai/pricing/), and its iPaaS plans are quoted.
+ - `Bo` **Boomi**: A 30-day free trial, then Pay-As-You-Go at $99 a month plus usage ([Boomi pricing](https://boomi.com/pricing/)). No free plan.
+-- `Gu` **Gumloop**: Now ["the multiplayer AI agent builder"](https://www.gumloop.com/), with only a [14-day Pro trial](https://docs.gumloop.com/core-concepts/credits). See our AI agents list [LINK PENDING: /ai-agents/].
++- `Gu` **Gumloop**: An agent platform (["Build, share, optimize & control agents"](https://www.gumloop.com/)) with only a [14-day Pro trial](https://docs.gumloop.com/core-concepts/credits). See our [AI agents list](https://thedevedit.com/ai-agents/).
+ - `Pd` **Pipedream**: Now ["The integration layer for AI agents"](https://pipedream.com/), aimed at developers building agents rather than business workflow teams.
+ - `Ra` **Relay.app**: Still on 2026 lists, but its site says ["Relay.app has shut down"](https://relay.app/); it closed in September 2026.
+ - `CS` **Microsoft Copilot Studio**: Microsoft's agent builder, which Power Automate cloud flows can call (see #5), rather than a workflow platform.

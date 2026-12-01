@@ -1,0 +1,56 @@
+--- articles/ai-tools/final-pre-fixes.md	2026-11-15 01:19:30.045513600 +0530
++++ articles/ai-tools/final.md	2026-11-15 01:19:30.169099800 +0530
+@@ -159,7 +159,7 @@
+ 
+ [NEEDS HUMAN INPUT: Claude homepage screenshot, caption "Claude homepage, captured <date>", domain claude.com shown]
+ 
+-- **WHY WE PICKED IT:** Anthropic publishes a price for every plan, including [Enterprise at "US$20/seat/month, billed annually, 20 seat minimum"](https://claude.com/pricing). Its connectors directory, which [Anthropic says](https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude) "now lists over 950 MCP servers", helps it take full integration marks.
++- **WHY WE PICKED IT:** Anthropic publishes a price for every plan, including [Enterprise at "US$20/seat/month, billed annually, 20 seat minimum"](https://claude.com/pricing). Its connectors directory, which [Anthropic said in July 2026](https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude) "now lists over 950 MCP servers", helps it take full integration marks.
+ - **WHO IT'S FOR:** Teams of 2 to 150 people that want SSO and no model training by default, which [Claude Team](https://claude.com/pricing) includes.
+ - **STANDOUT FEATURES:**
+   - **Connector controls:** Team adds ["Admin controls for remote and local connectors"](https://claude.com/pricing), so admins decide what Claude can reach.
+@@ -169,7 +169,7 @@
+ - **PRICING:** As of Nov 2026, Free is $0, [Pro $17/mo billed annually or $20 monthly](https://claude.com/pricing), Max $100/mo and Team Standard $20/seat/mo annually or $25 monthly.
+ - **PROS:**
+   - [Anthropic's Privacy Center lists](https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained) ISO 27001, ISO/IEC 42001 and SOC 2.
+-  - It offers a ["HIPAA-ready configuration (BAA available)"](https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained).
++  - Enterprise offers a ["HIPAA-ready configuration (BAA available)"](https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained).
+   - [Connectors work across](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) Claude, Claude Desktop, Claude Code and the API.
+ - **CONS:**
+   - [SCIM, audit logs and custom data retention are Enterprise-only](https://claude.com/pricing).
+@@ -196,7 +196,7 @@
+ - **STANDOUT FEATURES:**
+   - **Workflow Builder:** Gemini Enterprise's Business edition, with ["No IT setup needed"](https://gemini.google/us/subscriptions/?hl=en), lets teams build custom agents without code.
+   - **Custom MCP server:** Gemini Enterprise can connect your data sources through a [custom Model Context Protocol server](https://docs.cloud.google.com/gemini/enterprise/docs/connectors/custom-mcp-server/set-up-custom-mcp-server).
+-  - **Admin logs:** Workspace admins can [search Gemini log events](https://knowledge.workspace.google.com/admin/reports/gemini-for-workspace-log-events) and [set chats to auto-delete](https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/manage-gemini-in-workspace-conversation-history-settings) after 90 to 1,080 days.
++  - **Admin logs:** Workspace admins can [search Gemini log events](https://knowledge.workspace.google.com/admin/reports/gemini-for-workspace-log-events) and [set chats to auto-delete](https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/manage-gemini-in-workspace-conversation-history-settings) after 90, 540 or 1,080 days.
+ - **INTEGRATIONS:** Integrations include Microsoft 365, HubSpot and Jira from the [Gemini plans page](https://gemini.google/us/subscriptions/?hl=en), plus SharePoint, OneDrive, Confluence and ServiceNow [connectors](https://docs.cloud.google.com/gemini/enterprise/docs/connectors/introduction-to-connectors-and-data-stores).
+ - **PRICING:** As of Nov 2026, [Google lists](https://gemini.google/us/subscriptions/?hl=en) Free, AI Plus at $4.99/mo, AI Pro at $19.99/mo and AI Ultra from $99.99/mo; Gemini Enterprise starts at $21/seat/mo.
+ - **PROS:**
+@@ -236,7 +236,7 @@
+ - **CONS:**
+   - Plans mix subscriptions with credits; [Max lists "10,000 monthly credits"](https://www.perplexity.ai/hub/pricing).
+   - Enterprise per-seat prices sit in the help center, not the pricing page.
+-  - [Computer is available on paid plans](https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer) only, not Free.
++  - [Computer is a paid-plan feature](https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer); some free accounts get limited trial turns.
+ - **SCORE BREAKDOWN:** Breadth 9 · Free/entry 8 · Pricing clarity 9 · Integrations 10 · Admin/data 10
+ 
+ `#5` `MC`
+@@ -286,7 +286,7 @@
+ - **WHY WE PICKED IT:** It is the highest-scoring coding tool we reviewed, with full marks for free access and admin controls. Its Plus plan undercuts [GitHub Copilot Pro ($10/mo)](https://github.com/features/copilot/plans) and Claude Pro ($17/mo billed annually), but breadth, at one job, keeps it sixth.
+ - **WHO IT'S FOR:** Developers and engineering teams willing to move to a new coding app to get an agent built into it.
+ - **STANDOUT FEATURES:**
+-  - **Plan Mode:** per [Cursor's quickstart](https://cursor.com/docs/get-started/quickstart), it researches the codebase, drafts a plan and "waits for approval before coding".
++  - **Plan Mode:** per [Cursor's quickstart](https://cursor.com/docs/get-started/quickstart), it researches the codebase, drafts a plan and waits for your approval before building.
+   - **Privacy Mode default:** Cursor says ["For teams, Privacy Mode is enabled by default for all team members"](https://cursor.com/help/security-and-privacy/privacy).
+   - **One extension hub:** ["Add plugins, skills, MCPs, and rules from one place"](https://cursor.com/docs), per Cursor's docs.
+ - **INTEGRATIONS:** Integrations include GitLab, Azure DevOps, Bitbucket, Slack and Linear from [Cursor's docs](https://cursor.com/docs).
+@@ -298,7 +298,7 @@
+ - **CONS:**
+   - ["Plus includes Grok models only"](https://cursor.com/pricing), per the pricing FAQ.
+   - [SCIM and audit logs are Enterprise-only](https://cursor.com/pricing).
+-  - Third-party models are ["billed separately by usage"](https://cursor.com/pricing), beyond top-offs.
++  - Third-party models are ["billed separately by usage"](https://cursor.com/pricing) at API list price.
+ - **SCORE BREAKDOWN:** Breadth 6 · Free/entry 10 · Pricing clarity 8 · Integrations 9 · Admin/data 10
+ 
+ `#7` `HF`

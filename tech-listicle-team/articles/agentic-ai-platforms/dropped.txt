@@ -1,0 +1,2 @@
+Left out (pending links):
+ - also n8n: "Covered in our AI automation tools list." -> [LINK PENDING: /ai-automation-tools/]

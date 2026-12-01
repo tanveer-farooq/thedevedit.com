@@ -1,0 +1,56 @@
+{
+ "prowler": {
+  "type": "screenshot",
+  "src": "/images/cspm-tools/prowler.webp",
+  "alt": "Prowler homepage",
+  "caption": "Prowler homepage on prowler.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://prowler.com/"
+ },
+ "microsoft-defender-for-cloud": {
+  "type": "screenshot",
+  "src": "/images/cspm-tools/microsoft-defender-for-cloud.webp",
+  "alt": "Microsoft Defender for Cloud product page",
+  "caption": "Microsoft Defender for Cloud page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/security/business/cloud-security/microsoft-defender-cloud/"
+ },
+ "datadog-cloud-security": {
+  "type": "screenshot",
+  "src": "/images/cspm-tools/datadog-cloud-security.webp",
+  "alt": "Datadog Cloud Security homepage",
+  "caption": "Datadog Cloud Security homepage on datadoghq.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.datadoghq.com/"
+ },
+ "aws-security-hub": {
+  "type": "screenshot",
+  "src": "/images/cspm-tools/aws-security-hub.webp",
+  "alt": "AWS Security Hub product page",
+  "caption": "AWS Security Hub page on aws.amazon.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://aws.amazon.com/security-hub/"
+ },
+ "sysdig-secure": {
+  "type": "screenshot",
+  "src": "/images/cspm-tools/sysdig-secure.webp",
+  "alt": "Sysdig Secure homepage",
+  "caption": "Sysdig Secure homepage on sysdig.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.sysdig.com/"
+ },
+ "google-security-command-center": {
+  "type": "screenshot",
+  "src": "/images/cspm-tools/google-security-command-center.webp",
+  "alt": "Google Security Command Center product page",
+  "caption": "Google Security Command Center page on cloud.google.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://cloud.google.com/security/products/security-command-center"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "credo-ai": {
+  "type": "screenshot",
+  "src": "/images/ai-governance-tools/credo-ai.webp",
+  "alt": "Credo AI product page",
+  "caption": "Credo AI page on credo.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.credo.ai/product"
+ },
+ "onetrust-ai-governance": {
+  "type": "screenshot",
+  "src": "/images/ai-governance-tools/onetrust-ai-governance.webp",
+  "alt": "OneTrust AI Governance product page",
+  "caption": "OneTrust AI Governance page on onetrust.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.onetrust.com/solutions/ai-governance/"
+ },
+ "saidot": {
+  "type": "screenshot",
+  "src": "/images/ai-governance-tools/saidot.webp",
+  "alt": "Saidot homepage",
+  "caption": "Saidot homepage on saidot.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.saidot.ai/"
+ },
+ "microsoft-purview": {
+  "type": "screenshot",
+  "src": "/images/ai-governance-tools/microsoft-purview.webp",
+  "alt": "Microsoft Purview product page",
+  "caption": "Microsoft Purview page on learn.microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview"
+ },
+ "trustible": {
+  "type": "screenshot",
+  "src": "/images/ai-governance-tools/trustible.webp",
+  "alt": "Trustible homepage",
+  "caption": "Trustible homepage on trustible.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://trustible.ai/"
+ },
+ "holistic-ai": {
+  "type": "screenshot",
+  "src": "/images/ai-governance-tools/holistic-ai.webp",
+  "alt": "Holistic AI homepage",
+  "caption": "Holistic AI homepage on holisticai.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.holisticai.com/"
+ },
+ "optro-ai-governance": {
+  "type": "screenshot",
+  "src": "/images/ai-governance-tools/optro-ai-governance.webp",
+  "alt": "Optro AI Governance product page",
+  "caption": "Optro AI Governance page on optro.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://optro.ai/product/ai-governance"
+ }
+}

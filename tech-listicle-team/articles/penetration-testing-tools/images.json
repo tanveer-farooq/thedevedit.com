@@ -1,0 +1,65 @@
+{
+ "burp-suite": {
+  "type": "screenshot",
+  "src": "/images/penetration-testing-tools/burp-suite.webp",
+  "alt": "Burp Suite product page",
+  "caption": "Burp Suite page on portswigger.net, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://portswigger.net/burp/pro"
+ },
+ "projectdiscovery": {
+  "type": "screenshot",
+  "src": "/images/penetration-testing-tools/projectdiscovery.webp",
+  "alt": "ProjectDiscovery homepage",
+  "caption": "ProjectDiscovery homepage on projectdiscovery.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://projectdiscovery.io/"
+ },
+ "zap": {
+  "type": "screenshot",
+  "src": "/images/penetration-testing-tools/zap.webp",
+  "alt": "ZAP homepage",
+  "caption": "ZAP homepage on zaproxy.org, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.zaproxy.org/"
+ },
+ "nessus": {
+  "type": "screenshot",
+  "src": "/images/penetration-testing-tools/nessus.webp",
+  "alt": "Nessus product page",
+  "caption": "Nessus page on tenable.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.tenable.com/products/nessus"
+ },
+ "nmap": {
+  "type": "screenshot",
+  "src": "/images/penetration-testing-tools/nmap.webp",
+  "alt": "Nmap homepage",
+  "caption": "Nmap homepage on nmap.org, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://nmap.org/"
+ },
+ "caido": {
+  "type": "screenshot",
+  "src": "/images/penetration-testing-tools/caido.webp",
+  "alt": "Caido homepage",
+  "caption": "Caido homepage on caido.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 560,
+  "page": "https://www.caido.io/"
+ },
+ "metasploit": {
+  "type": "screenshot",
+  "src": "/images/penetration-testing-tools/metasploit.webp",
+  "alt": "Metasploit product page",
+  "caption": "Metasploit page on rapid7.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.rapid7.com/products/metasploit/"
+ }
+}

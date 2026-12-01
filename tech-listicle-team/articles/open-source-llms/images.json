@@ -1,0 +1,65 @@
+{
+ "qwen3": {
+  "type": "screenshot",
+  "src": "/images/open-source-llms/qwen3.webp",
+  "alt": "Qwen3 product page",
+  "caption": "Qwen3 page on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 330,
+  "page": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
+ },
+ "gpt-oss": {
+  "type": "screenshot",
+  "src": "/images/open-source-llms/gpt-oss.webp",
+  "alt": "gpt-oss product page",
+  "caption": "gpt-oss page on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 330,
+  "page": "https://huggingface.co/openai/gpt-oss-120b"
+ },
+ "mistral-small-3-2": {
+  "type": "screenshot",
+  "src": "/images/open-source-llms/mistral-small-3-2.webp",
+  "alt": "Mistral Small 3.2 product page",
+  "caption": "Mistral Small 3.2 page on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 330,
+  "page": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "gemma-3": {
+  "type": "screenshot",
+  "src": "/images/open-source-llms/gemma-3.webp",
+  "alt": "Gemma 3 product page",
+  "caption": "Gemma 3 page on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 330,
+  "page": "https://huggingface.co/google/gemma-3-27b-it"
+ },
+ "phi-4": {
+  "type": "screenshot",
+  "src": "/images/open-source-llms/phi-4.webp",
+  "alt": "Phi-4 product page",
+  "caption": "Phi-4 page on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 330,
+  "page": "https://huggingface.co/microsoft/phi-4"
+ },
+ "deepseek-v3-1": {
+  "type": "screenshot",
+  "src": "/images/open-source-llms/deepseek-v3-1.webp",
+  "alt": "DeepSeek-V3.1 product page",
+  "caption": "DeepSeek-V3.1 page on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 330,
+  "page": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1"
+ },
+ "llama-4": {
+  "type": "screenshot",
+  "src": "/images/open-source-llms/llama-4.webp",
+  "alt": "Llama 4 product page",
+  "caption": "Llama 4 page on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 330,
+  "page": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct"
+ }
+}

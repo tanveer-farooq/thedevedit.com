@@ -1,0 +1,36 @@
+Topic: Top 10 AI tools for work (B2B listicle, documentation-based review)
+Date of check: 2026-11-14
+Audit cycle: 2. Claims below are quoted from the article; the section each comes from is in brackets.
+
+C1 [ChatGPT PRICING] "ChatGPT costs $0 (Free), $8/mo (Go), $20/mo (Plus) and from $100/mo (Pro, with $100, $200 and $500 tiers)."
+C2 [ChatGPT PRICING] "OpenAI paused new sign-ups and upgrades to the $200 tier on September 10, 2026; existing subscribers keep it." (Is the pause still in effect as of November 2026, or did OpenAI reopen sign-ups?)
+C3 [ChatGPT PRICING] "ChatGPT Business is $20 per user per month billed annually for 2 or more users, or $25 billed monthly, and Enterprise is contact sales. Plus has no annual billing."
+C4 [ChatGPT data controls] "ChatGPT Business includes SAML SSO, MFA and 'no training on your business data by default', and Enterprise lists SCIM and 'Data retention and data residency controls'."
+C5 [FAQ] "OpenAI is moving custom GPTs to plugins. Its migration guide says new GPT creation will stop and that at retirement 'custom GPTs stop running and leave the GPT directory.' It gives no date (as of November 14, 2026)."
+C6 [Gemini] "Google AI Plus costs $4.99 per month" and Google lists "Google AI Pro ($19.99/mo) and Google AI Ultra (from $99.99/mo)."
+C7 [Gemini] "Gemini Enterprise starts at $21 per seat per month (Business edition) or $30 (Standard and Plus), with no billing term stated." Business edition is "built for teams up to 300 seats" and lacks VPC Service Controls and customer-managed encryption keys.
+C8 [Gemini admin] "Gemini Enterprise accepts any identity provider that supports OIDC or SAML 2.0", and Gemini Enterprise documents SCIM (does Google document SCIM user provisioning for Gemini Enterprise, or only group lookup?).
+C9 [Gemini admin] "Workspace admins can search Gemini log events and set chats to auto-delete after 90 days, about 18 months or about 3 years."
+C10 [Gemini] Does Gemini Enterprise or the Gemini app document Model Context Protocol (MCP) support as of November 2026?
+C11 [Gemini] "notebooklm.google redirects to Gemini Notebook" (NotebookLM renamed Gemini Notebook in 2026).
+C12 [Claude] "The $17 Pro plan includes Projects, Research, Claude Code and Claude in Chrome." Claude Max $100/mo, Ultra $200/mo; Enterprise "$20 per seat per month, billed annually, with a 20-seat minimum and usage billed separately at API rates."
+C13 [Claude] "Anthropic's Privacy Center lists ISO 27001:2022, ISO/IEC 42001:2023 and SOC 2 Type I and Type II, plus a HIPAA-ready configuration with a business associate agreement (BAA) available."
+C14 [Claude] "Teams of 2 to 150 people that want SSO and no model training by default, which Claude Team includes from $20 per seat per month."
+C15 [Perplexity] "Paid plans also include Computer, which Perplexity describes as 'an independent digital worker that completes tasks and workflows for you'."
+C16 [Perplexity] "Perplexity's security page says it is 'SOC 2 Type 2 certified by independent auditors.'" Enterprise lists SSO and SCIM, audit logs and automatic file deletion.
+C17 [Perplexity PRICING] "Pro $20/mo or $200/yr, Max $200/mo or $2,000/yr, Enterprise Pro $40 per seat per month ($400/yr) and Enterprise Max $325 per seat per month ($3,250/yr)."
+C18 [Microsoft 365 Copilot] "Copilot connectors bring in data from 'over 100 prebuilt connectors', including Salesforce, ServiceNow and Jira."
+C19 [Microsoft 365 Copilot PRICING] "The Microsoft 365 Copilot Business add-on lists at $21 per user per month billed yearly ($18 promotional rate for existing Business customers' first year, July 1 to December 31, 2026) or $25.20 billed monthly. Bundles: Business Standard with Copilot at $23.50 and Business Premium with Copilot at $32."
+C20 [Microsoft 365 Copilot] "Microsoft has renamed the Microsoft 365 Copilot app to Microsoft Copilot." and "Copilot Code requires the add-on plus usage-based billing and is in Microsoft's Frontier preview program."
+C21 [Microsoft 365 Copilot] Does Microsoft document SCIM provisioning for Microsoft 365 Copilot users (the article scores SCIM as not found)?
+C22 [Cursor PRICING] "Free ($0, limited AI usage), Plus ($8), Premium ($30), Super ($100), Ultra ($200), Teams (from $30 per user) and Enterprise (custom)." "The $8 Plus plan is limited to Grok models." "The pricing page shows no annual prices." Does Cursor bill on-demand usage beyond the plan allowance?
+C23 [Cursor] "Cursor's no-training commitment applies only when Privacy Mode is enabled, by the user or a team admin." Is Privacy Mode on by default for Teams plans?
+C24 [Cursor] security page lists "a SOC 2 Type II attestation, ISO/IEC 27001:2022 and ISO/IEC 42001:2023".
+C25 [GitHub Copilot PRICING] "Free (up to 2,000 inline completions a month), Pro ($10), Pro+ ($39), Max ($100), Business ($19 per granted seat) and Enterprise ($39 per granted seat)." "1 AI credit = $0.01 USD". Table note says GitHub Copilot shows "monthly prices only" (is there an annual Pro price?).
+C26 [GitHub Copilot] "Starting April 24, 2026, interactions on Free, Pro, Pro+ and Max plans may be used to train AI models unless the user turns the setting off."
+C27 [GitHub Copilot] "Its agent can be started from Microsoft Teams, Slack, Linear, Azure Boards and Jira." and audit log retains events for 180 days.
+C28 [GitHub Copilot] Article says in Copilot's own pages it found "no SSO, SCIM or retention controls". Do GitHub Copilot docs document SAML SSO or SCIM for Copilot Business/Enterprise?
+C29 [Hugging Face] Hub "hosts over 3M models, 1M datasets, and 2M AI apps (Spaces)"; PRO $9/mo, Team $20/user/mo, Enterprise $50/user/mo; T4 small Space $0.40/hour ($288/month); CPU endpoint on AWS $0.03/hour, T4 GPU endpoint $0.50/hour.
+C30 [n8n] "Starter €20/mo (2,500 executions, Cloud), Pro €50/mo (10,000 executions, Cloud) and Business €667/mo (40,000 executions, self-hosted only)", billed annually; "2,000+ integrations"; Code node lets you "write custom JavaScript or Python".
+C31 [Claude Code] "Included in Claude Pro ($17/mo billed annually, or $20 monthly), Max, Ultra, Team and Enterprise." "Not on the Claude Free plan, and the desktop app requires a paid subscription."
+C32 [Methodology] "the three coding tools, n8n and Hugging Face each cover one job on our count" (Cursor, GitHub Copilot, Claude Code, n8n, Hugging Face).

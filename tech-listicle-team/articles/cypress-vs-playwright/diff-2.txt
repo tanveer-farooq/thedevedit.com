@@ -1,0 +1,49 @@
+--- draft-v1.md	2026-11-15 01:12:53.992021900 +0530
++++ draft.md	2026-11-15 01:12:54.081506400 +0530
+@@ -17,9 +17,9 @@
+ target_audience: QA leads and frontend engineers choosing an end-to-end test framework for a web app (proposed)
+ last_updated: 2026-11-15
+ item_count: 2
+-word_count: 1900
++word_count: 2171
+ author: TheDevEdit Editorial Team
+-revision: 0
++revision: 1
+ research: research.md
+ ---
+ 
+@@ -97,7 +97,7 @@
+ | Price at scale | 15% | 7 | 10 | Playwright |
+ | **Total** | 100% | **7.6** | **9.7** | Playwright |
+ 
+-- **Stability:** both document automatic waiting and retries, and both offer failure replay without a paid plan.
++- **Stability:** both document automatic waiting and retries, and both offer failure replay without a paid plan (Cypress needs a free Cypress Cloud account).
+ - **Authoring speed:** Playwright's recorder and agents carry no beta label and it supports four languages; Cypress wins back points with an official component-testing framework table.
+ - **Browser coverage:** Cypress marks WebKit as experimental, and we found no device emulation page in its docs.
+ - **CI fit:** Playwright splits tests across workers and machines on its own; Cypress parallelization requires recording to Cypress Cloud.
+@@ -111,7 +111,7 @@
+ 
+ ### Test authoring
+ 
+-[Cypress Studio](https://docs.cypress.io/app/guides/cypress-studio) "lets you generate and extend E2E tests by recording real interactions in your app," and its docs say "Studio is in beta." The [cy.prompt command](https://docs.cypress.io/api/commands/prompt) "turns natural language test steps into executable Cypress commands," and it is also in beta.
++[Cypress Studio](https://docs.cypress.io/app/guides/cypress-studio) "lets you generate and extend E2E tests by recording real interactions in your app," and its docs say "Studio is in beta." The [cy.prompt command](https://docs.cypress.io/api/commands/prompt) "turns natural language test steps into executable Cypress commands," and it is also in beta. It requires a Cypress Cloud account or record key.
+ 
+ Playwright's [test generator](https://playwright.dev/docs/codegen) runs with `npx playwright codegen`. Its [Test Agents page](https://playwright.dev/docs/test-agents) says "Playwright comes with three Playwright Test Agents out of the box": planner, generator and healer.
+ 
+@@ -208,7 +208,7 @@
+ - \+ Official component-testing table for React, Next.js, Vue and Angular
+ - \+ Hosted Test Replay and analytics, even on the free Starter plan
+ - \+ SOC 2 Type 2 audit and SAML SSO for its cloud
+-- \+ Natural-language steps through cy.prompt (beta)
++- \+ Natural-language steps through cy.prompt (beta, needs Cypress Cloud)
+ 
+ **WHERE PLAYWRIGHT WINS**
+ - \+ Chromium, Firefox and WebKit all supported, plus device emulation
+@@ -285,4 +285,6 @@
+ 
+ **Related:** [Cypress review] [LINK PENDING: /cypress-review/] · [Playwright review] [LINK PENDING: /playwright-review/] · [Cypress alternatives] [LINK PENDING: /cypress-alternatives/] · [Playwright alternatives] [LINK PENDING: /playwright-alternatives/] · [Automation testing tools] [LINK PENDING: /automation-testing-tools/]
+ 
+-**About the author:** TheDevEdit Editorial Team. {{author_bio}}
++**About the author**
++
++TheDevEdit Editorial Team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.

@@ -1,0 +1,65 @@
+{
+ "gitlab": {
+  "type": "screenshot",
+  "src": "/images/application-security-tools/gitlab.webp",
+  "alt": "GitLab homepage",
+  "caption": "GitLab homepage on about.gitlab.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://about.gitlab.com/"
+ },
+ "deepsource": {
+  "type": "screenshot",
+  "src": "/images/application-security-tools/deepsource.webp",
+  "alt": "DeepSource homepage",
+  "caption": "DeepSource homepage on deepsource.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://deepsource.com/"
+ },
+ "checkmarx-one": {
+  "type": "screenshot",
+  "src": "/images/application-security-tools/checkmarx-one.webp",
+  "alt": "Checkmarx One homepage",
+  "caption": "Checkmarx One homepage on checkmarx.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 560,
+  "page": "https://checkmarx.com/"
+ },
+ "gitguardian": {
+  "type": "screenshot",
+  "src": "/images/application-security-tools/gitguardian.webp",
+  "alt": "GitGuardian homepage",
+  "caption": "GitGuardian homepage on gitguardian.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.gitguardian.com/"
+ },
+ "mend-io": {
+  "type": "screenshot",
+  "src": "/images/application-security-tools/mend-io.webp",
+  "alt": "Mend.io homepage",
+  "caption": "Mend.io homepage on mend.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.mend.io/"
+ },
+ "stackhawk": {
+  "type": "screenshot",
+  "src": "/images/application-security-tools/stackhawk.webp",
+  "alt": "StackHawk homepage",
+  "caption": "StackHawk homepage on stackhawk.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.stackhawk.com/"
+ },
+ "detectify": {
+  "type": "screenshot",
+  "src": "/images/application-security-tools/detectify.webp",
+  "alt": "Detectify homepage",
+  "caption": "Detectify homepage on detectify.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://detectify.com/"
+ }
+}

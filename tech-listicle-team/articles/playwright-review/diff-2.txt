@@ -1,0 +1,74 @@
+--- draft-v1.md	2026-11-15 01:17:23.967995000 +0530
++++ draft.md	2026-11-15 01:17:52.780256900 +0530
+@@ -7,7 +7,7 @@
+ canonical: https://thedevedit.com/playwright-review/
+ category: testing
+ content_type: review
+-structure: page-structures.md section 2 (docs-based per brief: Our test tab kept as a structure note, no test data)
++structure: page-structures.md section 2 (docs-based per brief: section 2.5 Our test removed, no test data)
+ primary_keyword: playwright review (proposed)
+ secondary_keywords:
+   - is playwright free
+@@ -17,9 +17,9 @@
+ target_audience: QA leads and frontend engineers evaluating an end-to-end test framework for a web app (proposed)
+ last_updated: 2026-11-15
+ item_count: 1
+-word_count: 1075
++word_count: 1088
+ author: TheDevEdit Editorial Team
+-revision: 0
++revision: 1
+ research: research.md
+ ---
+ 
+@@ -29,6 +29,8 @@
+ 
+ # Playwright review
+ 
++[STRUCTURE NOTE: section 2.5 removed; docs-based review by user decision 2026-11-15.]
++
+ Playwright is a free end-to-end test framework, and its site carries a Microsoft copyright. This review is docs-based: we scored it 9.7 /10 from its official documentation, with no hands-on test runs.
+ 
+ By TheDevEdit Editorial Team · Docs-based review · Prices checked Nov 15, 2026
+@@ -39,7 +41,7 @@
+ 
+ Visit playwright.dev ↗ · [Compare with others] [LINK PENDING: /cypress-vs-playwright/]
+ 
+-<!-- 2.2 TABS: Overview · Pricing · Our test · Alternatives -->
++<!-- 2.2 TABS: Overview · Pricing · Alternatives -->
+ 
+ <!-- 2.3 OVERVIEW -->
+ 
+@@ -99,7 +101,7 @@
+ 
+ The [languages page](https://playwright.dev/docs/languages) says it is "available in multiple languages that share the same underlying implementation": Node.js, Python, Java and .NET.
+ 
+-On .NET, "Playwright for .NET comes with MSTest, NUnit, xUnit, and xUnit v3 base classes for writing end-to-end tests."
++On .NET, [the languages page](https://playwright.dev/docs/languages) says "Playwright for .NET comes with MSTest, NUnit, xUnit, and xUnit v3 base classes for writing end-to-end tests."
+ 
+ ### Authoring with Test Agents
+ 
+@@ -113,6 +115,8 @@
+ 
+ The [component docs](https://playwright.dev/docs/test-components) say "Playwright Test can test the components of your web application in isolation." They give framework examples but no formal support table.
+ 
++The docs note that the older experimental-ct-react, -ct-react17 and -ct-vue packages "have been removed and are no longer published," and teams still on them should "stay on Playwright 1.62" until they migrate.
++
+ <!-- 2.4 PRICING -->
+ 
+ `// PRICING`
+@@ -129,14 +133,6 @@
+ 
+ The real cost at scale is compute, not licences. Since sharding spreads one suite across machines, your bill grows with the CI minutes those machines use.
+ 
+-<!-- 2.5 OUR TEST -->
+-
+-`// OUR TEST`
+-
+-## Our test, run by run
+-
+-[STRUCTURE NOTE: this review is docs-based by user decision (brief, 2026-11-15). We ran no test suite, so this tab has no terminal block or stat tiles.]
+-
+ <!-- 2.6 ALTERNATIVES -->
+ 
+ `// ALTERNATIVES`

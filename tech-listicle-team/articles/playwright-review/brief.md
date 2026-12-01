@@ -1,0 +1,21 @@
+---
+slug: playwright-review
+created: 2026-11-15
+mode: full-pipeline
+topic: Playwright review
+content_type: review
+structure: page-structures.md section 2
+tools_covered: Playwright
+test_data: not provided
+primary_keyword: not provided
+secondary_keywords: not provided
+target_audience: not provided
+search_intent: not provided
+item_count: 1
+product: not provided
+competitors: not provided
+site: thedevedit.com
+live_url: not provided
+---
+
+User decision 2026-11-15: docs-based only. Drop every "our test" section (terminal logs, timings, steps passed, flaky counts). Score from official docs, pricing pages and changelogs, and state on the page that the review is docs-based. Write fast; follow the speed rules in tech-listicle-team/queue.md.

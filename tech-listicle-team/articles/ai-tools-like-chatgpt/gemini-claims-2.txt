@@ -1,0 +1,27 @@
+Topic: AI tools like ChatGPT (ranked list of general-purpose AI assistants; ChatGPT is the reference point)
+Date of check: 2026-11-14
+Audit cycle: 2. Only claims that are new or changed since the previous audit are listed. Each line gives the claim ID, the article section, and the exact sentence from the article.
+
+C4 | Intro | "Each one covers at least four of the six jobs people use ChatGPT for: chat and writing, web research, file analysis, data analysis, image input and voice."
+C86 | Microsoft Copilot summary | "Microsoft Copilot's paid tiers are Microsoft 365 subscriptions rather than a standalone plan like ChatGPT Plus, and at work Copilot Chat comes with eligible Microsoft 365 business plans."
+C10 | Microsoft Copilot pricing | "On Family, Copilot in Word, Excel, PowerPoint and Outlook is for the subscription owner only."
+C87 | Claude summary | "Anthropic publishes a price for every Claude plan, Enterprise included, while OpenAI's pricing page shows only "Contact sales" for ChatGPT Enterprise."
+C88 | Gemini summary | "Its cheapest paid tier, Google AI Plus, costs $4.99 a month as of November 2026, the lowest paid entry on this list and below ChatGPT Go's $8."
+C30 | Grok standout | "xAI's docs say "Connectors are available to all Grok users," with built-in connectors for Gmail, Google Drive, OneDrive, Outlook, Microsoft Teams, SharePoint and Salesforce, and you can add any MCP server as a custom connector."
+C93 | Grok standout | "On Grok Business and Enterprise an admin provisions connectors first, and xAI's December 2025 Grok Business announcement says "Grok respects your existing Google Drive permissions" and "Your data stays yours: no training on it, ever.""
+C34 | Grok show-more | "xAI's consumer FAQ and privacy policy didn't load for our review, so we couldn't confirm a chat retention setting, and we found no documented data-analysis feature, the one ChatGPT job Grok misses on our count."
+C34b | Grok (open question for the checker) | Does xAI's own consumer FAQ or privacy policy state that Grok "Private Chat" conversations are deleted within 30 days? Please cite xAI's own page only.
+C92 | Mistral Vibe pricing | "Pro, Team and Enterprise can extend usage past the plan limit with pay-as-you-go credits billed at API rates."
+C39 | Mistral Vibe standout | "You can build one [a Skill] in the editor or have Work draft it from a chat, keep it private or share it with the workspace, and admins can force-enable it for everyone."
+C42 | Mistral Vibe limitations | "Mistral's help center says Vibe input and output "are used by default to train" its models unless you opt out, and that "Enterprise customers are opted out of training by default." Its voice-mode docs add that on Team and Enterprise, voice messages "aren't used for model training by default.""
+C45 | Mistral Vibe show-more | "Mistral's admin docs list SCIM provisioning as "available in private preview," so we didn't credit it, and we found no chat retention control."
+C47 | FAQ | "Le Chat is now Mistral Vibe. Mistral renamed it on May 28, 2026 and says your plan, history and settings carry over at the same address, chat.mistral.ai. Mistral says "We will soon sunset Chat mode" and that Le Chat history stays in Work Mode."
+C58 | Duck.ai summary | "It offers voice chat with spoken replies, image and PDF uploads, and a web search tool, and conversations are "not used to train chat models" by DuckDuckGo or the model providers."
+C56 | Duck.ai standout | "DuckDuckGo allows "limited, clearly defined exceptions," for example where required by law or to combat malicious use, and holding chats in short-term memory for up to 1 hour."
+C60 | Duck.ai who it's for | "Individuals who want ChatGPT-style chat with models from several labs, with chats saved on their own device by default and no model training on them."
+C91 | Duck.ai show-more | "An optional Sync & Backup feature stores chats on DuckDuckGo's servers with end-to-end encryption, and DuckDuckGo says it "cannot read your chats.""
+C55 | Duck.ai summary | "Duck.ai is DuckDuckGo's feature for "private conversations with 3rd-party AI chat models, anonymized by us," with free models from OpenAI (ChatGPT's maker), Anthropic and Mistral AI."
+C65 | Brave Leo summary | "Brave says Leo "can analyze PDFs, Google Docs & Google Sheets, and more.""
+C70 | Also considered | "HuggingChat: Hugging Face's "chat app powered by open source AI models", with more than 120 open models and a router that picks one per request."
+C76 | FAQ | "Claude and Gemini both document all six ChatGPT jobs on their free plans, within usage limits: Claude's free plan includes web search, code execution and voice mode, and Gemini's includes Deep Research, file uploads with spreadsheet charts and Gemini Live. Meta AI's App Store listing also describes all six in a free app, but we found no business controls for it."
+C98 | DeepSeek summary | "Unlike ChatGPT, DeepSeek has no paid chat plan that we could find: the app is free, and API use is billed separately."

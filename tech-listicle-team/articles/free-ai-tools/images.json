@@ -1,0 +1,56 @@
+{
+ "n8n": {
+  "type": "screenshot",
+  "src": "/images/free-ai-tools/n8n.webp",
+  "alt": "n8n homepage",
+  "caption": "n8n homepage on n8n.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 700,
+  "page": "https://n8n.io/"
+ },
+ "ollama": {
+  "type": "screenshot",
+  "src": "/images/free-ai-tools/ollama.webp",
+  "alt": "Ollama homepage",
+  "caption": "Ollama homepage on ollama.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 540,
+  "page": "https://ollama.com/"
+ },
+ "github-copilot": {
+  "type": "screenshot",
+  "src": "/images/free-ai-tools/github-copilot.webp",
+  "alt": "GitHub Copilot product page",
+  "caption": "GitHub Copilot page on github.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://github.com/features/copilot"
+ },
+ "gemini": {
+  "type": "screenshot",
+  "src": "/images/free-ai-tools/gemini.webp",
+  "alt": "Gemini product page",
+  "caption": "Gemini page on gemini.google, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://gemini.google/us/subscriptions/?hl=en"
+ },
+ "cursor": {
+  "type": "screenshot",
+  "src": "/images/free-ai-tools/cursor.webp",
+  "alt": "Cursor homepage",
+  "caption": "Cursor homepage on cursor.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://cursor.com/"
+ },
+ "perplexity": {
+  "type": "screenshot",
+  "src": "/images/free-ai-tools/perplexity.webp",
+  "alt": "Perplexity homepage",
+  "caption": "Perplexity homepage on perplexity.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.perplexity.ai/"
+ }
+}

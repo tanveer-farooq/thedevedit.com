@@ -1,0 +1,38 @@
+--- draft-v2.md	2026-11-15 01:21:19.015670700 +0530
++++ draft.md	2026-11-15 01:21:35.632269000 +0530
+@@ -19,7 +19,7 @@
+ item_count: 1
+ word_count: 1241
+ author: TheDevEdit Editorial Team
+-revision: 1
++revision: 2
+ research: research.md
+ ---
+ 
+@@ -37,7 +37,7 @@
+ 
+ Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
+ 
+-**7.2 /10** (docs-based score)
++**8.4 /10** (docs-based score)
+ 
+ Visit jamf.com ↗ · Compare with others [LINK PENDING: /jamf-alternatives/]
+ 
+@@ -83,14 +83,14 @@
+ |---|---|---|
+ | Platform coverage | 30% | 8 |
+ | Deployment automation | 20% | 10 |
+-| Security in the bundle | 20% | 2 |
++| Security in the bundle | 20% | 8 |
+ | Compliance evidence | 15% | 8 |
+ | Price transparency | 15% | 8 |
+-| **Total** | 100% | **7.2** |
++| **Total** | 100% | **8.4** |
+ 
+ - **Platform coverage:** the docs name four Apple device families, and full marks need Windows or Android as well.
+ - **Deployment automation:** the [Jamf Pro docs](https://learn.jamf.com/r/en-US/jamf-pro-documentation-current/Jamf_Pro_Documentation) cover Automated Device Enrollment, App Installers, Managed Software Updates and Declarative Device Management, so all four items are documented.
+-- **Security in the bundle:** the cheapest paid tier, Jamf Now, lists only "macOS malware protection" of the five security items. ZTNA, threat defense, vulnerability management and filtering start in the pricier bundles.
++- **Security in the bundle:** Jamf for Mac, the cheapest tier built on Jamf Pro, includes endpoint protection, vulnerability management, content filtering and ZTNA. Mobile threat defense is only in Jamf for Mobile.
+ - **Compliance evidence:** SOC 2 and ISO 27001 are named, but the page does not say SOC 2 Type 2, and it lists StateRAMP rather than FedRAMP.
+ - **Price transparency:** three product lines show prices, but Jamf School does not.
+ 

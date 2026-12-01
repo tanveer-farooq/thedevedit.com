@@ -1,0 +1,56 @@
+{
+ "graylog": {
+  "type": "screenshot",
+  "src": "/images/siem-tools/graylog.webp",
+  "alt": "Graylog homepage",
+  "caption": "Graylog homepage on graylog.org, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://graylog.org/"
+ },
+ "blumira": {
+  "type": "screenshot",
+  "src": "/images/siem-tools/blumira.webp",
+  "alt": "Blumira homepage",
+  "caption": "Blumira homepage on blumira.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.blumira.com/"
+ },
+ "datadog-cloud-siem": {
+  "type": "screenshot",
+  "src": "/images/siem-tools/datadog-cloud-siem.webp",
+  "alt": "Datadog Cloud SIEM product page",
+  "caption": "Datadog Cloud SIEM page on datadoghq.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.datadoghq.com/product/cloud-siem/"
+ },
+ "microsoft-sentinel": {
+  "type": "screenshot",
+  "src": "/images/siem-tools/microsoft-sentinel.webp",
+  "alt": "Microsoft Sentinel product page",
+  "caption": "Microsoft Sentinel page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel-siem"
+ },
+ "wazuh": {
+  "type": "screenshot",
+  "src": "/images/siem-tools/wazuh.webp",
+  "alt": "Wazuh product page",
+  "caption": "Wazuh page on wazuh.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://wazuh.com/cloud/"
+ },
+ "fortisiem": {
+  "type": "screenshot",
+  "src": "/images/siem-tools/fortisiem.webp",
+  "alt": "FortiSIEM product page",
+  "caption": "FortiSIEM page on fortinet.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.fortinet.com/products/siem/fortisiem"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "cursor": {
+  "type": "screenshot",
+  "src": "/images/ai-coding-assistants/cursor.webp",
+  "alt": "Cursor homepage",
+  "caption": "Cursor homepage on cursor.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://cursor.com/"
+ },
+ "github-copilot": {
+  "type": "screenshot",
+  "src": "/images/ai-coding-assistants/github-copilot.webp",
+  "alt": "GitHub Copilot product page",
+  "caption": "GitHub Copilot page on github.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://github.com/features/copilot"
+ },
+ "openai-codex": {
+  "type": "screenshot",
+  "src": "/images/ai-coding-assistants/openai-codex.webp",
+  "alt": "OpenAI Codex homepage",
+  "caption": "OpenAI Codex homepage on learn.chatgpt.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://learn.chatgpt.com/"
+ },
+ "claude-code": {
+  "type": "screenshot",
+  "src": "/images/ai-coding-assistants/claude-code.webp",
+  "alt": "Claude Code product page",
+  "caption": "Claude Code page on code.claude.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 500,
+  "page": "https://code.claude.com/docs/en/overview"
+ },
+ "kiro": {
+  "type": "screenshot",
+  "src": "/images/ai-coding-assistants/kiro.webp",
+  "alt": "Kiro homepage",
+  "caption": "Kiro homepage on kiro.dev, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://kiro.dev/"
+ },
+ "cline": {
+  "type": "screenshot",
+  "src": "/images/ai-coding-assistants/cline.webp",
+  "alt": "Cline homepage",
+  "caption": "Cline homepage on cline.bot, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 420,
+  "page": "https://cline.bot/"
+ },
+ "google-antigravity": {
+  "type": "screenshot",
+  "src": "/images/ai-coding-assistants/google-antigravity.webp",
+  "alt": "Google Antigravity homepage",
+  "caption": "Google Antigravity homepage on antigravity.google, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://antigravity.google/"
+ }
+}

@@ -1,0 +1,38 @@
+--- articles/ai-tools-like-chatgpt/final-pre-fixes.md	2026-11-15 01:14:04.562774900 +0530
++++ articles/ai-tools-like-chatgpt/final.md	2026-11-15 01:14:04.690425200 +0530
+@@ -268,7 +268,7 @@
+ - **PRICING:** As of Nov 2026, [The X Subscription](https://docs.x.ai/x-subscription/pricing) runs Free, Plus $8/mo, Premium $30/mo, Super $100/mo and Ultra $200/mo; team seats start at $30.
+ - **PROS:**
+   - xAI's [security FAQ](https://docs.x.ai/developers/faq/security) states: "We are SOC 2 Type 2 compliant."
+-  - xAI promises Grok Business data ["no training on it, ever."](https://x.ai/news/grok-business)
++  - xAI (Dec 2025) promises Grok Business data ["no training on it, ever."](https://x.ai/news/grok-business)
+   - Existing SuperGrok and X Premium plans [continue unless you switch](https://docs.x.ai/x-subscription/pricing).
+ - **CONS:**
+   - The [iOS app](https://apps.apple.com/us/app/grok/id6670324846) still sells SuperGrok tiers from $10 to $300.
+@@ -288,7 +288,7 @@
+ 
+ [NEEDS HUMAN INPUT: Mistral Vibe homepage screenshot, caption "Mistral Vibe homepage, captured <date>", domain mistral.ai shown]
+ 
+-- **WHY WE PICKED IT:** Mistral Vibe scores full marks for integrations: [its pricing page](https://mistral.ai/pricing/) lists "100+ connectors" on the free plan and says Vibe can "Connect to any remote MCP server of choice." Admins can [disable specific connectors](https://docs.mistral.ai/vibe/work/connectors) for the whole organization.
++- **WHY WE PICKED IT:** Mistral Vibe scores full marks for integrations: [its pricing page](https://mistral.ai/pricing/) lists "100+ connectors" on the free plan and says Vibe can "Connect to any remote MCP server of choice" (beta). Admins can [disable specific connectors](https://docs.mistral.ai/vibe/work/connectors) for the whole organization.
+ - **WHO IT'S FOR:** Companies that need an assistant inside their own environment, and teams that want to share reusable instructions across a workspace.
+ - **STANDOUT FEATURES:**
+   - **Skills:** ["reusable instructions and resources"](https://docs.mistral.ai/vibe/work/skills) in a `SKILL.md` file; deep research ships as a built-in Skill.
+@@ -326,7 +326,7 @@
+   - **Anonymization:** DuckDuckGo removes ["Metadata that contains personal information (for example, your IP address)."](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy)
+   - **Provider deletion:** model providers agree to ["Delete your prompts and responses immediately after generating a reply."](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy)
+   - **Voice chat:** it ["generates both a spoken and text response"](https://duckduckgo.com/duckduckgo-help-pages/duckai/is-duckai-voice-chat-private), and audio isn't stored by DuckDuckGo or OpenAI.
+-  - **Model choice:** free models come from OpenAI, Anthropic and Mistral AI; [Pro adds](https://duckduckgo.com/duckduckgo-help-pages/duckai/chat-models) Claude Opus 5.5 and GPT-5.6 Sol.
++  - **Model choice:** free models include ones from OpenAI, Anthropic and Mistral AI; [Pro adds](https://duckduckgo.com/duckduckgo-help-pages/duckai/chat-models) Claude Opus 5.5 and GPT-5.6 Sol.
+ - **INTEGRATIONS:** We found no third-party connectors or integrations in [DuckDuckGo's Duck.ai help pages](https://duckduckgo.com/duckduckgo-help-pages/duckai).
+ - **PRICING:** Free with a [daily limit](https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits); as of Nov 2026, [DuckDuckGo Plus is $9.99/mo](https://spreadprivacy.com/pro-subscription/) and Pro $19.99/mo, per its March 2026 announcement.
+ - **PROS:**
+@@ -334,7 +334,7 @@
+   - Chats started from DuckDuckGo's homepage can use [web search and image creation](https://duckduckgo.com/updates).
+   - Optional [Sync & Backup](https://duckduckgo.com/duckduckgo-help-pages/duckai/recent-chats) is end-to-end encrypted; DuckDuckGo "cannot read your chats."
+ - **CONS:**
+-  - Uploads take images and PDFs on [some models only](https://duckduckgo.com/duckduckgo-help-pages/privacy-pro/duck-ai/does-duckai-support-file-uploads), never spreadsheets.
++  - Uploads take images and PDFs on [some models only](https://duckduckgo.com/duckduckgo-help-pages/privacy-pro/duck-ai/does-duckai-support-file-uploads), not spreadsheets.
+   - [Exceptions](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) allow legally required retention and up to 1 hour in memory.
+   - We found no business plan, SSO or audit logs.
+ - **SCORE BREAKDOWN:** ChatGPT jobs 9 · Free and entry 10 · Pricing clarity 10 · Integrations 6 · Admin and data 6

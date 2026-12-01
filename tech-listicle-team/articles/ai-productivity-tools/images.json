@@ -1,0 +1,65 @@
+{
+ "otter-ai": {
+  "type": "screenshot",
+  "src": "/images/ai-productivity-tools/otter-ai.webp",
+  "alt": "Otter.ai homepage",
+  "caption": "Otter.ai homepage on otter.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://otter.ai/"
+ },
+ "fathom": {
+  "type": "screenshot",
+  "src": "/images/ai-productivity-tools/fathom.webp",
+  "alt": "Fathom homepage",
+  "caption": "Fathom homepage on fathom.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.fathom.ai/"
+ },
+ "notion": {
+  "type": "screenshot",
+  "src": "/images/ai-productivity-tools/notion.webp",
+  "alt": "Notion homepage",
+  "caption": "Notion homepage on notion.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 500,
+  "page": "https://www.notion.com/"
+ },
+ "clickup": {
+  "type": "screenshot",
+  "src": "/images/ai-productivity-tools/clickup.webp",
+  "alt": "ClickUp homepage",
+  "caption": "ClickUp homepage on clickup.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://clickup.com/"
+ },
+ "reclaim-ai": {
+  "type": "screenshot",
+  "src": "/images/ai-productivity-tools/reclaim-ai.webp",
+  "alt": "Reclaim.ai homepage",
+  "caption": "Reclaim.ai homepage on reclaim.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://reclaim.ai/"
+ },
+ "todoist": {
+  "type": "screenshot",
+  "src": "/images/ai-productivity-tools/todoist.webp",
+  "alt": "Todoist homepage",
+  "caption": "Todoist homepage on todoist.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.todoist.com/"
+ },
+ "motion": {
+  "type": "screenshot",
+  "src": "/images/ai-productivity-tools/motion.webp",
+  "alt": "Motion homepage",
+  "caption": "Motion homepage on usemotion.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.usemotion.com/"
+ }
+}

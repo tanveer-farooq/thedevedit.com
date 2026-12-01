@@ -1,0 +1,47 @@
+--- articles/agentic-ai-platforms/draft-v2.md	2026-11-15 00:24:56.617593300 +0530
++++ articles/agentic-ai-platforms/draft.md	2026-11-15 00:24:56.722441000 +0530
+@@ -56,7 +56,7 @@
+ 
+ Microsoft Foundry is the best agentic AI platform on our rubric (10.0/10). It [hosts agents written with any framework](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) and documents memory, evaluations and a Microsoft Entra identity for each hosted agent.
+ 
+-Pick LangChain if you want an open-source stack that runs on any cloud. Pick Gemini Enterprise Agent Platform if your apps already run on Google Cloud.
++Pick LangChain if you want an open-source stack that runs on any cloud. Pick Amazon Bedrock AgentCore on AWS or Gemini Enterprise Agent Platform on Google Cloud.
+ 
+ - **BEST OVERALL** · `MF` **Microsoft Foundry** · Hosts any framework, with memory, evaluations and agent identity. · [Visit site ↗](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/) · Read review (below)
+ - **BEST OPEN-SOURCE STACK** · `LC` **LangChain** · MIT-licensed LangGraph plus a free LangSmith Developer plan. · [Visit site ↗](https://www.langchain.com/pricing) · Read review (below)
+@@ -122,7 +122,7 @@
+ 
+ **Best for Azure teams** · **10.0 /10** (editorial score) · [Visit Microsoft Foundry ↗](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)
+ 
+-Microsoft Foundry Agent Service has the top score here, with full marks on all five of our criteria. It runs prompt agents for you or [hosts agents you wrote](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) in LangGraph, the OpenAI Agents SDK or Microsoft Agent Framework.
++Microsoft Foundry Agent Service has the top score here. It runs prompt agents for you or [hosts agents you wrote](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) in LangGraph, the OpenAI Agents SDK or Microsoft Agent Framework.
+ 
+ <!-- END OF CARD -->
+ 
+@@ -136,7 +136,7 @@
+   - **Toolboxes:** curate web search, code interpreter, MCP servers and functions once, behind one managed MCP endpoint.
+   - **Microsoft Agent Framework:** Microsoft's [open-source SDK](https://learn.microsoft.com/en-us/agent-framework/support/faq) for .NET and Python, with graph-based multi-agent workflows.
+ - **INTEGRATIONS:** Integrations include SharePoint, Fabric IQ, Azure AI Search, Azure Functions, the Azure DevOps MCP Server, Application Insights, Microsoft Teams and Microsoft Copilot.
+-- **PRICING:** As of November 2026, prompt agents and workflows carry [no additional charge](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/); hosted agents cost $0.0994 per vCPU-hour in US East, plus model and tool usage.
++- **PRICING:** As of November 2026, prompt agents and workflows carry [no additional charge](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/); hosted agents cost $0.0994 per vCPU-hour and $0.0118 per GiB-hour in East US, plus model and tool usage.
+ - **PROS:**
+   - Agents can run inside your own Azure virtual network.
+   - [Diagnostic audit logs](https://learn.microsoft.com/en-us/azure/foundry/how-to/diagnostic-logging) export to Log Analytics or storage.
+@@ -205,7 +205,7 @@
+   - [HIPAA is marked "Yes"](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale) for Agent Runtime, Sessions and Memory Bank.
+   - Google won't train on your data without permission.
+ - **CONS:**
+-  - From November 16, 2026, the [$300 trial credit](https://docs.cloud.google.com/free/docs/free-cloud-features) excludes Agent Platform.
++  - [$300 trial credit](https://docs.cloud.google.com/free/docs/free-cloud-features) excludes Agent Platform for sign-ups from November 16, 2026.
+   - Agent Gateway for cross-cloud is still a limited preview.
+   - No recurring free runtime allowance found in Google's docs.
+ - **SCORE BREAKDOWN:** Building blocks 10 · Openness 10 · Governance 10 · Free start 8 · Pricing transparency 9
+@@ -222,7 +222,7 @@
+ 
+ [NEEDS HUMAN INPUT: LangChain homepage screenshot, caption "LangChain homepage, captured <date>", domain langchain.com shown]
+ 
+-- **WHY WE PICKED IT:** LangChain scores 10 on four of our five criteria, second only to Foundry. Pricing transparency (6) holds it back: LangSmith bills some usage in LSUs, its own unit, and gives only [estimates for Engine runs](https://www.langchain.com/pricing) (about 7 to 45 LSUs each). Its [Agent Server](https://docs.langchain.com/langsmith/deployment) also deploys Claude Agent SDK, Strands and CrewAI agents.
++- **WHY WE PICKED IT:** LangChain scores 10 on four of our five criteria; only Foundry has more full marks. Pricing transparency (6) holds it back: LangSmith bills some usage in LSUs, its own unit, and gives only [estimates for Engine runs](https://www.langchain.com/pricing) (about 7 to 45 LSUs each). Its [Agent Server](https://docs.langchain.com/langsmith/deployment) also deploys Claude Agent SDK, Strands and CrewAI agents.
+ - **WHO IT'S FOR:** Developers who want an open-source agent framework that isn't tied to one cloud or model provider.
+ - **STANDOUT FEATURES:**
+   - **Interrupts:** [pause graph execution](https://docs.langchain.com/oss/python/langgraph/interrupts) at set points and wait for outside input before continuing.

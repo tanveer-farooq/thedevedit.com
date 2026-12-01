@@ -1,0 +1,79 @@
+# Research v2: Pinecone alternatives
+
+Accessed 2026-11-15. All sources are official vendor pages fetched today; quotes re-verified by scripts/source-check.mjs on 2026-11-15. facts/ and vector-databases/research.md used only as a URL map.
+
+## Candidates and exclusion check
+
+| Candidate | Excluded-vendors.md | Result |
+|---|---|---|
+| Zilliz Cloud (Milvus) | Not listed | #1 |
+| Weaviate | Not listed | #2 |
+| Qdrant | Not listed | #3 |
+| turbopuffer | Not listed | #4 |
+| Supabase | Not listed | #5 |
+| Upstash Vector | Not listed | #6 |
+| Chroma | Not listed | #7 |
+| MongoDB Atlas Vector Search, Redis, Elastic, Databricks | Listed | Excluded, not named on page |
+| LanceDB, Vespa, Azure AI Search | Not listed | Not scored: no readable prices (vector-databases check, Nov 15) |
+
+Note: milvus.io docs returned redirects to curl on 2026-11-15; Milvus facts are sourced from zilliz.com only. Zilliz built-in embedding not verified, so Search features scored 9.
+
+## Claim table
+
+| ID | Claim | Source URL | Accessed | Evidence |
+|---|---|---|---|---|
+| P1 | Pinecone plans: Starter free; Builder $20/mo flat; Standard $50/mo min usage; Enterprise $500/mo min; BYOC contact us; SSO on Standard+, audit logs and CMEK on Enterprise; SOC 2 all plans | https://www.pinecone.io/pricing/ | 2026-11-15 | "$20/month flat" ; "$50/month min. usage" ; "$500/month min. usage" ; "Private Endpoints" |
+| P2 | Pinecone hybrid search, filtering, integrated embedding | https://docs.pinecone.io/guides/search/hybrid-search | 2026-11-15 | "Hybrid search combines two or more retrieval signals so your results benefit from each." ; "metadata filtering narrows the candidate pool before ranking" ; "Pinecone indexes the text for full-text search and embeds it for semantic search." |
+| P3 | Pinecone namespace per tenant, physical isolation | https://docs.pinecone.io/guides/data/implement-multitenancy | 2026-11-15 | "To achieve this in Pinecone, use one namespace per tenant." ; "each namespace is stored separately, so using namespaces provides physical isolation of data between tenants" |
+| P4 | Pinecone hosted reranking | https://docs.pinecone.io/guides/search/rerank-results | 2026-11-15 | "Pinecone provides hosted reranking models so it's easy to manage two-stage vector retrieval on a single platform." |
+| W1 | Weaviate plans: Free $0; Flex from $45/mo pay-as-you-go; Premium contact sales, from $400/mo; RBAC all plans; SSO Premium; customer keys and PrivateLink on Premium Dedicated; SOC 2 audited | https://weaviate.io/pricing | 2026-11-15 | "Always free — 1 cluster per user, upgrade to paid anytime." ; "Encrypted volumes (customer keys)" ; "Weaviate Cloud is SOC 2 audited" |
+| W2 | Weaviate hybrid search, MMR rerank | https://docs.weaviate.io/weaviate/search/hybrid | 2026-11-15 | "Hybrid search combines the results of a vector search and a keyword (BM25F) search by fusing the two result sets." ; "Maximal Marginal Relevance (MMR) reranks that list to balance relevance with diversity." |
+| W3 | Weaviate multi-tenancy | https://docs.weaviate.io/weaviate/manage-collections/multi-tenancy | 2026-11-15 | "Each tenant is stored on a separate shard." ; "Data stored in one tenant is not visible to another tenant." |
+| W4 | Weaviate hosted or self-managed | https://docs.weaviate.io/deploy | 2026-11-15 | "Weaviate is available as a hosted service, Weaviate Cloud (WCD), or as a self managed instance." |
+| W5 | Weaviate open source, your cloud, built-in vectors | https://weaviate.io/ | 2026-11-15 | "Vector search, RAG, and Agentic AI - all in one open-source platform." ; "in our cloud or yours" ; "Built-in vector generation from text, images, and more. No external embedding pipeline required." |
+| W6 | Weaviate embedding providers (OpenAI, Cohere, Google, AWS, Voyage AI, Mistral, Hugging Face, Ollama) | https://docs.weaviate.io/weaviate/model-providers | 2026-11-15 | "Weaviate integrates with a variety of self-hosted and API-based models from a range of providers." (do not name Databricks: excluded) |
+| Q1 | Qdrant plans: Free "Free forever" (0.5 vCPU, 1GB RAM, 4GB disk); Standard usage-based, billed hourly; Premium minimum spend, on request; Hybrid/Private Cloud talk to engineers; free cloud inference; custom-key disk encryption listed | https://qdrant.tech/pricing/ | 2026-11-15 | "Free forever" ; "Usage-based pricing" ; "Minimum spend required" ; "Free Cloud Inference With Selected Models" |
+| Q2 | Qdrant hybrid dense+sparse fusion, RRF, re-scoring | https://qdrant.tech/documentation/search/hybrid-queries/ | 2026-11-15 | "You can fuse any combination of queries as prefetches." ; "Then, re-score the candidates using the larger and more accurate representation." |
+| Q3 | Qdrant multitenancy, tiered | https://qdrant.tech/documentation/manage-data/multitenancy/ | 2026-11-15 | "To partition data in a shared collection, add a payload field that identifies the tenant to each point." ; "Isolate large tenants into their own dedicated shards." |
+| Q4 | Qdrant filtering during search; self-hosted | https://qdrant.tech/documentation/overview/ | 2026-11-15 | "it extends the HNSW graph, allowing filtering criteria to be applied during the semantic search phase" ; "In self-hosted deployments, you must manually create or drop replicas and move shards between nodes as you scale." |
+| Q5 | Qdrant deployment options, Rust, SOC 2/HIPAA | https://qdrant.tech/ | 2026-11-15 | "Bring your own Kubernetes with decoupled control and data planes." ; "Maximum control with air-gapped, compliant deployments." ; "SOC2 & HIPAA compliant" |
+| Q6 | Qdrant Cloud RBAC | https://qdrant.tech/documentation/cloud-rbac/ | 2026-11-15 | "Qdrant Cloud enables you to manage granular permissions for your cloud resources." ; "Current permissions control access to ALL clusters." |
+| Q7 | Qdrant Premium SSO, private links, SLA, minimum spend | https://qdrant.tech/documentation/cloud-premium/ | 2026-11-15 | "Premium clusters can accept traffic from your own virtual network" ; "Premium is a committed-usage plan with a minimum spend that you agree with Qdrant." |
+| T1 | turbopuffer plans: launch $16/mo min; scale $256/mo min; enterprise from $4,096/mo with 35% usage premium; SSO and audit logs from scale; CMEK, private networking, BYOC on enterprise; SOC 2 all | https://turbopuffer.com/pricing | 2026-11-15 | "$16/month minimum usage" ; "$256/month minimum usage" ; "CMEK (Per Namespace)" ; "Unused amounts don't roll over to the next month." |
+| T2 | turbopuffer hybrid, RRF, native rerank | https://turbopuffer.com/docs/hybrid | 2026-11-15 | "turbopuffer also provides server-side rank fusion via RRF" ; "With native reranking, set `rerank_by` on the multi-query to score and reorder" |
+| T3 | turbopuffer filters, object storage architecture, deployments | https://turbopuffer.com/docs | 2026-11-15 | "Filters, against an inverted index" ; "Multi-tenant (default), single-tenant, or BYOC deployments." |
+| T4 | turbopuffer BYOC in AWS, GCP, Azure | https://turbopuffer.com/docs/byoc | 2026-11-15 | "Deploy turbopuffer into your own AWS, GCP, or Azure account with turbopuffer BYOC (Bring Your Own Cloud)." |
+| S1 | Supabase plans: Free $0 (pause after 1 week inactive); Pro from $25/mo; Team from $599/mo; Enterprise custom; dashboard SSO, platform audit logs, SOC 2, ISO 27001, PrivateLink on Team; self-host via Docker or CLI | https://supabase.com/pricing | 2026-11-15 | "Our Pro Plan is charged up front, and billed on a monthly basis." ; "Yes, you can use the Docker setup or the Supabase CLI." |
+| S2 | Supabase hybrid search with tsvector + pgvector, RRF | https://supabase.com/docs/guides/ai/hybrid-search | 2026-11-15 | "Implement hybrid search in Postgres using `tsvector` (keyword search) and `pgvector` (semantic search)." |
+| S3 | Supabase AI toolkit on pgvector; embeddings in Edge Functions | https://supabase.com/docs/guides/ai | 2026-11-15 | "Supabase provides an open source toolkit for developing AI applications using Postgres and pgvector." ; "An embedding generation process using open source models directly in Edge Functions." |
+| S4 | Supabase RLS restricts vector search results | https://supabase.com/docs/guides/ai/rag-with-permissions | 2026-11-15 | "This means you can restrict which documents are returned during a vector similarity search to users that have access to them." |
+| U1 | Upstash Vector plans: Free $0 (10K daily queries/updates, 1GB); Pay as You Go $0.4 per 100K requests; Fixed $60/mo; Pro contact us | https://upstash.com/pricing/vector | 2026-11-15 | "$0.4 per 100K requests" ; "$60/month" ; "Contact Us" |
+| U2 | Upstash hybrid indexes, RRF/DBSF, hosted embedding models | https://upstash.com/docs/vector/features/hybridindexes | 2026-11-15 | "Upstash supports hybrid indexes that manage a dense and a sparse index component for you." ; "Upstash provides some hosted models and allows you to upsert and query text data." |
+| U3 | Upstash namespaces | https://upstash.com/docs/vector/features/namespaces | 2026-11-15 | "Upstash Vector allows you to partition a single index into multiple isolated namespaces." |
+| U4 | Upstash SQL-like metadata filters | https://upstash.com/docs/vector/features/filtering | 2026-11-15 | "A filter has a syntax that resembles SQL, which consists of operators on object keys and boolean operators to combine them." |
+| C1 | Chroma plans: Starter $0 + usage with $5 free credits; Team $250/mo + usage with $100 credits; Enterprise custom; usage rates (write $2.50/GiB, storage $0.33/GiB/mo) | https://www.trychroma.com/pricing | 2026-11-15 | "$5 in free credits" ; "$250/month" ; "$100 credits then usage-based pricing" |
+| C2 | Chroma hybrid dense+sparse with RRF; filters | https://docs.trychroma.com/cloud/search-api/hybrid-search | 2026-11-15 | "The most common RRF use case is combining dense semantic embeddings with sparse keyword embeddings." ; "Each Knn component in RRF operates on the documents that pass the filter." |
+| C3 | Chroma Apache 2.0; local, self-host or Cloud | https://docs.trychroma.com/docs/overview/introduction | 2026-11-15 | "Chroma is licensed under Apache 2.0" ; "Run it locally, self-host, or use Chroma Cloud for a managed, serverless experience." |
+| C4 | Chroma Cloud SOC 2 Type II; regions | https://docs.trychroma.com/cloud/getting-started | 2026-11-15 | "Chroma Cloud is SOC 2 Type II certified, and offers deployment flexibility to match your needs." |
+| U5 | Upstash Free: 100 namespaces, 1 GB, no SLA; Fixed $60/mo 99.9% SLA, 50GB; Pro Contact Us 99.99% | https://upstash.com/pricing/vector | 2026-11-15 | "$60/ month" ; "99.9%" ; "Contact Us" |
+| U6 | Upstash LangChain integration | https://upstash.com/docs/vector/integrations/langchain | 2026-11-15 | "You can use LangChain with Upstash Vector to perform semantic search and manage vector embeddings." (LangChain allowed exception) |
+| U7 | Upstash LlamaIndex integration | https://upstash.com/docs/vector/integrations/llamaindex | 2026-11-15 | "You can use LlamaIndex with Upstash Vector to perform Retrieval-Augmented Generation (RAG)." (not on excluded list) |
+| C5 | Chroma usage rates: write $2.50/GiB, storage $0.33/GiB/mo, query $0.0075/TiB; Team $100 credits don't roll over | https://www.trychroma.com/pricing | 2026-11-15 | "$2.50" ; "$0.33" ; "$0.0075" |
+| C6 | Chroma integrations: OpenAI, Cohere, Hugging Face, Ollama, LangChain, LlamaIndex, Haystack (all checked against excluded-vendors.md; Cloudflare Workers AI omitted, excluded) | https://docs.trychroma.com/integrations/chroma-integrations | 2026-11-15 | "Chroma provides lightweight wrappers around popular embedding providers, making it easy to use them in your apps." |
+| T5 | turbopuffer object-storage native; state on object storage | https://turbopuffer.com/docs | 2026-11-15 | "turbopuffer is a fast, object-storage native search engine." ; "Using only object storage for state and NVMe SSD with memory cache for compute" |
+| T6 | turbopuffer BM25 full-text plus vector | https://turbopuffer.com/docs/hybrid | 2026-11-15 | "turbopuffer supports vector search and BM25 full-text search." |
+| T7 | turbopuffer integrations: Cohere, Google Gemini, Voyage AI embeddings; SDKs Python, TypeScript, Go, Java, Ruby, Rust, C#. Fireworks also shown but excluded (not named). All named checked against excluded-vendors.md | https://turbopuffer.com/docs/quickstart | 2026-11-15 | "pip install turbopuffer" ; model "embed-v4.0" ; "gemini-embedding-001" ; "voyage-4-lite" |
+| T8 | turbopuffer SOC 2 report on all plans; Audit Logs and SSO on scale+; enterprise >=$4,096/mo, 35% usage premium | https://turbopuffer.com/pricing | 2026-11-15 | "SOC2 report, GDPR-ready DPA" ; "35% usage premium" |
+| S5 | Supabase integrations: OpenAI, Hugging Face, LangChain, LlamaIndex (Amazon Bedrock and Fireworks AI also listed; Fireworks excluded, Bedrock not used). Checked against excluded-vendors.md | https://supabase.com/docs/guides/ai | 2026-11-15 | named on page; "Supabase provides an open source toolkit for developing AI applications using Postgres and pgvector." |
+| S6 | Supabase Team SOC2 & ISO 27001, dashboard SSO; platform audit logs Team+; Free paused after 1 week | https://supabase.com/pricing | 2026-11-15 | "SOC2 & ISO 27001" ; "SSO for Supabase Dashboard" ; "Free projects are paused after 1 week of inactivity." |
+| P5 | Pinecone integrations: LangChain, LlamaIndex, Haystack, n8n, Zapier, Vercel, OpenAI, Cohere | https://docs.pinecone.io/integrations/overview | 2026-11-15 | Frameworks list "Haystack", "LangChain", "LlamaIndex", "n8n"; Infrastructure "Vercel", "Zapier"; Models "Cohere", "OpenAI" |
+| W7 | Weaviate model providers: OpenAI, Anthropic, Cohere, Google, AWS, Mistral, Hugging Face, Ollama | https://docs.weaviate.io/weaviate/model-providers | 2026-11-15 | "Weaviate integrates with a variety of self-hosted and API-based models from a range of providers." |
+| Q8 | Qdrant frameworks: LangChain, LangGraph, LlamaIndex, Haystack, CrewAI, Mastra, DSPy, Mem0 | https://qdrant.tech/documentation/frameworks/ | 2026-11-15 | Frameworks table lists each name |
+| Q9 | Qdrant free tier specs; SSO and Private VPC Links on Premium | https://qdrant.tech/pricing/ | 2026-11-15 | "0.5 vCPU / 1GB RAM/ 4 GB Disk." ; "Single Node Cluster" ; "Private VPC Links" |
+| T9 | turbopuffer server-side (native) embedding on writes and queries | https://turbopuffer.com/docs/quickstart | 2026-11-15 | "turbopuffer embeds your text on writes and queries" |
+| S7 | Supabase Platform Security table: SSO "Contact Us" on Team and Enterprise; Free/Pro "Not included" | https://supabase.com/pricing | 2026-11-15 | "Contact Us" |
+| Z1 | Zilliz Cloud plans: Free $0 (5 GB, up to 5 collections); Standard from $0/mo serverless or $126/mo dedicated; Enterprise from $197/mo dedicated with audit logs, SAML SSO, RBAC, private endpoint; Business Critical by demo | https://zilliz.com/pricing | 2026-11-15 | "Start for Free 5 GB storage" ; "Up to 5 collections" ; "From $197" ; "Audit logs, SSO (SAML 2.0 based), granular RBAC" ; "Private endpoint and VPC peering" ; "Business Critical" |
+| Z2 | Zilliz Cloud security list: CMEK, SOC 2 Type II, ISO 27001; BYOC option | https://zilliz.com/pricing | 2026-11-15 | "Customer managed encryption keys (CMEK)" ; "SOC 2 Type II and ISO/IEC 27001 compliant" ; "BYOC (Bring Your Own Cloud)" |
+| Z3 | Zilliz is behind open-source Milvus; Milvus runs in your own environment; BYOC keeps data in your VPC | https://zilliz.com/ | 2026-11-15 | "Built by the creators of Milvus." ; "Run Milvus in your own environment." ; "Your data stays in your VPC." |
+| Z4 | Zilliz multi-tenancy, hybrid vector + full-text, filtering, reranking | https://zilliz.com/ | 2026-11-15 | "Unlimited namespaces with hybrid vector, full-text, and JSON search" ; "hybrid retrieval, filtering, and reranking" |
+| Z5 | Zilliz Cloud on AWS, GCP and Azure marketplaces | https://zilliz.com/pricing | 2026-11-15 | "Subscribe on Marketplace." |

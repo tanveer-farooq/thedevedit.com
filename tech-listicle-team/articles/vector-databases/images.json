@@ -1,0 +1,65 @@
+{
+ "pinecone": {
+  "type": "screenshot",
+  "src": "/images/vector-databases/pinecone.webp",
+  "alt": "Pinecone homepage",
+  "caption": "Pinecone homepage on pinecone.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 600,
+  "page": "https://www.pinecone.io/"
+ },
+ "weaviate": {
+  "type": "screenshot",
+  "src": "/images/vector-databases/weaviate.webp",
+  "alt": "Weaviate homepage",
+  "caption": "Weaviate homepage on weaviate.io, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://weaviate.io/"
+ },
+ "qdrant": {
+  "type": "screenshot",
+  "src": "/images/vector-databases/qdrant.webp",
+  "alt": "Qdrant homepage",
+  "caption": "Qdrant homepage on qdrant.tech, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://qdrant.tech/"
+ },
+ "turbopuffer": {
+  "type": "screenshot",
+  "src": "/images/vector-databases/turbopuffer.webp",
+  "alt": "turbopuffer homepage",
+  "caption": "turbopuffer homepage on turbopuffer.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 370,
+  "page": "https://turbopuffer.com/"
+ },
+ "supabase": {
+  "type": "screenshot",
+  "src": "/images/vector-databases/supabase.webp",
+  "alt": "Supabase homepage",
+  "caption": "Supabase homepage on supabase.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://supabase.com/"
+ },
+ "upstash-vector": {
+  "type": "screenshot",
+  "src": "/images/vector-databases/upstash-vector.webp",
+  "alt": "Upstash Vector homepage",
+  "caption": "Upstash Vector homepage on upstash.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 600,
+  "page": "https://upstash.com/"
+ },
+ "chroma": {
+  "type": "screenshot",
+  "src": "/images/vector-databases/chroma.webp",
+  "alt": "Chroma homepage",
+  "caption": "Chroma homepage on trychroma.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 600,
+  "page": "https://www.trychroma.com/"
+ }
+}

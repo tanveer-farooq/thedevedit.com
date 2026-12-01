@@ -1,0 +1,15 @@
+# Facts from ollama.com
+
+9 claim rows from 1 article(s). Source map only: fetch the page again and confirm the quote today before using any of these facts. Nothing here counts as verified.
+
+| Article | ID | Claim | Source URL | Accessed | Evidence |
+|---|---|---|---|---|---|
+| free-ai-tools | F20 | Ollama plans; unlimited local; no logging | https://ollama.com/pricing | 2026-11-14 | "Running models on your own hardware is always unlimited." / "Pay per token for every cloud model." / "Run models locally" / Pro "$60 of usage credits per month", $20/mo or $200/yr / Max "$300 of usage credits per month" / Team "$1,000 of usage credits per month, shared across the team", "centralized billing and administration" / "Prompt or response data is never logged or trained on." |
+| free-ai-tools | F21 | Ollama prompts not stored or trained on | https://ollama.com/ | 2026-11-14 | "Your prompts are never stored or trained on." |
+| free-ai-tools | F22 | Cloud models need an account; local-only option | https://docs.ollama.com/cloud | 2026-11-14 | "Both connection methods require an Ollama account." / "To keep inference on your own hardware, follow [Run a model locally]" / cloud features can be disabled / "We do not use them to train models." |
+| free-ai-tools | F23 | Ollama API compatibility; terminal | https://docs.ollama.com/ | 2026-11-14 | "Use open models in your desktop apps and coding agents, or build them into your application." / "launch a coding agent from your terminal" / "use Ollama's API or compatible OpenAI and Anthropic clients" |
+| free-ai-tools | F24 | Ollama integrations | https://docs.ollama.com/integrations | 2026-11-14 | Claude Code; Claude Desktop; ChatGPT Desktop; VS Code (plus four not named) |
+| free-ai-tools | F25 | Ollama platforms | https://ollama.com/download | 2026-11-14 | "macOS Linux Windows"; the download page itself lists no system requirements (rev. 1: the docs pages in F29a and F29b do, and the draft now cites them) |
+| free-ai-tools | F26 | Ollama app file and image input | https://ollama.com/blog/new-app | 2026-11-14 | "Ollama's new app supports file drag and drop, making it easier to reason with text or PDFs." / "images can be sent to models that support them, such as Google DeepMind's Gemma 3 model." |
+| free-ai-tools | F28 | Ollama updated in 2026 (inclusion criterion 4) | https://ollama.com/blog | 2026-11-14 | Latest posts: "Speech models in Ollama" (October 24, 2026); "Clef is available on Ollama's cloud" (October 19, 2026) |
+| free-ai-tools | R03 | Restyle: Ollama integrations: Claude Code, Codex CLI, VS Code, Xcode, Zed, n8n, marimo | https://docs.ollama.com/integrations | 2026-11-14 | "Claude Code OpenCode DeepSeek Harness Cline CLI Codex CLI" / "IDEs & Editors VS Code" / "Roo Code Xcode Zed" / "Automation n8n Notebooks marimo" (navigation text of the integrations page). Extends F24 |

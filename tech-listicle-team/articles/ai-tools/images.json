@@ -1,0 +1,47 @@
+{
+ "gemini": {
+  "type": "screenshot",
+  "src": "/images/ai-tools/gemini.webp",
+  "alt": "Gemini product page",
+  "caption": "Gemini page on gemini.google, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://gemini.google/us/subscriptions/?hl=en"
+ },
+ "perplexity": {
+  "type": "screenshot",
+  "src": "/images/ai-tools/perplexity.webp",
+  "alt": "Perplexity homepage",
+  "caption": "Perplexity homepage on perplexity.ai, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.perplexity.ai/"
+ },
+ "m365-copilot": {
+  "type": "screenshot",
+  "src": "/images/ai-tools/m365-copilot.webp",
+  "alt": "Microsoft 365 Copilot product page",
+  "caption": "Microsoft 365 Copilot page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/copilot"
+ },
+ "cursor": {
+  "type": "screenshot",
+  "src": "/images/ai-tools/cursor.webp",
+  "alt": "Cursor homepage",
+  "caption": "Cursor homepage on cursor.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://cursor.com/"
+ },
+ "hugging-face": {
+  "type": "screenshot",
+  "src": "/images/ai-tools/hugging-face.webp",
+  "alt": "Hugging Face homepage",
+  "caption": "Hugging Face homepage on huggingface.co, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://huggingface.co/"
+ }
+}

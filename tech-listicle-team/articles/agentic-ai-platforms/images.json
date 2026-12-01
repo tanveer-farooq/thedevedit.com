@@ -1,0 +1,65 @@
+{
+ "microsoft-foundry": {
+  "type": "screenshot",
+  "src": "/images/agentic-ai-platforms/microsoft-foundry.webp",
+  "alt": "Microsoft Foundry product page",
+  "caption": "Microsoft Foundry page on azure.microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://azure.microsoft.com/en-us/products/ai-foundry"
+ },
+ "amazon-bedrock-agentcore": {
+  "type": "screenshot",
+  "src": "/images/agentic-ai-platforms/amazon-bedrock-agentcore.webp",
+  "alt": "Amazon Bedrock AgentCore product page",
+  "caption": "Amazon Bedrock AgentCore page on aws.amazon.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://aws.amazon.com/bedrock/agentcore/"
+ },
+ "gemini-enterprise-agent-platform": {
+  "type": "screenshot",
+  "src": "/images/agentic-ai-platforms/gemini-enterprise-agent-platform.webp",
+  "alt": "Gemini Enterprise Agent Platform product page",
+  "caption": "Gemini Enterprise Agent Platform page on docs.cloud.google.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview"
+ },
+ "langchain": {
+  "type": "screenshot",
+  "src": "/images/agentic-ai-platforms/langchain.webp",
+  "alt": "LangChain homepage",
+  "caption": "LangChain homepage on langchain.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.langchain.com/"
+ },
+ "openai-agents-sdk": {
+  "type": "screenshot",
+  "src": "/images/agentic-ai-platforms/openai-agents-sdk.webp",
+  "alt": "OpenAI Agents SDK product page",
+  "caption": "OpenAI Agents SDK page on developers.openai.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://developers.openai.com/api/docs/guides/agents"
+ },
+ "crewai": {
+  "type": "screenshot",
+  "src": "/images/agentic-ai-platforms/crewai.webp",
+  "alt": "CrewAI homepage",
+  "caption": "CrewAI homepage on crewai.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://crewai.com/"
+ },
+ "microsoft-copilot-studio": {
+  "type": "screenshot",
+  "src": "/images/agentic-ai-platforms/microsoft-copilot-studio.webp",
+  "alt": "Microsoft Copilot Studio product page",
+  "caption": "Microsoft Copilot Studio page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/copilot/products/copilot-studio"
+ }
+}

@@ -1,0 +1,111 @@
+--- articles/agentic-ai-platforms/final-pre-limits.md	2026-11-15 00:53:21.985117200 +0530
++++ articles/agentic-ai-platforms/final.md	2026-11-15 00:53:58.562318600 +0530
+@@ -56,11 +56,11 @@
+ 
+ Microsoft Foundry is the best agentic AI platform on our rubric (10.0/10). It [hosts agents written with any framework](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) and documents memory, evaluations and a Microsoft Entra identity for each hosted agent.
+ 
+-Pick LangChain if you want an open-source stack that runs on any cloud. Pick Amazon Bedrock AgentCore on AWS or Gemini Enterprise Agent Platform on Google Cloud.
++Pick LangChain for an open-source stack on any cloud, Amazon Bedrock AgentCore on AWS or Gemini Enterprise Agent Platform on Google Cloud.
+ 
+-- **BEST OVERALL** · `MF` **Microsoft Foundry** · Hosts any framework, with memory, evaluations and agent identity. · [Visit site ↗](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/) · Read review (below)
+-- **BEST OPEN-SOURCE STACK** · `LC` **LangChain** · MIT-licensed LangGraph plus a free LangSmith Developer plan. · [Visit site ↗](https://www.langchain.com/pricing) · Read review (below)
+-- **BEST FOR GOOGLE CLOUD** · `GA` **Gemini Enterprise Agent Platform** · ADK, Agent Runtime and Memory Bank on one platform. · [Visit site ↗](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview) · Read review (below)
++- **BEST OVERALL** · `MF` **Microsoft Foundry** · Hosts any framework, with memory, tracing and evaluations. · [Visit site ↗](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/) · Read review (below)
++- **BEST OPEN-SOURCE** · `LC` **LangChain** · MIT-licensed LangGraph plus a free LangSmith Developer plan. · [Visit site ↗](https://www.langchain.com/pricing) · Read review (below)
++- **BEST ON GOOGLE CLOUD** · `GA` **Gemini Enterprise Agent Platform** · ADK, Agent Runtime and Memory Bank on one platform. · [Visit site ↗](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview) · Read review (below)
+ 
+ <!-- 1.3, replaced per brief Human input 2 (docs-based evaluation, no terminal block). Sidebar label: "How we evaluated". -->
+ 
+@@ -122,10 +122,12 @@
+ 
+ **Best for Azure teams** · **10.0 /10** (editorial score) · [Visit Microsoft Foundry ↗](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)
+ 
+-Microsoft Foundry Agent Service has the top score here. It runs prompt agents for you or [hosts agents you wrote](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) in LangGraph, the OpenAI Agents SDK or Microsoft Agent Framework.
++Microsoft Foundry Agent Service is an Azure agent platform that runs prompt agents for you or [hosts agents you wrote](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) in other frameworks.
+ 
+ <!-- END OF CARD -->
+ 
++Hosted agents can be written in LangGraph, the OpenAI Agents SDK or Microsoft Agent Framework.
++
+ [NEEDS HUMAN INPUT: Microsoft Foundry homepage screenshot, caption "Microsoft Foundry homepage, captured <date>", domain shown]
+ 
+ - **WHY WE PICKED IT:** Foundry is the only platform here with full marks on all five criteria. Microsoft documents memory, tracing, evaluations and a managed runtime in one service, and [Foundry Models sold by Azure](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) don't use your prompts to train the base models.
+@@ -153,10 +155,12 @@
+ 
+ **Best for AWS teams** · **9.6 /10** (editorial score) · [Visit Amazon Bedrock AgentCore ↗](https://aws.amazon.com/bedrock/agentcore/pricing/)
+ 
+-Amazon Bedrock AgentCore works with ["any open-source framework" and "any foundation model,"](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html) and adds memory, a tool gateway, identity, policy and evaluations as services you can use together or separately.
++Amazon Bedrock AgentCore is an AWS agent platform that works with ["any open-source framework" and "any foundation model"](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html).
+ 
+ <!-- END OF CARD -->
+ 
++It adds memory, a tool gateway, identity, policy and evaluations as services you can use together or separately.
++
+ [NEEDS HUMAN INPUT: Amazon Bedrock AgentCore homepage screenshot, caption "Amazon Bedrock AgentCore homepage, captured <date>", domain aws.amazon.com shown]
+ 
+ - **WHY WE PICKED IT:** AgentCore scores 10 on building blocks, openness and governance, and AWS documents all seven of our blocks for it. AWS's open-source [Strands Agents](https://strandsagents.com/latest/) SDK runs in your own process, and Runtime also hosts CrewAI, LangGraph, LlamaIndex, Google ADK and OpenAI Agents SDK agents.
+@@ -184,7 +188,7 @@
+ 
+ **Best for Google Cloud teams** · **9.6 /10** (editorial score) · [Visit Gemini Enterprise Agent Platform ↗](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview)
+ 
+-Gemini Enterprise Agent Platform, which Google calls ["an evolution of Vertex AI,"](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview) pairs the open-source Agent Development Kit (ADK) with Agent Runtime, a managed host for agents.
++Gemini Enterprise Agent Platform is Google's ["evolution of Vertex AI,"](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview) pairing its Agent Development Kit (ADK) with Agent Runtime.
+ 
+ <!-- END OF CARD -->
+ 
+@@ -216,10 +220,12 @@
+ 
+ **Best open-source stack** · **9.4 /10** (editorial score) · [Visit LangChain ↗](https://www.langchain.com/pricing)
+ 
+-LangChain pairs [LangGraph, a framework for "long-running, stateful agents,"](https://docs.langchain.com/oss/python/langgraph/overview) with LangSmith, "the platform for tracing, evaluation, prompts, and deployment across frameworks." LangGraph is [MIT-licensed](https://www.langchain.com/langgraph) and free to use.
++LangChain is an agent stack that pairs [LangGraph, a framework for "long-running, stateful agents,"](https://docs.langchain.com/oss/python/langgraph/overview) with LangSmith.
+ 
+ <!-- END OF CARD -->
+ 
++LangChain calls LangSmith ["the platform for tracing, evaluation, prompts, and deployment across frameworks."](https://docs.langchain.com/oss/python/langgraph/overview) LangGraph is [MIT-licensed](https://www.langchain.com/langgraph) and free to use.
++
+ [NEEDS HUMAN INPUT: LangChain homepage screenshot, caption "LangChain homepage, captured <date>", domain langchain.com shown]
+ 
+ - **WHY WE PICKED IT:** LangChain scores 10 on four of our five criteria; only Foundry has more full marks. Pricing transparency (6) holds it back: LangSmith bills some usage in LSUs, its own unit, and gives only [estimates for Engine runs](https://www.langchain.com/pricing) (about 7 to 45 LSUs each). Its [Agent Server](https://docs.langchain.com/langsmith/deployment) also deploys Claude Agent SDK, Strands and CrewAI agents.
+@@ -248,10 +254,12 @@
+ 
+ **Best for agents on OpenAI models** · **9.3 /10** (editorial score) · [Visit OpenAI Agents SDK ↗](https://developers.openai.com/api/docs/guides/agents)
+ 
+-The OpenAI Agents SDK runs inside your application in Python or TypeScript, while the [Agents API](https://developers.openai.com/api/docs/guides/agents) runs a managed Codex harness for long-running tasks and saves their progress.
++The OpenAI Agents SDK is a Python or TypeScript SDK that runs inside your application; the [Agents API](https://developers.openai.com/api/docs/guides/agents) runs a managed Codex harness.
+ 
+ <!-- END OF CARD -->
+ 
++The Agents API is for long-running tasks and saves their progress.
++
+ [NEEDS HUMAN INPUT: OpenAI Agents SDK homepage screenshot, caption "OpenAI Agents SDK docs, captured <date>", domain developers.openai.com shown]
+ 
+ - **WHY WE PICKED IT:** OpenAI and Microsoft Foundry are the only platforms here with full marks on pricing transparency; we found no sales-only tier, credit units, preview prices or unpublished rates. OpenAI also scores 10 on governance, including [SAML SSO for eligible API organizations](https://help.openai.com/en/articles/9534785-single-sign-on-sso-setup-for-openai-products) and [Vaults](https://developers.openai.com/api/docs/guides/agents-api/tools/vaults) that keep tool secrets outside the sandbox.
+@@ -279,10 +287,12 @@
+ 
+ **Best for multi-agent crews** · **8.8 /10** (editorial score) · [Visit CrewAI ↗](https://crewai.com/pricing)
+ 
+-CrewAI is an [open-source framework](https://docs.crewai.com/en/introduction) in which crews, teams of autonomous agents, take on tasks that flows hand them, while flows hold your app's structure, state and logic.
++CrewAI is an [open-source framework](https://docs.crewai.com/en/introduction) in which crews, teams of autonomous agents, take on tasks that flows hand them.
+ 
+ <!-- END OF CARD -->
+ 
++Flows hold your app's structure, state and logic.
++
+ [NEEDS HUMAN INPUT: CrewAI homepage screenshot, caption "CrewAI homepage, captured <date>", domain crewai.com shown]
+ 
+ - **WHY WE PICKED IT:** CrewAI scores 10 on building blocks and free start: its docs cover all seven blocks, and the free Basic plan includes hosted tracing. Governance (7) holds it back, because we found no audit logs, training policy or compliance attestation on the CrewAI pages we could load; its trust center did not render.
+@@ -310,10 +320,12 @@
+ 
+ **Best low-code builder** · **8.1 /10** (editorial score) · [Visit Microsoft Copilot Studio ↗](https://www.microsoft.com/en-us/copilot/pricing/copilot-studio)
+ 
+-Microsoft Copilot Studio is ["a graphical, low-code studio for building and managing AI-powered agents and workflows,"](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) and its agents work with users in Microsoft Teams, Microsoft Copilot, websites and mobile apps.
++Microsoft Copilot Studio is ["a graphical, low-code studio for building and managing AI-powered agents and workflows."](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio)
+ 
+ <!-- END OF CARD -->
+ 
++Its agents work with users in Microsoft Teams, Microsoft Copilot, websites and mobile apps.
++
+ [NEEDS HUMAN INPUT: Microsoft Copilot Studio homepage screenshot, caption "Microsoft Copilot Studio homepage, captured <date>", domain shown]
+ 
+ - **WHY WE PICKED IT:** Copilot Studio is built for makers: Microsoft [says you can build](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) "without an extensive technical background." It scores 10 on governance, like every platform here except CrewAI, but lowest on openness and free start, where only a trial is free.

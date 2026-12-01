@@ -1,0 +1,56 @@
+{
+ "eset-protect": {
+  "type": "screenshot",
+  "src": "/images/computer-security-software/eset-protect.webp",
+  "alt": "ESET PROTECT product page",
+  "caption": "ESET PROTECT page on eset.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.eset.com/us/business/subscription-plans/"
+ },
+ "wazuh": {
+  "type": "screenshot",
+  "src": "/images/computer-security-software/wazuh.webp",
+  "alt": "Wazuh product page",
+  "caption": "Wazuh page on wazuh.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://wazuh.com/cloud/"
+ },
+ "bitdefender-gravityzone": {
+  "type": "screenshot",
+  "src": "/images/computer-security-software/bitdefender-gravityzone.webp",
+  "alt": "Bitdefender GravityZone product page",
+  "caption": "Bitdefender GravityZone page on bitdefender.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.bitdefender.com/en-us/business/smb-products/business-security"
+ },
+ "huntress": {
+  "type": "screenshot",
+  "src": "/images/computer-security-software/huntress.webp",
+  "alt": "Huntress homepage",
+  "caption": "Huntress homepage on huntress.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.huntress.com/"
+ },
+ "crowdstrike-falcon": {
+  "type": "screenshot",
+  "src": "/images/computer-security-software/crowdstrike-falcon.webp",
+  "alt": "CrowdStrike Falcon homepage",
+  "caption": "CrowdStrike Falcon homepage on crowdstrike.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.crowdstrike.com/en-us/"
+ },
+ "microsoft-defender": {
+  "type": "screenshot",
+  "src": "/images/computer-security-software/microsoft-defender.webp",
+  "alt": "Microsoft Defender product page",
+  "caption": "Microsoft Defender page on microsoft.com, captured Nov 15, 2026",
+  "w": 1280,
+  "h": 800,
+  "page": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business"
+ }
+}

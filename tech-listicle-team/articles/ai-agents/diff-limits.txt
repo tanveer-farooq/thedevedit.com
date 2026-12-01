@@ -1,0 +1,101 @@
+--- articles/ai-agents/final-pre-limits.md	2026-11-15 00:48:22.153863000 +0530
++++ articles/ai-agents/final.md	2026-11-15 00:48:51.031047000 +0530
+@@ -61,8 +61,8 @@
+ Pick Claude Cowork for approval modes an admin can lock down, or Microsoft Copilot Cowork if your company runs on Microsoft 365.
+ 
+ - **BEST OVERALL** · `CG` **ChatGPT Work** · All six agent jobs, and usable on the Free plan. · [Visit site ↗](https://chatgpt.com/work/about/) · Read review [LINK PENDING: /chatgpt-review/]
+-- **BEST FOR APPROVAL CONTROLS** · `Cl` **Claude Cowork** · Manual approval mode, delete protection, admin limits on write tools. · [Visit site ↗](https://claude.com/pricing) · Read review [LINK PENDING: /claude-review/]
+-- **BEST FOR MICROSOFT 365** · `MC` **Microsoft Copilot Cowork** · Risk-rated approvals before it emails, posts or schedules. · [Visit site ↗](https://www.microsoft.com/en-us/copilot/pricing/business) · Read review [LINK PENDING: /microsoft-copilot-review/]
++- **BEST FOR APPROVALS** · `Cl` **Claude Cowork** · Manual approval mode, delete protection, admin mode lock. · [Visit site ↗](https://claude.com/pricing) · Read review [LINK PENDING: /claude-review/]
++- **MICROSOFT 365 SHOPS** · `MC` **Microsoft Copilot Cowork** · Risk-rated approvals before it emails, posts or schedules. · [Visit site ↗](https://www.microsoft.com/en-us/copilot/pricing/business) · Read review [LINK PENDING: /microsoft-copilot-review/]
+ 
+ <!-- 1.3, replaced per brief Human input 2 (docs-based evaluation, no terminal block). Sidebar label: "How we evaluated". -->
+ 
+@@ -143,7 +143,7 @@
+ 
+ **Best overall** · **9.7 /10** (editorial score) · [Visit ChatGPT Work ↗](https://chatgpt.com/work/about/)
+ 
+-ChatGPT Work is OpenAI's agent inside ChatGPT for longer, multi-step tasks, and the only one here with full marks for agent jobs, oversight, free access and admin controls.
++ChatGPT Work is OpenAI's agent for longer, multi-step tasks, and the only one here with full marks on four of our five criteria.
+ 
+ <!-- END OF CARD -->
+ 
+@@ -173,10 +173,12 @@
+ 
+ **Best for approval controls** · **9.6 /10** (editorial score) · [Visit Claude Cowork ↗](https://claude.com/pricing)
+ 
+-Claude Cowork is Anthropic's agent for everyday knowledge work, with approval modes an admin can restrict. Anthropic says it ["uses the same agentic architecture that powers Claude Code, with no terminal required"](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork).
++Claude Cowork is Anthropic's agent for everyday knowledge work, with approval modes an admin can restrict.
+ 
+ <!-- END OF CARD -->
+ 
++Anthropic says it ["uses the same agentic architecture that powers Claude Code, with no terminal required"](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork).
++
+ [NEEDS HUMAN INPUT: Claude Cowork homepage screenshot, caption "Claude Cowork homepage, captured <date>", domain claude.com shown]
+ 
+ - **WHY WE PICKED IT:** Anthropic's docs cover all six agent jobs, including browser work where ["Claude can open sites, read pages, click, type, and fill forms."](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) Oversight and admin controls also score full marks, with [SCIM, audit logs and retention controls on Enterprise](https://claude.com/pricing).
+@@ -203,10 +205,12 @@
+ 
+ **Best for per-site browser rules** · **9.6 /10** (editorial score) · [Visit Perplexity Computer ↗](https://www.perplexity.ai/hub/pricing)
+ 
+-Perplexity calls Computer ["an independent digital worker that completes tasks and workflows for you."](https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer) We score it with the Comet Assistant (Perplexity's browser agent) and Personal Computer (its Mac mode), which Perplexity sells alongside it.
++Perplexity Computer is what Perplexity calls ["an independent digital worker that completes tasks and workflows for you."](https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer)
+ 
+ <!-- END OF CARD -->
+ 
++We score it with the Comet Assistant (Perplexity's browser agent) and Personal Computer (its Mac mode), which Perplexity sells alongside it.
++
+ [NEEDS HUMAN INPUT: Perplexity Computer homepage screenshot, caption "Perplexity Computer homepage, captured <date>", domain perplexity.ai shown]
+ 
+ - **WHY WE PICKED IT:** With those two, Perplexity covers all six agent jobs and ties Claude Cowork on every criterion. [Perplexity Enterprise](https://www.perplexity.ai/enterprise) lists SSO, SCIM, audit logs and automatic file deletion, so admin controls score full marks.
+@@ -233,11 +237,11 @@
+ 
+ **Best standalone agent** · **9.3 /10** (editorial score) · [Visit Manus ↗](https://manus.im/team)
+ 
+-Manus is a standalone agent, not a chat-assistant feature. It ["browses the web in an isolated browser in the cloud"](https://manus.im/docs/features/overview.md), and its desktop app, Manus Studio, lets it "work with the files, terminal, and apps on your computer."
++Manus is a standalone agent that ["browses the web in an isolated browser in the cloud"](https://manus.im/docs/features/overview.md), not a chat-assistant feature.
+ 
+ <!-- END OF CARD -->
+ 
+-[Meta acquired Manus on December 29, 2025](https://manus.im/blog/a-note-to-our-users), and Manus says it ["has formally resumed independent operations"](https://manus.im/blog/manus-resumes-independent-operations) as of September 1, 2026.
++Its desktop app, Manus Studio, lets it ["work with the files, terminal, and apps on your computer."](https://manus.im/docs/features/overview.md) [Meta acquired Manus on December 29, 2025](https://manus.im/blog/a-note-to-our-users), and Manus says it ["has formally resumed independent operations"](https://manus.im/blog/manus-resumes-independent-operations) as of September 1, 2026.
+ 
+ [NEEDS HUMAN INPUT: Manus homepage screenshot, caption "Manus homepage, captured <date>", domain manus.im shown]
+ 
+@@ -265,10 +269,12 @@
+ 
+ **Best for Microsoft 365 shops** · **8.3 /10** (editorial score) · [Visit Microsoft Copilot Cowork ↗](https://www.microsoft.com/en-us/copilot/pricing/business)
+ 
+-Copilot Cowork is the agent inside Microsoft Copilot for work accounts. [Microsoft says](https://learn.microsoft.com/en-us/copilot/cowork/cowork-faq) it "can send emails, schedule meetings, create documents (Word, Excel, PowerPoint, PDF), post in Teams, manage your calendar," and more, and it "inherits your permissions."
++Copilot Cowork is the agent inside Microsoft Copilot for work accounts, and it ["inherits your permissions."](https://learn.microsoft.com/en-us/copilot/cowork/cowork-faq)
+ 
+ <!-- END OF CARD -->
+ 
++[Microsoft says](https://learn.microsoft.com/en-us/copilot/cowork/cowork-faq) it "can send emails, schedule meetings, create documents (Word, Excel, PowerPoint, PDF), post in Teams, manage your calendar," and more.
++
+ [NEEDS HUMAN INPUT: Microsoft Copilot Cowork homepage screenshot, caption "Microsoft Copilot Cowork homepage, captured <date>", domain microsoft.com shown]
+ 
+ - **WHY WE PICKED IT:** Microsoft documents all five oversight controls, including a ["temporary, isolated environment inside the Microsoft 365 service boundary"](https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance). Admin and data controls score 9, with SCIM the only element we didn't find.
+@@ -295,10 +301,12 @@
+ 
+ **Best for Notion workspaces** · **8.3 /10** (editorial score) · [Visit Notion ↗](https://www.notion.com/pricing)
+ 
+-Notion says ["Custom Agents live inside Notion and run on your instructions."](https://www.notion.com/help/custom-agents) They start on a schedule or when something happens in Notion or Slack, and Notion Agent handles on-demand, multi-step requests on the same Business plan.
++Notion Custom Agents are agents that start on a schedule or when something happens in Notion or Slack.
+ 
+ <!-- END OF CARD -->
+ 
++Notion says ["Custom Agents live inside Notion and run on your instructions."](https://www.notion.com/help/custom-agents) Notion Agent handles on-demand, multi-step requests on the same Business plan.
++
+ [NEEDS HUMAN INPUT: Notion homepage screenshot, caption "Notion homepage, captured <date>", domain notion.com shown]
+ 
+ - **WHY WE PICKED IT:** Admin and data controls score full marks, from [SAML SSO on Business to custom data retention on Enterprise](https://www.notion.com/pricing). Counting Notion Agent, they cover four of our six agent jobs.
+@@ -325,7 +333,7 @@
+ 
+ **Best for agents across many apps** · **7.8 /10** (editorial score) · [Visit Zapier Agents ↗](https://zapier.com/agents)
+ 
+-Zapier Agents work in the apps you connect to Zapier, on command or when a trigger fires, and [Zapier says](https://zapier.com/agents) they can "perform tasks across 9,000+ apps."
++Zapier Agents are agents that work on command or when a trigger fires, and [Zapier says](https://zapier.com/agents) they can "perform tasks across 9,000+ apps."
+ 
+ <!-- END OF CARD -->
+ 

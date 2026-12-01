@@ -1,0 +1,6 @@
+Left out (pending links):
+ - how we evaluated: "Builders and frameworks belong on our agentic AI platforms list." -> [LINK PENDING: /agentic-ai-platforms/]
+ - also Claude Code: "They belong in our AI coding assistants list." -> [LINK PENDING: /ai-coding-assistants/]
+ - also Microsoft Copilot Studio: "Builders belong on our agentic AI platforms list." -> [LINK PENDING: /agentic-ai-platforms/]
+ - also n8n: "It is covered in our AI automation tools list." -> [LINK PENDING: /ai-automation-tools/]
+ - FAQ: ChatGPT Work or Claude Cowork?: "Read the full comparison." -> [LINK PENDING: /chatgpt-vs-claude/]
