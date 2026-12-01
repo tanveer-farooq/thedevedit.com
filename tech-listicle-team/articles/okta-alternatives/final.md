@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2650
 read_time: "12 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research-v2.md
 jump_to_tool:
   - "Microsoft Entra ID"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 Okta sells single sign-on, MFA and lifecycle tools as annual suites. We ranked 7 alternatives from vendor docs and pricing pages, scoring access features, deployment, entry price, pricing clarity and integrations.
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 12 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
 
 `// THE SHORT ANSWER`
 
@@ -348,6 +348,6 @@ Microsoft Entra ID, because P1 ships inside Microsoft 365 E3 and P2 inside E5. T
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and IT tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built an identity tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

@@ -7,7 +7,7 @@ slug: "ollama-review"
 url: "https://thedevedit.com/ollama-review/"
 primary_keyword: "ollama review"
 robots: "noindex"
-author: "TheDevEdit Editorial Team"
+author: Sameer Misger
 word_count: 900
 ---
 
@@ -93,6 +93,6 @@ The [download page](https://ollama.com/download) offers macOS, Linux and Windows
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built an AI tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

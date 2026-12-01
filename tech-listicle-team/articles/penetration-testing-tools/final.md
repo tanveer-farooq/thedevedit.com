@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2566
 read_time: "11 min"
 revision: 1
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research.md
 jump_to_tool:
   - "Burp Suite"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 We scored seven penetration testing tools from vendor docs and pricing pages on testing coverage, automation, entry access, pricing clarity and team controls, so you can pick a web proxy, scanner or exploitation framework.
 
-TheDevEdit Editorial Team, Editorial team · 11 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 11 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -339,6 +339,6 @@ Usually, yes. Most teams pair a web proxy such as Burp Suite or ZAP with Nmap fo
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a penetration testing tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

@@ -4,6 +4,8 @@
 // Usage: node build-article-page.mjs <final.md> <out index.html>
 import fs from 'fs';
 import path from 'path';
+// Only Zaid Bin Ashraf and Sameer Misger write for the site (user, 2026-12-01); data in AUTHORS in /content.js.
+const { AUTHORS } = await import(new URL('../../content.js', import.meta.url).href);
 const [, , inPath, outPath] = process.argv;
 const src = fs.readFileSync(inPath, 'utf8').replace(/\r\n/g, '\n');
 const fmEnd = src.indexOf('\n---', 4); const fm = src.slice(4, fmEnd); let body = src.slice(fmEnd + 4);
@@ -77,9 +79,11 @@ const faqSec = secs.find(s => s[0] === 'FAQ'); const faqs = [];
 if (faqSec) { const t = faqSec[1].split(/^\*\*About the author\*\*/m)[0]; for (const m of t.matchAll(/^(?:\*\*|#{3} )(.+\?)(?:\*\*)?\s*\n([\s\S]*?)(?=\n\*\*.+\?\*\*|\n#{2,3} |$)/gm)) faqs.push({ q: m[1].trim(), a: m[2].trim().replace(/\s*\n\s*/g, ' ') }); }
 const tail = (faqSec ? faqSec[1] : (secs.at(-1) || [, ''])[1]).split(/^\*\*About the author\*\*/m)[1] || '';
 const words = plain(body).split(/\s+/).filter(w => /[A-Za-z0-9]/.test(w)).length;
+const byName = fmv('author') || fmv('byline'), AU = AUTHORS.find(a => a.name === byName);
+if (!AU) throw new Error(`front matter author/byline: must be one of ${AUTHORS.map(a => a.name).join(', ')} (got "${byName}")`);
 const canonical = fmv('canonical') || 'https://thedevedit.com' + fmv('url');
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'Article', headline: h1, description: fmv('meta_description'), datePublished: new Date().toISOString().slice(0, 10), author: { '@type': 'Organization', name: 'TheDevEdit Editorial Team' }, publisher: { '@type': 'Organization', name: 'TheDevEdit', url: 'https://thedevedit.com/' }, mainEntityOfPage: canonical },
+  { '@type': 'Article', headline: h1, description: fmv('meta_description'), datePublished: new Date().toISOString().slice(0, 10), author: { '@type': 'Person', name: AU.name, url: `https://thedevedit.com/authors/${AU.slug}/` }, publisher: { '@type': 'Organization', name: 'TheDevEdit', url: 'https://thedevedit.com/' }, mainEntityOfPage: canonical },
   ...(faqs.length ? [{ '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(dropPending(f.a)) } })) }] : [])] };
 const imgPath = path.join(path.dirname(path.resolve(inPath)), 'images.json');
 const IM = fs.existsSync(imgPath) ? JSON.parse(fs.readFileSync(imgPath, 'utf8')) : {};
@@ -118,7 +122,7 @@ ${JSON.stringify(ld, null, 1).replace(/</g, '\\u003c')}
       <span style="${MONO};font-size:12px;letter-spacing:.08em;color:#7f806f">${esc(fmv('content_type') === 'compare' || /\bvs\b/i.test(h1) ? 'COMPARISON' : 'REVIEW')} · UPDATED ${esc(new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).toUpperCase())}</span>
       <h1 style="margin:0;font-size:clamp(36px,5vw,56px);line-height:1.05;font-weight:500;letter-spacing:-.04em;text-wrap:balance">${esc(h1)}</h1>
 ${blocks(preNoH1)}
-      <span style="${JB};font-size:12px;color:#666">TheDevEdit Editorial Team · ${Math.max(1, Math.round(words / 225))} min read · reviewed from official docs and pricing</span>
+      <span style="${JB};font-size:12px;color:#666"><a href="/authors/${AU.slug}/" style="color:inherit">${esc(AU.name)}</a> · ${Math.max(1, Math.round(words / 225))} min read · reviewed from official docs and pricing</span>
 ${hero ? `      <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><img src="${esc(hero.src)}" alt="${esc(hero.alt || '')}" width="1280" height="${hero.h || 800}" loading="lazy" style="width:100%;height:auto;border:1px solid #D3D2CD"><figcaption style="font-size:12.5px;color:#666">${esc(hero.caption || '')}</figcaption></figure>` : ''}
     </section>
 ${secHtml}

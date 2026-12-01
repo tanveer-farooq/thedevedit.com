@@ -3,7 +3,7 @@ title: "Cursor vs GitHub Copilot 2026"
 primary_keyword: "cursor vs github copilot"
 slug: /cursor-vs-github-copilot/
 type: compare
-author: "TheDevEdit Editorial Team"
+author: Sameer Misger
 robots: noindex
 last_updated: 2026-11-15
 ---
@@ -141,7 +141,7 @@ More guides: [AI coding assistants](https://thedevedit.com/ai-coding-assistants/
 
 // AUTHOR
 
-**TheDevEdit Editorial Team** researches developer tools from official documentation and pricing pages. Prices checked November 15, 2026.
+**Sameer Misger** researches developer tools from official documentation and pricing pages. Prices checked November 15, 2026.
 
 // CTA
 

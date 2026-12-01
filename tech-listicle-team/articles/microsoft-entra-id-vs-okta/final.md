@@ -14,7 +14,7 @@ secondary_keywords:
   - entra id vs okta pricing
 last_updated: 2026-11-15
 item_count: 2
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research-v2.md
 ---
 
@@ -26,7 +26,7 @@ research: research-v2.md
 
 We compared Microsoft Entra ID and Okta from their official docs and pricing pages. Both were scored on the same documentation rubric covering SSO, access policy, directory sync, price and free tiers, with nothing tested hands-on.
 
-By TheDevEdit Editorial Team · 2 tools compared · Prices checked Nov 15, 2026
+By Zaid Bin Ashraf · 2 tools compared · Prices checked Nov 15, 2026
 
 **Verdict:** pick Microsoft Entra ID if your users already live in Microsoft 365 or on-prem Active Directory and you want a free tier. Pick Okta if you need a vendor-neutral catalog of 8,000+ prebuilt app integrations.
 
@@ -180,7 +180,7 @@ Okta documents more than 8,000 prebuilt integrations in its network. We did not 
 
 // AUTHOR
 
-By TheDevEdit Editorial Team. We compare tools from official docs, pricing pages and changelogs, and vendors cannot pay for a score.
+By Zaid Bin Ashraf. We compare tools from official docs, pricing pages and changelogs, and vendors cannot pay for a score.
 
 // CTA
 

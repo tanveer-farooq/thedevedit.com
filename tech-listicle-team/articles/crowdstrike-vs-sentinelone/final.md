@@ -14,7 +14,7 @@ secondary_keywords:
 robots: noindex
 last_updated: 2026-11-15
 item_count: 2
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research-v2.md
 ---
 
@@ -26,7 +26,7 @@ We compared CrowdStrike Falcon and SentinelOne Singularity from their official p
 
 **Verdict:** pick CrowdStrike Falcon if you are a small team that wants to buy online, monthly, with a trial. Pick SentinelOne if you need on-premises or air-gapped deployment and Windows rollback.
 
-By TheDevEdit Editorial Team · Prices checked Nov 15, 2026
+By Zaid Bin Ashraf · Prices checked Nov 15, 2026
 
 <!-- // AT A GLANCE -->
 
@@ -176,7 +176,7 @@ CrowdStrike's pricing FAQ says Falcon supports Windows, macOS and Linux. Sentine
 
 ## About the author
 
-**TheDevEdit Editorial Team** compares developer and security tools from official documentation and pricing pages. Vendors cannot pay for a score or a verdict.
+**Zaid Bin Ashraf** compares developer and security tools from official documentation and pricing pages. Vendors cannot pay for a score or a verdict.
 
 See more options in our [endpoint security software list](https://thedevedit.com/endpoint-security-software/) and the [security hub](https://thedevedit.com/security/).
 

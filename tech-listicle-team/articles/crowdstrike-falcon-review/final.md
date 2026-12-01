@@ -9,7 +9,7 @@ category: security
 content_type: review
 primary_keyword: crowdstrike falcon review
 robots: noindex
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 last_updated: 2026-11-15
 word_count: 1022
 research: research-v2.md
@@ -21,7 +21,7 @@ research: research-v2.md
 
 CrowdStrike Falcon is a cloud endpoint security platform with public per-device prices from antivirus up to EDR and threat hunting. We scored it from CrowdStrike's pricing and product pages, with no hands-on testing.
 
-By TheDevEdit Editorial Team · Docs-based review · Prices checked Nov 15, 2026
+By Zaid Bin Ashraf · Docs-based review · Prices checked Nov 15, 2026
 
 **Verdict:** 8.9 /10
 
@@ -116,6 +116,6 @@ Falcon Complete is the managed tier, listed as "24/7 expert-led, AI-accelerated 
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and IT tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a security tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

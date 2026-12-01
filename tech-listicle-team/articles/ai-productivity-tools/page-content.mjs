@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "shortAnswer": "Otter.ai is the best AI productivity tool for most teams on our rubric (8.7/10), just ahead of Fathom (8.6). It puts AI Chat and 300 monthly transcription minutes on its free plan, and lists SCIM and activity logs on higher tiers. Pick Notion for AI inside docs or Reclaim.ai for calendar scheduling.",
  "toc": [

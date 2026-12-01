@@ -20,7 +20,7 @@ last_updated: 2026-11-15
 item_count: 7
 read_time: "11 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research-v2.md
 jump_to_tool:
   - "Microsoft Defender for Business"
@@ -40,7 +40,7 @@ jump_to_tool:
 
 CrowdStrike Falcon is a cloud endpoint platform with published per-device prices, but its device caps and sales-only MDR tier send some teams looking. We ranked 7 alternatives from vendor docs and pricing pages on the rubric we use for [endpoint security software](https://thedevedit.com/endpoint-security-software/).
 
-TheDevEdit Editorial Team, Editorial team · 11 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 11 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
 
 `// THE SHORT ANSWER`
 
@@ -346,6 +346,6 @@ Sophos, ThreatDown and ESET all list a 24/7 MDR option, and SentinelOne sells ma
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and security tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a security tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

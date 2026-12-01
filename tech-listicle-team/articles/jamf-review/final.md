@@ -18,7 +18,7 @@ target_audience: IT admins and IT leads managing Apple fleets (proposed)
 last_updated: 2026-11-15
 item_count: 1
 word_count: 1241
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 revision: 2
 research: research.md
 ---
@@ -31,7 +31,7 @@ research: research.md
 
 Jamf makes device management and security software for Apple fleets only. This review is docs-based: we scored it from Jamf's product, pricing and trust pages, with no hands-on testing.
 
-By TheDevEdit Editorial Team · Docs-based review · Prices checked Nov 15, 2026
+By Zaid Bin Ashraf · Docs-based review · Prices checked Nov 15, 2026
 
 Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
 
@@ -149,7 +149,7 @@ Prices checked by hand on Nov 15, 2026 on [Jamf's pricing page](https://www.jamf
 
 **APPEARS IN:** [LINK PENDING: no TheDevEdit list ranks Jamf yet]
 
-Researched by TheDevEdit Editorial Team from official docs. Updated Nov 15, 2026.
+Researched by Zaid Bin Ashraf from official docs. Updated Nov 15, 2026.
 
 <!-- FAQ -->
 
@@ -171,4 +171,4 @@ Yes. Jamf's [trust center](https://www.jamf.com/trust-center/) lists "certificat
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and IT tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.

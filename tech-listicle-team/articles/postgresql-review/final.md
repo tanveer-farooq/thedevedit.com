@@ -18,7 +18,7 @@ target_audience: engineering leads, backend developers and platform teams choosi
 last_updated: 2026-11-15
 item_count: 1
 word_count: 1340
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 revision: 1
 research: research.md
 ---
@@ -35,7 +35,7 @@ Free, open source object-relational database from the PostgreSQL Global Developm
 
 `Visit postgresql.org ↗` · `Compare with others`
 
-By TheDevEdit Editorial Team · Docs-based review, no hands-on testing · Prices checked Nov 15, 2026
+By Sameer Misger · Docs-based review, no hands-on testing · Prices checked Nov 15, 2026
 
 Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
 
@@ -178,8 +178,8 @@ At least quarterly. Minor releases carrying bug and security fixes are "released
 
 `APPEARS IN`
 
-Reviewed from documentation by TheDevEdit Editorial Team. Updated Nov 15, 2026.
+Reviewed from documentation by Sameer Misger. Updated Nov 15, 2026.
 
 **About the author**
 
-TheDevEdit Editorial Team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.

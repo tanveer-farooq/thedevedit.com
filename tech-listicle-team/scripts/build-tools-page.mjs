@@ -8,6 +8,10 @@ import { pathToFileURL } from 'url';
 const [, , srcPath, headPath, outPath] = process.argv;
 const contentPath = srcPath;
 const d = (await import(pathToFileURL(srcPath).href)).default;
+// Only Zaid Bin Ashraf and Sameer Misger write for the site (user, 2026-12-01); data in AUTHORS in /content.js.
+const { AUTHORS } = await import(new URL('../../content.js', import.meta.url).href);
+const AU = AUTHORS.find(a => a.name === (d.author || {}).name);
+if (!AU) throw new Error(`author.name must be one of ${AUTHORS.map(a => a.name).join(', ')} (got "${(d.author || {}).name}")`);
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = s => String(s ?? '').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1').replace(/`([^`]+)`/g, '$1');
@@ -15,7 +19,7 @@ function genHead() {
   const s = d.seo, url = s.canonical, headline = `${d.h1} ${d.h1Muted || ''}`.trim();
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Article', '@id': url + '#article', headline, description: s.description, datePublished: s.datePublished, dateModified: s.dateModified || s.datePublished,
-      author: { '@type': 'Organization', name: d.author.name }, publisher: { '@type': 'Organization', name: 'TheDevEdit', url: 'https://thedevedit.com/' }, mainEntityOfPage: url },
+      author: { '@type': 'Person', name: AU.name, url: `https://thedevedit.com/authors/${AU.slug}/` }, publisher: { '@type': 'Organization', name: 'TheDevEdit', url: 'https://thedevedit.com/' }, mainEntityOfPage: url },
     { '@type': 'ItemList', '@id': url + '#tools', name: headline, itemListOrder: 'https://schema.org/ItemListOrderDescending', numberOfItems: d.tools.length,
       itemListElement: d.tools.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name })) },
     { '@type': 'FAQPage', '@id': url + '#faq', mainEntity: d.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })) }

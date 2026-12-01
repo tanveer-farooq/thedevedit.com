@@ -18,7 +18,7 @@ target_audience: QA leads and frontend engineers choosing an end-to-end test fra
 last_updated: 2026-11-15
 item_count: 2
 word_count: 1856
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 revision: 1
 research: research.md
 ---
@@ -31,7 +31,7 @@ research: research.md
 
 We compared Cypress and Playwright from their official docs, pricing pages and security pages. Nothing was tested hands-on, and both tools were scored against the same documentation rubric.
 
-By TheDevEdit Editorial Team · 2 tools compared · Prices checked Nov 15, 2026
+By Sameer Misger · 2 tools compared · Prices checked Nov 15, 2026
 
 Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
 
@@ -277,4 +277,4 @@ Pick Playwright for most teams: it covers every major engine, four languages and
 
 **About the author**
 
-TheDevEdit Editorial Team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.

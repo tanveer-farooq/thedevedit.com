@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "Burp Suite is the best DAST tool for most teams on our rubric (9.2/10). Its free Community Edition covers manual testing, and Burp Suite DAST adds OpenAPI, GraphQL and CI scans in the cloud or self-hosted. Pick ZAP for free or Pentest-Tools.com on a budget.",
  "toc": [

@@ -20,7 +20,7 @@ last_updated: 2026-11-15
 item_count: 7
 read_time: "11 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 research: research-v2.md
 jump_to_tool:
   - "Cursor"
@@ -40,7 +40,7 @@ jump_to_tool:
 
 GitHub Copilot is an AI pair programmer for many editors, but its credits, limits and admin gaps push some teams to look elsewhere. We ranked 7 alternatives from vendor docs and pricing pages on the rubric we use for [AI coding assistants](https://thedevedit.com/ai-coding-assistants/).
 
-TheDevEdit Editorial Team, Editorial team · 11 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
+Sameer Misger · 11 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
 
 `// THE SHORT ANSWER`
 
@@ -348,6 +348,6 @@ Yes, Zed and Cline both let you bring keys from model providers, so spend goes t
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built a coding assistant? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

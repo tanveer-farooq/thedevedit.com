@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "CrowdStrike Falcon is the best endpoint security software for most teams on our rubric (8.8/10). It lists NGAV, device control, host firewall, EDR, threat hunting and MDR, with public per-device prices from $7.99 a month. Pick Huntress for a managed SOC or Wazuh for free.",
  "toc": [

@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "ESET PROTECT is the best computer security software for most teams on our rubric (8.5/10). It covers endpoint protection, XDR and 24/7 MDR on Windows, macOS and Linux, and its console runs in ESET's cloud or on your own servers. Pick Wazuh for free or Huntress for a managed SOC.",
  "toc": [

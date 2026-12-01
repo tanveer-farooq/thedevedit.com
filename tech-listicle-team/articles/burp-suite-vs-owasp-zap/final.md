@@ -14,7 +14,7 @@ secondary_keywords:
   - burp suite or zap
 last_updated: 2026-11-15
 item_count: 2
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research-v2.md
 ---
 
@@ -28,7 +28,7 @@ We compared Burp Suite and OWASP ZAP from their official docs, download pages an
 
 **Verdict:** pick Burp Suite if you run manual pentests or need SSO and managed DAST at scale. Pick OWASP ZAP if you want a free, open source scanner you can script into CI with one YAML file.
 
-By TheDevEdit Editorial Team · 2 tools compared · Prices checked Nov 15, 2026
+By Zaid Bin Ashraf · 2 tools compared · Prices checked Nov 15, 2026
 
 <!-- // AT A GLANCE -->
 
@@ -178,6 +178,6 @@ Yes. The Automation Framework includes openapi, soap and graphql jobs for import
 
 **About the author**
 
-TheDevEdit Editorial Team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Ready to start?** [Visit Burp Suite ↗](https://portswigger.net/burp) · [Visit OWASP ZAP ↗](https://www.zaproxy.org/)

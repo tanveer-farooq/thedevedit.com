@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-14"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "trust": "We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)",
  "shortAnswer": "Microsoft Foundry is the best agentic AI platform on our rubric (10.0/10). It [hosts agents written with any framework](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) and documents memory, evaluations and a Microsoft Entra identity for each hosted agent. Pick LangChain for an open-source stack on any cloud, Amazon Bedrock AgentCore on AWS or Gemini Enterprise Agent Platform on Google Cloud.",

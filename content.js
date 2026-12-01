@@ -152,10 +152,10 @@ export const LOGOS = {
 // Category hub copy. The hub owns the broad category; it never publishes a full ranking of its own.
 // Each type gets a short "what it's for" line and three names, then links to the ranking that owns that type.
 // Rule: no Tools post may target a whole category (e.g. "cyber security tools"). That job belongs to the hub.
-// editor: sample names, replace before launch. bestFor: keyed by reviewed tool.
+// editor: the category's author (security and IT: Zaid Bin Ashraf; everything else: Sameer Misger). bestFor: keyed by reviewed tool.
 export const HUBS = {
   ai: {
-    editor: 'Daniel Ortiz',
+    editor: 'Sameer Misger',
     note: 'Most AI tools demo well and fall over on a real codebase. We run every assistant and agent on the same 40 tickets from a production repo, and score what actually merges.',
     tagline: 'Same tickets. Every model.',
     bench: ['40 real tickets from one production TypeScript repo, given to every tool', 'Scored on what merged after review, not on the demo', 'Seat and token costs priced for a 10-person team'],
@@ -182,7 +182,7 @@ export const HUBS = {
     related: ['dev-tools', 'data'],
   },
   'dev-tools': {
-    editor: 'Leo Novak',
+    editor: 'Sameer Misger',
     note: 'The best developer tool is the one you stop noticing. We use each one as our daily driver for a week and note every time it gets in the way.',
     tagline: 'One week. Daily driver.',
     bench: ['A full week as the daily driver on a real project', 'Cold start, memory and battery measured on the same laptops', 'Every extension and plugin we needed, installed and tried'],
@@ -203,7 +203,7 @@ export const HUBS = {
     related: ['ai', 'devops'],
   },
   testing: {
-    editor: 'Maya Rao',
+    editor: 'Sameer Misger',
     note: 'Every testing tool claims to end flaky tests. We run each one against the same checkout suite, change the UI on purpose, and count what survives.',
     tagline: 'Same suite. Every tool.',
     bench: ['The same 50-test checkout suite, run on every tool', 'The UI changed mid-run to measure self-healing and flake', 'Pass rate, run time and authoring hours logged for each'],
@@ -225,7 +225,7 @@ export const HUBS = {
     related: ['devops', 'dev-tools'],
   },
   devops: {
-    editor: 'Sam Okafor',
+    editor: 'Sameer Misger',
     note: 'Observability bills grow faster than the systems they watch. We run each tool on the same staging cluster, fire the same incidents, and price it at 50 and 500 hosts.',
     tagline: 'Same cluster. Every alert.',
     bench: ['One Kubernetes staging cluster, the same services for every tool', 'The same 12 incidents injected and timed to first alert', 'Priced at 50 and 500 hosts, overages included'],
@@ -246,7 +246,7 @@ export const HUBS = {
     related: ['testing', 'security'],
   },
   data: {
-    editor: 'Priya Raman',
+    editor: 'Sameer Misger',
     note: 'Data tools look identical on a slide and very different on a real dataset. We load the same 50 GB into each one and time every sync, query and refresh.',
     tagline: 'Same 50 GB. Every tool.',
     bench: ['The same 50 GB dataset, loaded into every tool', 'Sync, query and refresh times measured three times each', 'Connector failures and schema changes triggered on purpose'],
@@ -267,7 +267,7 @@ export const HUBS = {
     related: ['ai', 'devops'],
   },
   security: {
-    editor: 'Nadia Haddad',
+    editor: 'Zaid Bin Ashraf',
     note: 'Security tools are judged by the alerts you end up ignoring. We run each one against the same attack simulations and count what it caught, what it missed and how much noise it made.',
     tagline: 'Same attacks. Every tool.',
     bench: ['The same attack simulations run against every tool', 'Detections, misses and false positives counted', 'Deployment time and agent overhead measured on one fleet'],
@@ -296,7 +296,7 @@ export const HUBS = {
     related: ['devops', 'it-management'],
   },
   'it-management': {
-    editor: 'Owen Brooks',
+    editor: 'Zaid Bin Ashraf',
     note: 'IT tools are bought by one person and lived with by everyone. We deploy each one to the same mixed fleet and run a month of real tickets through it.',
     tagline: 'Same fleet. Every console.',
     bench: ['Deployed to the same 50-device Windows, Mac and Linux fleet', 'A month of real tickets, patches and remote sessions', 'Priced for teams of 5, 50 and 500 devices'],
@@ -317,7 +317,7 @@ export const HUBS = {
     related: ['security', 'productivity'],
   },
   productivity: {
-    editor: 'Grace Liu',
+    editor: 'Sameer Misger',
     note: 'A collaboration tool only works if the whole team keeps using it. We roll each one out to a real 12-person team for a month and track who stops opening it.',
     tagline: 'Same team. Every app.',
     bench: ['A real 12-person team, one month per tool', 'Weekly active use tracked, not first impressions', 'Migration in and out tested with real data'],
@@ -465,9 +465,9 @@ export const hubModel = want => {
   const alts = of('alternatives').map(i => ({ ...i, lg: logo(i.tool) }));
   const latest = tagged.slice().sort((a, b) => when(b.date) - when(a.date));
   const writers = AUTHORS.filter(a => a.beats.includes(slug));
-  // Real authors who cover this category; otherwise the editorial team, as on the published lists.
-  const byline = (writers.length ? writers : [{ name: 'TheDevEdit Editorial Team', ini: 'TD', photo: '', slug: '' }])
-    .map(a => ({ name: a.name, ini: a.ini, photo: a.photo, hasPhoto: !!a.photo, noPhoto: !a.photo, href: a.slug ? authorUrl(a) : '/authors/' }));
+  // Authors who cover this category; otherwise both authors.
+  const byline = (writers.length ? writers : AUTHORS)
+    .map(a => ({ name: a.name, ini: a.ini, photo: a.photo, hasPhoto: !!a.photo, noPhoto: !a.photo, href: authorUrl(a) }));
   return {
     cat, slug, num: pad(CATEGORIES.indexOf(cat) + 1), hub, types, ranked, byTool, vs, alts, latest, byline,
     updated: latest.length ? latest[0].date : '',

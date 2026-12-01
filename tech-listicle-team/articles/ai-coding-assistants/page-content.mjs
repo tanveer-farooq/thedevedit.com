@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "shortAnswer": "Cursor is the best AI coding assistant on our rubric (9.7/10): it documents all six agent jobs and full admin controls. Pick GitHub Copilot for a free plan with agent mode across many editors, or Cline if you need to self-host the whole product.",
  "toc": [

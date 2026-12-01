@@ -45,7 +45,7 @@ These appear on several post types. Use the same wording and format each time.
 | Block | What it holds |
 |---|---|
 | **Eyebrow label** | Small mono label, only where the type's section names one (for example `VERDICT`, `THE SHORT ANSWER`, `REVIEW · AI & LLMS`), written `SECTION NAME` with **no `//`** (user, 2026-11-15), for example `THE SHORT ANSWER`. In final.md the `// NAME` lines are only section markers for the converter. |
-| **Byline row** | Tools pages use the facts box instead (1.1). Other types: avatar, `TheDevEdit Editorial Team`, `Updated <MON DD, YYYY>`, read time and "reviewed from official docs and pricing" (alternatives also give the tool count and the date prices were checked). |
+| **Byline row** | Tools pages use the facts box instead (1.1). Other types: avatar, author name (see `tech-listicle-team/queue.md` rule 3), `Updated <MON DD, YYYY>`, read time and "reviewed from official docs and pricing" (alternatives also give the tool count and the date prices were checked). |
 | **Trust line** | Not used on any post type. The method and the disclosure sit in the "How we score" notes (1.3, 2.7, 3.10, 4.2) and the byline says "reviewed from official docs and pricing". |
 | **Updated date** | `UPDATED <MON DD, YYYY>` at the top of the page (in the facts box on tools pages). |
 | **Score** | One decimal out of 10 (`9.4 /10`). |
@@ -111,7 +111,7 @@ White full-width band: text on the left, facts box on the right.
 
   | Row | Example |
   |---|---|
-  | Avatar, author and `UPDATED <MON DD, YYYY>` | TheDevEdit Editorial Team, UPDATED NOV 14, 2026 |
+  | Avatar, author and `UPDATED <MON DD, YYYY>` | Zaid Bin Ashraf, UPDATED NOV 14, 2026 |
   | Tools ranked | 7 |
   | Top score | 9.6/10 |
   | Read time | 10 min |
@@ -314,7 +314,7 @@ Layout, type and colour are in 2.11.
 - **Label** (blue): `REVIEW · <CATEGORY>`, for example `REVIEW · AI & LLMS`
 - **H1**: `Ollama review 2026`
 - **Dek**: serif, 27 to 36 words, 2 sentences. What the tool is and does, then "We read its docs and pricing pages to judge…"
-- **Byline**: avatar, `TheDevEdit Editorial Team`, `Updated <MON DD, YYYY> · <n> min read · reviewed from official docs and pricing`
+- **Byline**: avatar, author name (see `tech-listicle-team/queue.md` rule 3), `Updated <MON DD, YYYY> · <n> min read · reviewed from official docs and pricing`
 
 #### 2.3 Verdict (`#verdict`)
 
@@ -416,7 +416,7 @@ Layout, type and colour are in 3.13.
 - **Label** (blue): `COMPARISON · <CATEGORY>`
 - **H1**: `Cursor vs GitHub Copilot 2026`
 - **Dek**: 28 to 36 words: "<A> vs <B> compared from official docs and pricing pages: <4 to 5 topics>, with weighted scores."
-- **Byline**: avatar, `TheDevEdit Editorial Team`, `Updated <MON DD, YYYY> · <n> min read · reviewed from official docs and pricing`
+- **Byline**: avatar, author name (see `tech-listicle-team/queue.md` rule 3), `Updated <MON DD, YYYY> · <n> min read · reviewed from official docs and pricing`
 
 #### 3.2 Duel card (`.duel`)
 
@@ -529,7 +529,7 @@ Layout, type and colour are in 4.9.
 - **Label** (blue): `ALTERNATIVES · <CATEGORY>`
 - **H1**: `The 7 best LangChain alternatives for 2026`
 - **Dek**: 30 to 42 words. Why people look beyond the tool, then how the list was ranked.
-- **Byline**: avatar, `TheDevEdit Editorial Team`, `Updated <MON DD, YYYY> · <n> min read · <N> tools reviewed · prices checked <date> · reviewed from official docs and pricing`
+- **Byline**: avatar, author name (see `tech-listicle-team/queue.md` rule 3), `Updated <MON DD, YYYY> · <n> min read · <N> tools reviewed · prices checked <date> · reviewed from official docs and pricing`
 
 #### 4.2 Switching from card (`#compare`)
 

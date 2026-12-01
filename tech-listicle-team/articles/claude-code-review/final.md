@@ -8,7 +8,7 @@ url: /claude-code-review/
 robots: noindex
 content_type: review
 primary_keyword: "claude code review"
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 last_updated: 2026-11-15
 research: research-v2.md
 word_count: 960
@@ -113,6 +113,6 @@ It works as an agent that runs commands and edits many files. Our [AI coding ass
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built a coding tool? Send it in.** We review every submission against the same rubric, and listing is free: get your tool listed [LINK PENDING: submit page, URL not set]

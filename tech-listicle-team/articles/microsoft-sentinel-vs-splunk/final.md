@@ -12,7 +12,7 @@ primary_keyword: "microsoft sentinel vs splunk"
 secondary_keywords:
   - splunk vs microsoft sentinel
   - sentinel vs splunk pricing
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 last_updated: 2026-11-15
 item_count: 2
 research: research-v2.md
@@ -26,7 +26,7 @@ We compared Microsoft Sentinel and Splunk Enterprise Security from official docs
 
 **Verdict:** pick Microsoft Sentinel if you run on Azure and want public, per-GB cloud pricing. Pick Splunk if you need on-prem or hybrid deployment and a large SOAR action library.
 
-By TheDevEdit Editorial Team · Updated Nov 15, 2026
+By Zaid Bin Ashraf · Updated Nov 15, 2026
 
 <!-- // AT A GLANCE -->
 
@@ -182,6 +182,6 @@ Related: [Best SIEM tools](https://thedevedit.com/siem-tools/) · [Cybersecurity
 
 <!-- // AUTHOR + CTA -->
 
-**About the author.** TheDevEdit Editorial Team reviews developer and security tools from official documentation, pricing pages and changelogs. Vendors cannot pay for a score.
+**About the author.** Zaid Bin Ashraf reviews developer and security tools from official documentation, pricing pages and changelogs. Vendors cannot pay for a score.
 
 **Next step:** start the [Microsoft Sentinel free trial](https://www.microsoft.com/en-us/security/pricing/microsoft-sentinel/) or the [Splunk Enterprise trial](https://www.splunk.com/en_us/products/splunk-enterprise.html) and run your own log volume through each.

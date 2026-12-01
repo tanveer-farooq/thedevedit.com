@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "Wazuh is the best cyber security tool on our rubric (8.7/10). It is a free, open-source SIEM and XDR whose [platform overview](https://wazuh.com/platform/overview/) documents vulnerability detection, active response and compliance reports, and its docs cover SSO and role-based access. Pick Bitwarden for team passwords, Microsoft Defender for Business for Microsoft 365 endpoints, or Okta for SSO and MFA.",
  "toc": [

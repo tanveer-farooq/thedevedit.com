@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2700
 read_time: "13 min"
 revision: 1
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research.md
 jump_to_tool:
   - "GitLab"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 We scored seven DevOps security tools from vendor docs and pricing pages on scan coverage, pipeline fit, deployment, pricing and admin controls, covering code scanning, secrets management and container image checks.
 
-TheDevEdit Editorial Team, Editorial team · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -338,6 +338,6 @@ Usually, yes. Scanners such as GitGuardian find leaked credentials, while manage
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a DevOps security tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

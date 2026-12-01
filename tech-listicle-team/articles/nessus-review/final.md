@@ -8,7 +8,7 @@ url: "https://thedevedit.com/nessus-review/"
 primary_keyword: "tenable nessus review"
 word_count: 900
 robots: "noindex"
-author: "TheDevEdit Editorial Team"
+author: Zaid Bin Ashraf
 ---
 
 // HEADER
@@ -108,7 +108,7 @@ Yes. Professional includes pre-built policies for configuration and compliance a
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 <!-- Submit CTA: "against the same rubric" replaces the template's "with the same suite" (no test suite was used). -->
 

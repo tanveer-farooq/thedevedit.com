@@ -1,7 +1,7 @@
 ---
 title: "Chroma vs Pinecone 2026"
 primary_keyword: "chroma vs pinecone"
-author: "TheDevEdit Editorial Team"
+author: Sameer Misger
 robots: "noindex, nofollow"
 date: 2026-11-15
 ---
@@ -127,7 +127,7 @@ Not in the open-source sense. Pinecone offers BYOC on Enterprise, which runs Pin
 See more options in our [vector databases list](https://thedevedit.com/vector-databases/) and [AI tools guide](https://thedevedit.com/ai-tools/).
 
 // AUTHOR
-**TheDevEdit Editorial Team** evaluates developer tools from official documentation and pricing pages.
+**Sameer Misger** evaluates developer tools from official documentation and pricing pages.
 
 // CTA
 Compare more options on our [vector databases](https://thedevedit.com/vector-databases/) page.

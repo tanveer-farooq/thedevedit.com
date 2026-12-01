@@ -7,7 +7,7 @@ slug: "pinecone-review"
 url: "https://thedevedit.com/pinecone-review/"
 primary_keyword: "pinecone review"
 robots: "noindex"
-author: "TheDevEdit Editorial Team"
+author: Sameer Misger
 word_count: 785
 ---
 
@@ -120,6 +120,6 @@ Yes. Pinecone lists LangChain on its integrations page, alongside LlamaIndex and
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built a developer tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

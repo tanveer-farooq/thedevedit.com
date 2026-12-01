@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2658
 read_time: "12 min"
 revision: 1
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research.md
 jump_to_tool:
   - "GitLab"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 Application security tools scan your code, dependencies, secrets and running apps for flaws. We ranked 7 from vendor pricing and product pages, scoring scan coverage, deployment, entry price and admin controls.
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -341,6 +341,6 @@ Checkmarx One covers all seven scan types in our rubric: SAST, SCA, DAST, API, c
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built an application security tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

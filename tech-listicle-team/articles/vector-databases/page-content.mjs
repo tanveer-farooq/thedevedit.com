@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "shortAnswer": "Pinecone is the best vector database for most teams on our rubric (9.6/10). It documents hybrid search, tenant namespaces, hosted reranking and integrated embedding, and lists SSO, audit logs and customer-managed keys. Pick Weaviate for open source or Qdrant for self-hosting.",
  "toc": [

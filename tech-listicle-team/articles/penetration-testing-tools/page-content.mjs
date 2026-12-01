@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "Burp Suite is the top scorer on our rubric (8.5/10) for web app pentesting. Community Edition is free, Professional lists $499, and Burp Suite DAST documents SAML SSO, RBAC, audit trails and a self-hosted option. ProjectDiscovery (8.3) is the runner-up for template-based scanning. Pick ZAP (7.6) for a free open source scanner, or Nmap for network discovery.",
  "toc": [

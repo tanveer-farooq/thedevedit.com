@@ -18,7 +18,7 @@ last_updated: 2026-11-15
 item_count: 7
 read_time: "12 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 research: research-v2.md
 jump_to_tool:
   - "Zilliz Cloud (Milvus)"
@@ -38,7 +38,7 @@ jump_to_tool:
 
 Pinecone is a managed vector database, but we found no self-hosted option and its paid tiers carry monthly minimums. We ranked 7 alternatives from vendor docs and pricing pages, on the same rubric as our [vector databases list](https://thedevedit.com/vector-databases/).
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
+Sameer Misger · 12 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
 
 `// THE SHORT ANSWER`
 
@@ -350,7 +350,7 @@ Zilliz Cloud lists SSO, RBAC, audit logs, CMEK, private endpoints and SOC 2 on i
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built a vector database? Send it in.** We review every free submission against the same rubric: get your tool listed [LINK PENDING: submit page, URL not set]
 

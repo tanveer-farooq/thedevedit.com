@@ -36,7 +36,7 @@ Each hub (`/testing/`, `/ai/` …) uses `Category Hub.dc.html`, laid out as a bu
 
 - Copy for each category lives in `HUBS` in `content.js`: `types` (one line and top three per ranking), `bestFor` (label per reviewed tool) and `faqs`. The page's data comes from `hubModel()` in the same file.
 - When you publish a new Tools list or review in a category, add its entry to `types` or `bestFor`, or the hub shows it without a summary or label.
-- The byline lists the authors in `AUTHORS` whose `beats` include the category, otherwise "TheDevEdit Editorial Team".
+- The byline lists the authors in `AUTHORS` whose `beats` include the category, otherwise both authors.
 - Copy on hubs must match how the published pages say they were scored (official docs and pricing), so don't claim hands-on tests there.
 
 Design options that weren't chosen stay up for reference at `/hub-preview/` (Editorial, Finder, Scoreboard; `?category=` switches category). `/hub-preview/guide/` shows the live template.

@@ -21,7 +21,7 @@ item_count: 7
 word_count: 3846
 read_time: 17 min
 revision: 2
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 research: research.md
 sidebar_on_this_page:
   - "The short answer"
@@ -48,7 +48,7 @@ jump_to_tool:
 
 AI agents take a goal and do the steps themselves: they browse, act in your apps, run code and produce files. We ranked 7 for work from vendor docs, scoring their capabilities and approval, permission and log controls.
 
-TheDevEdit Editorial Team, Editorial team · 17 min read · 7 tools reviewed · prices checked Nov 14, 2026
+Sameer Misger · 17 min read · 7 tools reviewed · prices checked Nov 14, 2026
 
 We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)
 
@@ -409,7 +409,7 @@ Pick ChatGPT Work for a free start, since Cowork needs a paid plan; pick Claude 
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 <!-- Submit CTA: "against the same rubric" replaces the template's "with the same suite" (no test suite was used). -->
 

@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-14"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "trust": "We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)",
  "shortAnswer": "Zapier is our top AI automation tool, with the highest score here (9.7/10, tied with UiPath but ahead before rounding). It connects 9,000+ apps, and paid plans run agents as [AI by Zapier](https://help.zapier.com/hc/en-us/articles/8496342944013-Use-AI-by-Zapier-to-analyze-and-return-data) steps inside Zaps. Pick UiPath if robots and AI agents must work alongside human review, or n8n to self-host for free.",

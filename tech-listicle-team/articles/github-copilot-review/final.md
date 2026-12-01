@@ -11,7 +11,7 @@ content_type: reviews
 tool: GitHub Copilot
 rating: 8.5
 primary_keyword: github copilot review
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 last_updated: 2026-11-15
 research: research-v2.md
 word_count: 880
@@ -134,6 +134,6 @@ Yes. You can find MCP servers, skills and plugins, then add the ones you choose.
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built a developer tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

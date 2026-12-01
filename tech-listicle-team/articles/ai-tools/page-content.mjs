@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-14"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "trust": "We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)",
  "shortAnswer": "ChatGPT is the top AI tool for most teams on our rubric (9.6/10), with a free plan and a [$20 per user Business plan (as of November 2026)](https://learn.chatgpt.com/docs/pricing). Pick Microsoft 365 Copilot if your existing Microsoft 365 policies must cover AI prompts, or Cursor for an agent-first coding app.",

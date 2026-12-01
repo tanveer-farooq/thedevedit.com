@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "Google Security Command Center is the top scorer on our rubric (8.6/10) for teams on Google Cloud. Its Standard tier is free, Premium covers all six security areas we score, and Premium has a published $15,000 minimum annual subscription. Pick Microsoft Defender for Cloud (also 8.6) for Azure-first multicloud, or Prowler for open source.",
  "toc": [

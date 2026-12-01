@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "NetBird is the best network security tool on our rubric (9.0/10). It is [open source under BSD-3](https://netbird.io/), can be self-hosted, and its €6 Team plan adds SSO and SCIM provisioning. Pick Tailscale for a managed mesh, pfSense for a firewall on any hardware or Twingate for a cheap VPN replacement.",
  "toc": [

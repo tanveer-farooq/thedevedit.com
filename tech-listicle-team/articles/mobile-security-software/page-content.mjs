@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "Microsoft Defender for Endpoint is the top scorer on our rubric (9.5/10). Defender for Business costs [$3 per user a month](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business) with a one-month trial, and it covers phishing, rogue Wi-Fi, jailbreaks and app vulnerabilities. Pick Zimperium (8.9) for on-prem or air-gapped fleets, Sophos (8.6) for MDM and MTD in one licence, or Jamf (8.1) for Apple-first teams.",
  "toc": [

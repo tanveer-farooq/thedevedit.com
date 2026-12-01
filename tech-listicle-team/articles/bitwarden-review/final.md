@@ -8,7 +8,7 @@ url: "https://thedevedit.com/bitwarden-review/"
 primary_keyword: "bitwarden review"
 word_count: 905
 robots: "noindex"
-author: "TheDevEdit Editorial Team"
+author: Zaid Bin Ashraf
 ---
 
 // HEADER
@@ -112,6 +112,6 @@ Bitwarden says it holds ISO 27001, SOC 2 Type II and SOC 3 certifications. Teams
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a security tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

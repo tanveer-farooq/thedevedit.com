@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2605
 read_time: "13 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 research: research-v2.md
 jump_to_tool:
   - "LlamaIndex"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 LangChain is a common starting point for LLM apps and agents, but it is not the only framework. We ranked 7 alternatives from vendor docs and pricing pages on orchestration, languages, RAG, evals and pricing.
 
-TheDevEdit Editorial Team, Editorial team · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Sameer Misger · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 `// THE SHORT ANSWER`
 
@@ -349,6 +349,6 @@ More AI tools: see our lists of [AI automation tools](https://thedevedit.com/ai-
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built an agent framework? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

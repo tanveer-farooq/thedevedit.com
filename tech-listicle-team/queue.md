@@ -5,7 +5,7 @@ Run one article at a time, in this order. Each one goes through the full pipelin
 Every brief's `## Human input` carries the standing rules:
 1. **Excluded vendors:** follow `excluded-vendors.md`. GitHub Copilot, Cursor and LangChain are allowed; Microsoft, Google, AWS, Atlassian and Datadog products are allowed unless the company itself is listed.
 2. **Docs-based evaluation:** no hands-on test claims, editorial rubric scores, no /how-we-test/ link.
-3. **House byline:** TheDevEdit Editorial Team, until the user names an author.
+3. **Byline (user, 2026-12-01: "the only authors are Zaid and Sameer"):** security and IT pages are by Zaid Bin Ashraf (`/authors/zaid-bin-ashraf/`); AI, developer tools and every other category by Sameer Misger (`/authors/sameer-misger/`). Never credit TheDevEdit Editorial Team or any other name. The author box uses the author's `card` text from `AUTHORS` in `content.js`.
 4. **Screenshots:** marked for the user. They don't block the audit.
 
 **URLs below were approved by the user on 2026-11-14. Don't change a slug without asking.**

@@ -23,7 +23,7 @@ item_count: 7
 word_count: 2686
 read_time: "12 min"
 revision: 1
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 research: research.md
 jump_to_tool:
   - "Otter.ai"
@@ -43,7 +43,7 @@ jump_to_tool:
 
 AI productivity tools take meeting notes, plan calendars and draft work for you. We ranked 7 from vendor docs and pricing pages, scoring AI features, integrations, entry price, pricing clarity and admin controls.
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Sameer Misger · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -338,7 +338,7 @@ Notion and ClickUp include SSO on their Business plans. Otter.ai, Fathom and Rec
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 <!-- Submit CTA: "against the same rubric" replaces the template's "with the same suite" (no test suite was used). -->
 

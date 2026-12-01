@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2759
 read_time: "12 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research.md
 jump_to_tool:
   - "NetBird"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 We scored seven network security tools, from zero trust access to firewalls and vulnerability scanning, on vendor docs and published prices. NetBird ranks first, and four of the other six have a free tier.
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -344,6 +344,6 @@ No. We found no free edition on Tenable's buy page, only free trials. Nessus Pro
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a network security tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

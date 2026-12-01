@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "shortAnswer": "Credo AI is the best AI governance tool for most teams on our rubric (9.6/10). It inventories every AI system, including agents, ships policy packs for the EU AI Act, NIST AI RMF and ISO 42001, and generates audit evidence. Pick OneTrust for runtime monitoring on Bedrock and Foundry, or Saidot for a ready-made risk library.",
  "toc": [

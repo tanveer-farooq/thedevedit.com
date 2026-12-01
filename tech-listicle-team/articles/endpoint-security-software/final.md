@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2680
 read_time: "12 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research.md
 jump_to_tool:
   - "CrowdStrike Falcon"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 We scored seven endpoint security tools from vendor docs and pricing pages on protection, OS coverage, entry price, pricing clarity and deployment, so IT leads can pick NGAV, EDR or MDR without a sales call.
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -342,6 +342,6 @@ Bitdefender GravityZone offers a choice of cloud or on-premise management, and W
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built an endpoint security tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

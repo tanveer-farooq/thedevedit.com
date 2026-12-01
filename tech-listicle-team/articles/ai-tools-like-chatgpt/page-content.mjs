@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-14"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "trust": "We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)",
  "shortAnswer": "Microsoft Copilot is the best AI tool like ChatGPT on our rubric (9.5/10), ahead of Claude before rounding. It documents all six ChatGPT jobs, with a free app and a [$9.99 Microsoft 365 Personal plan](https://www.microsoft.com/en-us/copilot/pricing/individuals) as of Nov 2026. Pick Claude for a standalone assistant, or Perplexity when every answer needs a citation you can check.",

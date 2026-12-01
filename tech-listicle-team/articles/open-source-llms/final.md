@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2543
 read_time: "12 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 research: research.md
 jump_to_tool:
   - "Qwen3"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 Open source LLMs are models whose weights you can download, run and fine-tune on your own hardware. We ranked 7 families from publisher model cards and Ollama pages, scoring license terms, capabilities, sizes and local footprint.
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Sameer Misger · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -334,7 +334,7 @@ Not for the smallest models, but larger ones need serious GPUs. gpt-oss-120b fit
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 <!-- Submit CTA: "against the same rubric" replaces the template's "with the same suite" (no test suite was used). -->
 

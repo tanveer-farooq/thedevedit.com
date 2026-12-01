@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-14"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Sameer Misger",
+  "role": "Writer and reviewer, AI and developer tools",
+  "bio": "Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first."
  },
  "trust": "We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)",
  "shortAnswer": "ChatGPT has the best free plan on this list (9.5/10): [unlimited text chats \"subject to abuse guardrails\"](https://chatgpt.com/pricing/), and you can start without an account. Pick n8n for free self-hosted AI automation, or GitHub Copilot Free for [2,000 code completions a month](https://github.com/features/copilot/plans) in your editor.",

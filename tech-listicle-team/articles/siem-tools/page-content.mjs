@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "trust": "We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)",
  "shortAnswer": "Graylog is the best SIEM tool on our rubric (8.2/10). Graylog Open is [\"Always FREE\"](https://graylog.org/pricing/), and its Enterprise and Security tiers show starting prices, with anomaly detection and automated workflows in Security. Pick Blumira for per-user pricing, Microsoft Sentinel on Azure or Wazuh for free open source.",

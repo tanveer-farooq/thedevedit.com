@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2760
 read_time: "12 min"
 revision: 1
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research.md
 jump_to_tool:
   - "Prowler"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 We scored seven CSPM tools from vendor docs and pricing pages on posture coverage, cloud coverage, deployment, pricing and workflow. Prowler leads, with Microsoft Defender for Cloud close behind for Azure-led multicloud estates.
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 12 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 <!-- 1.2 -->
 
@@ -345,6 +345,6 @@ Microsoft Defender for Cloud scores full marks on cloud coverage, covering Azure
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a CSPM tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

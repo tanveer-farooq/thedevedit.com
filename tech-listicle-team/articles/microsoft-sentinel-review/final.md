@@ -8,7 +8,7 @@ canonical: https://thedevedit.com/microsoft-sentinel-review/
 category: security
 content_type: review
 primary_keyword: microsoft sentinel review
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 robots: noindex
 last_updated: 2026-11-15
 word_count: 1022
@@ -21,7 +21,7 @@ research: research-v2.md
 
 Microsoft Sentinel is a cloud SIEM that collects logs, runs detections and automates response inside Azure. We scored it from Microsoft's docs and pricing pages, with no hands-on testing, to see who it suits.
 
-By TheDevEdit Editorial Team · Docs-based review · Prices checked Nov 15, 2026
+By Zaid Bin Ashraf · Docs-based review · Prices checked Nov 15, 2026
 
 **Verdict:** 8.5 /10
 
@@ -116,6 +116,6 @@ Yes, for data sources. It ingests logs through common event format, Syslog and R
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a security tool? Send it in.** We review every submission against the same rubric, and listing is free. Get your tool listed [LINK PENDING]

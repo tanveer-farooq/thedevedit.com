@@ -18,7 +18,7 @@ target_audience: QA leads and frontend engineers evaluating an end-to-end test f
 last_updated: 2026-11-15
 item_count: 1
 word_count: 1088
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 revision: 1
 research: research.md
 ---
@@ -31,7 +31,7 @@ research: research.md
 
 Playwright is a free end-to-end test framework, and its site carries a Microsoft copyright. This review is docs-based: we scored it 9.7 /10 from its official documentation, with no hands-on test runs.
 
-By TheDevEdit Editorial Team · Docs-based review · Prices checked Nov 15, 2026
+By Sameer Misger · Docs-based review · Prices checked Nov 15, 2026
 
 Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
 
@@ -185,8 +185,8 @@ On our documentation rubric, Playwright scored 9.7 and Cypress 7.6. Cypress stil
 
 <!-- FOOTER -->
 
-Docs-based review by TheDevEdit Editorial Team. Updated Nov 15, 2026.
+Docs-based review by Sameer Misger. Updated Nov 15, 2026.
 
 **About the author**
 
-TheDevEdit Editorial Team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.

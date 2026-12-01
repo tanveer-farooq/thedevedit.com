@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "GitLab is the best DevOps security tool on our rubric (9.3/10), ahead of JFrog (9.0/10). It is the only tool here that covers all six security checks, and [\"Security findings appear directly in merge requests and IDEs\"](https://docs.gitlab.com/user/application_security/). Pick Doppler to sync secrets to CI/CD, or Infisical for open-source secrets with a self-hosted option.",
  "toc": [

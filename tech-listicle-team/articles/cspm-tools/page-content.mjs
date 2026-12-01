@@ -15,9 +15,9 @@ export default {
   "dateModified": "2026-11-15"
  },
  "author": {
-  "name": "TheDevEdit Editorial Team",
-  "role": "Editorial team",
-  "bio": "TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change."
+  "name": "Zaid Bin Ashraf",
+  "role": "Writer and reviewer, security",
+  "bio": "Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security."
  },
  "shortAnswer": "Prowler is the top scorer on our rubric (9.5/10). Its open source edition is free, Prowler Cloud is $99 per cloud account per month, and it covers AWS, Azure, Google Cloud, Kubernetes and IaC. Pick Microsoft Defender for Cloud (8.7) for Azure-led multicloud, or AWS Security Hub (7.5) for AWS-first teams.",
  "toc": [

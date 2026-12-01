@@ -8,7 +8,7 @@ canonical: https://thedevedit.com/cursor-review/
 robots: noindex
 content_type: review
 primary_keyword: cursor review
-byline: TheDevEdit Editorial Team
+byline: Sameer Misger
 last_updated: 2026-11-15
 word_count: 840
 ---
@@ -101,6 +101,6 @@ Each plan has a usage pool that refreshes weekly. If you hit the limit, you can 
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 **Built an AI tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

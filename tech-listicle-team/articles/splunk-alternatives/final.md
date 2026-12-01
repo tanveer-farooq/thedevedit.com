@@ -19,7 +19,7 @@ item_count: 7
 word_count: 2992
 read_time: "12 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research-v2.md
 jump_to_tool:
   - "Datadog Cloud SIEM"
@@ -39,7 +39,7 @@ jump_to_tool:
 
 Splunk Enterprise Security covers SIEM, SOAR and UEBA, but every edition is sold by quote. We ranked 7 alternatives from vendor docs and pricing pages, on a rubric close to our [SIEM tools list](https://thedevedit.com/siem-tools/).
 
-TheDevEdit Editorial Team, Editorial team · 12 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 12 min read · 7 alternatives reviewed · prices checked Nov 15, 2026
 
 `// THE SHORT ANSWER`
 
@@ -352,7 +352,7 @@ Yes: Wazuh and Graylog both document self-managed deployments. The cloud SIEMs o
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and security tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a SIEM? Send it in.** We review every free submission against the same rubric: get your tool listed [LINK PENDING: submit page, URL not set]
 

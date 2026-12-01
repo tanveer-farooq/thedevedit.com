@@ -22,7 +22,7 @@ item_count: 7
 word_count: 2745
 read_time: "13 min"
 revision: 0
-author: TheDevEdit Editorial Team
+author: Zaid Bin Ashraf
 research: research.md
 jump_to_tool:
   - "Graylog"
@@ -42,7 +42,7 @@ jump_to_tool:
 
 These are the 7 best SIEM tools in 2026 for security and IT teams: open core, cloud-native and self-hosted options, each scored from vendor docs and pricing pages on detection, deployment, price and admin controls.
 
-TheDevEdit Editorial Team, Editorial team · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
+Zaid Bin Ashraf · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
 We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)
 
@@ -347,6 +347,6 @@ Microsoft Sentinel. It ships connectors for Microsoft Entra ID and Azure Activit
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Zaid Bin Ashraf, Writer and reviewer, security. Application security leader and offensive security researcher. 11 years and 100+ penetration tests, now focused on AI and agentic security.
 
 **Built a SIEM tool? Send it in.** We review every submission against the same rubric. Listing is free. Get your tool listed [LINK PENDING: submit page, URL not set]

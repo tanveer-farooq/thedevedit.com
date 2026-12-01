@@ -16,7 +16,7 @@ secondary_keywords:
 last_updated: 2026-11-14
 item_count: 7
 word_count: 3863
-author: TheDevEdit Editorial Team
+author: Sameer Misger
 audit: tech-listicle-team/articles/ai-tools/audit-7.md
 research: research.md
 restyle_log: restyle-log.md
@@ -45,7 +45,7 @@ jump_to_tool:
 
 These are the 7 best AI tools for work in 2026: writing, research, coding, automation and model hosting, but not image, video or voice. We ranked them with one editorial rubric from vendor docs and pricing, not hands-on tests.
 
-TheDevEdit Editorial Team, Editorial team · 17 min read · 7 tools reviewed · prices checked Nov 14, 2026
+Sameer Misger · 17 min read · 7 tools reviewed · prices checked Nov 14, 2026
 
 We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)
 
@@ -384,7 +384,7 @@ On our rubric they are close (9.6 vs 9.5), both cover five of our six jobs, and 
 
 **About the author**
 
-TheDevEdit Editorial Team, Editorial team. TheDevEdit's editorial team researches developer and AI tools from vendor documentation, pricing pages and changelogs, and updates each page when prices or plans change.
+Sameer Misger, Writer and reviewer, AI and developer tools. Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first.
 
 <!-- Submit CTA: "against the same rubric" replaces the template's "with the same suite" (no test suite was used). -->
 
