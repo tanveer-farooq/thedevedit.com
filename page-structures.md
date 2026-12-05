@@ -81,7 +81,7 @@ Reference: **`/ai-tools/`** (live page, "Cards" layout, soft version). Every pub
 ### Page title and meta
 
 - `<title>`: `Best <topic> | TheDevEdit`
-- Meta description: what is ranked, the count, how it was scored, when prices were checked
+- Meta description: what is ranked, the count, how it was scored, when prices were checked (no scores)
 - `robots`: `noindex` until the user says otherwise; `canonical` is the page URL
 - JSON-LD: `Article`, `ItemList` (one entry per tool, in rank order) and `FAQPage` (same text as the visible FAQ)
 - H1: `The <N> best <topic> for <year>` (the number must equal the number of tools reviewed)
@@ -393,7 +393,7 @@ Reference: **`/cursor-vs-github-copilot/`** (live page, "Duel" layout, user 2026
 ### Page title and meta
 
 - `<title>`: `<Tool A> vs <Tool B> <year> | TheDevEdit`
-- Meta description: what was compared and how (never empty)
+- Meta description: what was compared and how (never empty, no scores)
 - `robots`: `noindex` until the user says otherwise; `canonical` is the page URL (never the homepage)
 - JSON-LD: `Article` and `FAQPage` (same text as the visible FAQ)
 - H1: `<Tool A> vs <Tool B> <year>`. The URL is alphabetical (section 0); the H1 may lead with the better-known tool.

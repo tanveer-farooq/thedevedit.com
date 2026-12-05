@@ -44,7 +44,8 @@ leave the sentence alone. Every change to a claim-bearing sentence goes in the l
 ## Output 1: `final.md`
 
 The publish-ready article. Frontmatter: `title` (H1), `seo_title` (60 characters or fewer),
-`meta_description` (150 to 160 characters, accurate, with a reason to click), `slug`,
+`meta_description` (150 to 160 characters, accurate, with a reason to click; no tool scores unless
+`content_type` is `review`, because scores show only on review pages, user 2026-12-05), `slug`,
 `content_type`, `structure`, `primary_keyword`, `secondary_keywords`, `last_updated` (today), `item_count`,
 `word_count`, `audit` (passing audit path). The body follows `content.md` formatting
 rules, with no em dashes.

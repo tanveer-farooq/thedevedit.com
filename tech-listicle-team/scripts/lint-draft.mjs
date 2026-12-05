@@ -54,6 +54,11 @@ const fmv = k => { const m = fm.match(new RegExp('^' + k + ':\\s*(.*)$', 'm')); 
 for (const k of ['title', 'seo_title', 'meta_description', 'slug', 'url', 'word_count']) if (!fmv(k)) fail('frontmatter', `missing ${k}`);
 if (!fmv('canonical')) warn('frontmatter', 'no canonical (converter falls back to https://thedevedit.com + url)');
 const md = fmv('meta_description'); if (md && (md.length < 120 || md.length > 160)) warn('frontmatter', `meta_description is ${md.length} chars (aim 120 to 160)`);
+// Scores show only on review pages (user, 2026-12-05): "8.8/10", "8.8 /10" or "Pinecone 8.8" in the title or meta fails elsewhere.
+const SCORE = /\b\d{1,2}(?:\.\d)?\s*\/\s*10\b|\b[A-Z][\w+-]*\s(?:10|[1-9])\.\d(?![\d.%])/;
+if (!/^reviews?$/.test(fmv('content_type'))) for (const k of ['title', 'seo_title', 'meta_description']) {
+  const m = fmv(k).match(SCORE); if (m) fail('frontmatter', `${k} shows a score ("${m[0]}"); scores appear only on review pages`);
+}
 
 const text = body.replace(/<!--(?! END OF CARD)[\s\S]*?-->/g, '');
 const EYE = /^`\/\/ ([A-Z ,'-]+)`/m;
