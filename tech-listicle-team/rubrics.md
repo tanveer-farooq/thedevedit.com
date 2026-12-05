@@ -265,6 +265,10 @@ Source page type: compare
 | CI fit | 15% | Parallel workers on one machine with no service = 4; multi-machine split with no hosted service = 3 (with a free hosted account = 2); official Docker image = 3 |
 | Price at scale | 15% | No paid plan needed for parallel runs at any volume = 10; free tier capped, paid from up to $100/month = 7; above = 4 |
 
+Definitions (user rulings 2026-12-05, apply to every tool scored on this rubric):
+- **Failure replay** means a step-by-step replay of the failed run (each command or action with its DOM or page state). A single failure snapshot, screenshots or a video recording do not count.
+- **"No service"** in CI fit means no service of any kind, including a server you host yourself (for example Selenium Grid). "No hosted service" in the next rule means no vendor-hosted service; a self-hosted one is fine there.
+
 ## dast-tools
 Status: approved (passed audit; live at /dast-tools/)
 Source page type: tool

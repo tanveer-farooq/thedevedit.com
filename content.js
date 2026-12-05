@@ -147,6 +147,7 @@ const LIVE = {
   '/postgresql-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
   '/jamf-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
   '/playwright-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 05' },
+  '/automation-testing-tools/': { summary: '7 tools ranked from official docs and pricing.', date: 'Dec 05' },
   // Placeholder reviews: live pages in the Split layout, content coming soon. No score until the review is written.
   '/android-studio-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/warp-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
@@ -319,7 +320,7 @@ export const HUBS = {
     tagline: 'Same criteria. Every tool.',
     bench: ['Official docs, pricing and trust pages, read by hand', 'Browser, device and framework support checked for each tool', 'Every tool ranked on the same published criteria'],
     types: {
-      'Automation testing tools': ['Browser and end-to-end tests that click through your app the way a user would.', ['Playwright', 'Cypress', 'Selenium']],
+      'Automation testing tools': ['Browser and end-to-end tests that click through your app the way a user would.', ['Playwright', 'Nightwatch', 'Katalon Studio']],
       'API testing tools': ['Send requests, assert on responses and catch contract breaks before the UI does.', ['Postman', 'Bruno', 'REST Assured']],
       'Performance testing tools': ['Simulate thousands of users to find where response times fall apart.', ['Grafana k6', 'JMeter', 'Gatling']],
       'Visual testing tools': ['Screenshot every page and flag the pixel changes functional tests miss.', ['Percy', 'Applitools', 'Chromatic']],

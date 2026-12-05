@@ -1,0 +1,105 @@
+--- tech-listicle-team/articles/automation-testing-tools/draft-v1.md	2026-12-05 15:38:04.043842300 +0530
++++ tech-listicle-team/articles/automation-testing-tools/draft.md	2026-12-05 15:38:52.839270900 +0530
+@@ -20,9 +20,9 @@
+ target_audience: "(proposed) QA leads, SDETs and front-end engineers choosing a web UI test automation tool"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 3008
++word_count: 3028
+ read_time: "13 min"
+-revision: 0
++revision: 1
+ author: Sameer Misger
+ research: research.md
+ jump_to_tool:
+@@ -55,7 +55,7 @@
+ 
+ - **BEST OVERALL** · `Pw` **Playwright** · Three browser engines, sharding and traces, all free. · [Visit site ↗](https://playwright.dev/) · [Read review](/playwright-review/)
+ - **BEST WEB + MOBILE** · `Nw` **Nightwatch** · One framework for browsers and native iOS or Android. · [Visit site ↗](https://nightwatchjs.org/)
+-- **BEST LOW-CODE** · `Ks` **Katalon Studio** · Record, replay and AI help in a free desktop edition. · [Visit site ↗](https://katalon.com/katalon-studio)
++- **BEST LOW-CODE** · `Ks` **Katalon Studio** · Record-and-playback tests in a free desktop edition. · [Visit site ↗](https://katalon.com/katalon-studio)
+ 
+ <!-- 1.3 rubric table only; it feeds the "How we rank" note and the ranking check. Not rendered on the page. -->
+ 
+@@ -96,7 +96,7 @@
+ | #3 `Cy` Cypress | Component testing | Free app; Cloud Team $67/mo (annual) | Yes (app and Cloud Starter) | Self-hosted + Cypress Cloud | Yes (Cloud Business) | 7.6 | [Visit ↗](https://www.cypress.io/) |
+ | #4 `Tc` TestCafe | Quick setup | Free (open source) | Yes (open source) | Self-hosted (local or CI) | No paid plan | 6.9 | [Visit ↗](https://testcafe.io/) |
+ | #5 `Se` Selenium | Language choice | Free (open source) | Yes (open source) | Self-hosted, Grid optional | No paid plan | 6.7 | [Visit ↗](https://www.selenium.dev/) |
+-| #6 `Ks` Katalon Studio | Low-code QA teams | Professional about $150/seat/mo, billed $1,800/yr | Yes (free edition) | Desktop app; cloud add-ons | Enterprise | 6.2 | [Visit ↗](https://katalon.com/katalon-studio) |
++| #6 `Ks` Katalon Studio | Low-code QA teams | Professional $1,800/seat/yr (about $150/mo), first 5 seats | Yes (free edition) | Desktop app; cloud add-ons | Enterprise | 6.2 | [Visit ↗](https://katalon.com/katalon-studio) |
+ | #7 `Pp` Puppeteer | Chrome scripting | Free npm package | Yes (npm package) | Self-hosted (local or CI) | No paid plan | 5.7 | [Visit ↗](https://pptr.dev/) |
+ 
+ Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or docs, in USD. Paid plans shown are Cypress Cloud Team and Katalon Studio Professional, both billed annually.
+@@ -172,9 +172,9 @@
+ - **PROS:**
+   - [VS Code extension](https://nightwatchjs.org/) lets you "Write, run, and debug" tests.
+   - [Component tests](https://nightwatchjs.org/guide/component-testing/introduction.html) have dedicated Vue and React plugins.
+-  - [DOM snapshots](https://nightwatchjs.org/guide/reporters/dom-history.html) let you "inspect element" at any step.
++  - Visual testing compares "screenshots against baselines" ([homepage](https://nightwatchjs.org/)).
+ - **CONS:**
+-  - [Component testing](https://nightwatchjs.org/guide/component-testing/introduction.html) needs "projects that are using Vite."
++  - Component tests run "a bit slower than the JSDom renderer" ([component docs](https://nightwatchjs.org/guide/component-testing/introduction.html)).
+   - Device emulation "only works with Chromium based browsers" ([guide](https://nightwatchjs.org/guide/mobile-web-testing/override-device-dimensions.html)).
+   - [Parallel runs](https://nightwatchjs.org/guide/concepts/parallel-testing-in-nightwatch.html) split work by file, not by test.
+ - **SCORE BREAKDOWN:** Stability 10 · Authoring speed 5.5 · Browser coverage 10 · CI fit 4 · Price at scale 10
+@@ -230,7 +230,7 @@
+   - **Chrome recordings:** TestCafe "can play user flow recordings back and generate test reports" ([replay guide](https://testcafe.io/documentation/403998/guides/advanced-guides/chrome-replay-support)).
+   - **Device mode:** you can "select a device from the predefined list" ([emulation guide](https://testcafe.io/documentation/403584/guides/intermediate-guides/mobile-devices-cloud-browsers-and-emulation)).
+ - **INTEGRATIONS:** Integrations include Azure DevOps, Bitbucket Pipelines, GitLab, AppVeyor, Travis CI, BrowserStack and Sauce Labs, per TestCafe's [CI guides](https://testcafe.io/documentation/402822/guides/continuous-integration/azure-devops).
+-- **PRICING:** As of Dec 2026, the [TestCafe homepage](https://testcafe.io/) offers a "Free and open-source test runner" alongside the separate, paid TestCafe Studio desktop app.
++- **PRICING:** As of Dec 2026, TestCafe's [FAQ](https://testcafe.io/documentation/402636/faq/general-info) says "TestCafe is free and open-source." The separate TestCafe Studio desktop app needs a 12-month subscription "for each user/tester", per [DevExpress](https://www.devexpress.com/products/testcafestudio/).
+ - **PROS:**
+   - One command can run three Chrome and three Firefox instances.
+   - [Homepage](https://testcafe.io/) lists "Unstable test detection" among its features.
+@@ -255,13 +255,13 @@
+ 
+ [Selenium Manager](https://www.selenium.dev/documentation/selenium_manager/) "provides automated driver and browser management for Selenium," and the language bindings use it by default.
+ 
+-- **WHY WE PICKED IT:** It ranks #5 of 7 on our rubric and offers the widest language choice here, with docs examples in Java, Python, C#, Ruby, JavaScript and Kotlin. [Selenium Grid](https://www.selenium.dev/documentation/grid/) runs tests "in parallel across multiple machines" on infrastructure you host.
++- **WHY WE PICKED IT:** It ranks #5 of 7 on our rubric and offers the widest language choice here: the [downloads page](https://www.selenium.dev/downloads/) lists core bindings for Java, Python, C#, Ruby and JavaScript. [Selenium Grid](https://www.selenium.dev/documentation/grid/) runs tests "in parallel across multiple machines" on infrastructure you host.
+ - **WHO IT'S FOR:** QA teams with Java, Python or C# skills, or with existing WebDriver suites they want to keep running.
+ - **STANDOUT FEATURES:**
+   - **Selenium IDE:** "a standalone application that records and plays back a user's actions" ([IDE docs](https://www.selenium.dev/documentation/ide/)).
+   - **Implicit waits:** a "built-in way to automatically wait for elements" ([waits docs](https://www.selenium.dev/documentation/webdriver/waits/)).
+   - **Grid on Docker:** the [downloads page](https://www.selenium.dev/downloads/) links a repository "To run the Grid with popular browsers using Docker."
+-- **INTEGRATIONS:** Integrations include drivers for Chrome, Edge, Firefox, Safari and Internet Explorer, plus Grid images for Docker, per the [browser docs](https://www.selenium.dev/documentation/webdriver/browsers/).
++- **INTEGRATIONS:** Integrations include drivers for Chrome, Edge, Firefox, Safari and Internet Explorer, per the [browser docs](https://www.selenium.dev/documentation/webdriver/browsers/).
+ - **PRICING:** As of Dec 2026, Selenium is free; the [documentation](https://www.selenium.dev/documentation/) says contributors "made the source code freely available for anyone to use, enjoy, and improve."
+ - **PROS:**
+   - Safari's safaridriver "is installed with the Operating System" ([Safari docs](https://www.selenium.dev/documentation/webdriver/browsers/safari/)).
+@@ -269,7 +269,7 @@
+   - WebDriver gives "interchangeable code for all major web browsers."
+ - **CONS:**
+   - Implicit wait is off by default: "The default value is 0."
+-  - Grid sizing starts at "1CPU/1GB RAM per browser" ([Grid guide](https://www.selenium.dev/documentation/grid/getting_started/)).
++  - Grid docs suggest "1CPU/1GB RAM per browser" as default sizing ([Grid guide](https://www.selenium.dev/documentation/grid/getting_started/)).
+   - Selenium IDE is a separate download from the WebDriver libraries.
+ - **SCORE BREAKDOWN:** Stability 5 · Authoring speed 5 · Browser coverage 9 · CI fit 6 · Price at scale 10
+ 
+@@ -285,7 +285,7 @@
+ 
+ [NEEDS HUMAN INPUT: Katalon Studio product page screenshot, caption "Katalon Studio page on katalon.com, captured <date>"]
+ 
+-- **WHY WE PICKED IT:** It ranks #6 of 7 on our rubric: recording, Smart Wait and an AI assistant help authoring, but parallel runs need a paid plan. [Katalon's pricing](https://katalon.com/pricing) also says command-line and CI runs "Requires Katalon Runtime Engine add-ons."
++- **WHY WE PICKED IT:** It ranks #6 of 7 on our rubric: recording, Smart Wait and an AI assistant help authoring, but parallel runs need a paid plan. [Katalon's pricing](https://katalon.com/pricing) also says command-line and CI runs "Requires Katalon Runtime Engine add-ons." The ranking criteria don't credit its mobile, API or desktop testing.
+ - **WHO IT'S FOR:** Mixed QA teams where manual testers record tests and engineers extend them in Groovy or Java.
+ - **STANDOUT FEATURES:**
+   - **Smart Wait:** waits "for elements to be ready before test steps interact with them" ([Smart Wait docs](https://docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-utilities/smart-wait-function)).
+@@ -296,7 +296,7 @@
+ - **PRICING:** As of Dec 2026, Studio has a free edition; Professional is "$1,800 / seat / year" for the first 5 seats, and Enterprise is custom ([pricing](https://katalon.com/pricing)).
+ - **PROS:**
+   - Covers web, mobile, API and Windows desktop tests in one IDE.
+-  - AI self-healing "retries alternative locators automatically when the UI changes."
++  - Paid AI self-healing "retries alternative locators automatically when the UI changes."
+   - Enterprise adds SSO, SCIM, role-based access control and audit logs.
+ - **CONS:**
+   - Running "several test suites at the same time" needs a paid plan.
+@@ -330,7 +330,7 @@
+   - Runs headless by default, with full browser mode as an option.
+   - [Chrome's Browser Automation team](https://pptr.dev/faq) maintains the library.
+ - **CONS:**
+-  - Drives only Chrome or Firefox, per [pptr.dev](https://pptr.dev/).
++  - Official support covers "both Chrome and Firefox" ([FAQ](https://pptr.dev/faq)), not Safari.
+   - Test frameworks install "along side Puppeteer" ([Angular guide](https://pptr.dev/guides/ng-schematics)).
+   - Each release maps to specific [browser versions](https://pptr.dev/supported-browsers).
+ - **SCORE BREAKDOWN:** Stability 5 · Authoring speed 4 · Browser coverage 7 · CI fit 3 · Price at scale 10

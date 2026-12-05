@@ -1,15 +1,716 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best automation testing tools | TheDevEdit</title>
+<meta name="description" content="The 7 best automation testing tools for 2026, ranked from official docs on stability, authoring, browser coverage, CI fit and price. Prices checked Dec 5, 2026.">
+<link rel="canonical" href="https://thedevedit.com/automation-testing-tools/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://thedevedit.com/automation-testing-tools/#article",
+   "headline": "The 7 best automation testing tools for 2026",
+   "description": "The 7 best automation testing tools for 2026, ranked from official docs on stability, authoring, browser coverage, CI fit and price. Prices checked Dec 5, 2026.",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "author": {
+    "@type": "Person",
+    "name": "Sameer Misger",
+    "url": "https://thedevedit.com/authors/sameer-misger/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "TheDevEdit",
+    "url": "https://thedevedit.com/"
+   },
+   "mainEntityOfPage": "https://thedevedit.com/automation-testing-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/automation-testing-tools/#list",
+   "name": "The 7 best automation testing tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Playwright",
+     "url": "https://thedevedit.com/automation-testing-tools/#tool-playwright"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Nightwatch",
+     "url": "https://thedevedit.com/automation-testing-tools/#tool-nightwatch"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cypress",
+     "url": "https://thedevedit.com/automation-testing-tools/#tool-cypress"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "TestCafe",
+     "url": "https://thedevedit.com/automation-testing-tools/#tool-testcafe"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Selenium",
+     "url": "https://thedevedit.com/automation-testing-tools/#tool-selenium"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Katalon Studio",
+     "url": "https://thedevedit.com/automation-testing-tools/#tool-katalon-studio"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Puppeteer",
+     "url": "https://thedevedit.com/automation-testing-tools/#tool-puppeteer"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/automation-testing-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the best automation testing tool for beginners?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For testers who don't code, Katalon Studio's free edition lists \"Record & playback authoring\" and local runs on its pricing page. Developers can start Playwright with one command, npm init playwright@latest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do automation testing tools differ from cloud testing grids?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Frameworks write and run your tests; grids such as BrowserStack and Sauce Labs host the browsers and devices they run on. Nightwatch and TestCafe both document grid setups, so you can pair them. See our BrowserStack alternatives for grid options."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can automation testing tools test native mobile apps?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Two of these seven can. Nightwatch tests native iOS and Android apps, and Katalon Studio's supported technologies include \"Android and iOS; native application\" testing. Playwright, TestCafe and Puppeteer emulate phones in a desktop browser instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you need a paid plan to run tests in parallel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Among these seven, only Cypress and Katalon Studio tie parallel runs to a cloud account or paid plan. Cypress Cloud's free Starter plan includes parallelization, while Katalon Studio's parallel execution starts on Professional."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cypress or Playwright?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pick Playwright for WebKit coverage and sharding without a hosted service, or Cypress for its component-testing setup and Cloud test analytics. Our Cypress vs Playwright comparison goes feature by feature."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <script src="/support.js"></script>
 </head>
 <body>
 <x-dc>
-<dc-import name="Listicle"></dc-import>
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from automation-testing-tools/final.md. No scores on the page. -->
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+  <style>:root{--page:#F5F4F0}
+@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
+html,body{margin:0;background:var(--page);color:#121212;font-family:'BDO Grotesk','Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#121212}
+html{scroll-padding-top:64px}
+img{max-width:100%}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+.tl-faq>summary .tl-sign::before{content:'+'}.tl-faq[open]>summary .tl-sign::before{content:'\2013'}
+.serif{font-family:'Newsreader',Georgia,serif}
+.mono{font-family:'JetBrains Mono',monospace}
+.kick{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em;color:#7f806f;text-transform:uppercase}
+.blue{color:#336EF6}
+.w{max-width:1320px;margin:0 auto;padding-left:32px;padding-right:32px}
+.grid{display:grid;grid-template-columns:180px minmax(0,1fr) 260px;gap:48px;align-items:start}
+.toc,.rail{position:sticky;top:56px;display:flex;flex-direction:column}
+.toc{gap:28px}.toc nav{display:flex;flex-direction:column;gap:2px}.toc .kick{padding-bottom:10px}
+.rail{gap:20px}
+.rt a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.rt strong{font-weight:600}
+.lg{flex-shrink:0;display:grid;place-items:center;background:#fff;border:1px solid #E3E1DA;overflow:hidden}
+.lg img{display:block;width:62%;height:62%;object-fit:contain}
+.lg-ini{font-family:'JetBrains Mono',monospace;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;background:#121212;color:#fff;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#3C3C3C;color:#fff}
+.more{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:600;color:#336EF6;text-underline-offset:3px;white-space:nowrap}
+/* comparison table: layout and phone stacking are shared, colours come from each look */
+.tdt-wrap{container-type:inline-size;container-name:tdt}
+.tdt{display:flex;flex-direction:column}
+.tdt-row{display:grid;grid-template-columns:20px minmax(170px,2fr) minmax(150px,1.6fr) minmax(80px,.8fr) 60px;column-gap:14px;align-items:center;padding:0 14px}
+.tdt-row>*{padding:15px 0;min-width:0}
+.tdt-head>*{padding:11px 0}
+.tdt-visit{text-align:right}
+.tdt-tool{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.tdt-tool .n{font-family:'JetBrains Mono',monospace;font-size:12px;color:#7f806f;width:18px;flex-shrink:0}
+.tdt-tool .lg{width:36px;height:36px}.tdt-tool .lg-ini{font-size:12px}
+.tdt-name{display:flex;flex-direction:column;gap:2px;min-width:0}
+.tdt-name b{font-size:15px;line-height:20px;font-weight:600}
+.tdt-name small{font-size:12.5px;line-height:17px;color:#6b6b66}
+.tdt-price{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.tdt-price b{font-weight:600;font-size:14px;line-height:20px}
+.free{display:inline-flex;align-items:center;gap:4px;font-size:12px;line-height:18px;font-weight:600;color:#176f2c}
+.nofree{font-size:12px;line-height:17px;color:#6b6b66}
+.tdt-dep{color:#4D4D4D;font-size:14px;line-height:20px}
+.sc{display:flex;align-items:center;gap:8px}.sc .bar{flex:1;height:6px;background:#EEECE6}.sc .bar i{display:block;height:6px;background:#121212}
+.sc b{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500}
+.tdt input{width:16px;height:16px;accent-color:#121212;cursor:pointer;margin:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{height:34px;padding:0 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.sortl{display:flex;align-items:center;gap:8px;font-size:13px;color:#5a5a5a}
+.sortl select{height:34px;padding:0 8px;font:inherit;font-size:13px;color:#121212;background:#fff}
+.tbl-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.notes{display:flex;flex-direction:column;gap:6px;font-size:12.5px;line-height:19px;color:#5a5a5a}
+.notes strong{font-weight:600;color:#121212}
+@container tdt (max-width:640px){
+  .tdt-head{display:none}
+  .tdt-row{position:relative;grid-template-columns:1fr 1fr;row-gap:6px;padding:14px 16px}
+  .tdt-row>*{padding:3px 0}
+  .tdt-chk{position:absolute;top:22px;right:16px;padding:0}
+  .tdt-tool{grid-column:1/-1;padding-right:28px}
+  .tdt-cell::before{content:attr(data-l);display:block;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8a8a84;margin-bottom:2px}
+  .tdt-visit{grid-column:1/-1;text-align:left;padding-top:8px}
+  .sc{max-width:160px}
+}
+[data-ord="1"]{order:1}[data-ord="2"]{order:2}[data-ord="3"]{order:3}[data-ord="4"]{order:4}[data-ord="5"]{order:5}[data-ord="6"]{order:6}[data-ord="7"]{order:7}[data-ord="8"]{order:8}[data-ord="9"]{order:9}[data-ord="10"]{order:10}[data-ord="11"]{order:11}[data-ord="12"]{order:12}
+/* review parts */
+.fig{margin:0;display:flex;flex-direction:column;gap:8px}
+.fig img{width:100%;height:auto;display:block;border:1px solid #E3E1DA;background:#fff}
+.fig figcaption{font-size:12.5px;line-height:18px;color:#6b6b66}
+.blk{display:flex;flex-direction:column;gap:8px}
+.blk h4{margin:0}
+.blk p,.blk ul{margin:0}
+.blk ul{padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 32px}
+.pc ul{margin:0}
+.bd-row{display:grid;grid-template-columns:120px minmax(0,1fr) 28px;gap:12px;align-items:center;font-size:13.5px}
+.bd-row .bar{height:6px;background:#E3E1DA}.bd-row .bar i{display:block;height:6px;background:#121212}
+.bd-row b{font-family:'JetBrains Mono',monospace;font-weight:500;text-align:right}
+/* compare tray + modal */
+.tray{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:40;background:#121212;color:#fff;padding:10px 10px 10px 18px;display:flex;align-items:center;gap:16px;box-shadow:0 12px 32px rgba(18,20,19,.25);max-width:calc(100% - 32px);flex-wrap:wrap}
+.tray button{height:34px;padding:0 12px;font:inherit;font-size:13px;cursor:pointer}
+.modal{position:fixed;inset:0;z-index:70;background:rgba(18,18,18,.6);display:flex;align-items:center;justify-content:center;padding:24px}
+.modal-in{background:#fff;width:100%;max-width:1040px;max-height:calc(100vh - 48px);overflow:auto;display:flex;flex-direction:column}
+.modal-head{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid #E3E1DA;background:#fff;position:sticky;top:0}
+.modal-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#E3E1DA;border-bottom:1px solid #E3E1DA}
+.modal-col{background:#fff;display:flex;flex-direction:column}
+.modal-col>div{padding:14px 20px;border-bottom:1px solid #F0EEE8;display:flex;flex-direction:column;gap:4px;font-size:14px;line-height:21px}
+/* preview bar (review only) */
+.pv{position:sticky;top:0;z-index:60;background:#336EF6;color:#fff;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em}
+.pv-in{max-width:1320px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.pv a{padding:4px 10px;border:1px solid #fff;color:#fff;text-decoration:none;font-weight:700}
+.pv a.on{background:#fff;color:#336EF6}
+@media (max-width:1100px){.grid{grid-template-columns:minmax(0,1fr) 250px;gap:40px}.toc{display:none}}
+@media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.rail{position:static}}
+@media (max-width:620px){.w{padding-left:16px;padding-right:16px}.pc{grid-template-columns:minmax(0,1fr)}.bd-row{grid-template-columns:100px minmax(0,1fr) 24px}}
+
+.hero{background:#fff;border-bottom:1px solid #E3E1DA}
+.hero-in{max-width:1320px;margin:0 auto;padding:40px 32px 36px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:end}
+.hero-l{display:flex;flex-direction:column;gap:16px;max-width:820px}
+.hero h1{margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(40px,5.5vw,64px);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.hero p{margin:0;font-size:18px;line-height:28px;color:#4D4D4D;text-wrap:pretty}
+.facts{border:2px solid #121212;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.facts dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:14px}
+.facts dt{color:#5a5a5a}.facts dd{margin:0;font-family:'JetBrains Mono',monospace;text-align:right}
+.by{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid #E3E1DA;font-size:14px}
+.avatar{width:36px;height:36px;border-radius:50%;background:#FFCD00;display:grid;place-items:center;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;flex-shrink:0}
+.avatar-lg{width:64px;height:64px;font-size:16px}
+.sec{display:flex;flex-direction:column;gap:18px;padding-top:40px;scroll-margin-top:56px}
+.h2{margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:34px;line-height:1.1;letter-spacing:-.01em}
+.panel{background:#fff;border:1px solid #E3E1DA}
+.toc,.rail{top:56px}
+.toc{padding-top:40px}.rail{padding-top:40px}
+.toc nav{background:#fff;border:1px solid #E3E1DA;padding:16px}
+.toc-a{padding:6px 0 6px 10px;border-left:2px solid #E3E1DA;font-size:14px;line-height:20px;color:#3a3a3a;text-decoration:none}
+.toc-a:hover{border-left-color:#121212;color:#121212}
+.toc-t{display:flex;gap:10px;padding:5px 0;font-size:14px;line-height:20px;color:#3a3a3a;text-decoration:none}
+.toc-t .mono{font-size:12px;color:#7f806f;width:18px;padding-top:1px}
+.toc-t:hover{color:#121212}
+.short{background:#121212;color:#fff;padding:26px 28px;display:flex;flex-direction:column;gap:10px;border-top:4px solid #FFCD00}
+.short .kick{color:#FFCD00}
+.short p{margin:0;font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:32px;text-wrap:pretty}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pick{background:#fff;border:1px solid #E3E1DA;display:flex;flex-direction:column}
+.pick:hover{border-color:#121212}
+.tab{align-self:flex-start;background:#FFCD00;padding:5px 12px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pick-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pick-top{display:flex;align-items:center;gap:12px}
+.pick .lg{width:40px;height:40px}.pick .lg-ini{font-size:13px}
+.pick-n{font-size:18px;line-height:22px;font-weight:600}
+.pick-l{font-size:14px;line-height:21px;color:#4D4D4D}
+.pick-a{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:auto}
+.pick-a .btn{height:34px;font-size:13px;padding:0 12px}
+.pick-a .more{font-size:14px}
+.chip{border:1px solid #E3E1DA;background:#fff;color:#121212}.chip:hover{border-color:#121212}.chip.on{background:#121212;border-color:#121212;color:#fff}
+.sortl select{border:1px solid #E3E1DA}
+.tdt{background:#fff;border:1px solid #E3E1DA}
+.tdt-head{background:#F5F4F0;font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.06em;color:#7f806f;text-transform:uppercase;border-bottom:1px solid #E3E1DA}
+.tdt-row:not(.tdt-head){border-bottom:1px solid #F0EEE8}
+.tdt-row:not(.tdt-head):hover{background:#FAFAF7}
+.tdt-tool{color:#121212}
+.norows{padding:28px;text-align:center;color:#666;font-size:14px;background:#fff;border:1px solid #E3E1DA;border-top:0}
+.rv{background:#fff;border:1px solid #E3E1DA;scroll-margin-top:56px}
+.rv+.rv{margin-top:20px}
+.rv-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:22px 24px;border-bottom:1px solid #E3E1DA}
+.rv-head .lg{width:60px;height:60px}.rv-head .lg-ini{font-size:18px}
+.rv-name{display:flex;flex-direction:column;gap:6px;min-width:0}
+.rv-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rv-meta .mono{font-size:12px;color:#7f806f}
+.rv-meta .tab{padding:3px 9px;font-size:10px}
+.rv h3{margin:0;font-family:'Newsreader',Georgia,serif;font-size:32px;line-height:1.05;font-weight:500}
+.rv-score{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.rv-score .num{font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:500}.rv-score small{font-size:12px;color:#7f806f}
+.rv-score .bar{width:120px;height:6px;background:#EEECE6}.rv-score .bar i{display:block;height:6px;background:#121212}
+.rv-sum{margin:0;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-bottom:1px solid #E3E1DA;background:#FAFAF7}
+.rv-sum p{margin:0;flex:1;min-width:240px;font-family:'Newsreader',Georgia,serif;font-size:18px;line-height:28px;color:#3a3a3a}
+.rv .fig{padding:20px 24px 0}
+.rv .lead{margin:0;padding:20px 24px 0;font-family:'Newsreader',Georgia,serif;font-size:18px;line-height:28px;color:#3a3a3a}
+.specs{padding:8px 24px 0}
+.spec{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid #F0EEE8}
+.spec h4{margin:0;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;line-height:24px;font-weight:700;text-transform:uppercase;color:#7f806f}
+.spec-body p,.spec-body ul{margin:0}.spec-body>*+*{margin-top:10px}.spec-body ul{padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.spec-body p,.spec-body li{font-size:15.5px;line-height:24px;color:#3a3a3a}
+.rv .pc{padding:20px 24px;gap:12px}
+.pc-col{padding:16px 18px}
+.pc-pros{background:#EFF6F0}.pc-cons{background:#FBF0EE}
+.pc h4{margin:0 0 8px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;font-weight:700;text-transform:uppercase}
+.pc-pros h4{color:#2f7a45}.pc-cons h4{color:#b24c43}
+.pc ul{padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.pc li{font-size:15px;line-height:23px;color:#3a3a3a}
+.bd-cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid #E3E1DA}
+.bd-cols>div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.bd-cols>div+div{border-left:1px solid #E3E1DA}
+.bd-cols .kick{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bd-cols b{font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:500}.bd-cols small{font-size:11px;color:#7f806f}
+.bd-cols .bar{height:4px;background:#EEECE6}.bd-cols .bar i{display:block;height:4px;background:#121212}
+.faq{background:#fff;border:1px solid #E3E1DA;padding:0 24px}
+.tl-faq+.tl-faq{border-top:1px solid #E3E1DA}
+.tl-faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer}
+.tl-faq h3{margin:0;font-size:18px;line-height:26px;font-weight:600}
+.tl-sign{width:28px;height:28px;border:1px solid #E3E1DA;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:16px;flex-shrink:0}
+.tl-faq p{margin:0;padding:0 0 22px;font-size:16px;line-height:26px;color:#4D4D4D;max-width:680px}
+.abox{margin-top:40px;background:#fff;border:1px solid #E3E1DA;padding:24px;display:flex;gap:20px;align-items:flex-start}
+.abox-t{display:flex;flex-direction:column;gap:6px}
+.abox-n{font-family:'Newsreader',Georgia,serif;font-size:24px;font-weight:500}
+.abox-b{font-size:15px;line-height:24px;color:#4D4D4D}
+.cta{margin-top:20px;background:#FFCD00;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta-t{display:flex;flex-direction:column;gap:6px;max-width:480px;font-size:15px;line-height:23px}
+.cta-h{font-family:'Newsreader',Georgia,serif;font-size:28px;line-height:32px;font-weight:500}
+.spon{background:#fff;border:1px dashed #b9b8b2;padding:18px;display:flex;flex-direction:column;gap:10px}
+.spon-h{font-size:17px;line-height:23px;font-weight:600}
+.spon-t,.news-t{font-size:13px;line-height:20px;color:#5a5a5a}
+.news{background:#fff;border:1px solid #E3E1DA;padding:18px;display:flex;flex-direction:column;gap:12px}
+.news-h{font-size:16px;font-weight:600}
+.news input{height:38px;padding:0 10px;border:1px solid #E3E1DA;font:inherit;font-size:13px;outline:0}
+.news .btn{justify-content:center;border:0;cursor:pointer;font:inherit;font-size:14px;font-weight:600}
+@media (max-width:1100px){.hero-in{grid-template-columns:minmax(0,1fr)}.facts{max-width:420px}}
+@media (max-width:620px){.hero-in{padding:28px 16px}.h2{font-size:28px}.rv-head{grid-template-columns:auto minmax(0,1fr);padding:18px}.rv-score{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}.rv h3{font-size:26px}
+  .rv-sum,.specs,.rv .fig,.rv .lead,.rv .pc{padding-left:18px;padding-right:18px}.spec{grid-template-columns:minmax(0,1fr);gap:4px}.bd-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.bd-cols>div{border-left:0!important;border-top:1px solid #E3E1DA}.abox{flex-direction:column}.faq{padding:0 16px}}
+.btn-sm{height:32px;padding:0 12px;font-size:13px}
+.rv,.pick,.tdt,.faq,.abox,.news,.spon,.toc nav,.facts,.short,.cta,.norows{border-radius:16px}
+.rv,.pick,.tdt,.faq,.abox,.news,.toc nav{border-color:#ECEAE4;box-shadow:0 1px 2px rgba(18,18,18,.03),0 10px 28px rgba(18,18,18,.05)}
+.rv,.pick,.tdt{overflow:hidden}
+.pick:hover{border-color:#ECEAE4;transform:translateY(-2px);box-shadow:0 2px 4px rgba(18,18,18,.04),0 16px 36px rgba(18,18,18,.09)}
+.pick{transition:transform .2s,box-shadow .2s}
+.pick>.tab{border-radius:0 0 12px 0}
+.rv-meta .tab{border-radius:999px;padding:3px 10px}
+.btn,.chip,.sortl select,.news input{border-radius:999px}
+.btn{padding:0 16px}
+.lg{border-radius:12px}
+.facts{border:1px solid #ECEAE4;background:#FAFAF7}
+.short{background:#fff;color:#121212;border:1px solid #ECEAE4;border-top:0;border-left:5px solid #FFCD00;box-shadow:0 10px 28px rgba(18,18,18,.05)}
+.short .kick{color:#7f806f}
+.rv-head{border-bottom:0}
+.rv-sum{background:#FAF8F3;margin:0 16px;border-radius:12px;border-bottom:0}
+.ring{width:72px;height:72px;border-radius:50%;display:grid;place-items:center}
+.ring-in{width:58px;height:58px;border-radius:50%;background:#fff;display:flex;align-items:baseline;justify-content:center;padding-top:19px;gap:1px}
+.ring-in b{font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:500}.ring-in small{font-size:10px;color:#7f806f}
+.spec{border-bottom-color:#F3F1EC}
+.rv .pc{gap:12px}
+.pc-col{border-radius:12px}
+.bd-cols{gap:8px;padding:0 24px 24px;border-top:0}
+.bd-cols>div{background:#F5F4F0;border-radius:12px;border-left:0!important}
+.bd-cols .kick{white-space:normal;overflow:visible}
+.bd-cols .bar,.bd-cols .bar i,.sc .bar,.sc .bar i{border-radius:999px}
+.tdt-head{background:#FAF8F3}
+.faq{padding:0 24px}
+.tl-sign{border-radius:50%}
+.modal-in{border-radius:16px}
+@media (max-width:620px){.rv-sum{margin:0 12px}.bd-cols{padding:0 18px 18px}.bd-cols>div{border-top:0}}
+@container tdt (min-width:706px){.tdt-row{grid-template-columns:20px minmax(150px,2fr) minmax(130px,1.5fr) minmax(72px,.8fr) 76px;column-gap:12px}}@container tdt (max-width:705px){.tdt-head{display:none}.tdt-row{position:relative;grid-template-columns:1fr 1fr;row-gap:6px;padding:14px 16px}.tdt-row>*{padding:3px 0}.tdt-chk{position:absolute;top:22px;right:16px;padding:0}.tdt-tool{grid-column:1/-1;padding-right:28px}.tdt-cell::before{content:attr(data-l);display:block;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#8a8a84;margin-bottom:2px}.tdt-visit{grid-column:1/-1;text-align:left;padding-top:8px}.sc{max-width:160px}}
+    html{scroll-padding-top:24px}.toc,.rail{top:24px}.sec,.rv{scroll-margin-top:24px}
+  .cite{font-size:.68em;line-height:0;margin-left:1px}.rt .cite a,.cite a{color:#6b6b66;text-decoration:none}.cite a:hover{text-decoration:underline}
+.srcs{background:#fff;border:1px solid #ECEAE4;border-radius:16px;padding:20px 24px;font-size:13px;line-height:20px;color:#5a5a5a}.srcs p{margin:0 0 10px}.srcs ol{margin:0;padding-left:26px;columns:2;column-gap:32px}.srcs li{margin-bottom:6px;break-inside:avoid;overflow-wrap:anywhere;scroll-margin-top:24px}.srcs li:target{background:#FFF3B0}.srcs a{color:#4D4D4D;text-underline-offset:3px}@media (max-width:620px){.srcs ol{columns:1}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:var(--page)">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+
+  <header class="hero"><div class="hero-in">
+    <div class="hero-l">
+      <dc-import name="Breadcrumb" category="testing" title="Best automation testing tools" hint-size="100%,18px"></dc-import>
+      <span class="kick blue">BEST-OF LIST · TESTING &AMP; QA</span>
+      <h1>The 7 best automation testing tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 automation testing tools cover web UI testing, from open-source frameworks to a low-code IDE. We ranked them on one rubric from vendor docs and pricing pages; API, load and native-only mobile tools are left out.</p>
+    </div>
+    <div class="facts">
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 5, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>13 min</dd><dt>Prices checked</dt><dd>Dec 5, 2026</dd></dl>
+    </div>
+  </div></header>
+  <div class="w grid lay">
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best automation testing tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-playwright"><span class="mono">01</span>Playwright</a><a class="toc-t" href="#tool-nightwatch"><span class="mono">02</span>Nightwatch</a><a class="toc-t" href="#tool-cypress"><span class="mono">03</span>Cypress</a><a class="toc-t" href="#tool-testcafe"><span class="mono">04</span>TestCafe</a><a class="toc-t" href="#tool-selenium"><span class="mono">05</span>Selenium</a><a class="toc-t" href="#tool-katalon-studio"><span class="mono">06</span>Katalon Studio</a><a class="toc-t" href="#tool-puppeteer"><span class="mono">07</span>Puppeteer</a></nav></div>
+    <main style="min-width:0">
+      <section id="summary" class="sec">
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Playwright is the best automation testing tool for most web teams: it is open source, covers Chromium, Firefox and WebKit, and includes parallel workers, sharding and a trace viewer. Pick Nightwatch to test web and native mobile apps in one framework, or Katalon Studio if your testers record tests instead of coding them.</p></div>
+        <div class="picks">
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><img src="/logos/playwright.svg" alt="" width="60" height="60"></span><span class="pick-n">Playwright</span></div><span class="pick-l">Three browser engines, sharding and traces, all free.</span>
+            <div class="pick-a"><a class="btn" href="https://playwright.dev/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-playwright">Review →</a></div>
+          </div></div>
+          <div class="pick"><span class="tab">BEST WEB + MOBILE</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Nw</span></span><span class="pick-n">Nightwatch</span></div><span class="pick-l">One framework for browsers and native iOS or Android.</span>
+            <div class="pick-a"><a class="btn" href="https://nightwatchjs.org/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-nightwatch">Review →</a></div>
+          </div></div>
+          <div class="pick"><span class="tab">BEST LOW-CODE</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Ks</span></span><span class="pick-n">Katalon Studio</span></div><span class="pick-l">Record-and-playback tests in a free desktop edition.</span>
+            <div class="pick-a"><a class="btn" href="https://katalon.com/katalon-studio" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-katalon-studio">Review →</a></div>
+          </div></div></div>
+      </section>
+      <section id="compare" class="sec">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best automation testing tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
+        <div class="tdt-wrap">
+          <div class="tdt">
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Playwright"></span>
+                <a class="tdt-tool" href="#tool-playwright"><span class="n">01</span><span class="lg"><img src="/logos/playwright.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Playwright</b><small>Cross-browser web teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (open source)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://playwright.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Nightwatch"></span>
+                <a class="tdt-tool" href="#tool-nightwatch"><span class="n">02</span><span class="lg"><span class="lg-ini">Nw</span></span><span class="tdt-name"><b>Nightwatch</b><small>Web plus native mobile</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (MIT License)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://nightwatchjs.org/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Cypress"></span>
+                <a class="tdt-tool" href="#tool-cypress"><span class="n">03</span><span class="lg"><img src="/logos/cypress.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Cypress</b><small>Component testing</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free app; Cloud Team $67/mo (annual)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted + Cypress Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.cypress.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare TestCafe"></span>
+                <a class="tdt-tool" href="#tool-testcafe"><span class="n">04</span><span class="lg"><span class="lg-ini">Tc</span></span><span class="tdt-name"><b>TestCafe</b><small>Quick setup</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (open source)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://testcafe.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare Selenium"></span>
+                <a class="tdt-tool" href="#tool-selenium"><span class="n">05</span><span class="lg"><span class="lg-ini">Se</span></span><span class="tdt-name"><b>Selenium</b><small>Language choice</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (open source)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted, Grid optional</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.selenium.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Katalon Studio"></span>
+                <a class="tdt-tool" href="#tool-katalon-studio"><span class="n">06</span><span class="lg"><span class="lg-ini">Ks</span></span><span class="tdt-name"><b>Katalon Studio</b><small>Low-code QA teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Professional $1,800/seat/yr (about $150/mo), first 5 seats</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app; cloud add-ons</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://katalon.com/katalon-studio" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Puppeteer"></span>
+                <a class="tdt-tool" href="#tool-puppeteer"><span class="n">07</span><span class="lg"><span class="lg-ini">Pp</span></span><span class="tdt-name"><b>Puppeteer</b><small>Chrome scripting</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free npm package</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://pptr.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+          </div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or docs, in USD. Paid plans shown are Cypress Cloud Team and Katalon Studio Professional, both billed annually.</span><span><strong>How we rank:</strong> we compare stability, authoring speed, browser coverage, CI fit and price at scale from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+      </section>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best automation testing tools, reviewed</h2><div>
+        <article id="tool-playwright" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/playwright.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Playwright</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">Playwright is Microsoft's open-source end-to-end test framework that runs one suite across Chromium, Firefox and WebKit.</p><a class="btn" href="https://playwright.dev/" target="_blank" rel="sponsored noopener">Visit Playwright <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Version 1.65 is the current release, and its release notes<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup> say &quot;The test runner now runs under Bun.&quot; Our <a href="/playwright-review/">Playwright review</a> covers it in more depth.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks first of 7 on our rubric and leads or ties on every criterion we compare. The intro docs<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup> say it &quot;supports Chromium, WebKit and Firefox on Windows, Linux and macOS&quot;, and sharding<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup> spreads one suite &quot;on multiple machines simultaneously.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Web teams writing tests in TypeScript, JavaScript, Python, Java or .NET who need Safari's engine covered in CI.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Trace Viewer:</strong> a GUI, per the trace docs<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup>, to &quot;explore recorded Playwright traces after the script has run.&quot;</li><li><strong>Codegen:</strong> the test generator<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup> can &quot;generate tests for you as you perform actions in the browser.&quot;</li><li><strong>Test Agents:</strong> the agents guide<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup> lists three built-in agents: planner, generator and healer.</li><li><strong>Auto-wait:</strong> the <a href="https://playwright.dev/" target="_blank" rel="noopener">homepage</a> says it &quot;waits for elements to be actionable before performing actions.&quot;</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure Pipelines, GitLab CI, Bitbucket Pipelines, Google Cloud Build, Drone and Docker, per the CI guide<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Playwright is free to use: Microsoft Learn<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup> calls it &quot;an open-source browser automation framework for testing modern web apps.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Parallel workers<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup> run test files in parallel by default.</li><li>Docker image<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup> is published to Microsoft Artifact Registry.</li><li>Emulation<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup> covers &quot;a mobile phone or tablet.&quot;</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Java suites use other runners, such as<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup> &quot;JUnit or TestNG.&quot;</li><li>Old experimental component packages &quot;are no longer published&quot; (component docs<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup>).</li><li>Test Agents need &quot;your AI tool of choice&quot; to drive them (agents<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup>).</li></ul></div></div>
+        </article>
+        <article id="tool-nightwatch" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Nw</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best for web and mobile</span></span><h3>Nightwatch</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">Nightwatch is a free, MIT-licensed end-to-end framework, maintained at BrowserStack, that tests web apps and native iOS and Android apps.</p><a class="btn" href="https://nightwatchjs.org/" target="_blank" rel="sponsored noopener">Visit Nightwatch <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">The <a href="https://nightwatchjs.org/guide/overview/what-is-nightwatch.html" target="_blank" rel="noopener">Nightwatch overview</a> says it &quot;uses the W3C WebDriver API to interact with various browsers,&quot; with drivers for Chrome, Firefox, Safari and Edge.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric and matches Playwright on stability, browser coverage and price. Its DOM history<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup> runs with one <code>--trace</code> flag, and Nightwatch then &quot;captures HTML DOM snapshots after every step.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>JavaScript and TypeScript teams that want one framework for browser tests and native mobile app tests.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Test workers:</strong> the runner &quot;will launch a configurable number of child processes&quot; (parallel docs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup>).</li><li><strong>Assertion retries:</strong> a global setting<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup> lets you &quot;automatically retry failed assertions&quot; until a timeout.</li><li><strong>Chrome recorder:</strong> the homepage<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup> lists &quot;No-code automation using Chrome recorder&quot; as a capability.</li><li><strong>Mobile emulation:</strong> you can &quot;emulate a mobile device for loading your website&quot; (<a href="https://nightwatchjs.org/guide/mobile-web-testing/override-device-dimensions.html" target="_blank" rel="noopener">device guide</a>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include BrowserStack, AWS Device Farm, Azure Pipelines, GitLab CI, Bamboo, Slack and Allure, per the Nightwatch guide<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Nightwatch is free; the site footer<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup> says &quot;Code licensed under the MIT License.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>VS Code extension<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup> lets you &quot;Write, run, and debug&quot; tests.</li><li>Component tests<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup> have dedicated Vue and React plugins.</li><li>Visual testing compares &quot;screenshots against baselines&quot; (homepage<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>).</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Component tests run &quot;a bit slower than the JSDom renderer&quot; (component docs<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>).</li><li>Device emulation &quot;only works with Chromium based browsers&quot; (guide<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>).</li><li>Parallel runs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup> split work by file, not by test.</li></ul></div></div>
+        </article>
+        <article id="tool-cypress" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/cypress.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for component testing</span></span><h3>Cypress</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">Cypress is a JavaScript testing platform: a free, open-source app for end-to-end and component tests, plus the paid Cypress Cloud.</p><a class="btn" href="https://www.cypress.io/" target="_blank" rel="sponsored noopener">Visit Cypress <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric and is the one tool here with an official <a href="https://docs.cypress.io/app/component-testing/get-started" target="_blank" rel="noopener">component-testing table</a>, covering React, Angular, Vue and Svelte. It trails on CI fit because &quot;Parallelization requires recording to Cypress Cloud&quot; (CI guide<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>).</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Front-end teams on JavaScript or TypeScript who test components and full pages in the same tool.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Retry-ability:</strong> a failing assertion repeats, and Cypress &quot;continues retrying until the timeout is reached&quot; (retry docs<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup>).</li><li><strong>Test Replay:</strong> Cloud lets developers &quot;inspect the DOM, network requests, console logs&quot; of CI runs (Test Replay<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup>).</li><li><strong>cy.prompt:</strong> &quot;turns natural language test steps into executable Cypress commands&quot; (cy.prompt docs<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup>), now in beta.</li><li><strong>Docker images:</strong> the CI guide<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup> points to &quot;official Cypress Docker images&quot; for CI.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include GitLab, Bitbucket, Slack, Microsoft Teams and Jira, per the pricing page<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the app is free; Cloud Starter covers 500 test results a month, and Team is &quot;Starting at $67 / month&quot; billed annually (<a href="https://www.cypress.io/pricing" target="_blank" rel="noopener">pricing</a>).</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Free Starter plan includes parallelization and Test Replay.</li><li>Cypress Cloud is &quot;SOC 2 Type 2 audited annually&quot; (security<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup>).</li><li>Cloud is free for non-commercial open-source public projects.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>WebKit support is &quot;experimental&quot; (browser docs<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup>).</li><li>Cannot &quot;drive two browsers at the same time&quot; (trade-offs<sup class="cite"><a href="#src-28" aria-label="Source 28">[28]</a></sup>).</li><li>Recording in Cypress Studio<sup class="cite"><a href="#src-29" aria-label="Source 29">[29]</a></sup> is still in beta.</li></ul></div></div>
+        </article>
+        <article id="tool-testcafe" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Tc</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best for quick setup</span></span><h3>TestCafe</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">TestCafe is DevExpress's free, open-source end-to-end framework for web apps that installs as one npm package and runs in common browsers.</p><a class="btn" href="https://testcafe.io/" target="_blank" rel="sponsored noopener">Visit TestCafe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric, and ties Playwright on browser coverage: Chromium, Firefox and Safari<sup class="cite"><a href="#src-30" aria-label="Source 30">[30]</a></sup>, plus Chromium device emulation. Its concurrent mode<sup class="cite"><a href="#src-31" aria-label="Source 31">[31]</a></sup> splits one run across several browser instances on a single machine.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>JavaScript and TypeScript teams that want built-in waits and concurrent runs from a single npm package.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Built-in waits:</strong> a selector query &quot;waits for the target element to appear in the DOM&quot; (<a href="https://testcafe.io/documentation/402827/guides/advanced-guides/built-in-wait-mechanisms" target="_blank" rel="noopener">wait docs</a>).</li><li><strong>Docker image:</strong> &quot;a preconfigured Docker image with Chromium and Firefox installed&quot; (Docker guide<sup class="cite"><a href="#src-32" aria-label="Source 32">[32]</a></sup>).</li><li><strong>Chrome recordings:</strong> TestCafe &quot;can play user flow recordings back and generate test reports&quot; (replay guide<sup class="cite"><a href="#src-33" aria-label="Source 33">[33]</a></sup>).</li><li><strong>Device mode:</strong> you can &quot;select a device from the predefined list&quot; (emulation guide<sup class="cite"><a href="#src-34" aria-label="Source 34">[34]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure DevOps, Bitbucket Pipelines, GitLab, AppVeyor, Travis CI, BrowserStack and Sauce Labs, per TestCafe's CI guides<sup class="cite"><a href="#src-35" aria-label="Source 35">[35]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, TestCafe's FAQ<sup class="cite"><a href="#src-36" aria-label="Source 36">[36]</a></sup> says &quot;TestCafe is free and open-source.&quot; The separate TestCafe Studio desktop app needs a 12-month subscription &quot;for each user/tester&quot;, per DevExpress<sup class="cite"><a href="#src-37" aria-label="Source 37">[37]</a></sup>.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>One command can run three Chrome and three Firefox instances.</li><li>Homepage<sup class="cite"><a href="#src-38" aria-label="Source 38">[38]</a></sup> lists &quot;Unstable test detection&quot; among its features.</li><li>Tests can handle &quot;multi-window scenarios,&quot; per the homepage<sup class="cite"><a href="#src-38" aria-label="Source 38">[38]</a></sup>.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>TestCafe Studio<sup class="cite"><a href="#src-37" aria-label="Source 37">[37]</a></sup> &quot;is in maintenance mode&quot; until Dec 2027.</li><li>Chrome recording support is &quot;limited&quot; (<a href="https://testcafe.io/documentation/403998/guides/advanced-guides/chrome-replay-support" target="_blank" rel="noopener">replay guide</a>).</li><li>Device emulation is a Chromium-only &quot;device mode.&quot;</li></ul></div></div>
+        </article>
+        <article id="tool-selenium" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Se</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best for language choice</span></span><h3>Selenium</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">Selenium is an open-source umbrella project of browser automation tools and libraries, built on the W3C WebDriver standard.</p><a class="btn" href="https://www.selenium.dev/" target="_blank" rel="sponsored noopener">Visit Selenium <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Selenium Manager<sup class="cite"><a href="#src-39" aria-label="Source 39">[39]</a></sup> &quot;provides automated driver and browser management for Selenium,&quot; and the language bindings use it by default.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric and offers the widest language choice here: the downloads page<sup class="cite"><a href="#src-40" aria-label="Source 40">[40]</a></sup> lists core bindings for Java, Python, C#, Ruby and JavaScript. Selenium Grid<sup class="cite"><a href="#src-41" aria-label="Source 41">[41]</a></sup> runs tests &quot;in parallel across multiple machines&quot; on infrastructure you host.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>QA teams with Java, Python or C# skills, or with existing WebDriver suites they want to keep running.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Selenium IDE:</strong> &quot;a standalone application that records and plays back a user's actions&quot; (<a href="https://www.selenium.dev/documentation/ide/" target="_blank" rel="noopener">IDE docs</a>).</li><li><strong>Implicit waits:</strong> a &quot;built-in way to automatically wait for elements&quot; (waits docs<sup class="cite"><a href="#src-42" aria-label="Source 42">[42]</a></sup>).</li><li><strong>Grid on Docker:</strong> the downloads page<sup class="cite"><a href="#src-40" aria-label="Source 40">[40]</a></sup> links a repository &quot;To run the Grid with popular browsers using Docker.&quot;</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include drivers for Chrome, Edge, Firefox, Safari and Internet Explorer, per the browser docs<sup class="cite"><a href="#src-43" aria-label="Source 43">[43]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Selenium is free; the documentation<sup class="cite"><a href="#src-44" aria-label="Source 44">[44]</a></sup> says contributors &quot;made the source code freely available for anyone to use, enjoy, and improve.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Safari's safaridriver &quot;is installed with the Operating System&quot; (Safari docs<sup class="cite"><a href="#src-45" aria-label="Source 45">[45]</a></sup>).</li><li>Grid can run &quot;all in one on a single machine&quot; (Grid guide<sup class="cite"><a href="#src-46" aria-label="Source 46">[46]</a></sup>).</li><li>WebDriver gives &quot;interchangeable code for all major web browsers.&quot;</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Implicit wait is off by default: &quot;The default value is 0.&quot;</li><li>Grid docs suggest &quot;1CPU/1GB RAM per browser&quot; as default sizing (<a href="https://www.selenium.dev/documentation/grid/getting_started/" target="_blank" rel="noopener">Grid guide</a>).</li><li>Selenium IDE is a separate download from the WebDriver libraries.</li></ul></div></div>
+        </article>
+        <article id="tool-katalon-studio" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ks</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best low-code option</span></span><h3>Katalon Studio</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">Katalon Studio is a desktop IDE for web, mobile, API and desktop tests in no-code, low-code or full code, with a free edition.</p><a class="btn" href="https://katalon.com/katalon-studio" target="_blank" rel="sponsored noopener">Visit Katalon Studio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric: recording, Smart Wait and an AI assistant help authoring, but parallel runs need a paid plan. Katalon's pricing<sup class="cite"><a href="#src-47" aria-label="Source 47">[47]</a></sup> also says command-line and CI runs &quot;Requires Katalon Runtime Engine add-ons.&quot; The ranking criteria don't credit its mobile, API or desktop testing.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Mixed QA teams where manual testers record tests and engineers extend them in Groovy or Java.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Smart Wait:</strong> waits &quot;for elements to be ready before test steps interact with them&quot; (<a href="https://docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-utilities/smart-wait-function" target="_blank" rel="noopener">Smart Wait docs</a>).</li><li><strong>Web Recorder Plus:</strong> records hover actions and apps with &quot;closed Shadow DOM&quot; (recorder docs<sup class="cite"><a href="#src-48" aria-label="Source 48">[48]</a></sup>).</li><li><strong>AI agents:</strong> paid plans &quot;generate scripts from natural language, explain scripts and fix failures&quot; (pricing<sup class="cite"><a href="#src-47" aria-label="Source 47">[47]</a></sup>).</li><li><strong>Docker image:</strong> KDI &quot;contains up-to-date browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge&quot; (KDI docs<sup class="cite"><a href="#src-49" aria-label="Source 49">[49]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Jira, GitLab, Bitbucket, Azure DevOps, Azure Repos, Slack and TestLink, per Katalon's pricing<sup class="cite"><a href="#src-47" aria-label="Source 47">[47]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Studio has a free edition; Professional is &quot;$1,800 / seat / year&quot; for the first 5 seats, and Enterprise is custom (pricing<sup class="cite"><a href="#src-47" aria-label="Source 47">[47]</a></sup>).</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Covers web, mobile, API and Windows desktop tests in one IDE.</li><li>Paid AI self-healing &quot;retries alternative locators automatically when the UI changes.&quot;</li><li>Enterprise adds SSO, SCIM, role-based access control and audit logs.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Running &quot;several test suites at the same time&quot; needs a paid plan.</li><li><a href="https://docs.katalon.com/katalon-studio/execute-tests/katalon-runtime-engine/katalon-docker-image" target="_blank" rel="noopener">Docker runs</a> need &quot;an active Katalon Runtime Engine floating license.&quot;</li><li>Scripts use Groovy or Java, not JavaScript or Python.</li></ul></div></div>
+        </article>
+        <article id="tool-puppeteer" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Pp</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best for Chrome scripting</span></span><h3>Puppeteer</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">Puppeteer is a JavaScript library from Chrome's Browser Automation team for controlling Chrome or Firefox, used for UI tests and browser scripts.</p><a class="btn" href="https://pptr.dev/" target="_blank" rel="sponsored noopener">Visit Puppeteer <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric because it is a browser library, so test runners and parallel runs come from tools you add. Chrome-first teams still get locators<sup class="cite"><a href="#src-50" aria-label="Source 50">[50]</a></sup> that &quot;allow Puppeteer to automatically wait for the element.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>JavaScript developers who script Chrome or Firefox directly, for UI tests, form automation or Angular end-to-end suites.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Recorder export:</strong> Chrome's DevTools Recorder<sup class="cite"><a href="#src-51" aria-label="Source 51">[51]</a></sup> exports flows as a &quot;Puppeteer script&quot; or &quot;@puppeteer/replay script.&quot;</li><li><strong>Device emulation:</strong> <code>page.emulate()</code> &quot;Emulates a given device's metrics and user agent&quot; (<a href="https://pptr.dev/api/puppeteer.page.emulate" target="_blank" rel="noopener">API docs</a>).</li><li><strong>WebDriver BiDi:</strong> the FAQ<sup class="cite"><a href="#src-52" aria-label="Source 52">[52]</a></sup> cites &quot;production-ready support for WebDriver BiDi to automate both Chrome and Firefox.&quot;</li><li><strong>Docker image:</strong> &quot;includes Chrome for Testing along with the required dependencies&quot; (Docker guide<sup class="cite"><a href="#src-53" aria-label="Source 53">[53]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Angular, Jasmine, Docker and the Chrome DevTools Recorder, per pptr.dev<sup class="cite"><a href="#src-54" aria-label="Source 54">[54]</a></sup> and Chrome's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Puppeteer installs with <code>npm i puppeteer</code>, and we found no paid plan or price on pptr.dev.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Install &quot;automatically downloads a recent version of Chrome for Testing&quot; (install guide<sup class="cite"><a href="#src-55" aria-label="Source 55">[55]</a></sup>).</li><li>Runs headless by default, with full browser mode as an option.</li><li>Chrome's Browser Automation team<sup class="cite"><a href="#src-52" aria-label="Source 52">[52]</a></sup> maintains the library.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Official support covers &quot;both Chrome and Firefox&quot; (FAQ<sup class="cite"><a href="#src-52" aria-label="Source 52">[52]</a></sup>), not Safari.</li><li>Test frameworks install &quot;along side Puppeteer&quot; (Angular guide<sup class="cite"><a href="#src-54" aria-label="Source 54">[54]</a></sup>).</li><li>Each release maps to specific <a href="https://pptr.dev/supported-browsers" target="_blank" rel="noopener">browser versions</a>.</li></ul></div></div>
+        </article>
+      </div></section>
+      <section id="faq" class="sec"><h2 class="h2">FAQs about automation testing tools</h2><div class="faq">
+          <details class="tl-faq" open="{{ yes }}">
+            <summary><h3>What is the best automation testing tool for beginners?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">For testers who don't code, Katalon Studio's free edition lists &quot;Record &amp; playback authoring&quot; and local runs on its pricing page<sup class="cite"><a href="#src-47" aria-label="Source 47">[47]</a></sup>. Developers can start Playwright with one command, <code>npm init playwright@latest</code>.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>How do automation testing tools differ from cloud testing grids?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Frameworks write and run your tests; grids such as BrowserStack and Sauce Labs host the browsers and devices they run on. Nightwatch and TestCafe both document grid setups, so you can pair them. See our <a href="/browserstack-alternatives/">BrowserStack alternatives</a> for grid options.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Can automation testing tools test native mobile apps?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Two of these seven can. Nightwatch tests native iOS and Android apps, and Katalon Studio's supported technologies<sup class="cite"><a href="#src-56" aria-label="Source 56">[56]</a></sup> include &quot;Android and iOS; native application&quot; testing. Playwright, TestCafe and Puppeteer emulate phones in a desktop browser instead.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Do you need a paid plan to run tests in parallel?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Among these seven, only Cypress and Katalon Studio tie parallel runs to a cloud account or paid plan. Cypress Cloud's free Starter plan includes parallelization, while Katalon Studio's parallel execution starts on Professional.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Cypress or Playwright?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Pick Playwright for WebKit coverage and sharding without a hosted service, or Cypress for its component-testing setup and Cloud test analytics. Our <a href="/cypress-vs-playwright/">Cypress vs Playwright</a> comparison goes feature by feature.</p>
+          </details></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://playwright.dev/docs/release-notes" target="_blank" rel="noopener">playwright.dev/docs/release-notes</a></li>
+          <li id="src-2"><a href="https://playwright.dev/docs/intro" target="_blank" rel="noopener">playwright.dev/docs/intro</a></li>
+          <li id="src-3"><a href="https://playwright.dev/docs/test-sharding" target="_blank" rel="noopener">playwright.dev/docs/test-sharding</a></li>
+          <li id="src-4"><a href="https://playwright.dev/docs/trace-viewer" target="_blank" rel="noopener">playwright.dev/docs/trace-viewer</a></li>
+          <li id="src-5"><a href="https://playwright.dev/docs/codegen" target="_blank" rel="noopener">playwright.dev/docs/codegen</a></li>
+          <li id="src-6"><a href="https://playwright.dev/docs/test-agents" target="_blank" rel="noopener">playwright.dev/docs/test-agents</a></li>
+          <li id="src-7"><a href="https://playwright.dev/docs/ci" target="_blank" rel="noopener">playwright.dev/docs/ci</a></li>
+          <li id="src-8"><a href="https://learn.microsoft.com/en-us/training/modules/build-with-playwright/2-introduction-to-playwright" target="_blank" rel="noopener">learn.microsoft.com/en-us/training/modules/build-with-playwright/2-in…</a></li>
+          <li id="src-9"><a href="https://playwright.dev/docs/test-parallel" target="_blank" rel="noopener">playwright.dev/docs/test-parallel</a></li>
+          <li id="src-10"><a href="https://playwright.dev/docs/docker" target="_blank" rel="noopener">playwright.dev/docs/docker</a></li>
+          <li id="src-11"><a href="https://playwright.dev/docs/emulation" target="_blank" rel="noopener">playwright.dev/docs/emulation</a></li>
+          <li id="src-12"><a href="https://playwright.dev/docs/languages" target="_blank" rel="noopener">playwright.dev/docs/languages</a></li>
+          <li id="src-13"><a href="https://playwright.dev/docs/test-components" target="_blank" rel="noopener">playwright.dev/docs/test-components</a></li>
+          <li id="src-14"><a href="https://nightwatchjs.org/guide/reporters/dom-history.html" target="_blank" rel="noopener">nightwatchjs.org/guide/reporters/dom-history.html</a></li>
+          <li id="src-15"><a href="https://nightwatchjs.org/guide/concepts/parallel-testing-in-nightwatch.html" target="_blank" rel="noopener">nightwatchjs.org/guide/concepts/parallel-testing-in-nightwatch.html</a></li>
+          <li id="src-16"><a href="https://nightwatchjs.org/guide/concepts/test-globals.html" target="_blank" rel="noopener">nightwatchjs.org/guide/concepts/test-globals.html</a></li>
+          <li id="src-17"><a href="https://nightwatchjs.org/" target="_blank" rel="noopener">nightwatchjs.org</a></li>
+          <li id="src-18"><a href="https://nightwatchjs.org/guide/overview/what-is-nightwatch.html" target="_blank" rel="noopener">nightwatchjs.org/guide/overview/what-is-nightwatch.html</a></li>
+          <li id="src-19"><a href="https://nightwatchjs.org/guide/component-testing/introduction.html" target="_blank" rel="noopener">nightwatchjs.org/guide/component-testing/introduction.html</a></li>
+          <li id="src-20"><a href="https://nightwatchjs.org/guide/mobile-web-testing/override-device-dimensions.html" target="_blank" rel="noopener">nightwatchjs.org/guide/mobile-web-testing/override-device-dimensions.…</a></li>
+          <li id="src-21"><a href="https://docs.cypress.io/app/continuous-integration/overview" target="_blank" rel="noopener">docs.cypress.io/app/continuous-integration/overview</a></li>
+          <li id="src-22"><a href="https://docs.cypress.io/app/core-concepts/retry-ability" target="_blank" rel="noopener">docs.cypress.io/app/core-concepts/retry-ability</a></li>
+          <li id="src-23"><a href="https://docs.cypress.io/cloud/features/test-replay" target="_blank" rel="noopener">docs.cypress.io/cloud/features/test-replay</a></li>
+          <li id="src-24"><a href="https://docs.cypress.io/api/commands/prompt" target="_blank" rel="noopener">docs.cypress.io/api/commands/prompt</a></li>
+          <li id="src-25"><a href="https://www.cypress.io/pricing" target="_blank" rel="noopener">cypress.io/pricing</a></li>
+          <li id="src-26"><a href="https://www.cypress.io/security" target="_blank" rel="noopener">cypress.io/security</a></li>
+          <li id="src-27"><a href="https://docs.cypress.io/app/references/launching-browsers" target="_blank" rel="noopener">docs.cypress.io/app/references/launching-browsers</a></li>
+          <li id="src-28"><a href="https://docs.cypress.io/app/references/trade-offs" target="_blank" rel="noopener">docs.cypress.io/app/references/trade-offs</a></li>
+          <li id="src-29"><a href="https://docs.cypress.io/app/guides/cypress-studio" target="_blank" rel="noopener">docs.cypress.io/app/guides/cypress-studio</a></li>
+          <li id="src-30"><a href="https://testcafe.io/documentation/402828/guides/intermediate-guides/browsers" target="_blank" rel="noopener">testcafe.io/documentation/402828/guides/intermediate-guides/browsers</a></li>
+          <li id="src-31"><a href="https://testcafe.io/documentation/403626/guides/intermediate-guides/run-tests-concurrently" target="_blank" rel="noopener">testcafe.io/documentation/403626/guides/intermediate-guides/run-tests…</a></li>
+          <li id="src-32"><a href="https://testcafe.io/documentation/402838/guides/advanced-guides/use-testcafe-docker-image" target="_blank" rel="noopener">testcafe.io/documentation/402838/guides/advanced-guides/use-testcafe-…</a></li>
+          <li id="src-33"><a href="https://testcafe.io/documentation/403998/guides/advanced-guides/chrome-replay-support" target="_blank" rel="noopener">testcafe.io/documentation/403998/guides/advanced-guides/chrome-replay…</a></li>
+          <li id="src-34"><a href="https://testcafe.io/documentation/403584/guides/intermediate-guides/mobile-devices-cloud-browsers-and-emulation" target="_blank" rel="noopener">testcafe.io/documentation/403584/guides/intermediate-guides/mobile-de…</a></li>
+          <li id="src-35"><a href="https://testcafe.io/documentation/402822/guides/continuous-integration/azure-devops" target="_blank" rel="noopener">testcafe.io/documentation/402822/guides/continuous-integration/azure-…</a></li>
+          <li id="src-36"><a href="https://testcafe.io/documentation/402636/faq/general-info" target="_blank" rel="noopener">testcafe.io/documentation/402636/faq/general-info</a></li>
+          <li id="src-37"><a href="https://www.devexpress.com/products/testcafestudio/" target="_blank" rel="noopener">devexpress.com/products/testcafestudio</a></li>
+          <li id="src-38"><a href="https://testcafe.io/" target="_blank" rel="noopener">testcafe.io</a></li>
+          <li id="src-39"><a href="https://www.selenium.dev/documentation/selenium_manager/" target="_blank" rel="noopener">selenium.dev/documentation/selenium_manager</a></li>
+          <li id="src-40"><a href="https://www.selenium.dev/downloads/" target="_blank" rel="noopener">selenium.dev/downloads</a></li>
+          <li id="src-41"><a href="https://www.selenium.dev/documentation/grid/" target="_blank" rel="noopener">selenium.dev/documentation/grid</a></li>
+          <li id="src-42"><a href="https://www.selenium.dev/documentation/webdriver/waits/" target="_blank" rel="noopener">selenium.dev/documentation/webdriver/waits</a></li>
+          <li id="src-43"><a href="https://www.selenium.dev/documentation/webdriver/browsers/" target="_blank" rel="noopener">selenium.dev/documentation/webdriver/browsers</a></li>
+          <li id="src-44"><a href="https://www.selenium.dev/documentation/" target="_blank" rel="noopener">selenium.dev/documentation</a></li>
+          <li id="src-45"><a href="https://www.selenium.dev/documentation/webdriver/browsers/safari/" target="_blank" rel="noopener">selenium.dev/documentation/webdriver/browsers/safari</a></li>
+          <li id="src-46"><a href="https://www.selenium.dev/documentation/grid/getting_started/" target="_blank" rel="noopener">selenium.dev/documentation/grid/getting_started</a></li>
+          <li id="src-47"><a href="https://katalon.com/pricing" target="_blank" rel="noopener">katalon.com/pricing</a></li>
+          <li id="src-48"><a href="https://docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-utilities/katalon-web-recorder-plus" target="_blank" rel="noopener">docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-u…</a></li>
+          <li id="src-49"><a href="https://docs.katalon.com/katalon-studio/execute-tests/katalon-runtime-engine/katalon-docker-image" target="_blank" rel="noopener">docs.katalon.com/katalon-studio/execute-tests/katalon-runtime-engine/…</a></li>
+          <li id="src-50"><a href="https://pptr.dev/guides/page-interactions" target="_blank" rel="noopener">pptr.dev/guides/page-interactions</a></li>
+          <li id="src-51"><a href="https://developer.chrome.com/docs/devtools/recorder/reference" target="_blank" rel="noopener">developer.chrome.com/docs/devtools/recorder/reference</a></li>
+          <li id="src-52"><a href="https://pptr.dev/faq" target="_blank" rel="noopener">pptr.dev/faq</a></li>
+          <li id="src-53"><a href="https://pptr.dev/guides/docker" target="_blank" rel="noopener">pptr.dev/guides/docker</a></li>
+          <li id="src-54"><a href="https://pptr.dev/guides/ng-schematics" target="_blank" rel="noopener">pptr.dev/guides/ng-schematics</a></li>
+          <li id="src-55"><a href="https://pptr.dev/guides/installation" target="_blank" rel="noopener">pptr.dev/guides/installation</a></li>
+          <li id="src-56"><a href="https://docs.katalon.com/katalon-studio/supported-technologies-for-katalon-studio" target="_blank" rel="noopener">docs.katalon.com/katalon-studio/supported-technologies-for-katalon-st…</a></li>
+        </ol></div>
+      </section>
+      <section class="abox">
+        <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
+      </section>
+      <section class="cta">
+        <div class="cta-t"><span class="cta-h">Built an automation testing tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <a class="btn cta-b" href="#">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      </section>
+    </main>
+    <aside class="rail">
+      <div class="spon"><span class="kick">SPONSORED SLOT</span><span class="spon-h">Reach the teams reading this list</span><span class="spon-t">This space is open to sponsors. Sponsorship never changes a rank, a score or a review.</span></div>
+      <div class="news"><span class="news-h">The Tuesday Table</span><span class="news-t">One comparison table a week for engineering leads.</span>
+        <input placeholder="you@company.com" aria-label="Email address"><button type="button" class="btn">Subscribe</button></div>
+    </aside>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+</div>
 </x-dc>
+<script type="text/x-dc" data-dc-script>
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Playwright","bestFor":"Cross-browser web teams","price":"Free (open source)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://playwright.dev/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Nightwatch","bestFor":"Web plus native mobile","price":"Free (MIT License)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://nightwatchjs.org/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Cypress","bestFor":"Component testing","price":"Free app; Cloud Team $67/mo (annual)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted + Cypress Cloud","sso":true,"priceSort":0,"site":"https://www.cypress.io/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"TestCafe","bestFor":"Quick setup","price":"Free (open source)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://testcafe.io/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"Selenium","bestFor":"Language choice","price":"Free (open source)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted, Grid optional","sso":false,"priceSort":0,"site":"https://www.selenium.dev/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Katalon Studio","bestFor":"Low-code QA teams","price":"Professional $1,800/seat/yr (about $150/mo), first 5 seats","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app; cloud add-ons","sso":true,"priceSort":1800,"site":"https://katalon.com/katalon-studio"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Puppeteer","bestFor":"Chrome scripting","price":"Free npm package","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://pptr.dev/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
+</script>
 </body>
 </html>
