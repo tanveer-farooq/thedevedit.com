@@ -1,7 +1,9 @@
-// Builds placeholder comparison pages in the "Duel" layout of /cursor-vs-github-copilot/.
-// Every section is kept and marked "Coming soon"; no facts, prices or scores. Pages ship noindex.
-// Skips any slug whose index.html already exists, so written comparisons are never overwritten.
-// Usage: node tech-listicle-team/scripts/build-compare-placeholders.mjs [repo-root]
+// Builds "coming soon" placeholder pages:
+//  - comparisons in the "Duel" layout of /cursor-vs-github-copilot/
+//  - alternatives in the "Switch" layout of /pinecone-alternatives/ (7 slots, the site maximum)
+// Every section is kept; no facts, prices or scores. Pages ship noindex.
+// Skips any slug whose index.html already exists, so written pages are never overwritten.
+// Usage: node tech-listicle-team/scripts/build-placeholder-pages.mjs [repo-root]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -89,6 +91,100 @@ ${helmet}
     <section id="faq" class="panel"><h2>FAQs about ${title}</h2><div class="faq">${faq(`Is ${A.name} better than ${B.name}?`, true)}${faq('Is there a free plan for each?')}${faq('Which is cheaper for teams?')}</div></section></div>
     <section class="abox panel"><img class="avatar avatar-lg" src="/authors/photos/${au.slug}.jpg" alt="${au.name}" width="64" height="64" style="object-fit:cover"><div><span class="kick">About the author</span><b class="abox-n"><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></b><p class="rt">${au.bio} <a href="/authors/${au.slug}/" style="color:inherit;text-underline-offset:3px">More from ${au.first}</a></p></div></section>
     <section class="nextb"><p class="rt">${moreLine}</p></section>
+    </main>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic { renderVals() { return { yes: true }; } }
+</script>
+</body>
+</html>
+`;
+  const dir = path.join(root, slug);
+  if (fs.existsSync(path.join(dir, 'index.html'))) { console.log('SKIP (exists)', slug); continue; }
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), html);
+  console.log('wrote', slug, '·', au.name);
+}
+
+// ---------- Alternatives: "Switch" layout of /pinecone-alternatives/ ----------
+const aref = fs.readFileSync(path.join(root, 'pinecone-alternatives/index.html'), 'utf8');
+const ahelmet = aref.slice(aref.indexOf('<helmet>'), aref.indexOf('</helmet>') + '</helmet>'.length);
+const N = 7; // every alternatives page lists 7 tools, the site maximum
+// [slug, category, tool, "Built a <noun>?" for the CTA card]
+const ALTS = [
+  ['docker', 'dev-tools', T('Docker', 'docker'), 'container tool'],
+  ['vs-code', 'dev-tools', T('VS Code', 'vscode'), 'code editor'],
+  ['bluestacks', 'dev-tools', T('BlueStacks', null, 'Bl'), 'Android emulator'],
+  ['cypress', 'testing', T('Cypress', 'cypress'), 'testing tool'],
+  ['selenium', 'testing', T('Selenium', null, 'Se'), 'testing tool'],
+  ['postman', 'testing', T('Postman', null, 'Po'), 'API testing tool'],
+  ['datadog', 'devops', T('Datadog', 'datadog'), 'monitoring tool'],
+  ['pagerduty', 'devops', T('PagerDuty', null, 'Pa'), 'incident management tool'],
+  ['jenkins', 'devops', T('Jenkins', null, 'Je'), 'CI/CD tool'],
+  ['fivetran', 'data', T('Fivetran', null, 'Fi'), 'data integration tool'],
+  ['tableau', 'data', T('Tableau', null, 'Ta'), 'data visualization tool'],
+  ['snowflake', 'data', T('Snowflake', null, 'Sn'), 'data warehouse'],
+  ['teamviewer', 'it-management', T('TeamViewer', null, 'Te'), 'remote desktop tool'],
+  ['jamf', 'it-management', T('Jamf', null, 'Ja'), 'device management tool'],
+  ['servicenow', 'it-management', T('ServiceNow', null, 'Se'), 'help desk tool'],
+  ['notion', 'productivity', T('Notion', null, 'No'), 'workspace tool'],
+  ['jira', 'productivity', T('Jira', null, 'Ji'), 'project management tool'],
+  ['confluence', 'productivity', T('Confluence', null, 'Co'), 'wiki tool'],
+];
+// Live lists to link from the footer box, besides the category hub.
+const ALT_MORE = { testing: [['/automation-testing-tools/', 'automation testing tools']] };
+
+const nn = i => String(i + 1).padStart(2, '0');
+const blank = `<span class="lg"><span class="lg-ini">${DASH}</span></span>`;
+const fs1 = (h, body) => `<div class="fs"><h4>${h}</h4><div class="fs-b rt">${body}</div></div>`;
+const fsList = (h, cls) => `<div class="fs"><h4>${h}</h4><div class="fs-b rt fs-pc ${cls}"><ul><li>${SOON}</li></ul></div></div>`;
+
+for (const [tslug, cat, X, noun] of ALTS) {
+  const slug = `${tslug}-alternatives`;
+  const au = AUTHORS[cat === 'it-management' ? 'zaid' : 'sameer'];
+  const url = `https://thedevedit.com/${slug}/`;
+  const desc = `The ${N} best ${X.name} alternatives, ranked from official docs and pricing pages. The full list is coming soon.`;
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'Article', headline: `The ${N} best ${X.name} alternatives for 2026`, description: desc, datePublished: '2026-12-05', author: { '@type': 'Person', name: au.name, url: `https://thedevedit.com/authors/${au.slug}/` }, publisher: { '@type': 'Organization', name: 'TheDevEdit', url: 'https://thedevedit.com/' }, mainEntityOfPage: url }] };
+  const more = [...(ALT_MORE[cat] || []), [`/${cat}/`, CATS[cat]]].map(([h, t]) => `<a href="https://thedevedit.com${h}" target="_blank" rel="noopener">${t}</a>`).join(' · ');
+  const rows = Array.from({ length: N }, (_, i) => `<tr><td class="n">${nn(i)}</td><th scope="row" class="t"><a href="#alt-${nn(i)}">${blank}<span class="nm"><b>Coming soon</b><small>Best for ${DASH}</small></span></a></th><td data-l="Pricing & free access">${DASH}</td></tr>`).join('');
+  const picks = ['BEST OVERALL', 'RUNNER-UP', 'BEST VALUE'].map((tag, i) => `<div class="pick"><span class="tag">${tag}</span><div class="pk-t">${blank}<b>Coming soon</b></div><p class="rt">Pick coming soon.</p><div class="pk-a"><a class="rl" href="#alt-${nn(i)}">Review →</a></div></div>`).join('');
+  const listings = Array.from({ length: N }, (_, i) => `    <article id="alt-${nn(i)}" class="ix-i"><span class="ix-n" aria-hidden="true">${nn(i)}</span><div class="ix-b"><div class="ix-k">${blank}<span class="kick">Best for ${DASH}</span></div><div class="ix-h"><h3>Coming soon</h3></div><div class="ix-sum"><p class="rt">Review coming soon.</p></div><div class="ix-sw rt"><div><h4>Switch if</h4><p>${SOON}</p></div><div><h4>Stay with ${X.name} if</h4><p>${SOON}</p></div></div><div class="full"><div class="ix-x a4">${fs1('Why we picked it', `<p>${SOON}</p>`)}${fs1("Who it's for", `<p>${SOON}</p>`)}${fs1('Standout features', `<p>${SOON}</p>`)}${fs1('Integrations', `<p>${SOON}</p>`)}${fs1('Pricing', `<p>${SOON}</p>`)}${fsList('Pros', 'fs-p')}${fsList('Cons', 'fs-c')}</div></div></div></article>`).join('\n');
+  const why = Array.from({ length: 4 }, (_, i) => `<div><span class="why-n">${nn(i)}</span><b>Coming soon</b><p class="rt">reason coming soon.</p></div>`).join('');
+  const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best ${X.name} alternatives | TheDevEdit</title>
+<meta name="description" content="${desc}">
+<link rel="canonical" href="${url}">
+<script type="application/ld+json">
+${JSON.stringify(ld, null, 1)}
+</script>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- Alternatives, "Switch" layout copied from /pinecone-alternatives/. Placeholder: content coming soon. -->
+${ahelmet}
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+    <main class="one"><dc-import name="Breadcrumb" category="${cat}" title="${X.name} alternatives" hint-size="100%,18px"></dc-import>
+    <header class="dh"><span class="kick blue">Alternatives · ${CATS[cat]}</span><h1>The ${N} best ${X.name} alternatives <span class="dim">for 2026</span></h1><p class="dek rt">${N} ${X.name} alternatives, ranked from official docs and pricing pages on one published rubric. The full list is coming soon.</p><div class="by"><img class="avatar" src="/authors/photos/${au.slug}.jpg" alt="" width="36" height="36" style="object-fit:cover"><span><b><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></b><span class="kick">Updated DEC 05, 2026 · list in progress</span></span></div>
+    </header>
+    <section id="compare" class="from" aria-label="${X.name} alternatives compared"><div class="fr-a"><span class="kick">Switching from</span>${lg(X)}<b class="n">${X.name}</b><dl class="fr-f"><div><dt>Best for</dt><dd>${DASH}</dd></div><div><dt>Pricing &amp; free access</dt><dd>${DASH}</dd></div></dl></div><div class="fr-m"><span aria-hidden="true">→</span></div><div class="fr-b"><table class="ft"><caption><h2>${X.name} alternatives compared</h2></caption><thead><tr><th scope="col" class="n" style="width:30px"><span class="sr-only">Rank</span></th><th scope="col" style="width:42%">Tool</th><th scope="col" style="width:48.0%">Pricing &amp; free access</th></tr></thead><tbody>${rows}</tbody></table></div><div class="fr-z"><p>Prices coming soon.</p><p>How we rank: coming soon.</p><p>Vendors can't pay for a ranking. Some links earn us a commission.</p></div></section>
+    <section id="answer" class="short"><span class="kick">The short answer</span><p class="rt">${SOON}</p></section><div class="picks">${picks}</div>
+    <section id="reviews" class="revs"><h2>The ${N} best ${X.name} alternatives, reviewed</h2><div class="ix">
+${listings}</div></section>
+    <section id="why" class="panel"><h2>Why teams look for a ${X.name} alternative</h2><div class="why">${why}</div></section>
+    <section id="method" class="panel"><h2>Seven ${X.name} alternatives, one published rubric.</h2><p class="lead rt">Rubric coming soon.</p><div class="evs"><div class="ev"><b>Criteria</b><span class="rt">${SOON}</span></div></div></section>
+    <section id="faq" class="panel"><h2>FAQs about ${X.name} alternatives</h2><div class="faq">${faq(`What is the best alternative to ${X.name}?`, true)}${faq(`Is there a free ${X.name} alternative?`)}${faq(`Do ${X.name} alternatives cost money?`)}</div></section>
+    <section class="abox panel"><img class="avatar avatar-lg" src="/authors/photos/${au.slug}.jpg" alt="${au.name}" width="64" height="64" style="object-fit:cover"><div><span class="kick">About the author</span><b class="abox-n"><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></b><p class="rt">${au.bio} <a href="/authors/${au.slug}/" style="color:inherit;text-underline-offset:3px">More from ${au.first}</a></p></div></section>
+    <section class="cta"><b>Built a ${noun}? Send it in.</b></section>
+    <section class="nextb"><p class="rt">More from TheDevEdit: ${more}</p></section>
     </main>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
 </div>
