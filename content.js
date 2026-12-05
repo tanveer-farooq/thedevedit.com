@@ -197,7 +197,7 @@ const LIVE = {
   '/terminal-emulators/': { summary: '7 terminal emulators ranked from official docs and pricing.', date: 'Dec 05' },
   '/app-development-software/': { summary: '7 app development tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/no-code-app-builders/': { summary: '7 no-code app builders ranked from official docs and pricing.', date: 'Dec 05' },
-  '/git-clients/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/git-clients/': { summary: '7 Git clients ranked from official docs and pricing.', date: 'Dec 05' },
   '/api-testing-tools/': { summary: '7 API testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/performance-testing-tools/': { summary: '7 performance testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/visual-testing-tools/': { summary: '7 visual testing tools ranked from official docs and pricing.', date: 'Dec 05' },
