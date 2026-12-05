@@ -254,7 +254,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Hugging Face Transformers, vLLM and Ollama, per the [gpt-oss model card](https://huggingface.co/openai/gpt-oss-120b)."
+     "Hugging Face Transformers, vLLM, PyTorch/Triton reference code, Ollama and LM Studio, per the [gpt-oss model card](https://huggingface.co/openai/gpt-oss-120b)."
     ],
     [
      "PRICING",
@@ -426,7 +426,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "The card's usage section shows Hugging Face Transformers, and the [Ollama library](https://ollama.com/library/gemma3) lists every size."
+     "Hugging Face Transformers, Kaggle and Vertex AI Model Garden, per the [Gemma 3 model card](https://huggingface.co/google/gemma-3-27b-it), llama.cpp via Google's [QAT GGUF build](https://huggingface.co/google/gemma-3-27b-it-qat-q4_0-gguf), and the [Ollama library](https://ollama.com/library/gemma3) lists every size."
     ],
     [
      "PRICING",
@@ -512,7 +512,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "The card's usage example uses Hugging Face Transformers, and the [Ollama library](https://ollama.com/library/phi4) lists a 14B build."
+     "Hugging Face Transformers, per the [model card](https://huggingface.co/microsoft/phi-4), llama.cpp via Microsoft's [GGUF build](https://huggingface.co/microsoft/phi-4-gguf), ONNX Runtime via its [ONNX build](https://huggingface.co/microsoft/phi-4-onnx), and a 14B build in the [Ollama library](https://ollama.com/library/phi4)."
     ],
     [
      "PRICING",
@@ -598,7 +598,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Hugging Face Transformers, per the [model card's usage section](https://huggingface.co/deepseek-ai/DeepSeek-V3.1), and an [Ollama library build](https://ollama.com/library/deepseek-v3.1)."
+     "Hugging Face Transformers, per the [model card's usage section](https://huggingface.co/deepseek-ai/DeepSeek-V3.1), an [Ollama library build](https://ollama.com/library/deepseek-v3.1), and SGLang, vLLM, LMDeploy and TensorRT-LLM, per the [DeepSeek-V3 model card](https://huggingface.co/deepseek-ai/DeepSeek-V3) for the shared architecture."
     ],
     [
      "PRICING",

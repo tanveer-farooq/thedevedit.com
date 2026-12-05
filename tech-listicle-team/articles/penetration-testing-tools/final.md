@@ -159,7 +159,7 @@ ProjectDiscovery is a security platform from the team behind Nuclei, with a free
   - **On-prem option:** Enterprise offers ["On-prem or dedicated VPC deployment"](https://projectdiscovery.io/pricing).
   - **Bring your own key:** Enterprise supports ["Bring your own key (BYOK)"](https://projectdiscovery.io/pricing).
   - **Agent logs:** ["Every action an agent takes is logged"](https://projectdiscovery.io/pricing), exportable to your SIEM.
-- **INTEGRATIONS:** Integrations include Jira and Slack, per [ProjectDiscovery's pricing page](https://projectdiscovery.io/pricing).
+- **INTEGRATIONS:** Integrations include Jira, Slack, Microsoft Teams, GitLab, Linear and AWS, per ProjectDiscovery's [pricing page](https://projectdiscovery.io/pricing) and [integrations docs](https://docs.projectdiscovery.io/cloud/integrations).
 - **PRICING:** As of Nov 2026, Free is $0 with limited one-time usage, [Pay as you go is $200 per seat/month, or $2,100 per seat/year billed annually](https://projectdiscovery.io/pricing), Enterprise is custom.
 - **PROS:**
   - Free plan available to everyone.
@@ -278,7 +278,7 @@ Caido is a lightweight web security proxy with HTTPQL traffic filtering, workflo
   - **Workflows:** Basic includes 7 workflows; [Individual lifts that to unlimited](https://caido.io/pricing).
   - **Shared instances:** Team adds [shared instances and reassignable licenses](https://caido.io/pricing).
   - **AI Assistant:** paid plans add an AI Assistant, plus project backups on Individual.
-- **INTEGRATIONS:** Team and Enterprise include an [Amazon Bedrock integration](https://caido.io/pricing) and custom AI providers.
+- **INTEGRATIONS:** AI providers include OpenAI, Anthropic, Google Gemini and Amazon Bedrock, per [Caido's AI provider docs](https://docs.caido.io/app/guides/ai); Bedrock needs a Team or Enterprise plan, per [Caido's pricing page](https://caido.io/pricing).
 - **PRICING:** As of Nov 2026, [Basic is free](https://caido.io/pricing); Individual and Team are per seat, and Enterprise is custom pricing through sales.
 - **PROS:**
   - Basic is free forever with core HTTP tools.
@@ -307,7 +307,7 @@ Metasploit is Rapid7's exploitation framework with over 4,000 exploit modules, o
   - **Post-exploitation:** [post-exploitation modules](https://www.rapid7.com/products/metasploit/) dig further into a network after initial breach.
   - **Social engineering:** Pro adds [phishing and USB drop campaign wizards](https://www.rapid7.com/products/metasploit/).
   - **Exploit correlation:** Pro matches exploits to vulnerabilities after you import your assets.
-- **INTEGRATIONS:** Rapid7 says you can [integrate Metasploit with InsightVM](https://www.rapid7.com/products/metasploit/) for closed-loop testing and vulnerability management.
+- **INTEGRATIONS:** Integrations include InsightVM, per [Rapid7's Metasploit page](https://www.rapid7.com/products/metasploit/), plus scan imports from Nexpose, Nessus, Qualys, Burp, Nmap and Acunetix, per [Metasploit's import docs](https://docs.rapid7.com/metasploit/importing-data/).
 - **PRICING:** As of Nov 2026, [Metasploit Framework is a free download](https://www.rapid7.com/products/metasploit/download/); Metasploit Pro is priced through Contact Sales.
 - **PROS:**
   - Framework is free to download and run.

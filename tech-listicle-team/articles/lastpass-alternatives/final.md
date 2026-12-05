@@ -119,7 +119,7 @@ Bitwarden is an open-source password manager with a free plan, low personal pric
   - **Provisioning:** Teams can ["Automate provisioning with SCIM"](https://bitwarden.com/pricing/).
   - **Self-hosting:** Enterprise adds ["Flexibility to self-host"](https://bitwarden.com/pricing/).
   - **Bitwarden Send:** it can ["Transmit data securely to anyone, even non-users, with end-to-end encryption."](https://bitwarden.com/pricing/)
-- **INTEGRATIONS:** Bitwarden supports ["Organization two-step login via Duo"](https://bitwarden.com/pricing/business/) and SSO on Enterprise.
+- **INTEGRATIONS:** Integrations include Duo and Yubico OTP for two-step login, plus directory sync with Active Directory, Microsoft Entra ID, Google Workspace, Okta and OneLogin, per [Bitwarden's business pricing page](https://bitwarden.com/pricing/business/) and [Directory Connector docs](https://bitwarden.com/help/directory-sync/).
 - **PRICING:** As of Nov 2026, [Premium is $1.65/mo](https://bitwarden.com/pricing/), Families $3.99/mo, Teams $4 and Enterprise $6 per user per month, billed annually.
 - **PROS:**
   - A free plan: ["Get basic password management today. Always free."](https://bitwarden.com/pricing/)
@@ -150,7 +150,7 @@ Passbolt is an open-source team password manager that you run on your own server
   - **Directory sync:** Pro adds ["Ldap provisioning (AD / OpenLdap) Single Sign On (SSO) with Microsoft, Google & OpenID"](https://www.passbolt.com/pricing/pro).
   - **Audit trail:** Pro includes an ["Activity log (audit changes)"](https://www.passbolt.com/pricing/pro).
   - **Developer access:** every edition has ["Browser extensions & CLI Open API Role Based Access Control"](https://www.passbolt.com/pricing/pro).
-- **INTEGRATIONS:** It installs as a ["Turn-key installer Docker container Virtual Machine"](https://www.passbolt.com/pricing/pro) and supports kdbx and CSV import.
+- **INTEGRATIONS:** Integrations include single sign-on with Microsoft Entra ID, Google, Okta, AD FS, Keycloak and PingOne, per [Passbolt's SSO docs](https://www.passbolt.com/docs/admin/authentication/sso/).
 - **PRICING:** As of Nov 2026, Community is free and [Pro is "$4.9 /month per user Billed annually Minimum 10 users."](https://www.passbolt.com/pricing/pro) Enterprise is by quote.
 - **PROS:**
   - Free edition has no user limit.
@@ -181,7 +181,7 @@ Keeper is a zero-knowledge password manager with business, enterprise and privil
   - **Business plan:** ["Includes encrypted vaults, shared team folders, role-based policies and basic two-factor authentication."](https://www.keepersecurity.com/pricing/business-and-enterprise.html)
   - **Enterprise plan:** ["Adds advanced features like Single Sign-On (SAML 2.0), SCIM provisioning and advanced MFA options."](https://www.keepersecurity.com/pricing/business-and-enterprise.html)
   - **SIEM feed:** admins can ["feed live event data into external SIEM products"](https://www.keepersecurity.com/pricing/business-and-enterprise.html).
-- **INTEGRATIONS:** Its [product list](https://www.keepersecurity.com/pricing/business-and-enterprise.html) includes "Self-Managed Keeper" and a Secrets Manager.
+- **INTEGRATIONS:** Integrations include SSO with Microsoft Entra ID, Okta, Google Workspace, Duo, OneLogin and Ping Identity, per [Keeper's SSO Connect Cloud docs](https://docs.keeper.io/en/sso-connect-cloud).
 - **PRICING:** As of Nov 2026, Keeper Business and Enterprise are per user per month, billed annually; the [page](https://www.keepersecurity.com/pricing/business-and-enterprise.html) loads figures by script.
 - **PROS:**
   - It is ["SOC 2 Type 2 and SOC 3 certified"](https://www.keepersecurity.com/pricing/business-and-enterprise.html).
@@ -275,7 +275,7 @@ RoboForm is a password manager with one Business plan covering SSO, SCIM and rol
   - **Split vaults:** ["Separate personal and work password vaults"](https://www.roboform.com/pricing-business).
   - **Audit:** ["Detailed activity logs"](https://www.roboform.com/pricing-business) on Business.
   - **Self-hosting:** Enterprise offers a ["Self-hosting model (available for 1,000+ user environments)"](https://www.roboform.com/pricing-business).
-- **INTEGRATIONS:** SSO and SCIM provisioning connect it to your identity provider, per the [RoboForm business page](https://www.roboform.com/pricing-business).
+- **INTEGRATIONS:** Integrations include SSO and SCIM provisioning with Microsoft Entra, Okta, Google Workspace, Ping and OneLogin, per the [RoboForm business page](https://www.roboform.com/business).
 - **PRICING:** As of Nov 2026, [Business is "$3.33 /user/mo"](https://www.roboform.com/pricing-business) billed annually; Enterprise is volume-based.
 - **PROS:**
   - SSO is in the base Business plan.

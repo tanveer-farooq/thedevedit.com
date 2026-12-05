@@ -426,7 +426,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Microsoft 365 Business Premium bundles it with Intune Plan 1, and MSPs can view it in Microsoft 365 Lighthouse, per [Microsoft's Defender for Business page](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business)."
+     "Integrations include Microsoft Intune, Microsoft 365 Lighthouse, Microsoft Sentinel, Azure Event Hubs and Azure Storage, per Microsoft Learn's [Defender for Business overview](https://learn.microsoft.com/en-us/defender-business/mdb-overview) and [streaming API page](https://learn.microsoft.com/en-us/defender-business/mdb-streaming-api)."
     ],
     [
      "PRICING",
@@ -512,7 +512,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "The Plus add-on protects Microsoft 365 and Google Workspace mail and apps, per [ESET's plans page](https://www.eset.com/us/business/subscription-plans/)."
+     "Integrations include Microsoft Sentinel, Splunk, Cisco XDR and Wazuh, and the Plus add-on protects Microsoft 365 and Google Workspace, per [ESET's integrations help page](https://help.eset.com/eset_connect/en-US/integrations.html) and [plans page](https://www.eset.com/us/business/subscription-plans/)."
     ],
     [
      "PRICING",

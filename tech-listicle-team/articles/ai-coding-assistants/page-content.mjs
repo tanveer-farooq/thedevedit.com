@@ -349,7 +349,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Slack for cloud tasks ([pricing page](https://learn.chatgpt.com/docs/pricing)); [\"VS Code and compatible editors use the Codex extension\"](https://learn.chatgpt.com/docs/codex/ide)."
+     "Integrations include Slack, Linear, VS Code, Cursor, Windsurf and Xcode, per the [Codex pricing page](https://learn.chatgpt.com/docs/pricing) and [Codex IDE docs](https://learn.chatgpt.com/docs/codex/ide)."
     ],
     [
      "PRICING",
@@ -521,7 +521,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "[SSO via Okta, Entra ID and AWS IAM Identity Center](https://kiro.dev/enterprise/); MCP servers; prompt logs to [your own Amazon S3 bucket](https://kiro.dev/docs/privacy-and-security/data-protection/)."
+     "Integrations include Slack, Okta, Microsoft Entra ID, AWS IAM Identity Center, Amazon S3, OpenTelemetry and MCP servers, per [Kiro's enterprise page](https://kiro.dev/enterprise/)."
     ],
     [
      "PRICING",
@@ -606,7 +606,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Enterprise [connects directly to Amazon Bedrock, GCP Vertex, Azure OpenAI](https://cline.bot/enterprise) or your own local inference; the extension runs in VS Code and other IDEs."
+     "Integrations include Amazon Bedrock, GCP Vertex, Azure OpenAI, VS Code, Cursor and Windsurf, per [Cline Enterprise](https://cline.bot/enterprise) and the [Cline docs](https://docs.cline.bot/)."
     ],
     [
      "PRICING",

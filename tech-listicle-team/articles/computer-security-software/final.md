@@ -313,7 +313,7 @@ Microsoft Defender is Microsoft's endpoint security line, with EDR and attack di
   - **Auto remediation:** automated investigation and remediation examines and responds to alerts.
   - **Ransomware blocking:** it blocks [lateral movement and remote encryption](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint) across devices.
   - **Wide OS reach:** Defender for Endpoint covers Windows, Linux, macOS, iOS, Android and IoT devices.
-- **INTEGRATIONS:** Microsoft Intune, Microsoft 365 Business Premium and Microsoft 365 Lighthouse, per [Microsoft's Defender for Business page](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business).
+- **INTEGRATIONS:** Integrations include Microsoft Intune, Microsoft 365 Lighthouse, Microsoft Sentinel, Azure Event Hubs and Azure Storage, per Microsoft Learn's [Defender for Business overview](https://learn.microsoft.com/en-us/defender-business/mdb-overview) and [streaming API page](https://learn.microsoft.com/en-us/defender-business/mdb-streaming-api).
 - **PRICING:** As of Nov 2026, [Defender for Business is $3/user/mo](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business) paid yearly; Microsoft 365 Business Premium, which includes it, is $22/user/mo.
 - **PROS:**
   - Low $3 per user monthly entry price.

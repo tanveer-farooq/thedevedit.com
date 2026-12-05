@@ -283,7 +283,7 @@ Upstash Vector is a serverless vector database billed per request, with hybrid i
   - **Hosted embedding:** Upstash ["provides some hosted models"](https://upstash.com/docs/vector/features/hybridindexes) so you can upsert and query raw text.
   - **Namespaces:** you can [partition a single index into multiple isolated namespaces](https://upstash.com/docs/vector/features/namespaces).
   - **SQL-like filters:** metadata filters use a [syntax that resembles SQL](https://upstash.com/docs/vector/features/filtering).
-- **INTEGRATIONS:** Integrations include [LangChain](https://upstash.com/docs/vector/integrations/langchain) and [LlamaIndex](https://upstash.com/docs/vector/integrations/llamaindex), both documented in Upstash's own docs.
+- **INTEGRATIONS:** Integrations include [LangChain](https://upstash.com/docs/vector/integrations/langchain), [LlamaIndex](https://upstash.com/docs/vector/integrations/llamaindex), [LlamaParse](https://upstash.com/docs/vector/integrations/llamaparse), the [Vercel AI SDK](https://upstash.com/docs/vector/integrations/ai-sdk), [Flowise](https://upstash.com/docs/vector/integrations/flowise) and [Langflow](https://upstash.com/docs/vector/integrations/langflow), all documented in Upstash's own docs.
 - **PRICING:** As of Nov 2026, [Free is $0 with 10K daily queries and 1 GB](https://upstash.com/pricing/vector); pay as you go is $0.4 per 100K requests; Fixed is $60/mo; Pro is "Contact Us."
 - **PROS:**
   - [Free plan](https://upstash.com/pricing/vector) allows 100 namespaces and 1 GB of data.

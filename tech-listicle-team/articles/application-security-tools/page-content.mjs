@@ -550,7 +550,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Repository integrations include GitLab, Bitbucket and Azure, per [Mend.io's pricing page](https://www.mend.io/pricing/)."
+     "Integrations include GitLab, Bitbucket and Azure repositories, plus Cursor, Windsurf and Copilot as AI coding assistants, per [Mend.io's pricing page](https://www.mend.io/pricing/)."
     ],
     [
      "PRICING",
@@ -730,7 +730,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "SSO through Okta, Ping Identity and OneLogin, per [Detectify's pricing page](https://detectify.com/pricing)."
+     "Integrations include Jira, Slack, Microsoft Teams, Splunk and Opsgenie, plus SSO through Okta, Ping Identity and OneLogin, per Detectify's [integrations](https://detectify.com/product/integrations) and [pricing](https://detectify.com/pricing) pages."
     ],
     [
      "PRICING",

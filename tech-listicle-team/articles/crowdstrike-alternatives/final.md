@@ -122,7 +122,7 @@ Microsoft Defender for Business is EDR and next-gen antivirus for firms of up to
   - **Automated remediation:** it includes ["endpoint detection and response with automatic attack disruption, automated investigation and remediation"](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business).
   - **Next-gen antivirus:** the plan lists ["Next-generation antivirus protection"](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business) alongside vulnerability management.
   - **Mobile and desktop:** ["Defender for Business protects Windows, macOS, iOS, and Android™ devices"](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business).
-- **INTEGRATIONS:** It is sold on its own or inside Microsoft 365 Business Premium, per the [Defender for Business page](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business).
+- **INTEGRATIONS:** Integrations include Microsoft Intune, Microsoft 365 Lighthouse, Microsoft Sentinel, Azure Event Hubs and Azure Storage, per Microsoft Learn's [Defender for Business overview](https://learn.microsoft.com/en-us/defender-business/mdb-overview) and [streaming API page](https://learn.microsoft.com/en-us/defender-business/mdb-streaming-api).
 - **PRICING:** As of Nov 2026, Defender for Business is ["$3.00 user/month, paid yearly"](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business); Business Premium is $22.00 user/month, paid yearly.
 - **SWITCH IF:** Your company already runs Microsoft 365 and has fewer than 300 users.
 - **STAY WITH CROWDSTRIKE IF:** You need a published 24/7 MDR service, which we found no Defender for Business pricing for.
@@ -154,7 +154,7 @@ Sophos Endpoint is next-gen antivirus with file rollback, adaptive attack defens
   - **Adaptive Attack Protection:** ["Sophos Endpoint instantly switches to a more aggressive protection to disrupt and contain the attack"](https://www.sophos.com/en-us/products/endpoint-security).
   - **Mobile coverage:** the page promises ["Protection and visibility for endpoints, servers, and mobile devices"](https://www.sophos.com/en-us/products/endpoint-security).
   - **Managed option:** you can ["Explore managed detection and response with Sophos MDR."](https://www.sophos.com/en-us/products/endpoint-security)
-- **INTEGRATIONS:** ["Synchronized Security™ allows your control points to respond as one to the threat."](https://www.sophos.com/en-us/products/endpoint-security) It links Sophos firewall, email and XDR products.
+- **INTEGRATIONS:** Integrations include Kaseya VSA, Datto RMM and Autotask, per [Sophos's MSP integrations page](https://www.sophos.com/en-us/partners/managed-service-providers/integrations), plus Okta for MDR and XDR customers, per [Sophos Marketplace](https://www.sophos.com/en-us/marketplace/okta).
 - **PRICING:** As of Nov 2026, Sophos shows no public price; the [how-to-buy page](https://www.sophos.com/en-us/products/endpoint-security/how-to-buy) routes buyers to partners. A free trial is offered.
 - **SWITCH IF:** You want automatic file rollback after ransomware and run a mix of Windows, macOS and Linux.
 - **STAY WITH CROWDSTRIKE IF:** You want to buy online at a published per-device price.
@@ -250,7 +250,7 @@ ESET PROTECT is a tiered business suite with endpoint protection, disk encryptio
   - **Disk encryption:** a ["full disk encryption solution for system disks and partitions"](https://www.eset.com/us/business/subscription-plans/).
   - **MDR tier:** ["24/7 MDR with expert-led threat monitoring"](https://www.eset.com/us/business/subscription-plans/).
   - **Cyber Warranty:** ["Cyber Warranty is included with eligible ESET MDR subscriptions."](https://www.eset.com/us/business/subscription-plans/)
-- **INTEGRATIONS:** You can ["Add Email, Microsoft 365 and Google Workspace protection"](https://www.eset.com/us/business/subscription-plans/) with a Plus package.
+- **INTEGRATIONS:** Integrations include Microsoft Sentinel, Splunk, Cisco XDR and Wazuh, and the Plus add-on protects Microsoft 365 and Google Workspace, per [ESET's integrations help page](https://help.eset.com/eset_connect/en-US/integrations.html) and [plans page](https://www.eset.com/us/business/subscription-plans/).
 - **PRICING:** As of Nov 2026, the [plans page](https://www.eset.com/us/business/subscription-plans/) uses a device selector, and we could not read a per-device price. A free trial is offered.
 - **SWITCH IF:** You need full disk encryption and device control bundled with endpoint protection.
 - **STAY WITH CROWDSTRIKE IF:** You want automated response documented on the plan page.
@@ -282,7 +282,7 @@ Wazuh is an open-source XDR and SIEM platform you can self-host for free or run 
   - **XDR plus SIEM:** ["Unified XDR and SIEM protection for endpoints and cloud workloads."](https://wazuh.com/)
   - **Active response:** ["Wazuh automatically responds to threats to mitigate the potential impact on your infrastructure."](https://wazuh.com/platform/xdr/)
   - **Threat intelligence:** ["Wazuh incorporates threat intelligence feeds to detect and respond to known threats."](https://wazuh.com/platform/xdr/)
-- **INTEGRATIONS:** It pulls logs from third-party apps, cloud providers and SaaS tools over syslog or APIs, per the [XDR page](https://wazuh.com/platform/xdr/). See our [SIEM tools](https://thedevedit.com/siem-tools/) list for more.
+- **INTEGRATIONS:** Integrations include AWS, Microsoft Azure, Google Cloud, Office 365, VirusTotal and Microsoft Intune, per [Wazuh's capabilities docs](https://documentation.wazuh.com/current/user-manual/capabilities/index.html). See our [SIEM tools](https://thedevedit.com/siem-tools/) list for more.
 - **PRICING:** As of Nov 2026, self-hosting is free; [Wazuh Cloud Small is "Starting at $571 /month"](https://wazuh.com/cloud/) for up to 100 agents.
 - **SWITCH IF:** You have engineers to run it and want endpoint detection without per-device license fees.
 - **STAY WITH CROWDSTRIKE IF:** You need next-gen antivirus and a managed SOC rather than a platform you operate.

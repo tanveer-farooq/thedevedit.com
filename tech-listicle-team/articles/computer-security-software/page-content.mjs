@@ -717,7 +717,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Microsoft Intune, Microsoft 365 Business Premium and Microsoft 365 Lighthouse, per [Microsoft's Defender for Business page](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business)."
+     "Integrations include Microsoft Intune, Microsoft 365 Lighthouse, Microsoft Sentinel, Azure Event Hubs and Azure Storage, per Microsoft Learn's [Defender for Business overview](https://learn.microsoft.com/en-us/defender-business/mdb-overview) and [streaming API page](https://learn.microsoft.com/en-us/defender-business/mdb-streaming-api)."
     ],
     [
      "PRICING",

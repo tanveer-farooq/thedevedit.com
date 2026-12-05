@@ -250,7 +250,7 @@ Mend.io is an application security platform that bundles SAST, SCA and container
   - **AI code security:** AppSec includes "AI-generated code security"; Mend AI covers AI component discovery.
   - **Renovate Enterprise:** dependency updates are priced at [up to $250 per developer a year](https://www.mend.io/pricing/).
   - **Add-ons:** DAST, API Security, Mend AI Premium and EOL support extend the core plan.
-- **INTEGRATIONS:** Repository integrations include GitLab, Bitbucket and Azure, per [Mend.io's pricing page](https://www.mend.io/pricing/).
+- **INTEGRATIONS:** Integrations include GitLab, Bitbucket and Azure repositories, plus Cursor, Windsurf and Copilot as AI coding assistants, per [Mend.io's pricing page](https://www.mend.io/pricing/).
 - **PRICING:** As of Nov 2026, [Mend AppSec is up to $1,000](https://www.mend.io/pricing/) per developer a year, Mend AI up to $300, Renovate Enterprise up to $250.
 - **PROS:**
   - No caps on code size, scans or applications.
@@ -310,7 +310,7 @@ Detectify is a cloud-based scanner that tests your public web apps and REST or G
   - **Local network agents:** agents scan behind a firewall or test internal CI/CD pipelines; Professional includes one.
   - **Teams per plan:** Professional gives unlimited users across two teams; Enterprise gives unlimited teams.
   - **PCI ASV add-on:** PCI ASV scanning is an ["Additional fee €500 per year"](https://detectify.com/pricing).
-- **INTEGRATIONS:** SSO through Okta, Ping Identity and OneLogin, per [Detectify's pricing page](https://detectify.com/pricing).
+- **INTEGRATIONS:** Integrations include Jira, Slack, Microsoft Teams, Splunk and Opsgenie, plus SSO through Okta, Ping Identity and OneLogin, per Detectify's [integrations](https://detectify.com/product/integrations) and [pricing](https://detectify.com/pricing) pages.
 - **PRICING:** As of Nov 2026, annual platform fees run Starter from €0, [Standard from €2,500](https://detectify.com/pricing), Professional from €5,000 and Enterprise from €15,000.
 - **PROS:**
   - The free Starter plan lists REST and GraphQL API scanning.

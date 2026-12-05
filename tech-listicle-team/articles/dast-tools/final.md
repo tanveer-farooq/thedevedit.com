@@ -219,7 +219,7 @@ Detectify is a cloud DAST and attack surface platform that scans REST and GraphQ
   - **Internal agents:** [internal scanning agents](https://detectify.com/pricing) cover internal environments; Professional includes one and Enterprise three.
   - **Team structure:** Professional allows unlimited users across two teams; Enterprise removes team limits.
   - **SSO:** [single sign-on via Okta, Ping Identity, OneLogin and SAML 2.0](https://detectify.com/pricing) starts on Standard.
-- **INTEGRATIONS:** Identity providers include Okta, Ping Identity and OneLogin, per [Detectify's pricing page](https://detectify.com/pricing).
+- **INTEGRATIONS:** Integrations include Jira, Slack, Microsoft Teams, Splunk and Opsgenie, plus SSO through Okta, Ping Identity and OneLogin, per Detectify's [integrations](https://detectify.com/product/integrations) and [pricing](https://detectify.com/pricing) pages.
 - **PRICING:** As of Nov 2026, Starter is €0, [Standard is from €2,500](https://detectify.com/pricing) a year, Professional €5,000 and Enterprise €15,000, all annual platform fees.
 - **PROS:**
   - Free Starter plan for up to 5 users.
@@ -280,7 +280,7 @@ Rapid7 InsightAppSec is a cloud DAST scanner with on-prem scan engines, Attack R
   - **Attack Replay:** it ["lets developers validate vulns and test source code patches on their own."](https://www.rapid7.com/products/insightappsec/)
   - **Scheduling:** ["Scan scheduling and blackouts"](https://www.rapid7.com/products/insightappsec/) keep scans out of busy hours.
   - **On-prem engines:** scan engines can run in your own network for internal apps.
-- **INTEGRATIONS:** Atlassian Jira is the one integration named on the [InsightAppSec product page](https://www.rapid7.com/products/insightappsec/).
+- **INTEGRATIONS:** Integrations include Jira, ServiceNow ITSM, Jenkins and Azure DevOps, per [Rapid7's InsightAppSec docs](https://documentation.rapid7.com/application-security/get-started/quick-start-guide/objective-guide-remediation.htm).
 - **PRICING:** As of Nov 2026, InsightAppSec starts at [$175/month per app, billed annually](https://www.rapid7.com/products/insightappsec/pricing/); larger packages are by quote.
 - **PROS:**
   - Per-app starting price is published.
@@ -311,7 +311,7 @@ Tenable Web App Scanning is a DAST and API scanner that runs as SaaS or on-prem 
   - **Recurring scans:** you can ["Configure weekly or monthly automated testing of all of your applications."](https://www.tenable.com/products/web-app-scanning)
   - **RBAC:** admins create user groups and set per-scan permissions.
   - **FedRAMP cloud:** the page cites ["FedRAMP-authorized cloud security for scanning"](https://www.tenable.com/products/web-app-scanning).
-- **INTEGRATIONS:** Tenable Security Center and Tenable Vulnerability Management are the integrations named on the [product page](https://www.tenable.com/products/web-app-scanning).
+- **INTEGRATIONS:** Integrations include Tenable Security Center and Tenable Vulnerability Management, plus Jenkins, GitLab, Atlassian Bamboo and Azure DevOps pipelines, per Tenable's [product page](https://www.tenable.com/products/web-app-scanning) and [CI/CD docs](https://docs.tenable.com/web-app-scanning/Content/WAS/GettingStarted/Integrations/CI-CD/Overview.htm).
 - **PRICING:** As of Nov 2026, the [buy page](https://www.tenable.com/buy) lists a 1-year subscription at $6,790, while its buy form shows $3,578 for 5 FQDNs, without explaining the gap. Free trial available.
 - **PROS:**
   - Runs as SaaS or on-prem.

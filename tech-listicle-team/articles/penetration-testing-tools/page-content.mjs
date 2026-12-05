@@ -267,7 +267,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Integrations include Jira and Slack, per [ProjectDiscovery's pricing page](https://projectdiscovery.io/pricing)."
+     "Integrations include Jira, Slack, Microsoft Teams, GitLab, Linear and AWS, per ProjectDiscovery's [pricing page](https://projectdiscovery.io/pricing) and [integrations docs](https://docs.projectdiscovery.io/cloud/integrations)."
     ],
     [
      "PRICING",
@@ -597,7 +597,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Team and Enterprise include an [Amazon Bedrock integration](https://caido.io/pricing) and custom AI providers."
+     "AI providers include OpenAI, Anthropic, Google Gemini and Amazon Bedrock, per [Caido's AI provider docs](https://docs.caido.io/app/guides/ai); Bedrock needs a Team or Enterprise plan, per [Caido's pricing page](https://caido.io/pricing)."
     ],
     [
      "PRICING",
@@ -683,7 +683,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Rapid7 says you can [integrate Metasploit with InsightVM](https://www.rapid7.com/products/metasploit/) for closed-loop testing and vulnerability management."
+     "Integrations include InsightVM, per [Rapid7's Metasploit page](https://www.rapid7.com/products/metasploit/), plus scan imports from Nexpose, Nessus, Qualys, Burp, Nmap and Acunetix, per [Metasploit's import docs](https://docs.rapid7.com/metasploit/importing-data/)."
     ],
     [
      "PRICING",

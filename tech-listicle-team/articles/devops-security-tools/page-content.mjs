@@ -366,7 +366,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Integrations include Vercel, Heroku and AWS Secrets Manager, per [Doppler's security page](https://www.doppler.com/security)."
+     "Integrations include Vercel, Heroku, AWS Secrets Manager, GitLab CI/CD, Kubernetes, Terraform Cloud and Azure Key Vault, per [Doppler's integrations docs](https://docs.doppler.com/docs/integrations)."
     ],
     [
      "PRICING",

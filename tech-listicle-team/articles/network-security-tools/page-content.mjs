@@ -439,7 +439,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Identity integrations include Okta, Microsoft Entra ID and Google Workspace, per [Twingate's pricing page](https://www.twingate.com/pricing)."
+     "Integrations include Okta, Microsoft Entra ID and Google Workspace for identity, plus CrowdStrike, SentinelOne, Jamf and Microsoft Intune for device trust, per [Twingate's pricing page](https://www.twingate.com/pricing)."
     ],
     [
      "PRICING",

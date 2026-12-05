@@ -188,7 +188,7 @@ Falcon Next-Gen SIEM is CrowdStrike's cloud SIEM, adding log search, agentic SOA
   - **Behavior baselines:** the SIEM ["learns normal behavior for each agent and its owner"](https://www.crowdstrike.com/en-us/platform/next-gen-siem/), then flags deviations.
   - **Falcon Onum pipelines:** pipelines ingest, enrich and ["route data in real time"](https://www.crowdstrike.com/en-us/platform/next-gen-siem/).
   - **Index-free search:** CrowdStrike claims ["150x faster search at petabyte scale"](https://www.crowdstrike.com/en-us/platform/next-gen-siem/), its own figure.
-- **INTEGRATIONS:** A separate edition can ["Extend AI-native operations to third-party EDR, starting with Microsoft Defender."](https://www.crowdstrike.com/en-us/platform/next-gen-siem/) Federated search also reads Amazon S3 data.
+- **INTEGRATIONS:** Integrations include Microsoft Defender, S3 and ExtraHop, per [CrowdStrike's Next-Gen SIEM page](https://www.crowdstrike.com/en-us/platform/next-gen-siem/), plus AWS CloudTrail, Palo Alto Networks and Microsoft Office 365 logs, per [its Next-Gen SIEM FAQ](https://www.crowdstrike.com/en-us/blog/falcon-next-gen-siem-top-faqs/).
 - **PRICING:** As of Nov 2026, no SIEM price is published on the [product page](https://www.crowdstrike.com/en-us/platform/next-gen-siem/); it offers a free trial and demos.
 - **PROS:**
   - SOAR, UEBA and threat intel on one platform.

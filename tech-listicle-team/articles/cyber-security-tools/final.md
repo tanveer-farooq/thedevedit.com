@@ -158,7 +158,7 @@ Bitwarden is a password manager with an always-free account, a $4 Teams plan, ev
   - **Self-host option:** Enterprise lets you ["Run the Bitwarden server application on your own network or server."](https://bitwarden.com/pricing/business/)
   - **SCIM provisioning:** both business plans list automated provisioning with SCIM and a Directory Connector.
   - **Passwordless SSO:** Enterprise connects to your existing identity provider.
-- **INTEGRATIONS:** Integrations include Duo and Yubico OTP for two-factor authentication, per [Bitwarden's business pricing page](https://bitwarden.com/pricing/business/).
+- **INTEGRATIONS:** Integrations include Duo and Yubico OTP for two-step login, plus directory sync with Active Directory, Microsoft Entra ID, Google Workspace, Okta and OneLogin, per [Bitwarden's business pricing page](https://bitwarden.com/pricing/business/) and [Directory Connector docs](https://bitwarden.com/help/directory-sync/).
 - **PRICING:** As of Nov 2026, the account is free, [Teams is $4 per user/month billed annually](https://bitwarden.com/pricing/business/), and Enterprise is $6.
 - **PROS:**
   - Always-free account for basic password management.

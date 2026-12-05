@@ -618,7 +618,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Integrations include [LangChain](https://upstash.com/docs/vector/integrations/langchain) and [LlamaIndex](https://upstash.com/docs/vector/integrations/llamaindex), both documented in Upstash's own docs."
+     "Integrations include [LangChain](https://upstash.com/docs/vector/integrations/langchain), [LlamaIndex](https://upstash.com/docs/vector/integrations/llamaindex), [LlamaParse](https://upstash.com/docs/vector/integrations/llamaparse), the [Vercel AI SDK](https://upstash.com/docs/vector/integrations/ai-sdk), [Flowise](https://upstash.com/docs/vector/integrations/flowise) and [Langflow](https://upstash.com/docs/vector/integrations/langflow), all documented in Upstash's own docs."
     ],
     [
      "PRICING",

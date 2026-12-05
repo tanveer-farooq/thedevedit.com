@@ -121,7 +121,7 @@ Zilliz says its cloud is ["Built by the creators of Milvus."](https://zilliz.com
   - **Multi-tenancy:** ["Unlimited namespaces with hybrid vector, full-text, and JSON search"](https://zilliz.com/) for multi-tenant apps.
   - **BYOC:** with BYOC, ["Your data stays in your VPC."](https://zilliz.com/)
   - **Self-hosting:** the open-source Milvus engine runs on your own servers.
-- **INTEGRATIONS:** You can subscribe through the AWS, GCP and Azure marketplaces, per the [Zilliz pricing page](https://zilliz.com/pricing).
+- **INTEGRATIONS:** Integrations include LangChain, Haystack, DSPy, Datadog and Prometheus, per the [Zilliz integrations hub](https://zilliz.com/product/integrations).
 - **PRICING:** As of Nov 2026, [Free is $0 with 5 GB storage](https://zilliz.com/pricing), Standard starts at $0/month serverless or $126/month dedicated, Enterprise from $197/month, and Business Critical is by demo.
 - **PROS:**
   - Enterprise lists ["Audit logs, SSO (SAML 2.0 based), granular RBAC"](https://zilliz.com/pricing).
@@ -287,7 +287,7 @@ Upstash Vector is a serverless vector database billed per request, with hybrid i
   - **Hosted embedding:** Upstash ["provides some hosted models"](https://upstash.com/docs/vector/features/hybridindexes) so you can upsert and query raw text.
   - **Namespaces:** you can [partition a single index into multiple isolated namespaces](https://upstash.com/docs/vector/features/namespaces).
   - **SQL-like filters:** metadata filters use a [syntax that resembles SQL](https://upstash.com/docs/vector/features/filtering).
-- **INTEGRATIONS:** Integrations include [LangChain](https://upstash.com/docs/vector/integrations/langchain) and [LlamaIndex](https://upstash.com/docs/vector/integrations/llamaindex), both documented in Upstash's own docs.
+- **INTEGRATIONS:** Integrations include [LangChain](https://upstash.com/docs/vector/integrations/langchain), [LlamaIndex](https://upstash.com/docs/vector/integrations/llamaindex), [LlamaParse](https://upstash.com/docs/vector/integrations/llamaparse), the [Vercel AI SDK](https://upstash.com/docs/vector/integrations/ai-sdk), [Flowise](https://upstash.com/docs/vector/integrations/flowise) and [Langflow](https://upstash.com/docs/vector/integrations/langflow), all documented in Upstash's own docs.
 - **PRICING:** As of Nov 2026, [Free is $0 with 10K daily queries and 1 GB](https://upstash.com/pricing/vector); pay as you go is $0.4 per 100K requests; Fixed is $60/mo; Pro is "Contact Us."
 - **PROS:**
   - [Free plan](https://upstash.com/pricing/vector) allows 100 namespaces and 1 GB of data.

@@ -442,7 +442,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Identity providers include Okta, Ping Identity and OneLogin, per [Detectify's pricing page](https://detectify.com/pricing)."
+     "Integrations include Jira, Slack, Microsoft Teams, Splunk and Opsgenie, plus SSO through Okta, Ping Identity and OneLogin, per Detectify's [integrations](https://detectify.com/product/integrations) and [pricing](https://detectify.com/pricing) pages."
     ],
     [
      "PRICING",
@@ -610,7 +610,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Atlassian Jira is the one integration named on the [InsightAppSec product page](https://www.rapid7.com/products/insightappsec/)."
+     "Integrations include Jira, ServiceNow ITSM, Jenkins and Azure DevOps, per [Rapid7's InsightAppSec docs](https://documentation.rapid7.com/application-security/get-started/quick-start-guide/objective-guide-remediation.htm)."
     ],
     [
      "PRICING",
@@ -696,7 +696,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Tenable Security Center and Tenable Vulnerability Management are the integrations named on the [product page](https://www.tenable.com/products/web-app-scanning)."
+     "Integrations include Tenable Security Center and Tenable Vulnerability Management, plus Jenkins, GitLab, Atlassian Bamboo and Azure DevOps pipelines, per Tenable's [product page](https://www.tenable.com/products/web-app-scanning) and [CI/CD docs](https://docs.tenable.com/web-app-scanning/Content/WAS/GettingStarted/Integrations/CI-CD/Overview.htm)."
     ],
     [
      "PRICING",

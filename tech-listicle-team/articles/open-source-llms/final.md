@@ -154,7 +154,7 @@ gpt-oss is an Apache 2.0 reasoning model pair from OpenAI, with a 120B model for
   - **Single-GPU fit:** the 120b runs ["on a single 80GB GPU (like NVIDIA H100 or AMD MI300X)"](https://huggingface.co/openai/gpt-oss-120b).
   - **Sparse model:** 117B parameters with 5.1B active parameters.
   - **Full chain-of-thought:** the card gives complete access to the model's reasoning for debugging.
-- **INTEGRATIONS:** Hugging Face Transformers, vLLM and Ollama, per the [gpt-oss model card](https://huggingface.co/openai/gpt-oss-120b).
+- **INTEGRATIONS:** Hugging Face Transformers, vLLM, PyTorch/Triton reference code, Ollama and LM Studio, per the [gpt-oss model card](https://huggingface.co/openai/gpt-oss-120b).
 - **PRICING:** As of Nov 2026, the weights are free to download under Apache 2.0; you pay only for your own hardware.
 - **PROS:**
   - Apache 2.0 with no copyleft terms.
@@ -212,7 +212,7 @@ Gemma 3 is Google's multimodal open model family, from a 292MB 270M build to a 2
   - **Long context:** ["Gemma 3 has a large, 128K context window"](https://huggingface.co/google/gemma-3-27b-it), though the 1B build is shorter.
   - **Many languages:** the card cites multilingual support in over 140 languages.
   - **Single-GPU flagship:** Ollama calls 27B ["the current, most capable model that runs on a single GPU."](https://ollama.com/library/gemma3)
-- **INTEGRATIONS:** The card's usage section shows Hugging Face Transformers, and the [Ollama library](https://ollama.com/library/gemma3) lists every size.
+- **INTEGRATIONS:** Hugging Face Transformers, Kaggle and Vertex AI Model Garden, per the [Gemma 3 model card](https://huggingface.co/google/gemma-3-27b-it), llama.cpp via Google's [QAT GGUF build](https://huggingface.co/google/gemma-3-27b-it-qat-q4_0-gguf), and the [Ollama library](https://ollama.com/library/gemma3) lists every size.
 - **PRICING:** As of Nov 2026, weights are free under Google's Gemma usage license, which you must accept on Hugging Face.
 - **PROS:**
   - Five sizes, from 270M to 27B.
@@ -241,7 +241,7 @@ Phi-4 is Microsoft's 14B dense text model under the MIT license, trained heavily
   - **Dense 14B design:** ["14B parameters, dense decoder-only Transformer model"](https://huggingface.co/microsoft/phi-4).
   - **Synthetic training data:** built on a ["blend of synthetic datasets, data from filtered public domain websites"](https://huggingface.co/microsoft/phi-4) and books.
   - **Constrained targets:** the card names memory/compute constrained and latency-bound scenarios as primary uses.
-- **INTEGRATIONS:** The card's usage example uses Hugging Face Transformers, and the [Ollama library](https://ollama.com/library/phi4) lists a 14B build.
+- **INTEGRATIONS:** Hugging Face Transformers, per the [model card](https://huggingface.co/microsoft/phi-4), llama.cpp via Microsoft's [GGUF build](https://huggingface.co/microsoft/phi-4-gguf), ONNX Runtime via its [ONNX build](https://huggingface.co/microsoft/phi-4-onnx), and a 14B build in the [Ollama library](https://ollama.com/library/phi4).
 - **PRICING:** As of Nov 2026, weights are free under the MIT license.
 - **PROS:**
   - MIT license with no acceptance gate.
@@ -270,7 +270,7 @@ DeepSeek-V3.1 is an MIT-licensed 671B model with 37B active parameters that runs
   - **Tool calling:** the card says tool usage and agent tasks improved through post-training optimization.
   - **128K context:** the model table lists 671B total, 37B activated and a 128K context length.
   - **FP8 weights:** trained with the UE8M0 FP8 scale format on weights and activations.
-- **INTEGRATIONS:** Hugging Face Transformers, per the [model card's usage section](https://huggingface.co/deepseek-ai/DeepSeek-V3.1), and an [Ollama library build](https://ollama.com/library/deepseek-v3.1).
+- **INTEGRATIONS:** Hugging Face Transformers, per the [model card's usage section](https://huggingface.co/deepseek-ai/DeepSeek-V3.1), an [Ollama library build](https://ollama.com/library/deepseek-v3.1), and SGLang, vLLM, LMDeploy and TensorRT-LLM, per the [DeepSeek-V3 model card](https://huggingface.co/deepseek-ai/DeepSeek-V3) for the shared architecture.
 - **PRICING:** As of Nov 2026, the weights are free to download under the MIT License.
 - **PROS:**
   - MIT license covers code and weights.

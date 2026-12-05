@@ -176,7 +176,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Connects to Microsoft Intune, Microsoft Tunnel and the unified Microsoft Defender portal; MAM also covers devices [\"enrolled with non-Microsoft Enterprise Mobility Management\"](https://learn.microsoft.com/en-us/defender-endpoint/mtd)."
+     "Integrations include Microsoft Intune, Microsoft Tunnel, the Microsoft Defender portal, Conditional Access and Android Enterprise, and MAM also covers devices \"enrolled with non-Microsoft Enterprise Mobility Management\", per [Microsoft Learn's mobile threat defense page](https://learn.microsoft.com/en-us/defender-endpoint/mtd)."
     ],
     [
      "PRICING",
@@ -508,7 +508,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Integrations include Google SecOps, Splunk and Microsoft Sentinel, per [Jamf's Jamf Protect page](https://www.jamf.com/products/jamf-protect/)."
+     "Integrations include Google SecOps, Splunk and Microsoft Sentinel, per [Jamf's Jamf Protect page](https://www.jamf.com/products/jamf-protect/), and Microsoft Intune, Workspace ONE and Ivanti Neurons for MDM, per [Jamf's UEM Connect guide](https://learn.jamf.com/r/en-US/jamf-security-cloud-setup-guide/UEM_Vendor_Integration)."
     ],
     [
      "PRICING",

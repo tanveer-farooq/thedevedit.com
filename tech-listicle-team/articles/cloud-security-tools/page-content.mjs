@@ -693,7 +693,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Upwind lists Amazon Web Services, Google Cloud and Microsoft Azure as cloud partners, per [Upwind's homepage](https://www.upwind.io/)."
+     "Integrations include AWS CloudTrail, Azure Activity Logs, Google Cloud Audit Logs, Jira, Slack, Splunk, Microsoft Sentinel and Okta, per [Upwind's integrations page](https://www.upwind.io/integrations)."
     ],
     [
      "PRICING",

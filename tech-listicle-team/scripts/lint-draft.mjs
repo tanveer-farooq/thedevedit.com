@@ -223,7 +223,7 @@ if (!rv) { if (LIST) fail('reviews', 'section missing'); } else {
     for (const it of F('STANDOUT FEATURES')?.items || []) if (!/^\*\*[^*]+\*\*/.test(it)) warn(W, `standout bullet without a bold feature name: "${short(it)}"`);
     const ig = F('INTEGRATIONS'); if (ig) { if (ig.items.length) fail(W, 'INTEGRATIONS should be one line');
       // Count names only: the source credit ("per …", "through …"), notes in brackets and caveats after ";" are not items.
-      const n = plain(ig.text).replace(/^.*?\binclude\s+/i, '').replace(/;.*$/, '').replace(/\s*\([^)]*\)/g, '').replace(/,\s*(?:shown|listed|documented) (?:in|on) [^,]*(?=,)/gi, '').replace(/,?\s+(?:per|through|via|according to)\s.*$|,\s+from\s.*$/i, '').split(/,\s*|\s+and\s+/).filter(x => x.trim()).length;
+      const n = plain(ig.text).replace(/^.*?\binclude\s+/i, '').replace(/;.*$/, '').replace(/\s*\([^)]*\)/g, '').replace(/,\s*(?:shown|listed|documented) (?:in|on) [^,]*(?=,)/gi, '').replace(/,?\s+(?:per|through|via|according to)\s[^,]*$|,\s+from\s[^,]*$/i, '').split(/,\s*|\s+and\s+/).filter(x => x.trim()).length;
       if (n < 4 || n > 8) warn(W, `INTEGRATIONS names ${n} items (aim 4 to 8)`); if (words(ig.text) > 40) fail(W, `INTEGRATIONS is ${words(ig.text)} words (one line)`); }
     for (const l of extra) { const f = F(l); if (f.items.length) list(l, 2, 4, 20); else cap(l, 2, 45); }
     const bw = ov.reduce((a, x) => a + words(x), 0) + fields.filter(f => f.lab !== 'SCORE BREAKDOWN').reduce((a, f) => a + words(f.lab) + words(f.text) + f.items.reduce((s, i) => s + words(i), 0), 0);

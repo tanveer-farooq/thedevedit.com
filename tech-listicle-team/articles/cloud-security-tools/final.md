@@ -313,7 +313,7 @@ Upwind is a cloud security platform that uses an eBPF sensor to add runtime cont
   - **Cloud Detection & Response:** [runtime detection](https://www.upwind.io/) sits beside posture management on one platform.
   - **Attack path analysis:** [attack path analysis and exposure management](https://www.upwind.io/) link findings into exploitable routes.
   - **Admission control:** a [containers admission controller](https://www.upwind.io/) gates workloads before they run in Kubernetes.
-- **INTEGRATIONS:** Upwind lists Amazon Web Services, Google Cloud and Microsoft Azure as cloud partners, per [Upwind's homepage](https://www.upwind.io/).
+- **INTEGRATIONS:** Integrations include AWS CloudTrail, Azure Activity Logs, Google Cloud Audit Logs, Jira, Slack, Splunk, Microsoft Sentinel and Okta, per [Upwind's integrations page](https://www.upwind.io/integrations).
 - **PRICING:** As of Nov 2026, we found no public prices. The [homepage](https://www.upwind.io/) offers "Get a Demo" and pricing comes from sales.
 - **PROS:**
   - Broad module list, from CSPM to API security.

@@ -190,7 +190,7 @@ Doppler is a secrets manager that syncs credentials to CI/CD and cloud platforms
   - **Rotation:** ["Automated rotation to mitigate leaks and respond to breaches"](https://www.doppler.com/security).
   - **Deployment choice:** Enterprise runs as ["Doppler On-prem or Cloud"](https://www.doppler.com/pricing).
   - **Activity logs:** Team keeps ["90 Days of activity logs"](https://www.doppler.com/pricing); Enterprise sets custom retention.
-- **INTEGRATIONS:** Integrations include Vercel, Heroku and AWS Secrets Manager, per [Doppler's security page](https://www.doppler.com/security).
+- **INTEGRATIONS:** Integrations include Vercel, Heroku, AWS Secrets Manager, GitLab CI/CD, Kubernetes, Terraform Cloud and Azure Key Vault, per [Doppler's integrations docs](https://docs.doppler.com/docs/integrations).
 - **PRICING:** As of Nov 2026, Developer is [free for 3 users](https://www.doppler.com/pricing), then $8/month per extra user; Team is $21/user/month; Enterprise is custom.
 - **PROS:**
   - Free for up to three users.

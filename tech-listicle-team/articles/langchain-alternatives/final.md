@@ -123,7 +123,7 @@ LlamaIndex is a data-first RAG toolkit paired with agent workflows, and ships Py
   - **Durable runs:** a section on ["Writing durable workflows"](https://developers.llamaindex.ai/python/framework/).
   - **MCP:** a guide to ["Using MCP Tools with LlamaIndex"](https://developers.llamaindex.ai/python/framework/).
   - **TypeScript:** ["TypeScript Documentation npm install llamaindex"](https://www.llamaindex.ai/workflows) sits beside the Python docs.
-- **INTEGRATIONS:** Data loaders, LLMs and vector stores such as the ["Zep Vector Store"](https://developers.llamaindex.ai/python/framework/) are listed in the docs index.
+- **INTEGRATIONS:** Integrations include OpenAI, Anthropic, Pinecone, Chroma, Qdrant, Zep and LlamaParse, per the [LlamaIndex framework docs](https://developers.llamaindex.ai/python/framework/).
 - **PRICING:** As of Nov 2026, the framework is free; LlamaParse pay-as-you-go ["Includes 10K free credits"](https://www.llamaindex.ai/pricing) and Pro is $500/month.
 - **PROS:**
   - First-party ingestion, indexing and retrieval guides.
@@ -219,7 +219,7 @@ CrewAI is an open-source Python framework that runs role-based teams of agents i
   - **Flows:** ["Flows allow you to create structured, event-driven workflows that manage state and control execution."](https://docs.crewai.com/v1.15.41/en/introduction)
   - **Human review:** a guide on ["Human-in-the-Loop (HITL) Workflows"](https://docs.crewai.com/v1.15.41/en/introduction).
   - **MCP:** a page on ["MCP Servers as Tools in CrewAI"](https://docs.crewai.com/v1.15.41/en/introduction).
-- **INTEGRATIONS:** Tracing docs cover ["Arize Phoenix Braintrust Datadog Integration Galileo"](https://docs.crewai.com/v1.15.41/en/introduction), Langfuse and more.
+- **INTEGRATIONS:** Integrations include Arize Phoenix, Langfuse, MLflow, Opik, Weave, Portkey, OpenLIT and Langtrace, per [CrewAI's observability docs](https://docs.crewai.com/en/observability/overview).
 - **PRICING:** As of Nov 2026, the Basic plan is free with ["50 workflow executions/month"](https://crewai.com/pricing); Enterprise is by quote.
 - **PROS:**
   - Crews plus Flows cover both free and fixed control.
@@ -251,7 +251,7 @@ Pydantic AI is a typed Python agent framework from the Pydantic team, with its o
   - **Typed graphs:** ["Pydantic Graph gives you typed control flow when one agent loop is not enough."](https://pydantic.dev/docs/ai/overview/)
   - **Evals:** Pydantic Evals grades ["final outputs and tool-call trajectories"](https://pydantic.dev/docs/ai/overview/).
   - **MCP both ways:** docs cover an MCP client and server.
-- **INTEGRATIONS:** Model docs list ["OpenAI Anthropic Google AWS Bedrock"](https://pydantic.dev/docs/ai/overview/) and more providers.
+- **INTEGRATIONS:** Integrations include OpenAI, Anthropic, Google, AWS Bedrock, Groq, Mistral, Pydantic Logfire and MCP, per the [Pydantic AI overview](https://pydantic.dev/docs/ai/overview/).
 - **PRICING:** As of Nov 2026, Logfire gives ["$20 of free usage a month (10M records) on every plan"](https://pydantic.dev/pricing), and Team is $49/month.
 - **PROS:**
   - Typed dependencies and outputs on every agent.
@@ -283,7 +283,7 @@ Mastra is a TypeScript agent framework with a local Studio and a cloud platform 
   - **Studio:** ["Studio is the interface for building, testing, and managing agents, workflows, and tools."](https://mastra.ai/docs)
   - **Observe:** docs sections for ["Traces Metrics Evals"](https://mastra.ai/docs).
   - **MCP:** ["Configure each server with a local command or remote URL"](https://mastra.ai/docs/connections/mcp).
-- **INTEGRATIONS:** The docs say ["the Mastra model router provides access to thousands of models"](https://mastra.ai/docs).
+- **INTEGRATIONS:** Integrations include OpenAI, Anthropic, Google, Next.js, Express, Hono, Astro and SvelteKit, per the [Mastra docs](https://mastra.ai/docs).
 - **PRICING:** As of Nov 2026, Free is $0, ["Starter $25 / month"](https://mastra.ai/pricing), Team $250/month and Enterprise by quote.
 - **PROS:**
   - Free plan includes 100K observability events.

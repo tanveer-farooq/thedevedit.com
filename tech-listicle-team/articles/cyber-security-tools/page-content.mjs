@@ -271,7 +271,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Integrations include Duo and Yubico OTP for two-factor authentication, per [Bitwarden's business pricing page](https://bitwarden.com/pricing/business/)."
+     "Integrations include Duo and Yubico OTP for two-step login, plus directory sync with Active Directory, Microsoft Entra ID, Google Workspace, Okta and OneLogin, per [Bitwarden's business pricing page](https://bitwarden.com/pricing/business/) and [Directory Connector docs](https://bitwarden.com/help/directory-sync/)."
     ],
     [
      "PRICING",

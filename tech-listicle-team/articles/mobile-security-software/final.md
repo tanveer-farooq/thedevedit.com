@@ -128,7 +128,7 @@ Microsoft Defender for Endpoint is a mobile threat defense app for Android and i
   - **Conditional Access:** ["Blocking risky devices from accessing corporate resources."](https://learn.microsoft.com/en-us/defender-endpoint/mtd)
   - **BYOD coverage:** supports Android work profiles on personally owned devices and app-only MAM protection.
   - **Government clouds:** documented endpoints for GCC, GCC High and DoD environments.
-- **INTEGRATIONS:** Connects to Microsoft Intune, Microsoft Tunnel and the unified Microsoft Defender portal; MAM also covers devices ["enrolled with non-Microsoft Enterprise Mobility Management"](https://learn.microsoft.com/en-us/defender-endpoint/mtd).
+- **INTEGRATIONS:** Integrations include Microsoft Intune, Microsoft Tunnel, the Microsoft Defender portal, Conditional Access and Android Enterprise, and MAM also covers devices "enrolled with non-Microsoft Enterprise Mobility Management", per [Microsoft Learn's mobile threat defense page](https://learn.microsoft.com/en-us/defender-endpoint/mtd).
 - **PRICING:** As of Nov 2026, [Defender for Business is $3.00 per user/month](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business), paid yearly, up to 300 users, with a one-month trial. Intune is licensed separately.
 - **PROS:**
   - Published $3.00 per user price with a one-month trial.
@@ -250,7 +250,7 @@ Jamf for Mobile is a mobile bundle that pairs Jamf device management with threat
   - **Risky app control:** it ["prevents access to apps with dangerous permissions"](https://www.jamf.com/products/jamf-protect/).
   - **ZTNA for at-risk devices:** it ["enforces ZTNA policies"](https://www.jamf.com/products/jamf-protect/) to keep at-risk devices off work resources.
   - **SIEM export:** it can ["send system and log data to a SIEM"](https://www.jamf.com/products/jamf-protect/).
-- **INTEGRATIONS:** Integrations include Google SecOps, Splunk and Microsoft Sentinel, per [Jamf's Jamf Protect page](https://www.jamf.com/products/jamf-protect/).
+- **INTEGRATIONS:** Integrations include Google SecOps, Splunk and Microsoft Sentinel, per [Jamf's Jamf Protect page](https://www.jamf.com/products/jamf-protect/), and Microsoft Intune, Workspace ONE and Ivanti Neurons for MDM, per [Jamf's UEM Connect guide](https://learn.jamf.com/r/en-US/jamf-security-cloud-setup-guide/UEM_Vendor_Integration).
 - **PRICING:** As of Nov 2026, Jamf for Mobile is [$5.75 per mobile device per month](https://www.jamf.com/pricing/), billed annually, 25-device minimum, with a 14-day free trial.
 - **PROS:**
   - Published per-device price with a 14-day trial.

@@ -220,7 +220,7 @@ Twingate is a cloud zero trust access service that replaces a legacy VPN, with d
   - **IdP provisioning:** Business adds ["User provisioning & management via IdP"](https://www.twingate.com/pricing).
   - **Admin audit logs:** ["Audit logs for changes to Admin Console."](https://www.twingate.com/pricing)
   - **DNS filtering:** offered on Business and Enterprise as a paid add-on.
-- **INTEGRATIONS:** Identity integrations include Okta, Microsoft Entra ID and Google Workspace, per [Twingate's pricing page](https://www.twingate.com/pricing).
+- **INTEGRATIONS:** Integrations include Okta, Microsoft Entra ID and Google Workspace for identity, plus CrowdStrike, SentinelOne, Jamf and Microsoft Intune for device trust, per [Twingate's pricing page](https://www.twingate.com/pricing).
 - **PRICING:** As of Nov 2026, Starter is free for 5 users, [Teams is $5/user/month](https://www.twingate.com/pricing), Business $10/user/month, Enterprise custom.
 - **PROS:**
   - Free Starter plan covers up to 5 users.

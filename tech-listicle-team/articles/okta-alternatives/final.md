@@ -124,7 +124,7 @@ Microsoft Entra ID is Microsoft's cloud identity service, with a free tier and p
   - **App gallery:** the gallery lists ["thousands of applications that make it easy to deploy and configure single sign-on (SSO) and automated user provisioning"](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/overview-application-gallery).
   - **Risk-based access:** P2 adds ["Risk-based Conditional Access"](https://www.microsoft.com/en-us/security/microsoft-entra-pricing).
   - **Bundled licensing:** P1 comes with Microsoft 365 E3, and P2 with E5.
-- **INTEGRATIONS:** SSO and provisioning connectors come from the Entra app gallery.
+- **INTEGRATIONS:** Integrations include SSO and provisioning guides for Salesforce, ServiceNow, Workday, Slack, Atlassian Cloud, SuccessFactors and the AWS Console, per [Microsoft Learn's SaaS app guides](https://learn.microsoft.com/en-us/entra/identity/saas-apps/tutorial-list).
 - **PRICING:** As of Nov 2026, Entra ID Free costs $0, [P1 is $7.00 user/month, paid yearly](https://www.microsoft.com/en-us/security/microsoft-entra-pricing), P2 is $10 and Entra Suite is $12.
 - **PROS:**
   - P1 costs about the same as Okta Starter.
@@ -156,7 +156,7 @@ OneLogin is a cloud SSO and MFA suite with four published plans, three of them p
   - **Adaptive login:** Business adds ["SmartFactor Adaptive Authentication"](https://www.onelogin.com/product/pricing/).
   - **HR sync:** Business plans include ["HR Integrations (Workday, UKG, Namely, BambooHR)"](https://www.onelogin.com/product/pricing/).
   - **Directory sync:** every plan syncs users with Active Directory.
-- **INTEGRATIONS:** Apps connect through prebuilt connectors plus SAML and OIDC.
+- **INTEGRATIONS:** Integrations include Workday, UKG, Namely and BambooHR for HR sync, per [OneLogin's pricing page](https://www.onelogin.com/product/pricing/), plus Active Directory through the [Active Directory Connector](https://onelogin.service-now.com/kb_view_customer.do?sysparm_article=KB0010442).
 - **PRICING:** As of Nov 2026, [Basic is $3 /user/month with limited user management](https://www.onelogin.com/product/pricing/), Essentials $6, Business $10; Enterprise is "Call for Pricing".
 - **PROS:**
   - Basic costs half of Okta Starter.
@@ -188,7 +188,7 @@ authentik is an open-source identity provider you run on your own servers, with 
   - **Remote access:** the open-source plan includes ["Web-based RDP/SSH access"](https://goauthentik.io/pricing/).
   - **Open core promise:** authentik says ["we will not move any features from the open source version to the enterprise version"](https://goauthentik.io/pricing/).
   - **Legacy protocols:** LDAP and RADIUS cover older apps and network gear.
-- **INTEGRATIONS:** Setup guides for third-party apps sit in the [authentik integrations catalog](https://integrations.goauthentik.io/).
+- **INTEGRATIONS:** Integrations include setup guides for Grafana, GitLab, Nextcloud, Proxmox VE, Portainer, Home Assistant and Jellyfin, per the [authentik integrations catalog](https://integrations.goauthentik.io/).
 - **PRICING:** As of Nov 2026, open source is free, [Enterprise is $5 /user/month for workforce accounts](https://goauthentik.io/pricing/), billed annually; Enterprise Plus starts at $20k a year.
 - **PROS:**
   - Workforce seats cost $5 a month.
@@ -252,7 +252,7 @@ Zitadel is an open-source identity platform with a hosted cloud, built around or
   - **Unlimited organizations:** the free plan lists ["Unlimited Organizations 100 Daily Active Users"](https://zitadel.com/pricing).
   - **Data residency:** ["Data Residency: EU, US, Switzerland, Australia"](https://zitadel.com/pricing).
   - **Open source:** the code ships under the [AGPL-3.0 license](https://github.com/zitadel/zitadel).
-- **INTEGRATIONS:** Apps connect over OIDC, SAML and SCIM; self-hosting runs on [Docker or Kubernetes](https://zitadel.com/docs/self-hosting/deploy/overview).
+- **INTEGRATIONS:** Integrations include Google, GitLab, Apple, Microsoft Entra ID, Okta, Keycloak and LDAP as external identity providers, per [Zitadel's identity provider docs](https://zitadel.com/docs/guides/integrate/identity-providers/introduction).
 - **PRICING:** As of Nov 2026, Free is $0, [Pro is US$ 100 /Month](https://zitadel.com/pricing) with 25,000 daily active users included; Enterprise is by contract.
 - **PROS:**
   - Pro is a flat monthly price, not per seat.
@@ -284,7 +284,7 @@ Google Cloud Identity manages users, devices and SSO for teams that don't need G
   - **SAML SSO:** both editions ["Set up SSO using Google as an IdP to access third-party SAML"](https://docs.cloud.google.com/identity/docs/editions) apps.
   - **Context-Aware Access:** Premium can ["Control access based on user and device context (Context-Aware Access)"](https://docs.cloud.google.com/identity/docs/editions).
   - **2-Step Verification:** included in Free and Premium, with security keys.
-- **INTEGRATIONS:** Third-party SAML apps, custom SAML apps, and automated user provisioning on Premium.
+- **INTEGRATIONS:** Integrations include automated user provisioning for Salesforce, Slack, Atlassian Cloud, Dropbox Business, Zendesk, Office 365 and Amazon Web Services, per [Google's provisioning guides](https://support.google.com/a/topic/10018788).
 - **PRICING:** As of Nov 2026, Cloud Identity Free costs nothing. The editions page we checked does not show the Premium per-user price.
 - **PROS:**
   - Free edition includes SSO and 2-Step Verification.
@@ -316,7 +316,7 @@ Ping Identity sells enterprise identity across shared cloud, single-tenant cloud
   - **Single-tenant cloud:** ["PingOne Advanced Identity Cloud is Ping’s single-tenant cloud platform"](https://www.pingidentity.com/en/platform/pricing.html).
   - **Just-in-time privilege:** an add-on can ["Deliver just-in-time (JIT) access for sensitive operations"](https://www.pingidentity.com/en/platform/pricing.html).
   - **Modular add-ons:** orchestration, threat protection, identity verification and MFA are sold separately.
-- **INTEGRATIONS:** The pricing page lists SSO and MFA among its services but names no app catalog or protocol list.
+- **INTEGRATIONS:** Integrations include PingOne provisioning connections for Salesforce, ServiceNow, Workday, Slack, Zoom, Google Workspace and Microsoft Azure (Office 365), per [Ping Identity's provisioning docs](https://docs.pingidentity.com/pingone/integrations/p1_provisioning.html).
 - **PRICING:** As of Nov 2026, Ping publishes no prices; [contact sales "for a quote tailored to your requirements"](https://www.pingidentity.com/en/platform/pricing.html).
 - **PROS:**
   - FedRAMP-authorized environments are an option.

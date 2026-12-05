@@ -182,7 +182,7 @@ OpenAI Codex is a coding agent included with ChatGPT plans, working across the w
   - **Codex CLI:** inspect code, make changes and run commands ["without leaving your terminal"](https://learn.chatgpt.com/docs/codex/cli).
   - **Approval modes:** ["Choose when Codex can edit files or run commands without asking"](https://learn.chatgpt.com/docs/codex/cli).
   - **Cloud integrations:** plans include ["automatic code review and Slack integration"](https://learn.chatgpt.com/docs/pricing) for cloud tasks.
-- **INTEGRATIONS:** Slack for cloud tasks ([pricing page](https://learn.chatgpt.com/docs/pricing)); ["VS Code and compatible editors use the Codex extension"](https://learn.chatgpt.com/docs/codex/ide).
+- **INTEGRATIONS:** Integrations include Slack, Linear, VS Code, Cursor, Windsurf and Xcode, per the [Codex pricing page](https://learn.chatgpt.com/docs/pricing) and [Codex IDE docs](https://learn.chatgpt.com/docs/codex/ide).
 - **PRICING:** As of Nov 2026, Free lets you ["Explore Codex capabilities on quick coding tasks"](https://learn.chatgpt.com/docs/pricing); Go is $8/mo; Plus $20/mo; Business $20/user/mo annual, $25 monthly.
 - **PROS:**
   - Business has [SAML SSO](https://learn.chatgpt.com/docs/pricing) and no training on business data.
@@ -244,7 +244,7 @@ Kiro is an AWS development environment that plans features as specs, then builds
   - **Hooks:** ["Automate actions on agent file changes, tool use, or task completion"](https://kiro.dev/docs/).
   - **Web agent:** a ["browser-based agent for multi-repo tasks that plans, implements, and opens PRs"](https://kiro.dev/docs/).
   - **Central governance:** admins govern model use, MCP servers and extensions [from centralized registries](https://kiro.dev/enterprise/).
-- **INTEGRATIONS:** [SSO via Okta, Entra ID and AWS IAM Identity Center](https://kiro.dev/enterprise/); MCP servers; prompt logs to [your own Amazon S3 bucket](https://kiro.dev/docs/privacy-and-security/data-protection/).
+- **INTEGRATIONS:** Integrations include Slack, Okta, Microsoft Entra ID, AWS IAM Identity Center, Amazon S3, OpenTelemetry and MCP servers, per [Kiro's enterprise page](https://kiro.dev/enterprise/).
 - **PRICING:** As of Nov 2026, [Free includes 50 credits/mo; Pro is $20/user/mo](https://kiro.dev/pricing/); teams pay $20/seat/mo with pooled credits; add-on credits cost $0.04 each.
 - **PROS:**
   - Enterprise [content is not used for service improvement](https://kiro.dev/docs/privacy-and-security/data-protection/).
@@ -274,7 +274,7 @@ Cline is an open-source coding agent for your editor, terminal, desktop and brow
   - **Approval on every step:** Cline can edit files and run terminal commands, and ["every action requires your explicit approval."](https://docs.cline.bot/cline-overview)
   - **Editor and terminal:** Cline ["lives in your editor and your terminal"](https://docs.cline.bot/cline-overview), with a headless CLI for CI/CD scripts.
   - **MCP servers:** [MCP lets Cline "use external tools and data sources"](https://docs.cline.bot/mcp/mcp-overview) through servers you add.
-- **INTEGRATIONS:** Enterprise [connects directly to Amazon Bedrock, GCP Vertex, Azure OpenAI](https://cline.bot/enterprise) or your own local inference; the extension runs in VS Code and other IDEs.
+- **INTEGRATIONS:** Integrations include Amazon Bedrock, GCP Vertex, Azure OpenAI, VS Code, Cursor and Windsurf, per [Cline Enterprise](https://cline.bot/enterprise) and the [Cline docs](https://docs.cline.bot/).
 - **PRICING:** As of Nov 2026, the [open-source extension is free and you pay for inference](https://cline.bot/pricing) by usage; Enterprise is priced by quote.
 - **PROS:**
   - [Enterprise runs in your VPC, on-prem or air-gapped](https://cline.bot/enterprise).

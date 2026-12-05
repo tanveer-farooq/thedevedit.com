@@ -220,7 +220,7 @@ Microsoft Defender is Microsoft's endpoint protection for Windows, macOS, iOS an
   - **Automated remediation:** ["automated investigation and remediation capabilities that examine and respond to alerts"](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business).
   - **Generous device limit:** ["up to five devices per user, with no minimum device requirement"](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business).
   - **Advanced hunting:** Defender for Endpoint puts [EDR, mobile protection and advanced hunting](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint) in one platform.
-- **INTEGRATIONS:** Microsoft 365 Business Premium bundles it with Intune Plan 1, and MSPs can view it in Microsoft 365 Lighthouse, per [Microsoft's Defender for Business page](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business).
+- **INTEGRATIONS:** Integrations include Microsoft Intune, Microsoft 365 Lighthouse, Microsoft Sentinel, Azure Event Hubs and Azure Storage, per Microsoft Learn's [Defender for Business overview](https://learn.microsoft.com/en-us/defender-business/mdb-overview) and [streaming API page](https://learn.microsoft.com/en-us/defender-business/mdb-streaming-api).
 - **PRICING:** As of Nov 2026, [Defender for Business is $3/user/mo](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business) paid yearly, and [Defender Suite is $12/user/mo](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint).
 - **PROS:**
   - $3 a user covers up to five devices.
@@ -251,7 +251,7 @@ ESET PROTECT is an endpoint suite with next-gen antivirus, firewall, device cont
   - **Device control:** [firewall, web control and device control](https://www.eset.com/us/business/subscription-plans/) ship in the base plan.
   - **LiveGuard sandboxing:** [ESET LiveGuard](https://www.eset.com/us/business/subscription-plans/) analyzes threats in a sandbox for zero-day protection.
   - **Managed oversight:** Premium adds [24/7 expert oversight and guided onboarding](https://www.eset.com/us/business/subscription-plans/) with ESET staff.
-- **INTEGRATIONS:** The Plus add-on protects Microsoft 365 and Google Workspace mail and apps, per [ESET's plans page](https://www.eset.com/us/business/subscription-plans/).
+- **INTEGRATIONS:** Integrations include Microsoft Sentinel, Splunk, Cisco XDR and Wazuh, and the Plus add-on protects Microsoft 365 and Google Workspace, per [ESET's integrations help page](https://help.eset.com/eset_connect/en-US/integrations.html) and [plans page](https://www.eset.com/us/business/subscription-plans/).
 - **PRICING:** As of Nov 2026, [ESET's plans page](https://www.eset.com/us/business/subscription-plans/) sells Core and Premium as yearly subscriptions priced by device count; no per-device price was readable.
 - **PROS:**
   - Encryption and device control come in Core.
