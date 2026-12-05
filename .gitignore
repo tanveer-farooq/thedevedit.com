@@ -11,5 +11,10 @@
 # copies of vendor web pages that source-check.mjs rebuilds on its own
 tech-listicle-team/cache/
 
+# Article working files (brief, research, drafts, lint, source-check, audits, diffs) stay local
+# (user, 2026-12-05: "dont add this unnessary files"); only final.md, the page's source, is shared.
+tech-listicle-team/articles/*/*
+!tech-listicle-team/articles/*/final.md
+
 # Personal editor settings stay local
 .vscode/

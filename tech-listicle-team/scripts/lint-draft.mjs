@@ -170,11 +170,44 @@ if (!hwe) { if (LIST) fail('how we evaluated', 'section missing'); } else {
     }
     const sum = weights.reduce((a, [, w]) => a + w, 0); if (weights.length && Math.abs(sum - 1) > 1e-6) fail('rubric', `weights add up to ${Math.round(sum * 100)}%`);
   }
+  if (TYPE === 'alternatives') {
+    // 4.6: the page shows one row per criterion, "name · what we check", with no weights or scoring arithmetic.
+    const hdr = rows.length ? rows[0].split('|').map(c => c.trim().toLowerCase()) : [];
+    const qi = hdr.findIndex(h => h.startsWith('what we check'));
+    if (qi < 0) fail('how we evaluated', 'rubric table needs a "What we check" column: the reader-facing method rows (page-structures 4.6)');
+    else for (const r of rows.slice(1)) { const c = r.split('|').map(x => x.trim()); if (!c[qi] || /%|\b10 =|\bminus \d|\bfloor\b|\/10|\bpoints?\b|\bscor/i.test(c[qi])) fail('how we evaluated', `"What we check" for ${c[1] || '?'} needs plain words, no weights or scoring: "${short(c[qi] || '')}"`); }
+    const lead = ps.find(b => !isList(b) && !/^\s*\|/.test(b)) || '';
+    if (!lead) fail('how we evaluated', 'lead paragraph missing (4.6: when the docs and pricing pages were read; no tool installed, run or benchmarked)');
+    else if (words(lead) > 35) fail('how we evaluated', `lead paragraph is ${words(lead)} words (4.6: 35 at most)`);
+  }
 }
 
 // ---- 1.4 table rows, 1.6 reviews
 const ct = section('COMPARISON TABLE') || '';
 const tableRows = ct.split('\n').filter(l => /^\|/.test(l) && !/^\|\s*-/.test(l)).slice(1);
+if (TYPE === 'alternatives') {
+  // 4.2: the table is the right side of the "Switching from" card; its first row fills the left side.
+  if (!ct) fail('table', 'section missing (`// COMPARISON TABLE`)');
+  else {
+    const hdr = (ct.split('\n').find(l => /^\|/.test(l)) || '').toUpperCase();
+    if (/SCORE|DEPLOY/.test(hdr)) fail('table', 'no SCORE or DEPLOYMENT column on alternatives pages (4.2: TOOL | BEST FOR | PRICING | FREE TIER | Visit)');
+    for (const c of ['BEST FOR', 'PRICING', 'FREE TIER']) if (!hdr.includes(c)) fail('table', `needs a ${c} column (4.2)`);
+    if (tableRows.length && !/\(reference\)/i.test(tableRows[0])) fail('table', 'first row must be the tool being replaced, marked "(reference)"; it fills the Switching from card');
+    if (!ct.split('\n').some(l => /^How we rank: we compare [^%\d]+ from official docs and pricing\.$/.test(plain(l)))) fail('table', 'missing the line "How we rank: we compare <criteria, no weights> from official docs and pricing."');
+  }
+  // 4.5: four reasons, each a 2-to-4-word bold title and one sentence of at most 25 words.
+  const why = section('WHY TEAMS SWITCH');
+  if (!why) fail('why', 'section missing (`// WHY TEAMS SWITCH`, 4 reasons)');
+  else {
+    const items = blocks(why).filter(isList).flatMap(listItems).map(x => x.replace(/^\s*[-*]\s+/, ''));
+    if (items.length !== 4) fail('why', `${items.length} reasons (4.5: exactly 4)`);
+    for (const it of items) {
+      const m = it.match(/^\*\*([^*]+?):?\*\*:?\s*(.+)$/); if (!m) { fail('why', `reason needs a bold title: "${short(it)}"`); continue; }
+      const tw = m[1].trim().split(/\s+/).length; if (tw < 2 || tw > 4) fail('why', `title "${m[1]}" is ${tw} word(s) (2 to 4)`);
+      if (nS(m[2]) !== 1 || words(m[2]) > 25) fail('why', `"${m[1]}" is ${nS(m[2])} sentence(s) / ${words(m[2])} words (one sentence, 25 at most)`);
+    }
+  }
+}
 const rv = section('THE REVIEWS');
 const tools = [];
 if (!rv) { if (LIST) fail('reviews', 'section missing'); } else {
@@ -186,8 +219,15 @@ if (!rv) { if (LIST) fail('reviews', 'section missing'); } else {
     const after = b.slice(b.indexOf(lead[0]) + lead[0].length).replace(/^[^\n]*\n/, '');
     if (!after.includes('<!-- END OF CARD -->')) { fail(W, 'no <!-- END OF CARD --> marker'); continue; }
     const [cardPart, below] = after.split('<!-- END OF CARD -->');
-    const cl = blocks(cardPart).filter(x => !isSkip(x)).join(' ');
-    if (nS(cl) !== 1 || words(cl) < 15 || words(cl) > 24 || chars(cl) < 95 || chars(cl) > 145) fail(W, `card lead is ${nS(cl)} sentence(s) / ${words(cl)} words / ${chars(cl)} characters (2 to 3 lines: one sentence, 15 to 24 words, 95 to 145 characters)`);
+    const cps = blocks(cardPart).filter(x => !isSkip(x)), cl = cps.join(' ');
+    if (TYPE === 'alternatives') {
+      // Switch layout (page-structures 4.4): the card part is the opening summary the page shows under the H3.
+      const sw = cps.reduce((a, x) => a + words(x), 0);
+      if (cps.length !== 2 || sw < 70 || sw > 90) fail(W, `opening summary is ${cps.length} paragraph(s) / ${sw} words (4.4: 2 paragraphs, 70 to 90 words, above the END OF CARD marker)`);
+      cps.forEach(x => para(W + ' summary', x));
+      if (cps[0] && !/\brank(?:s|ing|ed)? #\d+ of \d+\b/i.test(plain(cps[0]))) fail(W, 'summary paragraph 1 needs the rank in words ("It ranks #N of 7 <Tool> alternatives on our rubric.")');
+      if (cps[1] && !/^As of [A-Z][a-z]{2,8} \d{4}\b/.test(plain(cps[1]))) fail(W, 'summary paragraph 2 should start "As of <Mon YYYY>,"');
+    } else if (nS(cl) !== 1 || words(cl) < 15 || words(cl) > 24 || chars(cl) < 95 || chars(cl) > 145) fail(W, `card lead is ${nS(cl)} sentence(s) / ${words(cl)} words / ${chars(cl)} characters (2 to 3 lines: one sentence, 15 to 24 words, 95 to 145 characters)`);
     if (!/^\S.* (is|are) /.test(plain(cl).slice(0, 80))) warn(W, 'card lead should open as a definition ("<Tool> is …") for AEO');
     // fields
     const lines = below.split('\n'); const fields = []; const free = [];
@@ -202,7 +242,8 @@ if (!rv) { if (LIST) fail('reviews', 'section missing'); } else {
       } else if (!fields.length) { /* overview, checked below */ } else free.push(l);
     }
     const ov = blocks(below.split(/^- \*\*/m)[0]).filter(x => !isSkip(x) && !isList(x));
-    if (ov.length > 1) warn(W, `${ov.length} overview paragraphs before the fields (1.6 allows 1)`);
+    if (TYPE === 'alternatives' && ov.length) fail(W, `${ov.length} paragraph(s) between END OF CARD and the fields (4.4 has none; the summary goes above the marker)`);
+    else if (ov.length > 1) warn(W, `${ov.length} overview paragraphs before the fields (1.6 allows 1)`);
     ov.forEach(x => para(W + ' overview', x));
     if (free.length) fail(W, `free-form text after the fields (1.6: no extra paragraphs): "${short(free[0])}"`);
     const labs = fields.map(f => f.lab);
@@ -227,6 +268,12 @@ if (!rv) { if (LIST) fail('reviews', 'section missing'); } else {
       const n = plain(ig.text).replace(/^.*?\binclude\s+/i, '').replace(/;.*$/, '').replace(/\s*\([^)]*\)/g, '').replace(/,\s*(?:shown|listed|documented) (?:in|on) [^,]*(?=,)/gi, '').replace(/,?\s+(?:per|through|via|according to)\s[^,]*$|,\s+from\s[^,]*$/i, '').split(/,\s*|\s+and\s+/).filter(x => x.trim()).length;
       if (n < 4 || n > 8) warn(W, `INTEGRATIONS names ${n} items (aim 4 to 8)`); if (words(ig.text) > 40) fail(W, `INTEGRATIONS is ${words(ig.text)} words (one line)`); }
     for (const l of extra) { const f = F(l); if (f.items.length) list(l, 2, 4, 20); else cap(l, 2, 45); }
+    if (TYPE === 'alternatives') {
+      // 4.4: every listing carries both lines, one sentence of at most 25 words each.
+      const swi = F('SWITCH IF'), stay = fields.find(f => /^STAY WITH .+ IF$/.test(f.lab));
+      if (!swi) fail(W, 'missing SWITCH IF'); if (!stay) fail(W, 'missing STAY WITH <TOOL> IF');
+      for (const f of [swi, stay]) if (f && (f.items.length || nS(f.text) !== 1 || words(f.text) > 25)) fail(W, `${f.lab} is ${nS(f.text)} sentence(s) / ${words(f.text)} words (4.4: one sentence, 25 words at most)`);
+    }
     const bw = ov.reduce((a, x) => a + words(x), 0) + fields.filter(f => f.lab !== 'SCORE BREAKDOWN').reduce((a, f) => a + words(f.lab) + words(f.text) + f.items.reduce((s, i) => s + words(i), 0), 0);
     if (bw > 300) fail(W, `${bw} words below the card (aim 180 to 260)`); else if (bw < 180 || bw > 260) warn(W, `${bw} words below the card (aim 180 to 260)`);
     // rubric math
@@ -412,6 +459,12 @@ if (!LIST) try {
   execFileSync(process.execPath, [path.join(HERE, 'build-article-page.mjs'), file, tmp], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   fs.rmSync(tmp, { force: true });
 } catch (e) { fail('builder', String(e.stderr || e.message).split('\n').find(l => /^\s*\w*Error:/.test(l)) || 'build-article-page.mjs failed'); }
+else if (TYPE === 'alternatives') try {
+  // Alternatives pages ("Switch" layout, page-structures.md section 4) are built by build-alternatives-page.mjs.
+  const tmp = path.join(os.tmpdir(), 'lint-' + process.pid + '.html');
+  execFileSync(process.execPath, [path.join(HERE, 'build-alternatives-page.mjs'), file, tmp], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  fs.rmSync(tmp, { force: true });
+} catch (e) { fail('builder', String(e.stderr || e.message).split('\n').find(l => /^\s*\w*Error:|^die:|^Error/.test(l)) || 'build-alternatives-page.mjs failed'); }
 else try {
   const tmp = path.join(os.tmpdir(), 'lint-' + process.pid + '.mjs');
   // Older pages take SSO / score breakdowns from their published page-content.mjs (the converter's base argument).

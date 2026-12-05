@@ -58,6 +58,15 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | Network security | `network-security-tools` |
 | Mobile security | `mobile-security-software` |
 | Penetration testing | `penetration-testing-tools` |
+| Container tools (Docker Desktop and so on) | `container-tools` |
+| Android emulators (alternatives pages) | `bluestacks-alternatives` |
+| API clients (Postman and so on) | `api-clients` |
+| Observability and APM | `observability-tools` |
+| CI/CD | `ci-cd-tools` |
+| BI and dashboards | `bi-tools` |
+| ITSM and service desk | `itsm-tools` |
+| Docs, wikis and knowledge bases | `docs-and-wiki-tools` |
+| Project management and issue tracking | `project-management-tools` |
 | Code editors | `vs-code-review` |
 | Browser test frameworks | `playwright-review` (same as `cypress-vs-playwright`) |
 | Databases | `postgresql-review` |
@@ -595,3 +604,102 @@ Source page type: tool
 | Free and entry access | 15% | 10 = free and open source for commercial use, or a free tier plus a paid plan at or below $50/month; 8 = one holds; 6 = neither. |
 | Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage or add-on rates not published, annual-only or minimum terms on the entry plan. A tool with no paid product scores 10. |
 | Maintenance and ecosystem | 25% | From 10, minus 1 each missing: release in the last 6 months, OSI-approved licence, official docs site, documented integration with pytest or the IDE test runners in VS Code and PyCharm, changelog, 50 or more third-party plugins or a documented extension API (floor 4). |
+
+## container-tools
+Status: approved (user, 2026-12-05; written for /docker-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Container workflow | 30% | OCI image builds, a Docker-compatible CLI or API, Compose file support, a local Kubernetes cluster, rootless or daemonless mode, a desktop GUI. 10 = all six, minus 1 each missing (floor 5). |
+| Platform support | 15% | Windows, macOS on Apple silicon, Linux. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free for commercial use at any company size. 8 = a free tier for individuals or small companies plus a paid plan at or below $10 per user per month. 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates not published, annual-only or minimum terms on the entry plan. A tool with no paid plan scores 10. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, centrally locked settings, registry or image allow-lists, audit logs, signed releases or SBOMs, SOC 2 or ISO 27001 (floor 4). |
+
+## bluestacks-alternatives
+Status: approved (user, 2026-12-05; written for /bluestacks-alternatives/)
+Source page type: alternatives (custom: consumer and developer tools, so no SSO-style admin criterion)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Android compatibility | 30% | Android 13 or later image, Google Play Store built in, ARM apps on x86 PCs (translation) or native ARM, multi-instance, keyboard and gamepad mapping, ADB access. 10 = all six, minus 1 each missing (floor 5). |
+| Platform support | 15% | Windows, macOS on Apple silicon, Linux. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free version with no time limit plus an ad-free option at or below $5 per month. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, annual-only or minimum terms on the entry plan, paid features not listed. A tool with no paid plan scores 10. |
+| Safety and upkeep | 25% | From 10, minus 1 each missing: published privacy policy, installer from the vendor's own site, ad-free mode, documented support for Windows Hyper-V or virtualization-based security, release notes dated within the last 6 months (floor 5). |
+
+## api-clients
+Status: approved (user, 2026-12-05; written for /postman-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| API client features | 30% | GraphQL, gRPC, WebSocket, environments and variables, scripted tests or assertions, a CLI runner for CI, OpenAPI import. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Desktop app, web app, local-only storage (no account needed, or collections stored as files in Git). 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier plus a paid team plan at or below $15 per user per month. 8 = one holds; 6 = neither. Trials don't count. A tool free for commercial use with no paid plan scores 10. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates not published, annual-only or minimum terms on the entry plan. A tool with no paid plan scores 10. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, SCIM or user provisioning, RBAC, audit logs, encrypted secret storage, SOC 2 or ISO 27001 (floor 4). |
+
+## observability-tools
+Status: approved (user, 2026-12-05; written for /datadog-alternatives/)
+Source page type: alternatives (house template, entry-access rule from siem-tools)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Observability coverage | 30% | Infrastructure metrics, log management, distributed tracing (APM), real user monitoring, synthetic monitoring, native OpenTelemetry ingest. 10 = all six, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud (SaaS), self-hosted, deployment in your own cloud account (BYOC). 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free ingest allowance plus a published entry price. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage or ingest rates not published, entry plan sold only on annual or custom terms. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data retention controls, sensitive-data scrubbing or redaction, SOC 2 or ISO 27001 (floor 4). |
+
+## ci-cd-tools
+Status: approved (user, 2026-12-05; written for /jenkins-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Pipeline features | 30% | Pipelines as code (YAML or DSL), parallel and matrix jobs, dependency caching, container-based jobs, deployment environments with approvals, built-in secrets management, reusable templates or shared libraries. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted server, self-hosted runners or agents connected to the managed service. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a paid plan at or below $20 per user per month. 8 = one holds; 6 = neither. Trials don't count. A tool free for commercial use with no paid plan scores 10. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, build-minute or usage rates not published, annual-only or minimum terms on the entry plan. A tool with no paid plan scores 10. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, OIDC or short-lived cloud credentials, build provenance or signed artifacts, SOC 2 or ISO 27001 (floor 4). |
+
+## bi-tools
+Status: approved (user, 2026-12-05; written for /tableau-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Analytics features | 30% | Interactive dashboards, a semantic layer or governed metrics, natural-language or AI questions, embedded analytics, scheduled reports or alerts, live connections to cloud warehouses. 10 = all six, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted server, desktop authoring app. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a paid plan at or below $15 per user per month. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage or capacity rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, row-level security, audit logs, usage monitoring, SOC 2 or ISO 27001 (floor 4). |
+
+## itsm-tools
+Status: approved (user, 2026-12-05; written for /servicenow-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Service management | 30% | Incident management, problem management, change management with approvals, a service catalog with self-service portal, SLA management, asset management or CMDB, knowledge base. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted (on-premises), dedicated or private cloud instance. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a paid plan at or below $30 per agent per month. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on or asset rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data residency options, sandbox or test instance, SOC 2 or ISO 27001 (floor 4). |
+
+## docs-and-wiki-tools
+Status: approved (user, 2026-12-05; written for /notion-alternatives/ and /confluence-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Docs and knowledge features | 30% | Nested pages, real-time co-editing, databases or structured tables, full-text search across the workspace, version history, an AI search or writing assistant. 10 = all six, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted, offline or local-first apps. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month. 8 = one holds; 6 = neither. Trials don't count. A tool free for commercial use with no paid plan scores 10. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, AI or add-on rates not published, annual-only or minimum terms on the entry plan. A tool with no paid plan scores 10. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO (SAML), SCIM provisioning, page-level permissions, audit logs, data residency or export controls, SOC 2 or ISO 27001 (floor 4). |
+
+## project-management-tools
+Status: approved (user, 2026-12-05; written for /jira-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Work tracking | 30% | Custom fields and workflows, Kanban and Scrum boards, sprints or cycles, roadmaps or timelines, burndown or velocity reports, Git integration that links commits or pull requests, automation rules. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted, open-source edition. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, SCIM provisioning, RBAC or project permissions, audit logs, data residency options, SOC 2 or ISO 27001 (floor 4). |

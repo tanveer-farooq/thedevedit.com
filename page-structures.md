@@ -583,6 +583,16 @@ One white card, 3 parts:
 | Up to 820px | Quick picks stack |
 | Up to 700px | 16px side padding; the Switching from card stacks (arrow turns down); the H2 aligns left; reasons and Switch if / Stay with stack |
 
+#### 4.10 Draft markdown shape (added 2026-12-05)
+
+`draft.md` / `final.md` map 1:1 onto the page. `tech-listicle-team/scripts/build-alternatives-page.mjs <final.md> <slug>/index.html` builds the page from it, and `lint-draft.mjs` checks every rule below. `tech-listicle-team/articles/pinecone-alternatives/final.md` shows the section markers and fields, but predates the no-score rule; where it differs, this list and lint win.
+
+1. **Each review**: between the lead line and `<!-- END OF CARD -->`, the 4.4 opening summary: 2 paragraphs, each at most 2 sentences and 45 words, 70 to 90 words in all. Paragraph 1 ends "It ranks #N of 7 <Tool> alternatives on our rubric." Paragraph 2 starts "As of <Mon YYYY>,". No overview paragraph after `END OF CARD`.
+2. **Every review** has `- **SWITCH IF:**` and `- **STAY WITH <TOOL> IF:**` after CONS and before SCORE BREAKDOWN, one sentence each, at most 25 words.
+3. **COMPARISON TABLE** columns exactly `| TOOL | BEST FOR | PRICING (as of <Mon YYYY>) | FREE TIER | |` (the last column holds the Visit link). No SCORE or DEPLOYMENT column. The first row is the tool being left, marked `(reference)`; then the alternatives in rank order. Below the table, three lines: the price check; "How we rank: we compare <the 5 criteria, lower case, no weights> from official docs and pricing."; "Vendors can't pay for a ranking. Some links earn us a commission."
+4. **HOW WE EVALUATED**: a lead paragraph of at most 35 words (when the docs and pricing pages were read; no tool installed, run or benchmarked), then the rubric table with a 4th column `What we check`: one reader-facing line per criterion, with no numbers or scoring arithmetic. The weight and scoring columns stay internal; the builder shows only the criterion and what we check.
+5. **WHY TEAMS SWITCH**: exactly 4 bullets, `- **<2 to 4 word title>:** <one sentence, at most 25 words>`, usually a quoted, linked fact about the tool being left.
+
 ---
 
 ## 5. Before publishing (all types)
