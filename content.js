@@ -196,7 +196,7 @@ const LIVE = {
   '/android-emulators/': { summary: '7 Android emulators ranked from official docs and pricing.', date: 'Dec 05' },
   '/terminal-emulators/': { summary: '7 terminal emulators ranked from official docs and pricing.', date: 'Dec 05' },
   '/app-development-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/no-code-app-builders/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/no-code-app-builders/': { summary: '7 no-code app builders ranked from official docs and pricing.', date: 'Dec 05' },
   '/git-clients/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/api-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/performance-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
@@ -317,6 +317,7 @@ export const LOGOS = {
   Zitadel: '/logos/zitadel.svg', Zscaler: '/logos/zscaler.png',
   Botpress: '/logos/botpress.png', Dify: '/logos/dify.svg', Gumloop: '/logos/gumloop.jpg', StackAI: '/logos/stackai.svg', Voiceflow: '/logos/voiceflow.png',
   'Apache NetBeans': '/logos/apachenetbeanside.svg', 'Robot Framework Browser': '/logos/robotframework.svg',
+  LDPlayer: '/logos/ldplayer.png', 'Theia IDE': '/logos/theia-ide.svg', 'Visual Studio': '/logos/microsoft.png',
 };
 
 // Category hub copy. The hub owns the broad category; it never publishes a full ranking of its own.

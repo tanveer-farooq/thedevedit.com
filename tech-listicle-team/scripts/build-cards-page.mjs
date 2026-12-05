@@ -119,7 +119,7 @@ const bad = visibleTexts.filter(t => { const p = plain(t); return ratingRe.test(
 if (bad.length) throw new Error('score text in reader-facing copy:\n' + bad.join('\n'));
 
 // ---------- page ----------
-const ref = fs.readFileSync(path.join(root, 'ai-tools/index.html'), 'utf8');
+const ref = fs.readFileSync(path.join(root, 'ai-tools/index.html'), 'utf8').replace(/\r\n/g, '\n'); // template may be CRLF after a Windows commit (lead, 2026-12-05)
 const citeCss = ref.match(/\.cite\{font-size[\s\S]*?\.srcs ol\{columns:1\}\}\n/);
 const helmet = ref.slice(ref.indexOf('<helmet>'), ref.indexOf('</helmet>') + 9).replace(citeCss ? citeCss[0] : '\u0000', '');
 const rail = ref.slice(ref.indexOf('<aside class="rail">'), ref.indexOf('</aside>', ref.indexOf('<aside class="rail">')) + 8);
