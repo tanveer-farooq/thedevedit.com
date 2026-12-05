@@ -1,0 +1,58 @@
+--- tech-listicle-team/articles/playwright-vs-selenium/draft-v1.md	2026-12-05 15:14:27.567745800 +0530
++++ tech-listicle-team/articles/playwright-vs-selenium/draft.md	2026-12-05 15:14:47.578778200 +0530
+@@ -18,18 +18,18 @@
+ target_audience: QA leads, SDETs and engineering managers choosing a browser test framework for a web app
+ last_updated: 2026-12-05
+ prices_checked: Dec 05, 2026
+-word_count: 970
+-revision: 0
++word_count: 960
++revision: 1
+ research: research.md
+ ---
+ 
+ # Playwright vs Selenium 2026
+ 
+-Playwright vs Selenium compared from official docs and pricing pages, with no hands-on testing: waiting and debugging, test authoring, browser coverage, parallel runs and cost, so you can pick the right tool for your team.
++Playwright vs Selenium compared from official docs and pricing pages: waits and debugging, test authoring, browsers, parallel runs and cost, so you can pick the right tool for your team.
+ 
+ `// VERDICT`
+ 
+-Pick Playwright if you want a test runner, code generator, trace viewer and AI test agents in one framework. Pick Selenium if you need branded Safari, Ruby or Kotlin scripts, or a self-hosted Grid.
++Pick Playwright if you want a test runner, code generator, trace viewer and AI test agents in one framework. Pick Selenium if you need branded Safari, Ruby scripts or a self-hosted Grid.
+ 
+ `// AT A GLANCE`
+ 
+@@ -59,7 +59,7 @@
+ 
+ ### Waiting and debugging
+ 
+-Playwright's [auto-waiting guide](https://playwright.dev/docs/actionability) says it "auto-waits for all the relevant checks to pass", and [Trace Viewer](https://playwright.dev/docs/trace-viewer) opens recorded traces after a run. Selenium's [implicit wait](https://www.selenium.dev/documentation/webdriver/waits/) is opt-in ("The default value is 0"), and its [Docker guide](https://www.selenium.dev/documentation/guides/docker_and_grid/) mentions "video recording".
++Playwright's [auto-waiting guide](https://playwright.dev/docs/actionability) says it "auto-waits for all the relevant checks to pass", and [Trace Viewer](https://playwright.dev/docs/trace-viewer) opens recorded traces after a run. Selenium's [implicit wait](https://www.selenium.dev/documentation/webdriver/waits/) is "a built-in way to automatically wait for elements" (off by default), and its [Docker guide](https://www.selenium.dev/documentation/guides/docker_and_grid/) lists "video recording".
+ 
+ **Winner:** Tie.
+ 
+@@ -89,7 +89,7 @@
+ 
+ `// PRICING`
+ 
+-Prices as of December 2026. Both frameworks cost $0 to use; the only paid option here is Microsoft's Playwright Workspaces, an Azure service billed per test minute.
++Prices as of December 2026. Both frameworks cost $0 to use; Microsoft's optional Playwright Workspaces, an Azure service, bills per test minute.
+ 
+ | | Playwright | Selenium |
+ |---|---|---|
+@@ -128,12 +128,12 @@
+ 
+ **Choose Playwright if** you write TypeScript, Python, Java or .NET and want recording, tracing and AI test agents built in.
+ 
+-**Choose Selenium if** you must test branded Safari, write tests in Ruby or Kotlin, or already run a Selenium Grid.
++**Choose Selenium if** you must test branded Safari, write tests in Ruby, or already run a Selenium Grid.
+ 
+ `// FAQ`
+ 
+ **Is Playwright better than Selenium?**
+-Playwright ranks ahead on our rubric, and the gap is test authoring: codegen, Test Agents and component testing come with it. The two tie on our waiting, browser, parallel-run and cost checks. For a third option, read [Cypress vs Playwright](/cypress-vs-playwright/).
++Playwright ranks ahead on our rubric, and the gap is test authoring: Test Agents and component testing come with Playwright. The two tie on our waiting, browser, parallel-run and cost checks. For a third option, read [Cypress vs Playwright](/cypress-vs-playwright/).
+ 
+ **Can Playwright run tests on a Selenium Grid?**
+ Yes, but only as an experimental feature. Playwright's [Grid guide](https://playwright.dev/docs/selenium-grid) says it "can connect to Selenium Grid Hub that runs Selenium 4 to launch Google Chrome or Microsoft Edge browser" and warns of "a risk of Playwright integration with Selenium Grid Hub breaking in the future".

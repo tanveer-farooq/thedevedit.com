@@ -116,7 +116,7 @@ const LIVE = {
   // Placeholder comparisons: live pages in the Duel layout, content coming soon.
   '/docker-vs-podman/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/jetbrains-vs-vs-code/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
-  '/playwright-vs-selenium/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
+  '/playwright-vs-selenium/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/grafana-k6-vs-jmeter/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/datadog-vs-new-relic/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/github-actions-vs-gitlab-ci/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
