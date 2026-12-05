@@ -139,3 +139,24 @@ Dropped (excluded vendor is the subject or most of the page): Wiz review, Snyk r
 4. Checks: lint and source-check.
 5. Group audits: these run in parallel.
 6. Publish once every group audit passes, with images captured by the lead.
+
+## Placeholder tools lists, batch 1 (user, 2026-12-05: "Add content on rest of 15 pages in tools category")
+
+The user picked 14 of the 38 placeholder lists: all of Developer Tools, the 6 unwritten Testing lists, /ai-agent-builders/ and /password-managers/. Rubrics: 11 new ones approved by the user 2026-12-05 (rubrics.md). One writer drafts each whole page, then group audits. **Six articles in flight (user, 2026-12-05)**; optional log files skipped.
+
+| # | Article | Slug | Rubric | Status |
+|---|---|---|---|---|
+| 56 | Code editors | `/code-editors/` | vs-code-review | running |
+| 57 | Regression testing tools | `/regression-testing-tools/` | cypress-vs-playwright | running |
+| 58 | AI agent builders | `/ai-agent-builders/` | agentic-ai-platforms | running |
+| 59 | Password managers | `/password-managers/` | password-managers | running |
+| 60 | Android emulators | `/android-emulators/` | android-emulators | running |
+| 61 | Terminal emulators | `/terminal-emulators/` | terminal-emulators | running |
+| 62 | App development software | `/app-development-software/` | app-development-software | todo |
+| 63 | No-code app builders | `/no-code-app-builders/` | no-code-app-builders | todo |
+| 64 | Git clients | `/git-clients/` | git-clients | todo |
+| 65 | API testing tools | `/api-testing-tools/` | api-testing-tools | todo |
+| 66 | Performance testing tools | `/performance-testing-tools/` | load-testing-tools | todo |
+| 67 | Visual testing tools | `/visual-testing-tools/` | visual-testing-tools | todo |
+| 68 | Mobile testing tools | `/mobile-testing-tools/` | mobile-testing-tools | todo |
+| 69 | Testing tools for Python | `/testing-tools-for-python/` | testing-tools-for-python | todo |

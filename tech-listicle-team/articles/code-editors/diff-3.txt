@@ -1,0 +1,41 @@
+--- draft-v2.md	2026-12-05 17:17:35.725565800 +0530
++++ draft.md	2026-12-05 17:18:11.558682600 +0530
+@@ -19,9 +19,9 @@
+ target_audience: "(proposed) developers and engineering leads choosing a team or personal code editor"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 3039
++word_count: 3027
+ read_time: "13 min"
+-revision: 1
++revision: 2
+ author: Sameer Misger
+ research: research.md
+ jump_to_tool:
+@@ -91,7 +91,7 @@
+ | #1 `Vs` VS Code | Most teams | Free, including commercial use | Yes (free editor) | Desktop (Windows, macOS, Linux) + web | No paid editor plan | 9.1 | [Visit ↗](https://code.visualstudio.com/) |
+ | #2 `Ze` Zed | Own AI keys | Free; Pro $10/mo; Business $30/seat/mo | Yes (Personal plan) | Desktop (macOS, Windows, Linux) | Planned, not yet available | 7.8 | [Visit ↗](https://zed.dev/) |
+ | #3 `Em` GNU Emacs | Lisp customization | Free (free/libre software) | Yes (free software) | Desktop (GNU/Linux, macOS, Windows) + Android | No paid plan | 6.8 | [Visit ↗](https://www.gnu.org/software/emacs/) |
+-| #4 `No` Nova | Mac developers | $99 + tax, then $49/yr for updates | 30-day trial | Desktop (macOS 15.6+) | No (multi-user licenses on request) | 4.8 | [Visit ↗](https://nova.app/) |
++| #4 `No` Nova | Mac developers | $99 + tax, then $49/yr for updates | 30-day trial | Desktop (macOS 15.6+) | Not listed on buy page | 4.8 | [Visit ↗](https://nova.app/) |
+ | #5 `St` Sublime Text | One-off license | $99 personal license; business $65/seat/yr | Evaluation only | Desktop (Windows, macOS, Linux) | Not listed on store page | 4.6 | [Visit ↗](https://www.sublimetext.com/) |
+ | #6 `Nv` Neovim | Lua plugins | Free | Yes (free editor) | Terminal (Windows, macOS, Linux) | No paid plan | 4.5 | [Visit ↗](https://neovim.io/) |
+ | #7 `Vi` Vim | UNIX servers | Free (Charityware) | Yes (free editor) | Terminal and GUI (Windows, Mac, Unix) | No paid plan | 4.1 | [Visit ↗](https://www.vim.org/) |
+@@ -199,7 +199,7 @@
+ - **PRICING:** As of Dec 2026, Emacs 31.1 is current, and the [Emacs homepage](https://www.gnu.org/software/emacs/) calls it a "free/libre text editor".
+ - **PROS:**
+   - Language major modes include C mode and Lisp mode.
+-  - Ellama defaults to local Ollama models, with API providers optional.
++  - Built-in debugger for Emacs Lisp programs.
+   - Runs on Android as well as desktop systems.
+ - **CONS:**
+   - A valid package signature is no guarantee a package is safe.
+@@ -325,7 +325,7 @@
+   - **Vim9 script:** Vim 9.2 added Enums, Generic functions and Tuples.
+   - **Diff mode:** Vim 9.2 improved it with the "linematch" algorithm and character-level granularity, per [vim.org](https://www.vim.org/).
+   - **GTK 4 GUI:** an opt-in backend that runs on X11 and Wayland.
+-- **INTEGRATIONS:** Integrations include gdb through the Termdebug plugin and MacVim for a Mac GUI; Winget and Homebrew packages handle installs, per the [download page](https://www.vim.org/download.php) and Vim's help.
++- **INTEGRATIONS:** Integrations include gdb through Termdebug, cscope, ctags, Python, and scp, sftp and ftp through netrw, per [Vim's help](https://vimhelp.org/pi_netrw.txt.html).
+ - **PRICING:** As of Dec 2026, Vim is free; its [license](https://vimhelp.org/uganda.txt.html) begins "Vim is Charityware."
+ - **PROS:**
+   - Signed Windows installers for x64, x86 and ARM.

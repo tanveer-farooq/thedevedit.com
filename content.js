@@ -192,7 +192,7 @@ const LIVE = {
   '/browserstack-alternatives/': { summary: '7 BrowserStack alternatives scored from official docs.', date: 'Dec 5' },
   // Placeholder tools lists: live pages in the Cards layout, content coming soon. No picks until the list is written.
   '/ai-agent-builders/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/code-editors/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/code-editors/': { summary: '7 code editors ranked from official docs and pricing.', date: 'Dec 05' },
   '/android-emulators/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/terminal-emulators/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/app-development-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },

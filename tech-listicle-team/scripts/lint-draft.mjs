@@ -112,6 +112,7 @@ if (/—/.test(text)) fail('page', `${(text.match(/—/g) || []).length} em dash
     if (v.name.length > 2) for (const p of scanText.split(/(?<=[.!?])\s+/)) if (vre.test(p)) {
       if (v.name === 'GitHub' && /Copilot/.test(p)) warn('excluded vendor', `"GitHub" next to Copilot (allowed only as GitHub Copilot): "${short(p)}"`);
       else if (v.name === 'Lambda' && /AWS Lambda|Lambda function/.test(p)) continue; // AWS Lambda is an AWS product (allowed), not Lambda the GPU cloud
+      else if (v.name === 'Ghost' && !/Ghost(?! Inspector)/.test(p)) continue; // Ghost Inspector (SureSwift Capital, ghostinspector.com/about/) is not Ghost (ghost.build), lead 2026-12-05
       else fail('excluded vendor', `"${v.name}" appears: "${short(p)}"`);
     }
     if (v.domain) for (const u of urls) {
