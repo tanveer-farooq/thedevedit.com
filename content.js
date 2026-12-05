@@ -188,6 +188,45 @@ const LIVE = {
   '/lastpass-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
   '/okta-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
   '/browserstack-alternatives/': { summary: '7 BrowserStack alternatives scored from official docs.', date: 'Dec 5' },
+  // Placeholder tools lists: live pages in the Cards layout, content coming soon. No picks until the list is written.
+  '/ai-agent-builders/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/code-editors/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/android-emulators/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/terminal-emulators/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/app-development-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/no-code-app-builders/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/git-clients/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/api-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/performance-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/visual-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/mobile-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/regression-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/testing-tools-for-python/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/apm-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/network-monitoring-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/incident-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/ci-cd-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/log-management-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/alert-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/etl-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/data-integration-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/data-visualization-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/data-governance-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/database-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/data-replication-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/password-managers/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/remote-desktop-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/mdm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/rmm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/virtualization-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/it-asset-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/help-desk-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/project-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/wiki-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/note-taking-apps/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/team-chat-apps/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/whiteboard-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/documentation-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   // Placeholder alternatives: live pages in the Switch layout, content coming soon.
   '/docker-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/vs-code-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
@@ -524,7 +563,7 @@ export const hubModel = want => {
   const types = of('tools').map((t, n) => {
     const [blurb, picks] = hub.types[t.topic] || home(t).types[t.topic] || ['', []];
     // Picks only show for published lists; unpublished ones still point at the sample page.
-    return { n: pad(n + 1), name: t.topic, blurb, href: t.href, date: t.date, count: parseInt(t.summary, 10) || 0, picks: picks.map(logo), live: !!t.live, showPicks: !!t.live && picks.length > 0 };
+    return { n: pad(n + 1), name: t.topic, blurb, href: t.href, date: t.date, count: parseInt(t.summary, 10) || 0, picks: picks.map(logo), live: !!t.live && !t.soon, showPicks: !!t.live && !t.soon && picks.length > 0 };
   });
   const ranked = of('reviews').filter(r => r.rating).sort((a, b) => b.rating - a.rating).map((r, n) => ({
     ...r, rank: pad(n + 1), best: hub.bestFor[r.tool] || home(r).bestFor[r.tool] || '', lg: logo(r.tool),

@@ -2,6 +2,7 @@
 //  - comparisons in the "Duel" layout of /cursor-vs-github-copilot/
 //  - alternatives in the "Switch" layout of /pinecone-alternatives/ (7 slots, the site maximum)
 //  - reviews in the "Split" layout of /ollama-review/, one per review card in content.js that has no page yet
+//  - tools lists in the "Cards" layout of /ai-tools/, one per tools-list card in content.js that has no page yet
 // Every section is kept; no facts, prices or scores. Pages ship noindex.
 // Skips any slug whose index.html already exists, so written pages are never overwritten.
 // Usage: node tech-listicle-team/scripts/build-placeholder-pages.mjs [repo-root]
@@ -275,4 +276,128 @@ class Component extends DCLogic { renderVals() { return { yes: true }; } }
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);
   console.log('wrote', slug, '·', au.name);
+}
+
+// ---------- Tools lists: "Cards" layout of /ai-tools/ ----------
+// One page per tools-list card in content.js whose page doesn't exist yet. Topic only: no tools, facts, prices
+// or scores. 7 blank slots (the site maximum); the table is static, so the page needs no interactive script.
+const lref = fs.readFileSync(path.join(root, 'ai-tools/index.html'), 'utf8');
+const lhelmet = lref.slice(lref.indexOf('<helmet>'), lref.indexOf('</helmet>') + '</helmet>'.length);
+const rail = lref.slice(lref.indexOf('<aside class="rail">'), lref.indexOf('</aside>', lref.indexOf('<aside class="rail">')) + '</aside>'.length);
+const KEEP = /^(AI|API|APM|CI\/CD|ETL|MDM|RMM|IT|Android|Git)\b/; // keep proper nouns and acronyms capitalised mid-sentence
+const low = s => KEEP.test(s) ? s : s[0].toLowerCase() + s.slice(1);
+const SLOTS = 7;
+const lfaq = (q, open) => `<details class="tl-faq"${open ? ' open="{{ yes }}"' : ''}>
+            <summary><h3>${q}</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Answer coming soon.</p>
+          </details>`;
+
+for (const it of ITEMS.filter(i => i.type === 'tools')) {
+  const slug = it.url.replace(/^\/|\/$/g, '');
+  const dir = path.join(root, slug);
+  if (fs.existsSync(path.join(dir, 'index.html'))) { console.log('SKIP (exists)', slug); continue; }
+  const cat = it.cat, topic = it.topic, t = low(topic);
+  const au = AUTHORS[cat === 'it-management' || cat === 'security' ? 'zaid' : 'sameer'];
+  const url = `https://thedevedit.com/${slug}/`;
+  const desc = `The best ${t} for 2026, ranked from official docs and pricing pages. The full list is coming soon.`;
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'Article', headline: `The best ${t} for 2026`, description: desc, datePublished: '2026-12-05', author: { '@type': 'Person', name: au.name, url: `https://thedevedit.com/authors/${au.slug}/` }, publisher: { '@type': 'Organization', name: 'TheDevEdit', url: 'https://thedevedit.com/' }, mainEntityOfPage: url }] };
+  const picks = Array.from({ length: 3 }, () => `
+          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
+            <div class="pick-top">${blank}<span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          </div></div>`).join('');
+  const rows = Array.from({ length: SLOTS }, (_, i) => `
+            <div class="tdt-row">
+              <span class="tdt-chk"></span>
+              <span class="tdt-tool"><span class="n">${nn(i)}</span>${blank}<span class="tdt-name"><b>Coming soon</b><small>${DASH}</small></span></span>
+              <span class="tdt-cell tdt-price" data-l="Pricing"><b>${DASH}</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">${DASH}</span>
+              <span class="tdt-visit"></span>
+            </div>`).join('');
+  const lspec = h => `<div class="spec"><h4>${h}</h4><div class="spec-body rt"><p>${SOON}</p></div></div>`;
+  const reviews = Array.from({ length: SLOTS }, (_, i) => `
+        <article class="rv">
+          <div class="rv-head">${blank}
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. ${nn(i)}</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+          </div>
+          <div class="rv-sum"><p class="rt">${SOON}</p></div>
+          <div class="specs">${['Why we picked it', "Who it's for", 'Standout features', 'Integrations', 'Pricing'].map(lspec).join('')}</div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>${SOON}</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>${SOON}</li></ul></div></div>
+        </article>`).join('');
+  const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best ${t} | TheDevEdit</title>
+<meta name="description" content="${desc}">
+<link rel="canonical" href="${url}">
+<script type="application/ld+json">
+${JSON.stringify(ld, null, 1)}
+</script>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+${lhelmet}
+<div style="min-height:100vh;background:var(--page)">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+
+  <header class="hero"><div class="hero-in">
+    <div class="hero-l">
+      <dc-import name="Breadcrumb" category="${cat}" title="Best ${t}" hint-size="100%,18px"></dc-import>
+      <span class="kick blue">BEST-OF LIST · ${CATS_ALL[cat].toUpperCase()}</span>
+      <h1>The best ${t} <span style="color:#7f806f">for 2026</span></h1>
+      <p>We rank ${t} against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+    </div>
+    <div class="facts">
+      <div class="by"><img class="avatar" src="/authors/photos/${au.slug}.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>${DASH}</dd><dt>Read time</dt><dd>${DASH}</dd><dt>Prices checked</dt><dd>${DASH}</dd></dl>
+    </div>
+  </div></header>
+  <div class="w grid lay">
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best ${t} compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <main style="min-width:0">
+      <section id="summary" class="sec">
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">${SOON}</p></div>
+        <div class="picks">${picks}</div>
+      </section>
+      <section id="compare" class="sec">
+        <h2 class="h2">Best ${t} compared</h2>
+        <div class="tdt-wrap">
+          <div class="tdt">
+            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>${rows}
+          </div>
+        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+      </section>
+      <section id="reviews" class="sec"><h2 class="h2">The best ${t}, reviewed</h2><div>${reviews}
+      </div></section>
+      <section id="faq" class="sec"><h2 class="h2">FAQs about ${t}</h2><div class="faq">
+          ${lfaq(`What are the best ${t}?`, true)}
+          ${lfaq(`Are there free ${t}?`)}
+          ${lfaq(`How do we rank ${t}?`)}</div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section class="abox">
+        <img class="avatar avatar-lg" src="/authors/photos/${au.slug}.jpg" alt="${au.name}" width="64" height="64" style="object-fit:cover">
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></span><span class="abox-b">${au.bio} <a href="/authors/${au.slug}/" style="color:inherit;text-underline-offset:3px">More from ${au.first}</a></span></div>
+      </section>
+      <section class="cta">
+        <div class="cta-t"><span class="cta-h">Built ${NOUN[cat]}?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <a class="btn cta-b" href="#">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      </section>
+    </main>
+    ${rail}
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic { renderVals() { return { yes: true }; } }
+</script>
+</body>
+</html>
+`;
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), html);
+  console.log('wrote', slug, '·', au.name, '·', t);
 }
