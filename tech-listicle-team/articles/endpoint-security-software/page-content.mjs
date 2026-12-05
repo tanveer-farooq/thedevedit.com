@@ -736,6 +736,6 @@ export default {
   "title": "Built an endpoint security tool?",
   "body": "Send it in. We review every submission against the same rubric. Listing is free.",
   "label": "Get your tool listed",
-  "href": "#"
+  "href": "/submit-a-tool/"
  }
 };

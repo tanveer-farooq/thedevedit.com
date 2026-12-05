@@ -186,7 +186,7 @@ const out = {
   also: { h2: alsoH2, items: also },
   choose: { h2: ch2, h2Muted: ch2m, steps },
   faqs,
-  cta: { title: ctaM[1], body: (ctaM[2] + ' ' + ctaM[3]).trim(), label: 'Get your tool listed', href: '#' }
+  cta: { title: ctaM[1], body: (ctaM[2] + ' ' + ctaM[3]).trim(), label: 'Get your tool listed', href: '/submit-a-tool/' }
 };
 for (const [k, v] of Object.entries({ seo_title: out.seo.title, meta_description: out.seo.description, canonical: out.seo.canonical })) if (!v) fail('frontmatter missing ' + k);
 fs.writeFileSync(outPath, `// Generated from ${inPath.split(/[\\/]/).slice(-2).join('/')} by final-to-content.mjs. Edit final.md, not this file.\nexport default ${JSON.stringify(out, null, 1)};\n`);

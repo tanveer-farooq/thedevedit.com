@@ -822,6 +822,6 @@ export default {
   "title": "Built an agentic AI platform?",
   "body": "Send it in. We review every submission against the same rubric. Listing is free.",
   "label": "Get your tool listed",
-  "href": "#"
+  "href": "/submit-a-tool/"
  }
 };

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a tool | TheDevEdit</title>
+<meta name="description" content="Suggest a tool for a TheDevEdit list. Listing is free, and every submission is reviewed against the same rubric as the rest of the list.">
+<link rel="canonical" href="https://thedevedit.com/submit-a-tool/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+  <style>
+    .st-form{display:grid;gap:16px;margin-top:20px}
+    .st-form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+    .st-form label span{font-weight:400;color:#6b6c5d}
+    .st-form input,.st-form textarea{font:inherit;font-size:15px;padding:10px 12px;border:1px solid #d6d4cc;border-radius:10px;background:#fff;color:#121212}
+    .st-form textarea{min-height:110px;resize:vertical}
+    .st-form input:focus,.st-form textarea:focus{outline:2px solid #121212;outline-offset:1px}
+    .st-form .in-btn{border:0;cursor:pointer;justify-self:start;margin-top:4px}
+    .st-err{color:#a12b1f;font-size:14px;margin:0}
+    .st-note{font-size:14px;color:#6b6c5d}
+  </style>
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Submit a tool" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// SUBMIT A TOOL</span>
+    <h1>Get your tool <span style="color:#6b6c5d">listed</span></h1>
+    <p class="in-dek">Listing is free. Tell us about the tool, and we will review it against the same rubric as every other tool on the list.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#how-it-works">How it works</a><a href="#submit">Submit your tool</a><a href="#what-next">What happens next</a><a href="#not-for-sale">What we do not sell</a></nav>
+    <main class="in-card">
+<section id="how-it-works"><h2>How it works</h2>
+<p>Every submission is reviewed against the same rubric as the rest of the list. We check the tool’s own pricing pages, documentation and changelog, the same way we check every tool we cover. Not every tool makes the cut, and a list holds at most seven tools.</p>
+<p>To help us review it quickly, send:</p>
+<ul><li>The tool’s name and website.</li><li>The list or category you think it fits.</li><li>Links to public pricing and documentation.</li><li>Your role at the company, if you work there.</li></ul></section>
+<section id="submit"><h2>Submit your tool</h2>
+<p>Fill in the form and press the button. It opens an email to <a href="{{ s.mail }}">{{ s.email }}</a> in your mail app with your answers filled in, so you can check it before you send it. If nothing opens, email us the same details directly.</p>
+<div class="st-form" id="st-form">
+  <label>Tool name<input id="st-name" type="text" autocomplete="off" required></label>
+  <label>Website<input id="st-site" type="url" placeholder="https://" required></label>
+  <label>List or category <span>For example, “API testing tools”</span><input id="st-list" type="text"></label>
+  <label>Pricing page<input id="st-price" type="url" placeholder="https://"></label>
+  <label>Documentation<input id="st-docs" type="url" placeholder="https://"></label>
+  <label>Your role <span>If you work at the company</span><input id="st-role" type="text"></label>
+  <label>Anything else we should know <span>Optional</span><textarea id="st-more"></textarea></label>
+  <sc-if value="{{ err }}" hint-placeholder-val="{{ false }}"><p class="st-err" role="alert">{{ err }}</p></sc-if>
+  <button type="button" class="in-btn" onClick="{{ send }}">Open email with my answers</button>
+  <p class="st-note">We do not store what you type here. Nothing is sent until you send the email yourself.</p>
+</div></section>
+<section id="what-next"><h2>What happens next</h2>
+<p>We read every submission. If the tool fits a list and scores well enough against its rubric, we add it the next time we update that list, and the page’s date changes. If it does not make the cut, it may still fit a list we publish later. We reply when we have a question about the tool.</p></section>
+<section id="not-for-sale"><h2>What we do not sell</h2>
+<p>Nobody can pay for a place on a list, a rank or a score, and vendors do not see a draft before it goes live. Read our <a href="/editorial-policy/">editorial policy</a> for how we choose and rank tools. For sponsorships, see <a href="/advertise/">Advertise with us</a>.</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null, err: '' };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  send() {
+    const d = this.state.d;
+    if (!d || !d.SITE.email) { this.setState({ err: 'Email is not set up yet. Please try again later.' }); return; }
+    const v = id => (document.getElementById(id) || {}).value?.trim() || '';
+    const name = v('st-name'), site = v('st-site');
+    if (!name || !site) { this.setState({ err: 'Please add the tool name and website.' }); return; }
+    this.setState({ err: '' });
+    const lines = [
+      'Tool name: ' + name,
+      'Website: ' + site,
+      'List or category: ' + (v('st-list') || '-'),
+      'Pricing page: ' + (v('st-price') || '-'),
+      'Documentation: ' + (v('st-docs') || '-'),
+      'My role: ' + (v('st-role') || '-'),
+      '',
+      v('st-more')
+    ];
+    location.href = 'mailto:' + d.SITE.email + '?subject=' + encodeURIComponent('Tool submission: ' + name) + '&body=' + encodeURIComponent(lines.join('\n').trim());
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('email') : {},
+      err: this.state.err,
+      send: () => this.send()
+    };
+  }
+}
+</script>
+</body>
+</html>
