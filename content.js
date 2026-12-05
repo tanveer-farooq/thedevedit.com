@@ -316,6 +316,7 @@ export const LOGOS = {
   Upwind: '/logos/upwind.png', Weaviate: '/logos/weaviate.png', 'Windows Terminal': '/logos/microsoft.png', Zimperium: '/logos/zimperium.svg',
   Zitadel: '/logos/zitadel.svg', Zscaler: '/logos/zscaler.png',
   Botpress: '/logos/botpress.png', Dify: '/logos/dify.svg', Gumloop: '/logos/gumloop.jpg', StackAI: '/logos/stackai.svg', Voiceflow: '/logos/voiceflow.png',
+  'Apache NetBeans': '/logos/apachenetbeanside.svg', 'Robot Framework Browser': '/logos/robotframework.svg',
 };
 
 // Category hub copy. The hub owns the broad category; it never publishes a full ranking of its own.
