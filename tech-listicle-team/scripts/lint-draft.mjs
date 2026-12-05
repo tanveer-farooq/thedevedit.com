@@ -226,6 +226,19 @@ if (!rv) fail('reviews', 'section missing'); else {
   for (let i = 1; i < tools.length; i++) { const a = tools[i - 1], b = tools[i]; const x = a.total ?? a.score, y = b.total ?? b.score; if (y > x + 1e-9) fail('ranking', `${b.name} (${y.toFixed(3)}) outscores ${a.name} (${x.toFixed(3)}) above it`); }
 }
 
+// ---- scores stay off the page (user, 2026-12-05): only review pages show a tool's score. On a tools list the
+// lead-line score, SCORE BREAKDOWN and the HOW WE EVALUATED rubric are internal data for the ranking check above;
+// no reader-facing text (frontmatter, dek, short answer, table, cards, FAQ) may carry a score or rubric points.
+{
+  const SCORE_TALK = /\b\d+(?:\.\d+)?\s*\/\s*10\b|\(\d+\.\d\)|full marks|\b(?:scores?|scored|scoring)\s+(?:\d|full|high|low|well|best|highest|lowest)|\btop scorer\b|highest[- ]scoring|\b(?:editorial|our|its|the top)\s+scores?\b|\bloses? (?:a |one |\d+ )?points?\b/i;
+  const visible = (fm + '\n' + text.replace(hwe || '\u0000', ''))
+    .replace(/\*\*\d+(?:\.\d+)? \/10\*\*(?: \(editorial score\))?/g, '') // lead-line score (internal)
+    .replace(/^\s*- \*\*SCORE BREAKDOWN:\*\*.*$/gm, ''); // per-criterion scores (internal)
+  for (const line of visible.split('\n')) for (const s of sentences(line)) {
+    if (SCORE_TALK.test(plain(s)) && !/sponsorship never changes|same rubric|risk scor|re-scor|CVSS|EPSS|security score|secure score/i.test(s)) fail('score on page', `scores show only on review pages; rank in words instead: "${short(s)}"`);
+  }
+}
+
 // ---- 1.7 also considered, 1.8 how to choose, 1.9 FAQ
 const ac = null; // Also considered no longer renders (user, 2026-11-15)
 // 1.7: the why-it-missed line is 20 words at most; one short cross-link sentence to the page that covers it is extra.

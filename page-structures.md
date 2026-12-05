@@ -46,9 +46,9 @@ These appear on several post types. Use the same wording and format each time.
 |---|---|
 | **Eyebrow label** | Small mono label, only where the type's section names one (for example `VERDICT`, `THE SHORT ANSWER`, `REVIEW · AI & LLMS`), written `SECTION NAME` with **no `//`** (user, 2026-11-15), for example `THE SHORT ANSWER`. In final.md the `// NAME` lines are only section markers for the converter. |
 | **Byline row** | Tools pages use the facts box instead (1.1). Other types: avatar, author name (see `tech-listicle-team/queue.md` rule 3), `Updated <MON DD, YYYY>`, read time and "reviewed from official docs and pricing" (alternatives also give the tool count and the date prices were checked). |
-| **Trust line** | Not used on any post type. The method and the disclosure sit in the "How we score" notes (1.3, 2.7, 3.10, 4.2) and the byline says "reviewed from official docs and pricing". |
+| **Trust line** | Not used on any post type. The method and the disclosure sit in the "How we rank" notes (1.3, 4.2), the review's "How we score" note (2.7) and the byline, which says "reviewed from official docs and pricing". |
 | **Updated date** | `UPDATED <MON DD, YYYY>` at the top of the page (in the facts box on tools pages). |
-| **Score** | One decimal out of 10 (`9.4 /10`). |
+| **Score** | **Only on review pages** (user, 2026-12-05), one decimal out of 10 (`9.4 /10`). A tool has one score, set by its review; `content.js` carries the same number. Tools, comparison and alternatives pages show **no tool scores in any form**: no rings, score columns, breakdowns, "full marks", "scores 9 on…", "(8.6/10)" in text, meta or JSON-LD. They rank tools with the internal rubric in research.md and explain the order in words. Link to the tool's review where one is live. |
 | **Price note** | Every price table ends with what was priced and when ("Prices checked by hand on Sep 26, 2026. Annual billing, entry paid plan."). |
 | **Terminal block** | Not on any current layout. Use one only for a real test run we did, never for sample results. |
 | **FAQ** | Keyword-led heading `FAQs about <topic>` (user, 2026-11-15, replaces "Questions people actually ask"), 4 to 5 questions as an accordion. Each answer opens with a one-sentence direct answer and runs 2 to 3 sentences, 60 words at most. |
@@ -106,14 +106,13 @@ White full-width band: text on the left, facts box on the right.
 - **H1**: serif, with `for <year>` in grey: "The 7 best AI tools for 2026"
 - **Dek**: 3 lines ideal, 4 at most on desktop.
   - About 30 to 40 words, never over 48 words or 290 characters.
-  - Says what the list covers (and leaves out) and how it was ranked.
+  - Says what the list covers (and leaves out) and how it was ranked ("ranked from vendor docs", never "scored").
 - **Facts box**:
 
   | Row | Example |
   |---|---|
   | Avatar, author and `UPDATED <MON DD, YYYY>` | Zaid Bin Ashraf, UPDATED NOV 14, 2026 |
   | Tools ranked | 7 |
-  | Top score | 9.6/10 |
   | Read time | 10 min |
   | Prices checked | Nov 14, 2026 |
 
@@ -121,7 +120,7 @@ White full-width band: text on the left, facts box on the right.
 
 - **Answer card**: white with a yellow left edge. Eyebrow `THE SHORT ANSWER`, then serif text with no H2.
   - 3 to 5 lines: 35 to 58 words, 370 characters at most.
-  - Names the #1 pick, its score and why, then "Pick X if…" for one or two other needs.
+  - Names the #1 pick and why (no score), then "Pick X if…" for one or two other needs.
 - **3 quick-pick cards**, same height and same content length:
 
   | Part | Limit |
@@ -135,7 +134,7 @@ White full-width band: text on the left, facts box on the right.
 
 - **H2: keyword-led**, `Best <topic> compared`, no eyebrow. Never `All 7 at a glance`. Beside it: "Tick up to 3 tools to compare side by side".
 - **Filter pills**: `All`, plus only the ones that split the tools (`Free tier`, `Self-hosted option`, `Business plan with SSO`).
-- **Sort**: `Our ranking`, `Score`, `Price, low to high`.
+- **Sort**: `Our ranking`, `Price, low to high`.
 - **Columns**, in this order:
 
   | Column | What it shows |
@@ -145,7 +144,6 @@ White full-width band: text on the left, facts box on the right.
   | Pricing | Entry paid plan in bold with its billing basis; a green `✓ Free tier` line, or a short grey note when free use has a condition |
   | Deployment | `Cloud`, `Self-hosted`, `Cloud (desktop app)` |
   | SSO | Most pages have it; `/ai-tools/` does not |
-  | Score | Bar plus the number (`9.6`) |
   | (button) | `Visit ↗` |
 
 - The whole tool cell links to that tool's review card.
@@ -153,19 +151,18 @@ White full-width band: text on the left, facts box on the right.
 - Empty state: "No tools match this filter."
 - **Notes under the table, 2 short blocks:**
   1. Price note: checked when, where, currency, billing basis and any exception.
-  2. **How we score:** each criterion with its weight · "Editorial scores from official docs and pricing, not hands-on tests." · what "We found no" means · "Vendors can't pay for a ranking. Some links earn us a commission."
+  2. **How we rank:** "we compare <criteria, no weights> from official docs and pricing, not hands-on tests." · what "We found no" means · "Vendors can't pay for a ranking. Some links earn us a commission."
 
 #### 1.4 The reviews (`#reviews`)
 
 **H2: keyword-led**, `The <N> best <topic>, reviewed`, no eyebrow. One white card per tool (`#tool-<id>`), in rank order. Everything about the tool sits inside its card:
 
-1. **Head**: logo or initials, `No. 01` with a yellow best-for tag, **H3 tool name** (serif), and the score in a ring (`9.6/10`)
+1. **Head**: logo or initials, `No. 01` with a yellow best-for tag, **H3 tool name** (serif). No score ring.
 2. **Summary strip** (tinted): the lead on the left, `Visit <Tool> ↗` on the right
 3. **Screenshot** with caption
 4. **Overview** (optional), 1 short paragraph
 5. **Labelled rows**: H4 label on the left, content on the right
 6. **Pros and Cons**: two boxes side by side, green and red tint
-7. **Score breakdown**: one tile per criterion, with label, score out of 10 and a bar
 
 **The lead** is one sentence of 15 to 24 words, 95 to 145 characters (2 to 3 lines). It opens with "<Tool> is" and gives a direct definition plus the main finding.
 
@@ -182,7 +179,7 @@ White full-width band: text on the left, facts box on the right.
 | Field (H4) | What to write | Limit |
 |---|---|---|
 | Overview (optional, no heading) | What the lead didn't say, such as a rename | 1 paragraph, 2 sentences, 45 words at most |
-| Why we picked it | The documented reasons it ranks here, tied to the criteria it scored best on | 2 to 3 sentences in 1 to 2 short paragraphs, 70 words at most |
+| Why we picked it | The documented reasons it ranks here, tied to the criteria where it is strongest, in words ("strongest on entry access", never "full marks" or "scores 9") | 2 to 3 sentences in 1 to 2 short paragraphs, 70 words at most |
 | Who it's for | The team or user type it suits | 1 sentence, 25 words at most |
 | Standout features | Bullets: feature name in bold, then what it does, from the vendor's docs | 3 to 5 bullets, 20 words at most each |
 | Integrations | "Integrations include A, B, C…" from the vendor's docs; allowed vendors only | 1 line, 4 to 8 names |
@@ -190,7 +187,6 @@ White full-width band: text on the left, facts box on the right.
 | Topic field (optional) | One extra field when the topic needs it, such as `Free plan` on a free-tools list | 1 line, or 2 to 4 bullets |
 | Pros | Documented strengths | 3 bullets, 12 words at most each |
 | Cons | Documented limits | 3 bullets, 12 words at most each |
-| Score breakdown | Per-criterion scores, same criteria and order for every tool; labels of 1 to 2 words | 1 tile per criterion (5 on `/ai-tools/`) |
 
 - **Length per tool:** about 180 to 260 words below the lead, with no free-form extra paragraphs.
 - **Say it once.** The lead, Why we picked it, Pros, Cons and the FAQ each add something new.
@@ -214,8 +210,10 @@ White full-width band: text on the left, facts box on the right.
   - **SCORE BREAKDOWN:** Criterion 9.5 · Criterion 9.0 · …
   ```
 
-- The full rubric (weights and scoring rules) and the tools that missed the list stay in research.md.
-- `TOOLS` data per tool (table and compare): `k, rank, rankLabel, name, bestFor, price, freeTier, freeLabel, deployment, sso, score, scoreLabel, priceSort, site`
+  The lead-line score (`**9.5 /10**`) and the `SCORE BREAKDOWN` line are **internal**: `lint-draft.mjs` checks the rubric math and the ranking order from them, and the page never shows them (user, 2026-12-05). The lint fails any other text that carries a score.
+
+- The full rubric (weights, scoring rules and every tool's scores) and the tools that missed the list stay in research.md. Nothing from it is published except the criteria names in "How we rank".
+- `TOOLS` data per tool (table and compare): `k, rank, rankLabel, name, bestFor, price, freeTier, freeLabel, deployment, sso, priceSort, site` (no `score` or `scoreLabel`)
 
 #### 1.5 FAQ (`#faq`)
 
@@ -243,7 +241,7 @@ White full-width band: text on the left, facts box on the right.
 
 - **Left (sticky)**: `ON THIS PAGE` (The short answer · the table H2 · The reviews · FAQ · Sources) and `JUMP TO TOOL` (ranked list)
 - **Right (sticky)**: the labelled sponsored slot ("Sponsorship never changes a rank, a score or a review.") and the newsletter box ("The Tuesday Table"). No sponsor box sits between the table and the reviews.
-- **Compare tray**: with 1 to 3 tools ticked, a bar shows `n/3`, the names, `Clear` and `Compare`. The side-by-side view shows best for, pricing, free tier, deployment, score and Visit site.
+- **Compare tray**: with 1 to 3 tools ticked, a bar shows `n/3`, the names, `Clear` and `Compare`. The side-by-side view shows best for, pricing, free tier, deployment and Visit site.
 - **Links**: Visit buttons use `rel="sponsored noopener"`; source links use `rel="noopener"`. Both open in a new tab.
 
 #### 1.8 Layout and look
@@ -258,7 +256,7 @@ White full-width band: text on the left, facts box on the right.
 | Body and labels | BDO Grotesk for body (about 15 to 16px), Space Mono for labels and tags, JetBrains Mono for numbers |
 | Up to 1100px | Left sidebar hidden; facts box moves under the dek |
 | Up to 860px | One column; right sidebar moves below the content |
-| Up to 620px | 16px side padding; row labels stack above their content; Pros and Cons stack; score tiles go 2 per row |
+| Up to 620px | 16px side padding; row labels stack above their content; Pros and Cons stack |
 
 ---
 
@@ -405,7 +403,7 @@ Reference: **`/cursor-vs-github-copilot/`** (live page, "Duel" layout, user 2026
 1. Header: breadcrumb, label, H1, dek, byline (3.1)
 2. Duel card (3.2)
 3. Verdict card (3.3)
-4. One white sheet holding, in order: At a glance (3.4) · Overview (3.5) · Feature by feature (3.6) · Pricing (3.7) · Strengths and weaknesses (3.8) · Who should choose which (3.9) · Scores (3.10) · FAQ (3.11)
+4. One white sheet holding, in order: At a glance (3.4) · Overview (3.5) · Feature by feature (3.6) · Pricing (3.7) · Strengths and weaknesses (3.8) · Who should choose which (3.9) · FAQ (3.11). No Scores section (removed 2026-12-05).
 5. About the author + "compare more" link box (3.12)
 
 Layout, type and colour are in 3.13.
@@ -415,12 +413,12 @@ Layout, type and colour are in 3.13.
 - **Breadcrumb**: `Home › <Category> › <Tool A> vs <Tool B>`
 - **Label** (blue): `COMPARISON · <CATEGORY>`
 - **H1**: `Cursor vs GitHub Copilot 2026`
-- **Dek**: 28 to 36 words: "<A> vs <B> compared from official docs and pricing pages: <4 to 5 topics>, with weighted scores."
+- **Dek**: 28 to 36 words: "<A> vs <B> compared from official docs and pricing pages: <4 to 5 topics>, so you can pick the right tool for your team."
 - **Byline**: avatar, author name (see `tech-listicle-team/queue.md` rule 3), `Updated <MON DD, YYYY> · <n> min read · reviewed from official docs and pricing`
 
 #### 3.2 Duel card (`.duel`)
 
-- Two halves with a `vs` badge between them. Each half: logo or initials, tool name (serif), score ring, `Read review →` (when the review is live)
+- Two halves with a `vs` badge between them. Each half: logo or initials, tool name (serif), `Read review →` (when the review is live). No score ring: the score lives on the review.
 - **Feature wins** strip along the bottom: a bar split three ways and `<n> <A> · <n> tied · <n> <B>`, counted from the Winner lines in 3.6
 
 #### 3.3 Verdict (`#verdict`)
@@ -430,7 +428,7 @@ White card with a yellow left edge. Label `VERDICT`, then one serif paragraph of
 #### 3.4 At a glance (`#glance`)
 
 - **H2**: `At a glance`
-- A table with the two tools as columns, 8 to 10 rows. Fixed rows: `Pricing from` · `Free tier` · `Team plan` · `Enterprise plan` · `Deployment` · `SSO`. Then 2 to 3 topic rows (`Cloud agent`, `Code review`), and last, `Score` (`8.4/10`).
+- A table with the two tools as columns, 8 to 10 rows. Fixed rows: `Pricing from` · `Free tier` · `Team plan` · `Enterprise plan` · `Deployment` · `SSO`. Then 2 to 3 topic rows (`Cloud agent`, `Code review`). No `Score` row.
 - Cells are short: about 2 to 6 words.
 
 #### 3.5 Overview (`#overview`)
@@ -462,12 +460,9 @@ White card with a yellow left edge. Label `VERDICT`, then one serif paragraph of
 - **H2**: `Who should choose which`
 - Two cards side by side: logo and H3 `Choose <Tool> if`, then one sentence of 10 to 20 words
 
-#### 3.10 Scores (`#scores`)
+#### 3.10 Scores (removed)
 
-- **H2**: `Scores`
-- One row per criterion: name with its weight (`Agent workflows 25%`), then each tool's score with a bar; the higher score's bar is dark
-- 5 to 6 criteria, weights adding up to 100%, and a `Total 100%` row with both scores (`8.4/10`)
-- Under it: "How we score: we rate each tool 1 to 10 per criterion from official docs and pricing pages, then apply the weights."
+- Removed on 2026-12-05 (user): comparisons show no scores. The criteria and weights stay in research.md; the Feature by feature Winner lines and Who should choose which carry the verdict.
 
 #### 3.11 FAQ (`#faq`)
 
@@ -484,7 +479,7 @@ White card with a yellow left edge. Label `VERDICT`, then one serif paragraph of
 | Part | Rule |
 |---|---|
 | Width | One centred column, 1120px |
-| Duel card | White, 24px corners, soft shadow; 72px logos; score rings 96px |
+| Duel card | White, 24px corners, soft shadow; 72px logos |
 | Sheet | One white card; each section is separated by a thin black rule; H2 34px serif |
 | Tables | Label column on the left, one column per tool; thin dividers, black rule under the header |
 | Winner line | A small yellow `WINNER` pill, then the winner |
@@ -505,7 +500,7 @@ Reference: **`/pinecone-alternatives/`** (live page, "Switch" layout, user 2026-
 ### Page title and meta
 
 - `<title>`: `Best <Tool> alternatives | TheDevEdit`
-- Meta description: the count, what they were scored on and when
+- Meta description: the count, what they were ranked on and when (no scores)
 - `robots`: `noindex` until the user says otherwise; `canonical` is the page URL
 - JSON-LD: `Article` and `FAQPage` (same text as the visible FAQ)
 - H1: `The <N> best <Tool> alternatives for <year>` (N equals the number of tools reviewed, at most 7)
@@ -534,26 +529,26 @@ Layout, type and colour are in 4.9.
 #### 4.2 Switching from card (`#compare`)
 
 One white card, 3 parts:
-- **Left, the tool you are leaving**: `SWITCHING FROM`, logo, name, score ring, then 2 rows: `Best for` and `Pricing & free access` (price on top, free tier or trial underneath)
+- **Left, the tool you are leaving**: `SWITCHING FROM`, logo, name (no score ring), then 2 rows: `Best for` and `Pricing & free access` (price on top, free tier or trial underneath)
 - **Middle**: an arrow
-- **Right, the comparison table**: a real `<table>` whose caption is the H2 `<Tool> alternatives compared`. Columns: `Rank` · `Tool` (logo, name, "Best for …" underneath, links to its listing) · `Pricing & free access as of <Mon YYYY>` (price on top, free tier or trial as a grey line under it) · `Score`. No other columns.
-- **Bottom strip, 3 short notes**: the price check (when, where, currency, what was priced) · "How we score:" each criterion with its weight · "Vendors can't pay for a ranking. Some links earn us a commission."
+- **Right, the comparison table**: a real `<table>` whose caption is the H2 `<Tool> alternatives compared`. Columns: `Rank` · `Tool` (logo, name, "Best for …" underneath, links to its listing) · `Pricing & free access as of <Mon YYYY>` (price on top, free tier or trial as a grey line under it). No other columns, and no `Score` column.
+- **Bottom strip, 3 short notes**: the price check (when, where, currency, what was priced) · "How we rank: we compare <criteria, no weights> from official docs and pricing." · "Vendors can't pay for a ranking. Some links earn us a commission."
 
 #### 4.3 The short answer (`#answer`) and quick picks
 
-- White card with a yellow left edge. Label `THE SHORT ANSWER`, then 2 short serif paragraphs, 40 to 50 words in all: the best alternative with its score and why, then "Pick X for… or Y for…"
+- White card with a yellow left edge. Label `THE SHORT ANSWER`, then 2 short serif paragraphs, 40 to 50 words in all: the best alternative and why (no score), then "Pick X for… or Y for…"
 - **3 quick-pick cards**, same height: label (`BEST OVERALL`, `BEST FOR .NET TEAMS`, 20 characters at most), logo + name, a why line of 45 to 60 characters, `Visit site ↗` and `Review →`
 
 #### 4.4 The reviewed alternatives (`#reviews`)
 
-- **H2** (centred): `The <N> best <Tool> alternatives, reviewed`, with the note "Scores shown are editorial scores." under it
+- **H2** (centred): `The <N> best <Tool> alternatives, reviewed`
 - **One open listing per tool** (`#alt-<id>`), in rank order, separated by thin black rules. Nothing is collapsed (user, 2026-11-30):
   1. Big rank number (`01`), logo, blue best-for label
-  2. **H3 tool name** (serif) and score (`9.7/10`)
-  3. **Opening summary**: 70 to 90 words in 2 serif paragraphs of up to 45 words each, written to be quoted on its own. Paragraph 1: what the tool is, that it is an alternative to <Tool>, who it suits. Paragraph 2: "As of <Mon YYYY>", one price or capability fact, one limitation. All facts come from the tool's own fields below.
+  2. **H3 tool name** (serif). No score.
+  3. **Opening summary**: 70 to 90 words in 2 serif paragraphs of up to 45 words each, written to be quoted on its own. Paragraph 1: what the tool is, that it is an alternative to <Tool>, who it suits, and its rank ("ranking #2 of 7 <Tool> alternatives on our rubric", no score). Paragraph 2: "As of <Mon YYYY>", one price or capability fact, one limitation. All facts come from the tool's own fields below.
   4. **Switch if** / **Stay with <Tool> if**: one sentence each, 25 words at most. The "stay with" line is required for every tool.
   5. `Visit <Tool> ↗`
-  6. **Fact sheet**, labels left and text right, using the fields and limits in 1.4: Why we picked it · Who it's for · Standout features · Integrations · Pricing · Pros · Cons · Score breakdown (each criterion and its score, inline)
+  6. **Fact sheet**, labels left and text right, using the fields and limits in 1.4: Why we picked it · Who it's for · Standout features · Integrations · Pricing · Pros · Cons. No score breakdown.
 
 #### 4.5 Why teams look for alternatives (`#why`)
 
@@ -562,9 +557,9 @@ One white card, 3 parts:
 
 #### 4.6 How we evaluated (`#method`)
 
-- **H2**: `<N> <Tool> alternatives, one published rubric`
+- **H2**: `<N> <Tool> alternatives, one set of criteria`
 - A lead paragraph of up to 35 words: when the docs and pricing pages were read, and that no tool was installed, run or benchmarked
-- One row per criterion (5 rows): name · weight · the scoring rule ("10 = all five, minus 1 each not found")
+- One row per criterion (5 rows): name · what we check ("Checks for SSO, RBAC, audit logs…"). No weights or scoring arithmetic; those stay in research.md.
 
 #### 4.7 FAQ (`#faq`)
 
@@ -597,7 +592,8 @@ One white card, 3 parts:
 - [ ] Every price has a "checked <date>" or "as of <month year>" note
 - [ ] The meta description is filled in and the canonical is the page's own URL
 - [ ] Every test claim (steps, timings, flaky counts) comes from a real run. Never invent test results.
-- [ ] Scores use the category's standard criteria and weights
+- [ ] Scores appear only on review pages, and match the tool's rating in `content.js`. Tools, comparison and alternatives pages carry no score in body, meta or JSON-LD.
+- [ ] Review scores use the category's standard criteria and weights
 - [ ] The page follows its reference page (section 1, 2, 3 or 4), including the layout markup, and has no trust line
 - [ ] Sponsored blocks are labelled and sit outside rankings and verdicts
 - [ ] Cross-links: list ↔ review ↔ comparison ↔ alternatives for every tool that has those pages

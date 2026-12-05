@@ -1231,6 +1231,7 @@ These rules override the order of work above where they differ. The gate itself 
    - `lint.md` (`scripts/lint-draft.mjs`) covers:
      - structure, field order and every length cap in page-structures.md section 0 and 1.6
      - rubric math, rounding and ranking order
+     - no score on the page: only review pages show a tool's score (user, 2026-12-05); a tools list, alternatives page or comparison with a score in any reader-facing text fails
      - excluded-vendor names and domains
      - em dashes, banned words and pending links to live pages
      - the converter dry run

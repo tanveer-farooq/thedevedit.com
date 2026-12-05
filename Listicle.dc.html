@@ -134,7 +134,7 @@
             <span style="margin-top:8px"><span style="color:#68d08b">$</span> <span style="display:inline-block;width:7px;height:14px;background:#edebe6;vertical-align:text-bottom"></span></span>
           </div>
         </div>
-        <p style="margin:0;font-size:16px;line-height:26px;color:#4D4D4D">Each tool was scored on stability, authoring speed, browser coverage, CI fit and price at 10 parallel runs. Full method on <a href="/how-we-test/" style="color:#121212;text-underline-offset:3px">How we test</a>.</p>
+        <p style="margin:0;font-size:16px;line-height:26px;color:#4D4D4D">Each tool was ranked on stability, authoring speed, browser coverage, CI fit and price at 10 parallel runs. Full method on <a href="/how-we-test/" style="color:#121212;text-underline-offset:3px">How we test</a>.</p>
       </section>
 
       <section id="compare" style="display:flex;flex-direction:column;gap:18px">
@@ -161,18 +161,17 @@
             Sort
             <select value="{{ sort }}" onChange="{{ onSort }}" style="height:32px;padding:0 8px;border:1px solid #D3D2CD;background:#fff;font:inherit;font-size:13px;color:#121212">
               <option value="rank">Our ranking</option>
-              <option value="rating">Rating</option>
               <option value="price">Price, low to high</option>
             </select>
           </label>
         </div>
         <div style="border:1px solid #D3D2CD;background:#fff;overflow-x:auto">
           <div style="min-width:820px;font-size:14px;line-height:20px">
-            <div style="display:grid;grid-template-columns:36px minmax(170px,1.6fr) minmax(140px,1.3fr) minmax(150px,1.3fr) 90px minmax(110px,1fr) 64px 64px;background:#F5F4F0;border-bottom:1px solid #D3D2CD;align-items:center">
-              <span></span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">TOOL</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">BEST FOR</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">PRICING</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666;white-space:nowrap">FREE TIER</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">DEPLOYMENT</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">SCORE</span><span></span>
+            <div style="display:grid;grid-template-columns:36px minmax(170px,1.6fr) minmax(140px,1.3fr) minmax(150px,1.3fr) 90px minmax(110px,1fr) 64px;background:#F5F4F0;border-bottom:1px solid #D3D2CD;align-items:center">
+              <span></span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">TOOL</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">BEST FOR</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">PRICING</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666;white-space:nowrap">FREE TIER</span><span style="padding:12px 14px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#666">DEPLOYMENT</span><span></span>
             </div>
             <sc-for list="{{ rows }}" as="r" hint-placeholder-count="10">
-              <div style="display:grid;grid-template-columns:36px minmax(170px,1.6fr) minmax(140px,1.3fr) minmax(150px,1.3fr) 90px minmax(110px,1fr) 64px 64px;border-bottom:1px solid #ebeae5;align-items:center" style-hover="background:#fafaf7">
+              <div style="display:grid;grid-template-columns:36px minmax(170px,1.6fr) minmax(140px,1.3fr) minmax(150px,1.3fr) 90px minmax(110px,1fr) 64px;border-bottom:1px solid #ebeae5;align-items:center" style-hover="background:#fafaf7">
                 <span style="padding:14px 0 14px 14px;display:flex"><input type="checkbox" checked="{{ r.isSelected }}" onChange="{{ r.onToggle }}" style="width:15px;height:15px;accent-color:#121212;cursor:pointer;margin:0"></span>
                 <a href="#tool-{{ r.id }}" style="padding:14px;display:flex;align-items:center;gap:10px;color:#121212;text-decoration:none">
                   <span style="font-family:'Pixelify Sans',monospace;font-size:14px;color:#7f806f;width:18px">{{ r.rankLabel }}</span>
@@ -186,7 +185,6 @@
                   <sc-if value="{{ r.noFree }}" hint-placeholder-val="{{ false }}"><span style="color:#666">Trial only</span></sc-if>
                 </span>
                 <span style="padding:14px;color:#4D4D4D">{{ r.deployment }}</span>
-                <span style="padding:14px"><span style="font-family:'JetBrains Mono',monospace;font-weight:500">{{ r.score }}</span><span style="color:#999;font-size:12px">/10</span></span>
                 <span style="padding:14px;text-align:right"><a href="#" rel="sponsored" style="display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:500;color:#121212;white-space:nowrap;text-underline-offset:3px">Visit {{ r.icUp }}</a></span>
               </div>
             </sc-for>
@@ -227,7 +225,6 @@
                 <p style="margin:0;font-size:16px;line-height:25px;color:#4D4D4D;text-wrap:pretty">{{ t.summary }}</p>
               </div>
               <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
-                <span style="font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:500">{{ t.score }}<span style="font-size:12px;color:#999">/10</span></span>
                 <a href="#" rel="sponsored" style="height:36px;padding:0 14px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap" style-hover="background:#3C3C3C;color:#fff">Visit {{ t.name }} {{ t.icUp }}</a>
               </div>
             </div>
@@ -413,7 +410,6 @@
               <div style="padding:14px 20px;border-bottom:1px solid #ebeae5;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.06em;color:#7f806f">OUR TEST</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;line-height:21px">{{ c.pass }} passed · {{ c.median }} · {{ c.flaky }} flaky</span></div>
               <div style="padding:14px 20px;border-bottom:1px solid #ebeae5;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.06em;color:#c0584f">LIMITATIONS</span><span style="font-size:14px;line-height:21px">{{ c.limits }}</span></div>
               <div style="padding:16px 20px;display:flex;justify-content:space-between;align-items:center;margin-top:auto">
-                <span style="font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:500">{{ c.score }}<span style="font-size:12px;color:#999">/10</span></span>
                 <a href="#" rel="sponsored" style="height:34px;padding:0 12px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:13px;font-weight:500;text-decoration:none">Visit site</a>
               </div>
             </div>

@@ -24,7 +24,7 @@ const ini = n => n.replace(/[^A-Za-z0-9 ]/g, '').split(' ').map(w => w[0]).join(
 const RAW = {
   ai: [
     ['AI tools', 'AI tools like ChatGPT', 'Free AI tools', 'AI agents', 'AI automation tools', 'Agentic AI platforms', 'AI coding assistants', 'Vector databases', 'AI agent builders', 'Open source LLMs', 'AI productivity tools', 'AI governance tools'],
-    [['Claude Code', 'Terminal coding agent with strong multi-file edits', 7.5], ['GitHub Copilot', 'In-editor completions and chat, widest IDE support', 8.1], ['Cursor', 'AI-first code editor built on VS Code', 8.4], ['Pinecone', 'Managed vector database for production search', 8.5], ['LangChain', 'Framework for chaining LLM calls and tools', 8.1], ['Ollama', 'Run open models locally with one command', 8.6]],
+    [['Claude Code', 'Terminal coding agent with strong multi-file edits', 8.8], ['GitHub Copilot', 'In-editor completions and chat, widest IDE support', 8.5], ['Cursor', 'AI-first code editor built on VS Code', 8.4], ['Pinecone', 'Managed vector database for production search', 8.5], ['LangChain', 'Framework for chaining LLM calls and tools', 8.6], ['Ollama', 'Run open models locally with one command', 8.4]],
     ['LangChain', 'GitHub Copilot', 'Pinecone'],
     [['cursor', 'github-copilot'], ['chroma', 'pinecone']],
   ],
@@ -48,7 +48,7 @@ const RAW = {
   ],
   data: [
     ['ETL tools', 'Data integration tools', 'Data visualization tools', 'Data governance tools', 'Database software', 'Data replication software'],
-    [['Fivetran', 'Managed connectors for 500+ sources', 8.6], ['dbt', 'SQL transformations with tests and docs', 9.0], ['Airbyte', 'Open-source ELT with a large connector catalog', 8.3], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', 8.8], ['PostgreSQL', 'The default open-source relational database', 9.2], ['Tableau', 'Drag-and-drop dashboards for analysts', 8.1]],
+    [['Fivetran', 'Managed connectors for 500+ sources', 8.6], ['dbt', 'SQL transformations with tests and docs', 9.0], ['Airbyte', 'Open-source ELT with a large connector catalog', 8.3], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', 8.8], ['PostgreSQL', 'The default open-source relational database', 9.7], ['Tableau', 'Drag-and-drop dashboards for analysts', 8.1]],
     ['Fivetran', 'Tableau', 'Snowflake'],
     [['airbyte', 'fivetran'], ['bigquery', 'snowflake']],
   ],
@@ -60,7 +60,7 @@ const RAW = {
   ],
   'it-management': [
     ['Remote desktop software', 'MDM software', 'RMM software', 'Virtualization software', 'IT asset management software', 'Help desk software'],
-    [['TeamViewer', 'Cross-platform remote access and support', 8.2], ['AnyDesk', 'Fast, lightweight remote desktop', 8.4], ['Jamf', 'Apple device management for business', 8.9], ['NinjaOne', 'RMM and patching for MSPs and IT teams', 8.7], ['VMware Workstation', 'Desktop virtualization for Windows and Linux', 8.1], ['Freshservice', 'ITSM help desk with asset tracking', 8.3]],
+    [['TeamViewer', 'Cross-platform remote access and support', 8.2], ['AnyDesk', 'Fast, lightweight remote desktop', 8.4], ['Jamf', 'Apple device management for business', 8.4], ['NinjaOne', 'RMM and patching for MSPs and IT teams', 8.7], ['VMware Workstation', 'Desktop virtualization for Windows and Linux', 8.1], ['Freshservice', 'ITSM help desk with asset tracking', 8.3]],
     ['TeamViewer', 'Jamf', 'ServiceNow'],
     [['anydesk', 'teamviewer'], ['jamf', 'kandji']],
   ],
@@ -85,7 +85,7 @@ export const ITEMS = [];
 for (const [cat, [lists, reviews, alts, comps]] of Object.entries(RAW)) {
   lists.forEach((t, i) => ITEMS.push({ type: 'tools', cat, topic: t, title:`Best ${t.replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())}`, summary: `${7 + (i % 4)} tools ranked after hands-on testing.`, url: `/${slug(t)}/`, date: DATES[i % 8] }));
   reviews.forEach(([n, d, r], i) => ITEMS.push({ type: 'reviews', cat, title: n, tool: n, logo: ini(n), summary: d, rating: r.toFixed(1), url: `/${slug(n)}-review/`, date: DATES[(i + 2) % 8] }));
-  alts.forEach((n, i) => ITEMS.push({ type: 'alternatives', cat, title: `${n} alternatives`, tool: n, logo: ini(n), summary: `${6 + i} replacements, with migration notes.`, url: `/${slug(n)}-alternatives/`, date: DATES[(i + 1) % 8] }));
+  alts.forEach((n, i) => ITEMS.push({ type: 'alternatives', cat, title: `${n} alternatives`, tool: n, logo: ini(n), summary: '7 replacements, with migration notes.', url: `/${slug(n)}-alternatives/`, date: DATES[(i + 1) % 8] }));
   comps.forEach(([a, b], i) => { const [x, y] = [a, b].sort(); ITEMS.push({ type: 'compare', cat, title: `${pretty(x)} vs ${pretty(y)}`, summary: 'Same tests, side by side, one verdict.', url: `/${x}-vs-${y}/`, date: DATES[(i + 3) % 8], la: ini(pretty(x)), lb: ini(pretty(y)) }); });
 }
 // Real, published articles: they link to their own page and override the placeholder summary and date.
@@ -152,6 +152,25 @@ const LIVE = {
   '/lastpass-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
   '/okta-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
   '/browserstack-alternatives/': { summary: '7 BrowserStack alternatives scored from official docs.', date: 'Dec 5' },
+  // Placeholder alternatives: live pages in the Switch layout, content coming soon.
+  '/docker-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/vs-code-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/bluestacks-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/cypress-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/selenium-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/postman-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/datadog-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/pagerduty-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/jenkins-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/fivetran-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/tableau-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/snowflake-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/teamviewer-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/jamf-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/servicenow-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/notion-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/jira-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/confluence-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
 };
 ITEMS.forEach(i => { i.href = LIVE[i.url] ? i.url : (SAMPLE[i.type] || '#'); if (LIVE[i.url]) Object.assign(i, LIVE[i.url], { live: true, pub: Object.keys(LIVE).indexOf(i.url) }); if (ALSO[i.url]) i.also = ALSO[i.url]; });
 
