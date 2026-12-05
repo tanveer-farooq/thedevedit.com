@@ -174,7 +174,7 @@ class Component extends DCLogic {
       cons: ['No real iOS or Android devices','Needs engineers to write and maintain tests','Component testing is still experimental'],
       scores: [['Stability','30%',9.8],['Authoring speed','20%',8.6],['Browser coverage','20%',9.2],['CI fit','15%',9.6],['Price at scale','15%',9.5]].map(s=>({ k:s[0], w:s[1], v:s[2], pct:(s[2]*10)+'%' })),
       plans: [{ n:'FRAMEWORK', p:'$0', d:'Apache 2.0. Every feature, every browser.' },{ n:'CI RUNNERS', p:'~$40/mo', d:'Our estimate for 10 workers on GitHub Actions at 200 runs a month.' },{ n:'CLOUD GRID', p:'From $15/mo', d:'Optional. Any Playwright-compatible grid for more browsers or devices.' }],
-      alts: [['Cy','Cypress','Best for front-end teams who want an interactive runner',8.7],['Tm','TestMu AI','Best for AI-written tests and real devices at scale',9.1],['Se','Selenium','Best for Java and C# teams with existing grids',8.2],['Wd','WebdriverIO','Best for Node.js teams testing web and mobile',7.4]].map(a=>({ i:a[0], n:a[1], d:a[2], s:a[3] })),
+      alts: [['Cy','Cypress','Best for front-end teams who want an interactive runner',8.7],['Se','Selenium','Best for Java and C# teams with existing grids',8.2],['Wd','WebdriverIO','Best for Node.js teams testing web and mobile',7.4]].map(a=>({ i:a[0], n:a[1], d:a[2], s:a[3] })),
       specs: [['Pricing','Free, open source'],['License','Apache 2.0'],['Deployment','Self-hosted'],['Languages','TS, JS, Python, Java, .NET'],['Browsers','Chromium, Firefox, WebKit'],['Maintainer','Microsoft'],['First release','2020']].map(s=>({ k:s[0], v:s[1] }))
     };
   }

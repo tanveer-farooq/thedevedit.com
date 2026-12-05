@@ -11,8 +11,6 @@
 <body>
 <x-dc>
 <helmet>
-  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
-  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
   <script src="/image-slot.js"></script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
   <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
@@ -74,7 +72,7 @@
           </span>
           <span style="display:inline-flex;align-items:center;height:24px;padding:0 8px;background:#FFCD00;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.04em">TOP POST</span>
         </div>
-        <h1 style="margin:0;font-size:clamp(38px,5.2vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.04em;text-wrap:balance">The 10 best automation testing tools <span style="color:#7f806f">for 2026</span></h1>
+        <h1 style="margin:0;font-size:clamp(38px,5.2vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.04em;text-wrap:balance">The 9 best automation testing tools <span style="color:#7f806f">for 2026</span></h1>
         <p style="margin:0;font-size:19px;line-height:30px;color:#4D4D4D;max-width:680px;text-wrap:pretty">We wrote the same 50-step checkout suite in every tool, ran it on three browsers, and checked every price by hand. Here is what held up.</p>
         <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:6px">
           <img src="/authors/photos/sameer-misger.jpg" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:50%;object-fit:cover;flex-shrink:0">
@@ -84,7 +82,7 @@
           </div>
         </div>
         <div style="display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:1px solid #D3D2CD;background:#fff;font-size:13px;line-height:20px;color:#4D4D4D">
-          <span style="flex-shrink:0;margin-top:2px;color:#121212"><x-import component-from-global-scope="TestMuAIDesignSystem_679a62.Icon" name="ShieldCheck" size="16" hint-size="16px,16px"></x-import></span>
+          <span style="flex-shrink:0;margin-top:2px;color:#121212"><x-import component-from-global-scope="TheDevEditDesignSystem.Icon" name="ShieldCheck" size="16" hint-size="16px,16px"></x-import></span>
           <span>We test every tool ourselves, and vendors cannot pay for a ranking. Some links earn us a commission. <a href="/how-we-test/" style="color:#121212;text-underline-offset:3px">How we test</a></span>
         </div>
       </section>
@@ -92,7 +90,7 @@
       <section id="summary" style="display:flex;flex-direction:column;gap:20px">
         <div style="background:#121212;color:#fff;padding:28px 28px 26px;display:flex;flex-direction:column;gap:12px">
           <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;color:#b5b89a">// THE SHORT ANSWER</span>
-          <p style="margin:0;font-size:20px;line-height:31px;font-weight:400;letter-spacing:-.01em;text-wrap:pretty"><strong style="font-weight:600">Playwright</strong> is the best automation testing tool for most teams that write code: free, fast and stable across Chromium, Firefox and WebKit. Pick <strong style="font-weight:600">Katalon</strong> if testers need low-code. Pick <strong style="font-weight:600">TestMu AI</strong> if you need AI-written tests and thousands of parallel browsers.</p>
+          <p style="margin:0;font-size:20px;line-height:31px;font-weight:400;letter-spacing:-.01em;text-wrap:pretty"><strong style="font-weight:600">Playwright</strong> is the best automation testing tool for most teams that write code: free, fast and stable across Chromium, Firefox and WebKit. Pick <strong style="font-weight:600">Katalon</strong> if testers need low-code.</p>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
           <sc-for list="{{ quickPicks }}" as="q" hint-placeholder-count="3">
@@ -157,7 +155,7 @@
             </sc-for>
           </div>
           <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:#666">
-            <x-import component-from-global-scope="TestMuAIDesignSystem_679a62.Icon" name="SortDescending" size="16" hint-size="16px,16px"></x-import>
+            <x-import component-from-global-scope="TheDevEditDesignSystem.Icon" name="SortDescending" size="16" hint-size="16px,16px"></x-import>
             Sort
             <select value="{{ sort }}" onChange="{{ onSort }}" style="height:32px;padding:0 8px;border:1px solid #D3D2CD;background:#fff;font:inherit;font-size:13px;color:#121212">
               <option value="rank">Our ranking</option>
@@ -346,7 +344,7 @@
           <span style="font-size:24px;line-height:30px;font-weight:500;letter-spacing:-.02em">Built a testing tool?</span>
           <span style="font-size:15px;line-height:23px">Send it in. We review every submission with the same suite. Listing is free.</span>
         </div>
-        <a href="#" style="height:44px;padding:0 18px;display:inline-flex;align-items:center;gap:8px;background:#121212;color:#fff;font-size:14px;font-weight:500;text-decoration:none" style-hover="background:#3C3C3C;color:#fff">Get your tool listed <x-import component-from-global-scope="TestMuAIDesignSystem_679a62.Icon" name="ArrowRightLine" size="14" hint-size="14px,14px"></x-import></a>
+        <a href="#" style="height:44px;padding:0 18px;display:inline-flex;align-items:center;gap:8px;background:#121212;color:#fff;font-size:14px;font-weight:500;text-decoration:none" style-hover="background:#3C3C3C;color:#fff">Get your tool listed <x-import component-from-global-scope="TheDevEditDesignSystem.Icon" name="ArrowRightLine" size="14" hint-size="14px,14px"></x-import></a>
       </section>
     </main>
 
@@ -394,7 +392,7 @@
             <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em;color:#7f806f">// SIDE BY SIDE</span>
             <span style="font-size:20px;font-weight:500;letter-spacing:-.02em">{{ selNames }}</span>
           </div>
-          <button type="button" onClick="{{ closeCompare }}" style="width:36px;height:36px;border:1px solid #D3D2CD;background:#fff;cursor:pointer;display:grid;place-items:center"><x-import component-from-global-scope="TestMuAIDesignSystem_679a62.Icon" name="X" size="16" hint-size="16px,16px"></x-import></button>
+          <button type="button" onClick="{{ closeCompare }}" style="width:36px;height:36px;border:1px solid #D3D2CD;background:#fff;cursor:pointer;display:grid;place-items:center"><x-import component-from-global-scope="TheDevEditDesignSystem.Icon" name="X" size="16" hint-size="16px,16px"></x-import></button>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#D3D2CD;border-bottom:1px solid #D3D2CD">
           <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
@@ -426,10 +424,6 @@ const TOOLS = [
     summary:'The fastest, most stable framework we tested. Auto-waiting removed every flaky step in our suite without a single manual wait.',
     whoFor:'Engineering teams who want tests in the same repo and language as the app.', standout:'Trace viewer: every failed run opens as a step-by-step replay with DOM, network and console.', pricingDetail:'Free and open source. You pay for CI minutes or a cloud grid if you need one.', limits:'No real mobile devices. Needs engineers to write and maintain tests.',
     pass:'50/50', median:'38s', flaky:0, authoring:'2h 40m' },
-  { id:'testmu', name:'TestMu AI', initial:'Tm', bestFor:'Best for enterprise scale', bestForShort:'AI authoring at scale', score:9.1, price:'From $15/mo', priceSort:15, freeTier:true, oss:false, deployment:'Cloud', langs:'Plain English, plus Selenium, Playwright and Cypress code',
-    summary:'Writes tests from plain-English steps and runs them across 3,000+ browsers and real devices. Our suite ran in parallel in under a minute.',
-    whoFor:'QA teams at scale who need AI-written tests, real devices and heavy parallel runs.', standout:'KaneAI turns a plain-English flow into a runnable test, then heals it when the UI changes.', pricingDetail:'Free tier. Paid plans from $15/mo. Enterprise pricing for parallel runs and real devices.', limits:'Most value comes on paid tiers. AI-written steps still need a human review.',
-    pass:'50/50', median:'52s', flaky:0, authoring:'55m' },
   { id:'cypress', name:'Cypress', initial:'Cy', bestFor:'Best for front-end devs', bestForShort:'Front-end developers', score:8.7, price:'Free · Cloud from $67/mo', priceSort:0.5, freeTier:true, oss:true, deployment:'Self-hosted + cloud', langs:'JavaScript, TypeScript',
     summary:'The best local developer experience in the list. Time-travel debugging makes writing a test feel like using DevTools.',
     whoFor:'Front-end developers testing React, Vue or Angular apps in the browser.', standout:'Interactive runner with time-travel snapshots for every command.', pricingDetail:'Open-source runner is free. Cypress Cloud from $67/mo for recordings and parallel runs.', limits:'No Safari engine by default. Multi-tab and multi-domain flows take workarounds.',
@@ -472,23 +466,23 @@ const FILTERS = [
   { key:'self', label:'Self-hosted', test:t=>/self/i.test(t.deployment) }
 ];
 
-const DOMAINS = {"playwright":"playwright.dev","testmu":"www.testmuai.com","cypress":"www.cypress.io","selenium":"www.selenium.dev","katalon":"katalon.com","browserstack":"www.browserstack.com/automate","momentic":"momentic.ai","mabl":"www.mabl.com","webdriverio":"webdriver.io","testsigma":"testsigma.com"};
+const DOMAINS = {"playwright":"playwright.dev","cypress":"www.cypress.io","selenium":"www.selenium.dev","katalon":"katalon.com","browserstack":"www.browserstack.com/automate","momentic":"momentic.ai","mabl":"www.mabl.com","webdriverio":"webdriver.io","testsigma":"testsigma.com"};
 TOOLS.forEach(t => { t.domain = DOMAINS[t.id]; t.shot = 'https://image.thum.io/get/width/1440/crop/900/noanimate/https://' + t.domain; });
 
 const FAQS = [
   { q:'What is the best free automation testing tool?', a:'Playwright. It is free, open source, and was the most stable tool in our suite with zero flaky steps. Selenium is the free pick if your team works in Java or C#.' },
   { q:'Is Selenium still worth learning in 2026?', a:'Yes, if you work in enterprise Java or C#. For new projects, Playwright gets you a stable suite faster with less code.' },
   { q:'Which automation testing tool is best for beginners?', a:'Katalon for testers without coding experience, because you can record tests first. Cypress for developers, because the interactive runner makes failures easy to understand.' },
-  { q:'Can AI write my automated tests?', a:'Partly. TestMu AI, Momentic and Testsigma all wrote working tests from plain-English steps in our suite, in about a third of the time. A person still needs to review the assertions.' },
+  { q:'Can AI write my automated tests?', a:'Partly. Momentic and Testsigma both wrote working tests from plain-English steps in our suite, in about a third of the time. A person still needs to review the assertions.' },
   { q:'Playwright or Cypress?', a:'Playwright if you need Safari (WebKit), multiple tabs or languages beyond JavaScript. Cypress if your team is front-end only and values the interactive runner.' }
 ];
 
-const NS = () => window.TestMuAIDesignSystem_679a62;
+const NS = () => window.TheDevEditDesignSystem;
 const ic = (name, size) => NS() && NS().Icon ? React.createElement(NS().Icon, { name, size }) : null;
 class Component extends DCLogic {
   componentDidMount(){ if (!NS()) { this._t = setInterval(() => { if (NS()) { clearInterval(this._t); this.forceUpdate(); } }, 300); } }
   componentWillUnmount(){ clearInterval(this._t); }
-  state = { filter:'all', sort:'rank', selected:[], compareOpen:false, open:{ playwright:true, testmu:true }, faqOpen:{ 0:true }, };
+  state = { filter:'all', sort:'rank', selected:[], compareOpen:false, open:{ playwright:true, cypress:true }, faqOpen:{ 0:true }, };
   toggleSel(id){
     this.setState(s => {
       const has = s.selected.includes(id);
@@ -514,7 +508,7 @@ class Component extends DCLogic {
       quickPicks: [
         { icUp, id:'playwright', label:'BEST OVERALL', name:'Playwright', initial:'Pw', line:'Free, fast and the most stable suite we ran.' },
         { icUp, id:'katalon', label:'BEST LOW-CODE', name:'Katalon', initial:'Ka', line:'Free tier and a recorder manual testers can use on day one.' },
-        { icUp, id:'testmu', label:'BEST FOR ENTERPRISE', name:'TestMu AI', initial:'Tm', line:'AI-written tests plus 3,000+ browsers and real devices.' }
+        { icUp, id:'cypress', label:'BEST FOR FRONT-END', name:'Cypress', initial:'Cy', line:'An interactive runner front-end developers can debug in.' }
       ],
       filters: FILTERS.map(x=>({ label:x.label, active:x.key===filter, inactive:x.key!==filter, onClick:()=>this.setState({ filter:x.key }) })),
       sort, onSort: e => this.setState({ sort: e.target.value }),

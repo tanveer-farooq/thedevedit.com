@@ -9,8 +9,6 @@
 <body>
 <x-dc>
 <helmet>
-  <link rel="stylesheet" href="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/styles.css">
-  <script src="/_ds/testmu-ai-design-system-679a628a-8f1a-42ee-8eb3-e1c33e97138c/_ds_bundle.js"></script>
   <script src="/image-slot.js"></script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Anton&amp;family=Pixelify+Sans:wght@400;500;600&amp;display=swap">
   <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
@@ -28,7 +26,7 @@
     <h1 style="margin:0;font-size:clamp(44px,7vw,96px);line-height:1.02;font-weight:500;letter-spacing:-.04em;max-width:1100px;text-wrap:balance">Pick the right tool <span style="color:#7f806f">the first time.</span></h1>
     <p style="margin:0;font-size:20px;line-height:31px;color:#4D4D4D;max-width:640px;text-wrap:pretty">Hands-on reviews of the software engineering teams run on. Every list is tested by a practitioner, priced by hand and updated monthly.</p>
     <label style="margin-top:8px;display:flex;align-items:center;gap:12px;height:60px;width:100%;max-width:680px;padding:0 8px 0 20px;background:#fff;border:1px solid #121212">
-      <x-import component-from-global-scope="TestMuAIDesignSystem_679a62.Icon" name="SearchProperty1Default" size="20" hint-size="20px,20px"></x-import>
+      <x-import component-from-global-scope="TheDevEditDesignSystem.Icon" name="SearchProperty1Default" size="20" hint-size="20px,20px"></x-import>
       <input placeholder="Search tools, categories or alternatives" style="flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:17px;color:#121212">
       <button type="button" style="height:44px;padding:0 20px;border:0;background:#121212;color:#fff;font:inherit;font-size:15px;font-weight:500;cursor:pointer">Search</button>
     </label>
@@ -245,7 +243,7 @@
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-const NS = () => window.TestMuAIDesignSystem_679a62;
+const NS = () => window.TheDevEditDesignSystem;
 const ic = (name, size) => NS() && NS().Icon ? React.createElement(NS().Icon, { name, size }) : null;
 class Component extends DCLogic {
   componentDidMount(){ if (!NS()) { this._t = setInterval(() => { if (NS()) { clearInterval(this._t); this.forceUpdate(); } }, 300); } }
@@ -284,7 +282,7 @@ class Component extends DCLogic {
         { date:'SEP 19', title:'Datadog alternatives', tag:'NEW' },
         { date:'SEP 17', title:'Best SIEM tools', tag:'RE-PRICED' }
       ],
-      bench: [['Pw','Playwright',9.4,'Testing'],['Tm','TestMu AI',9.1,'Testing'],['Cy','Cypress',8.7,'Testing'],['Gh','GitHub',9.0,'Dev tools'],['Pg','pgvector',8.4,'Data'],['Dd','Datadog',8.6,'Monitoring'],['Cu','Cursor',9.2,'AI'],['Ol','Ollama',8.8,'AI'],['Fb','Fivetran',8.3,'Data'],['Sp','Splunk',8.1,'Security'],['An','AnyDesk',7.9,'IT'],['No','Notion',8.7,'Productivity']].map(b=>({ i:b[0], n:b[1], s:b[2], c:b[3] }))
+      bench: [['Pw','Playwright',9.4,'Testing'],['Cy','Cypress',8.7,'Testing'],['Gh','GitHub',9.0,'Dev tools'],['Pg','pgvector',8.4,'Data'],['Dd','Datadog',8.6,'Monitoring'],['Cu','Cursor',9.2,'AI'],['Ol','Ollama',8.8,'AI'],['Fb','Fivetran',8.3,'Data'],['Sp','Splunk',8.1,'Security'],['An','AnyDesk',7.9,'IT'],['No','Notion',8.7,'Productivity']].map(b=>({ i:b[0], n:b[1], s:b[2], c:b[3] }))
     };
   }
 }

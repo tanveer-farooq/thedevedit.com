@@ -1,19 +1,19 @@
 // Single source of truth: 8 categories + every page, each tagged with exactly one category.
 export const CATEGORIES = [
-  { slug: 'ai', name: 'AI & LLMs', icon: 'AiAgent', desc: 'Coding assistants, agent frameworks, vector databases and the models behind them. Tested on real tickets, priced by hand.' },
-  { slug: 'dev-tools', name: 'Developer Tools', icon: 'CodeXml', desc: 'Editors, emulators, terminals and app builders. Every tool installed, configured and used for a week.' },
-  { slug: 'testing', name: 'Testing & QA', icon: 'TestFlask', desc: 'Automation, API, performance and visual testing. Every tool run against the same checkout suite.' },
-  { slug: 'devops', name: 'DevOps & Observability', icon: 'Gauge', desc: 'CI/CD, monitoring, APM and incident response. Scored on setup time, alert quality and cost at scale.' },
-  { slug: 'data', name: 'Data & Databases', icon: 'StackDatabase', desc: 'ETL, integration, visualization and the databases underneath. Benchmarked on the same 50 GB dataset.' },
-  { slug: 'security', name: 'Security', icon: 'ShieldCheck', desc: 'SIEM, endpoint, application and identity security. Scored on detection coverage and noise.' },
+  { slug: 'ai', name: 'AI & LLMs', icon: 'AiAgent', desc: 'Coding assistants, agent frameworks, vector databases and the models behind them. Researched from official docs, model cards and pricing.' },
+  { slug: 'dev-tools', name: 'Developer Tools', icon: 'CodeXml', desc: 'Editors, emulators, terminals and app builders. Researched from official docs, release notes and pricing.' },
+  { slug: 'testing', name: 'Testing & QA', icon: 'TestFlask', desc: 'Automation, API, performance and visual testing. Researched from official docs, pricing and trust pages.' },
+  { slug: 'devops', name: 'DevOps & Observability', icon: 'Gauge', desc: 'CI/CD, monitoring, APM and incident response. Researched from official docs and pricing.' },
+  { slug: 'data', name: 'Data & Databases', icon: 'StackDatabase', desc: 'ETL, integration, visualization and the databases underneath. Researched from official docs, connector lists and pricing.' },
+  { slug: 'security', name: 'Security', icon: 'ShieldCheck', desc: 'SIEM, endpoint, application and identity security. Researched from official docs, pricing and compliance reports.' },
   { slug: 'it-management', name: 'IT Management', icon: 'DesktopSettings', desc: 'Remote desktop, MDM, RMM and asset management for IT teams of 5 to 500.' },
-  { slug: 'productivity', name: 'Productivity & Collaboration', icon: 'Notes', desc: 'Docs, wikis, project tracking and team chat. Tested with a real 12-person team for a month.' },
+  { slug: 'productivity', name: 'Productivity & Collaboration', icon: 'Notes', desc: 'Docs, wikis, project tracking and team chat. Researched from official docs, admin guides and pricing.' },
 ];
 
 export const TYPES = {
-  tools: { label: 'Tools', eyebrow: 'TOOLS', h1: 'All tool lists', desc: 'Every ranked list we publish, re-tested and re-priced at least monthly.' },
-  reviews: { label: 'Reviews', eyebrow: 'REVIEW', h1: 'All reviews', desc: 'One page per tool: our score, pricing, what we tested and who it suits.' },
-  compare: { label: 'Compare', eyebrow: 'COMPARISON', h1: 'All comparisons', desc: 'Two tools, the same tests, one verdict.' },
+  tools: { label: 'Tools', eyebrow: 'TOOLS', h1: 'All tool lists', desc: 'Every ranked list we publish, researched from official docs and pricing.' },
+  reviews: { label: 'Reviews', eyebrow: 'REVIEW', h1: 'All reviews', desc: 'One page per tool: our score, pricing, what the docs show and who it suits.' },
+  compare: { label: 'Compare', eyebrow: 'COMPARISON', h1: 'All comparisons', desc: 'Two tools, the same criteria, one verdict.' },
   alternatives: { label: 'Alternatives', eyebrow: 'ALTERNATIVES', h1: 'All alternatives', desc: 'Switching away from a tool? Ranked replacements, with migration notes.' },
 };
 
@@ -36,7 +36,7 @@ const RAW = {
   ],
   testing: [
     ['Automation testing tools', 'API testing tools', 'Performance testing tools', 'Visual testing tools', 'Mobile testing tools', 'Regression testing tools', 'Testing tools for Python'],
-    [['Playwright', 'Open-source browser automation from Microsoft', 9.4], ['TestMu AI', 'Cloud grid with AI-native test authoring', 9.1], ['Cypress', 'Developer-friendly front-end testing', 8.7], ['Selenium', 'The original WebDriver standard', 8.2], ['Postman', 'API design, testing and mocking', 8.6], ['Grafana k6', 'Scriptable load testing in JavaScript', 8.4], ['Katalon', 'Low-code test automation suite', 7.9]],
+    [['Playwright', 'Open-source browser automation from Microsoft', 9.4], ['Cypress', 'Developer-friendly front-end testing', 8.7], ['Selenium', 'The original WebDriver standard', 8.2], ['Postman', 'API design, testing and mocking', 8.6], ['Grafana k6', 'Scriptable load testing in JavaScript', 8.4], ['Katalon', 'Low-code test automation suite', 7.9]],
     ['BrowserStack', 'Cypress', 'Selenium', 'Postman'],
     [['cypress', 'playwright'], ['playwright', 'selenium'], ['jmeter', 'grafana-k6']],
   ],
@@ -83,10 +83,10 @@ const ALSO = { '/docker-review/': ['devops'], '/docker-alternatives/': ['devops'
 // URLs: every post sits at the root. Tools /{topic}/, reviews /{tool}-review/, alternatives /{tool}-alternatives/, comparisons /{a}-vs-{b}/ (alphabetical).
 export const ITEMS = [];
 for (const [cat, [lists, reviews, alts, comps]] of Object.entries(RAW)) {
-  lists.forEach((t, i) => ITEMS.push({ type: 'tools', cat, topic: t, title:`Best ${t.replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())}`, summary: `${7 + (i % 4)} tools ranked after hands-on testing.`, url: `/${slug(t)}/`, date: DATES[i % 8] }));
+  lists.forEach((t, i) => ITEMS.push({ type: 'tools', cat, topic: t, title:`Best ${t.replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())}`, summary: `${7 + (i % 4)} tools ranked from official docs and pricing.`, url: `/${slug(t)}/`, date: DATES[i % 8] }));
   reviews.forEach(([n, d, r], i) => ITEMS.push({ type: 'reviews', cat, title: n, tool: n, logo: ini(n), summary: d, rating: r.toFixed(1), url: `/${slug(n)}-review/`, date: DATES[(i + 2) % 8] }));
   alts.forEach((n, i) => ITEMS.push({ type: 'alternatives', cat, title: `${n} alternatives`, tool: n, logo: ini(n), summary: '7 replacements, with migration notes.', url: `/${slug(n)}-alternatives/`, date: DATES[(i + 1) % 8] }));
-  comps.forEach(([a, b], i) => { const [x, y] = [a, b].sort(); ITEMS.push({ type: 'compare', cat, title: `${pretty(x)} vs ${pretty(y)}`, summary: 'Same tests, side by side, one verdict.', url: `/${x}-vs-${y}/`, date: DATES[(i + 3) % 8], la: ini(pretty(x)), lb: ini(pretty(y)) }); });
+  comps.forEach(([a, b], i) => { const [x, y] = [a, b].sort(); ITEMS.push({ type: 'compare', cat, title: `${pretty(x)} vs ${pretty(y)}`, summary: 'Side by side from official docs and pricing.', url: `/${x}-vs-${y}/`, date: DATES[(i + 3) % 8], la: ini(pretty(x)), lb: ini(pretty(y)) }); });
 }
 // Real, published articles: they link to their own page and override the placeholder summary and date.
 const LIVE = {
@@ -191,9 +191,9 @@ export const LOGOS = {
 export const HUBS = {
   ai: {
     editor: 'Sameer Misger',
-    note: 'Most AI tools demo well and fall over on a real codebase. We run every assistant and agent on the same 40 tickets from a production repo, and score what actually merges.',
-    tagline: 'Same tickets. Every model.',
-    bench: ['40 real tickets from one production TypeScript repo, given to every tool', 'Scored on what merged after review, not on the demo', 'Seat and token costs priced for a 10-person team'],
+    note: 'AI tools change faster than their marketing. We go to each vendor’s own docs, model cards and pricing pages, and rank every tool on the same published criteria.',
+    tagline: 'Same criteria. Every model.',
+    bench: ['Official docs, model cards and pricing pages, read by hand', 'Every tool ranked on the same published criteria', 'Seat and token prices checked on the date shown'],
     types: {
       'AI tools': ['General-purpose assistants for writing, research, analysis and everyday work.', ['ChatGPT', 'Claude', 'Gemini']],
       'AI tools like ChatGPT': ['Chat assistants that do what ChatGPT does, each with a different strength.', ['Microsoft Copilot', 'Claude', 'Gemini']],
@@ -218,9 +218,9 @@ export const HUBS = {
   },
   'dev-tools': {
     editor: 'Sameer Misger',
-    note: 'The best developer tool is the one you stop noticing. We use each one as our daily driver for a week and note every time it gets in the way.',
-    tagline: 'One week. Daily driver.',
-    bench: ['A full week as the daily driver on a real project', 'Cold start, memory and battery measured on the same laptops', 'Every extension and plugin we needed, installed and tried'],
+    note: 'The best developer tool is the one you stop noticing. We read each tool’s docs, release notes and pricing, and rank them on the same published criteria.',
+    tagline: 'Same criteria. Every tool.',
+    bench: ['Official docs, release notes and pricing pages, read by hand', 'Platform, extension and licence support checked for each tool', 'Every tool ranked on the same published criteria'],
     types: {
       'Code editors': ['Where you write code, from lightweight editors to full IDEs with debuggers and refactoring.', ['VS Code', 'IntelliJ IDEA', 'Zed']],
       'Android emulators': ['Run Android apps on a desktop for development, testing or gaming.', ['Android Studio', 'Genymotion', 'BlueStacks']],
@@ -239,19 +239,19 @@ export const HUBS = {
   },
   testing: {
     editor: 'Sameer Misger',
-    note: 'Every testing tool claims to end flaky tests. We run each one against the same checkout suite, change the UI on purpose, and count what survives.',
-    tagline: 'Same suite. Every tool.',
-    bench: ['The same 50-test checkout suite, run on every tool', 'The UI changed mid-run to measure self-healing and flake', 'Pass rate, run time and authoring hours logged for each'],
+    note: 'Every testing tool claims to end flaky tests. We check each one against its own docs, pricing and trust pages, and rank them on the same published criteria.',
+    tagline: 'Same criteria. Every tool.',
+    bench: ['Official docs, pricing and trust pages, read by hand', 'Browser, device and framework support checked for each tool', 'Every tool ranked on the same published criteria'],
     types: {
-      'Automation testing tools': ['Browser and end-to-end tests that click through your app the way a user would.', ['Playwright', 'TestMu AI', 'Cypress']],
+      'Automation testing tools': ['Browser and end-to-end tests that click through your app the way a user would.', ['Playwright', 'Cypress', 'Selenium']],
       'API testing tools': ['Send requests, assert on responses and catch contract breaks before the UI does.', ['Postman', 'Bruno', 'REST Assured']],
       'Performance testing tools': ['Simulate thousands of users to find where response times fall apart.', ['Grafana k6', 'JMeter', 'Gatling']],
       'Visual testing tools': ['Screenshot every page and flag the pixel changes functional tests miss.', ['Percy', 'Applitools', 'Chromatic']],
-      'Mobile testing tools': ['Automate iOS and Android apps on emulators and real devices.', ['Appium', 'TestMu AI', 'Espresso']],
-      'Regression testing tools': ['Re-run your suite on every change so old bugs stay fixed.', ['TestMu AI', 'Katalon', 'Playwright']],
+      'Mobile testing tools': ['Automate iOS and Android apps on emulators and real devices.', ['Appium', 'Espresso', 'XCUITest']],
+      'Regression testing tools': ['Re-run your suite on every change so old bugs stay fixed.', ['Playwright', 'Katalon', 'Selenium']],
       'Testing tools for Python': ['Test runners and libraries for Python codebases, from unit tests to the browser.', ['pytest', 'Playwright', 'Robot Framework']],
     },
-    bestFor: { Playwright: 'Best overall', 'TestMu AI': 'Best for enterprise scale', Cypress: 'Best for front-end devs', Postman: 'Best for API testing', 'Grafana k6': 'Best for load testing', Selenium: 'Best for language choice', Katalon: 'Best low-code' },
+    bestFor: { Playwright: 'Best overall', Cypress: 'Best for front-end devs', Postman: 'Best for API testing', 'Grafana k6': 'Best for load testing', Selenium: 'Best for language choice', Katalon: 'Best low-code' },
     faqs: [
       ['What is the difference between automation and regression testing tools?', 'Automation tools are how you write and run tests. Regression testing is when you run them: on every change, to check nothing that worked has broken. Most automation tools double as regression tools.'],
       ['Is Selenium still worth learning?', 'Yes if your team writes Java or C#, or already runs a Selenium grid. For a new JavaScript or Python project, Playwright’s auto-waiting and built-in tooling make it the easier start.'],
@@ -261,9 +261,9 @@ export const HUBS = {
   },
   devops: {
     editor: 'Sameer Misger',
-    note: 'Observability bills grow faster than the systems they watch. We run each tool on the same staging cluster, fire the same incidents, and price it at 50 and 500 hosts.',
-    tagline: 'Same cluster. Every alert.',
-    bench: ['One Kubernetes staging cluster, the same services for every tool', 'The same 12 incidents injected and timed to first alert', 'Priced at 50 and 500 hosts, overages included'],
+    note: 'Observability bills grow faster than the systems they watch. We read each tool’s docs and pricing pages, and rank them on the same published criteria.',
+    tagline: 'Same criteria. Every tool.',
+    bench: ['Official docs and pricing pages, read by hand', 'Integrations, alerting and data retention checked for each tool', 'Every tool ranked on the same published criteria'],
     types: {
       'APM tools': ['Trace requests through your services to find the slow call or failing dependency.', ['Datadog', 'New Relic', 'Dynatrace']],
       'Network monitoring tools': ['Watch devices, bandwidth and uptime across your network and cloud.', ['PRTG', 'Zabbix', 'Auvik']],
@@ -282,9 +282,9 @@ export const HUBS = {
   },
   data: {
     editor: 'Sameer Misger',
-    note: 'Data tools look identical on a slide and very different on a real dataset. We load the same 50 GB into each one and time every sync, query and refresh.',
-    tagline: 'Same 50 GB. Every tool.',
-    bench: ['The same 50 GB dataset, loaded into every tool', 'Sync, query and refresh times measured three times each', 'Connector failures and schema changes triggered on purpose'],
+    note: 'Data tools look identical on a slide. We read each one’s docs, connector lists and pricing pages, and rank them on the same published criteria.',
+    tagline: 'Same criteria. Every tool.',
+    bench: ['Official docs, connector lists and pricing pages, read by hand', 'Sources, destinations and sync options checked for each tool', 'Every tool ranked on the same published criteria'],
     types: {
       'ETL tools': ['Extract data from your sources, transform it and load it into a warehouse.', ['Fivetran', 'Airbyte', 'dbt']],
       'Data integration tools': ['Keep data in sync between apps, databases and your warehouse.', ['Fivetran', 'Airbyte', 'Informatica']],
@@ -303,9 +303,9 @@ export const HUBS = {
   },
   security: {
     editor: 'Zaid Bin Ashraf',
-    note: 'Security tools are judged by the alerts you end up ignoring. We run each one against the same attack simulations and count what it caught, what it missed and how much noise it made.',
-    tagline: 'Same attacks. Every tool.',
-    bench: ['The same attack simulations run against every tool', 'Detections, misses and false positives counted', 'Deployment time and agent overhead measured on one fleet'],
+    note: 'Security tools are judged by the alerts you end up ignoring. We read each vendor’s docs, pricing and compliance reports, and rank them on the same published criteria.',
+    tagline: 'Same criteria. Every tool.',
+    bench: ['Official docs, pricing and trust pages, read by hand', 'Detection coverage, deployment and compliance checked for each tool', 'Every tool ranked on the same published criteria'],
     types: {
       'SIEM tools': ['Collect security events from everywhere and correlate them into alerts.', ['Splunk', 'Microsoft Sentinel', 'Elastic Security']],
       'Application security tools': ['Find flaws in your own code and dependencies before they ship.', ['GitLab', 'DeepSource', 'Checkmarx One']],
@@ -332,9 +332,9 @@ export const HUBS = {
   },
   'it-management': {
     editor: 'Zaid Bin Ashraf',
-    note: 'IT tools are bought by one person and lived with by everyone. We deploy each one to the same mixed fleet and run a month of real tickets through it.',
-    tagline: 'Same fleet. Every console.',
-    bench: ['Deployed to the same 50-device Windows, Mac and Linux fleet', 'A month of real tickets, patches and remote sessions', 'Priced for teams of 5, 50 and 500 devices'],
+    note: 'IT tools are bought by one person and lived with by everyone. We read each tool’s docs, admin guides and pricing, and rank them on the same published criteria.',
+    tagline: 'Same criteria. Every console.',
+    bench: ['Official docs, admin guides and pricing pages, read by hand', 'Platform support and admin controls checked for each tool', 'Priced from public pages for teams of 5, 50 and 500 devices'],
     types: {
       'Remote desktop software': ['Control another computer over the internet for support or remote work.', ['AnyDesk', 'TeamViewer', 'Splashtop']],
       'MDM software': ['Enroll, configure and lock down company phones, tablets and laptops.', ['Jamf', 'Kandji', 'Microsoft Intune']],
@@ -353,9 +353,9 @@ export const HUBS = {
   },
   productivity: {
     editor: 'Sameer Misger',
-    note: 'A collaboration tool only works if the whole team keeps using it. We roll each one out to a real 12-person team for a month and track who stops opening it.',
-    tagline: 'Same team. Every app.',
-    bench: ['A real 12-person team, one month per tool', 'Weekly active use tracked, not first impressions', 'Migration in and out tested with real data'],
+    note: 'A collaboration tool only works if the whole team keeps using it. We read each app’s docs, admin guides and pricing, and rank them on the same published criteria.',
+    tagline: 'Same criteria. Every app.',
+    bench: ['Official docs, admin guides and pricing pages, read by hand', 'Permissions, integrations and import options checked for each app', 'Every tool ranked on the same published criteria'],
     types: {
       'Project management software': ['Plan work, assign it and see what is late, from simple boards to full roadmaps.', ['Linear', 'Asana', 'Jira']],
       'Wiki software': ['One place for the team’s processes, decisions and how-tos.', ['Notion', 'Confluence', 'Slite']],

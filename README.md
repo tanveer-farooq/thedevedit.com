@@ -1,9 +1,9 @@
 # TheDevEdit — static design prototype
 
-Upload the contents of this folder to the root of a GitHub Pages repo, served at the domain root (thedevedit.com). Pages use root-absolute paths (`/support.js`, `/_ds/…`), so a project subpath like `user.github.io/repo/` won't work, and neither will a `/docs` folder.
+Upload the contents of this folder to the root of a GitHub Pages repo, served at the domain root (thedevedit.com). Pages use root-absolute paths (`/support.js`, `/content.js`), so a project subpath like `user.github.io/repo/` won't work, and neither will a `/docs` folder.
 
 - `index.html` is the homepage (formerly `Home 3.dc.html`, which now redirects to `/`).
-- `.nojekyll` is required — without it GitHub Pages hides the `_ds/` folder (design system assets).
+- `.nojekyll` stays at the root so GitHub Pages serves every folder as is.
 - Pages must be served over http(s); opening files directly from disk won't load shared header/footer.
 - Concept homepages: `Home.dc.html`, `Home 2.dc.html`, `Home 4.dc.html`.
 
