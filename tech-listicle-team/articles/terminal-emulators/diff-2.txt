@@ -1,0 +1,318 @@
+--- draft-v1.md	2026-12-05 17:23:30.750729200 +0530
++++ draft.md	2026-12-05 17:25:48.728871300 +0530
+@@ -1,7 +1,7 @@
+ ---
+ title: "The 7 best terminal emulators for 2026"
+ seo_title: "Best terminal emulators | TheDevEdit"
+-meta_description: "The 7 best terminal emulators for 2026, ranked from official docs on features, platforms, price and privacy, Ghostty to Windows Terminal. Checked Dec 5, 2026."
++meta_description: "The 7 best terminal emulators, including Rio, Ghostty, kitty and Warp, ranked from official docs on features, platforms, price and privacy. Checked Dec 5, 2026."
+ slug: terminal-emulators
+ url: /terminal-emulators/
+ canonical: https://thedevedit.com/terminal-emulators/
+@@ -20,17 +20,17 @@
+ target_audience: "(proposed) developers, SREs and engineering leads choosing a desktop terminal for themselves or a team"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 3080
++word_count: 3135
+ read_time: "13 min"
+-revision: 0
++revision: 1
+ author: Sameer Misger
+ research: research.md
+ jump_to_tool:
++  - "Rio"
+   - "Ghostty"
+-  - "Warp"
+   - "kitty"
++  - "Warp"
+   - "iTerm2"
+-  - "Rio"
+   - "Windows Terminal"
+   - "Alacritty"
+ ---
+@@ -49,13 +49,13 @@
+ 
+ `// THE SHORT ANSWER`
+ 
+-Ghostty is the best terminal emulator for most macOS and Linux developers: it is free, MIT-licensed and documents every terminal feature we check, from GPU rendering to shell integration.
++Rio is the best terminal emulator on our rubric: it is free, open source, runs on Windows, macOS and Linux, and its docs cover every terminal feature we check.
+ 
+-Pick Warp for one terminal across all three systems with an AI agent and team SSO, or Windows Terminal on Windows.
++Pick Ghostty or kitty for a native macOS or Linux app, Warp for an AI agent and team SSO, or Windows Terminal on Windows.
+ 
+-- **BEST OVERALL** · `Gh` **Ghostty** · Native tabs, splits and GPU rendering, all free. · [Visit site ↗](https://ghostty.org/)
++- **BEST OVERALL** · `Ri` **Rio** · WebGPU rendering, splits and tabs, free on all systems. · [Visit site ↗](https://rioterm.com/)
++- **BEST NATIVE APP** · `Gh` **Ghostty** · Native tabs, splits and GPU rendering on macOS and Linux. · [Visit site ↗](https://ghostty.org/)
+ - **BEST FOR TEAMS** · `Wa` **Warp** · Blocks, a built-in AI agent and SAML SSO on Business. · [Visit site ↗](https://www.warp.dev/)
+-- **BEST FOR WINDOWS** · `Wt` **Windows Terminal** · Tabs, panes and WSL profiles, free from Microsoft. · [Visit site ↗](https://learn.microsoft.com/en-us/windows/terminal/)
+ 
+ <!-- 1.3 rubric table only; it feeds the "How we rank" note and the ranking check. Not rendered on the page. -->
+ 
+@@ -91,17 +91,17 @@
+ 
+ | TOOL | BEST FOR | PRICING (as of Dec 2026) | FREE TIER | DEPLOYMENT | BUSINESS PLAN WITH SSO | SCORE (INTERNAL) | |
+ |---|---|---|---|---|---|---|---|
+-| #1 `Gh` Ghostty | Native macOS and Linux | Free (MIT license) | Yes (no paid edition) | Desktop app: macOS, Linux | No paid plan | 9.2 | [Visit ↗](https://ghostty.org/) |
+-| #2 `Wa` Warp | AI agent and teams | Free plan; Build $20/mo | Yes (Free plan) | Desktop app: macOS, Windows, Linux | Yes (Business, from $50/user/mo) | 9.2 | [Visit ↗](https://www.warp.dev/) |
+-| #3 `Kt` kitty | Scripting and layouts | Free | Yes (no paid edition) | Desktop app: macOS, Linux | No paid plan | 9.0 | [Visit ↗](https://sw.kovidgoyal.net/kitty/) |
+-| #4 `It` iTerm2 | Mac power users | Free (GPL v2) | Yes (no paid edition) | Desktop app: macOS | No paid plan | 8.9 | [Visit ↗](https://iterm2.com/) |
+-| #5 `Ri` Rio | Free cross-platform | Free (open source) | Yes (no paid edition) | Desktop app: macOS, Windows, Linux, FreeBSD | No paid plan | 8.7 | [Visit ↗](https://rioterm.com/) |
++| #1 `Ri` Rio | Free cross-platform | Free (open source) | Yes (no paid edition) | Desktop app: macOS, Windows, Linux, FreeBSD | No paid plan | 9.3 | [Visit ↗](https://rioterm.com/) |
++| #2 `Gh` Ghostty | Native macOS and Linux | Free (MIT license) | Yes (no paid edition) | Desktop app: macOS, Linux | No paid plan | 9.2 | [Visit ↗](https://ghostty.org/) |
++| #3 `Kt` kitty | Scripting and layouts | Free | Yes (no paid edition) | Desktop app: macOS, Linux | No paid plan | 9.2 | [Visit ↗](https://sw.kovidgoyal.net/kitty/) |
++| #4 `Wa` Warp | AI agent and teams | Free plan; Build $20/mo | Yes (Free plan) | Desktop app: macOS, Windows, Linux | Yes (Business, $50/user/mo) | 9.2 | [Visit ↗](https://www.warp.dev/) |
++| #5 `It` iTerm2 | Mac power users | Free (GPL v2) | Yes (no paid edition) | Desktop app: macOS | No paid plan | 8.9 | [Visit ↗](https://iterm2.com/) |
+ | #6 `Wt` Windows Terminal | Windows shells | Free (Microsoft Store) | Yes (no paid edition) | Desktop app: Windows | No paid plan | 8.4 | [Visit ↗](https://learn.microsoft.com/en-us/windows/terminal/) |
+ | #7 `Al` Alacritty | Minimal setups | Free | Yes (no paid edition) | Desktop app: BSD, Linux, macOS, Windows | No paid plan | 8.1 | [Visit ↗](https://alacritty.org/) |
+ 
+ Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, download page or docs, in USD. Warp Build is shown at its listed $20/month; the other six tools have no paid edition.
+ 
+-**How we rank:** we compare terminal capability, host platforms, free and entry access, pricing clarity, and privacy and security from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
++**How we rank:** we compare terminal capability, host platforms, free and entry access, pricing clarity, and privacy and security from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Tools that tie on our rubric are listed alphabetically. Some links earn us a commission.
+ 
+ <!-- Empty filter state (template text): "No tools match this filter." -->
+ 
+@@ -113,11 +113,44 @@
+ 
+ ## The 7 best terminal emulators, reviewed
+ 
+-`#1` `Gh`
++`#1` `Ri`
++
++### Rio
++
++**Best overall** · **9.3 /10** · [Visit Rio ↗](https://rioterm.com/)
++
++Rio is an open-source terminal for Windows, macOS, Linux and FreeBSD that renders through WebGPU and supports split panels.
++
++<!-- END OF CARD -->
++
++[NEEDS HUMAN INPUT: Rio homepage screenshot, caption "Rio homepage on rioterm.com, captured <date>"]
++
++Rio is still on 0.x versions: 0.5.32 shipped on 2026-11-15, per the [changelog](https://rioterm.com/changelog). That release bundles a ConPTY build "from the Windows Terminal project" with Rio on Windows.
++
++- **WHY WE PICKED IT:** It ranks #1 of 7 on our rubric. Its docs cover every terminal capability we check on all three desktop systems, including a [renderer](https://rioterm.com/docs/features/rio-is-fast) that uses WebGPU, and its [changelog](https://rioterm.com/changelog) says "Rio stable versions are notarized now." It has no paid edition.
++- **WHO IT'S FOR:** Developers who want one free, GPU-rendered terminal with splits across Windows, macOS and Linux, without an AI layer.
++- **STANDOUT FEATURES:**
++  - **Split panels:** "Rio supports split feature and it is enabled by default" ([split panels](https://rioterm.com/docs/features/split-panels)).
++  - **Tab modes:** choose "Tab (default), NativeTab (macOS only), and Plain" ([navigation](https://rioterm.com/docs/features/navigation)).
++  - **Command marks:** OSC 133 sequences "power prompt navigation and notify-on-command-finish" ([shell integration](https://rioterm.com/docs/features/shell-integration)).
++  - **Image protocols:** shows images through Sixel, the iTerm2 image protocol and the Kitty graphics protocol.
++- **INTEGRATIONS:** Integrations include zsh and fish 4 shell integration, per the [shell integration docs](https://rioterm.com/docs/features/shell-integration), plus Sixel, the iTerm2 image protocol, the Kitty graphics and keyboard protocols, and RetroArch shaders from Rio's [features list](https://rioterm.com/docs/features).
++- **PRICING:** As of Dec 2026, Rio is free with no paid edition, and its [homepage](https://rioterm.com/) calls it "Open source" software.
++- **PROS:**
++  - One config.toml file on macOS, Linux and Windows.
++  - Font features let you turn ligatures off.
++  - Windows builds come as an MSI or portable executable.
++- **CONS:**
++  - Its features page says "Many other features are in development."
++  - Built-in command marks come from zsh and fish 4 integration.
++  - Native macOS tabs are a separate, macOS-only mode.
++- **SCORE BREAKDOWN:** Terminal capability 10 · Host platforms 10 · Free and entry access 10 · Pricing clarity 10 · Privacy and security 7
++
++`#2` `Gh`
+ 
+ ### Ghostty
+ 
+-**Best overall** · **9.2 /10** · [Visit Ghostty ↗](https://ghostty.org/)
++**Best native app** · **9.2 /10** · [Visit Ghostty ↗](https://ghostty.org/)
+ 
+ Ghostty is a free, MIT-licensed terminal emulator for macOS and Linux that pairs native tabs and splits with GPU rendering.
+ 
+@@ -127,14 +160,14 @@
+ 
+ Version 1.4.0 shipped on October 27, 2026, per the [release notes](https://ghostty.org/docs/install/release-notes). Hack Club, a non-profit, now owns the project, and its [sponsor page](https://ghostty.org/docs/sponsor) says it "remains licensed under the MIT license."
+ 
+-- **WHY WE PICKED IT:** It ranks #1 of 7 on our rubric because its docs cover every terminal capability we check, and its [macOS binaries](https://ghostty.org/docs/install/binary) "are signed and notarized by the Ghostty project." It trails only on host platforms: Windows support "is planned for the future" ([features](https://ghostty.org/docs/features)).
+-- **WHO IT'S FOR:** Developers on macOS or Linux who want native tabs and splits without a multiplexer, configured in a text file.
++- **WHY WE PICKED IT:** It ranks #2 of 7, tied with kitty on our rubric: its docs cover every terminal capability we check, and its [macOS binaries](https://ghostty.org/docs/install/binary) "are signed and notarized by the Ghostty project." It sits below Rio because it has no Windows build; Windows support "is planned for the future" ([features](https://ghostty.org/docs/features)).
++- **WHO IT'S FOR:** macOS and Linux developers who want native tabs and splits without a multiplexer.
+ - **STANDOUT FEATURES:**
+-  - **GPU rendering:** "Ghostty uses Metal on macOS and OpenGL on Linux" to draw the terminal screen.
++  - **GPU rendering:** "Ghostty uses Metal on macOS and OpenGL on Linux" to draw the screen.
+   - **Quick Terminal:** a macOS window that "animates down below the menu bar" for instant access.
+   - **Paste protection:** asks for confirmation "before pasting text that appears unsafe" ([option reference](https://ghostty.org/docs/config/reference)).
+-  - **Themes:** "Ghostty ships with hundreds of themes" that can follow dark or light mode.
+-- **INTEGRATIONS:** Integrations include automatic shell integration for bash, elvish, fish, nushell and zsh, plus AppleScript on macOS, per the [shell integration docs](https://ghostty.org/docs/features/shell-integration).
++  - **Themes:** "Ghostty ships with hundreds of themes" that follow dark or light mode.
++- **INTEGRATIONS:** Integrations include automatic shell integration for bash, elvish, fish, nushell and zsh, per the [shell integration docs](https://ghostty.org/docs/features/shell-integration), plus a built-in AppleScript dictionary on macOS ([features](https://ghostty.org/docs/features)).
+ - **PRICING:** As of Dec 2026, Ghostty is free with no paid edition: it "is developed as non-profit work, supported by donations" ([sponsor page](https://ghostty.org/docs/sponsor)).
+ - **PROS:**
+   - Native UI: AppKit and SwiftUI on macOS, GTK4 on Linux.
+@@ -146,44 +179,11 @@
+   - macOS's bundled /bin/bash needs shell integration sourced by hand.
+ - **SCORE BREAKDOWN:** Terminal capability 10 · Host platforms 8 · Free and entry access 10 · Pricing clarity 10 · Privacy and security 8
+ 
+-`#2` `Wa`
+-
+-### Warp
+-
+-**Best for teams** · **9.2 /10** · [Visit Warp ↗](https://www.warp.dev/)
+-
+-Warp is an open-source, GPU-rendered terminal for macOS, Windows and Linux that groups each command and its output into Blocks.
+-
+-<!-- END OF CARD -->
+-
+-[NEEDS HUMAN INPUT: Warp homepage screenshot, caption "Warp homepage on warp.dev, captured <date>"]
+-
+-Warp's site now leads with Warp Factories for coding agents, and the [homepage](https://www.warp.dev/) lists the terminal separately as "An open-source terminal built for AI-assisted software development."
+-
+-- **WHY WE PICKED IT:** It ranks #2 of 7 on our rubric and is the only tool here with a team plan and SAML SSO. Signing in is optional, per the [install guide](https://docs.warp.dev/getting-started/quickstart/installation-and-setup/): "Optionally, you can skip this step." Metered AI usage keeps it below Ghostty on pricing clarity.
+-- **WHO IT'S FOR:** Teams on mixed macOS, Windows and Linux machines that want an AI agent in the terminal and admin controls on a business plan.
+-- **STANDOUT FEATURES:**
+-  - **Blocks:** "A Block groups commands and outputs into one atomic unit" ([Blocks docs](https://docs.warp.dev/terminal/blocks/)).
+-  - **Settings file:** Warp keeps preferences "in a plain-text file called settings.toml" ([settings docs](https://docs.warp.dev/terminal/settings/)).
+-  - **Split panes:** you can "divide a tab into multiple rectangular panes" ([split panes](https://docs.warp.dev/terminal/windows/split-panes/)).
+-  - **Bring your own AI:** connect "your own API keys for OpenAI, Anthropic, or Google models" ([pricing](https://www.warp.dev/pricing)).
+-- **INTEGRATIONS:** Integrations include zsh, Bash, fish and PowerShell, per Warp's [supported shells](https://docs.warp.dev/getting-started/supported-shells) page, plus Claude Code and Codex in its cloud environments (beta).
+-- **PRICING:** As of Dec 2026, Warp's Free plan "Includes core terminal features"; Build is $20/month with $20 of agent usage, and Business starts at $50/user/month.
+-- **PROS:**
+-  - Telemetry settings sit in the app under Settings > Privacy.
+-  - SAML SSO comes with Business and Enterprise plans.
+-  - Official builds carry Warp's production code-signing identity.
+-- **CONS:**
+-  - Extra agent usage is "metered at API rates."
+-  - Own-key AI on Free is for organizations "with 10 or fewer employees."
+-  - Enterprise is priced through sales only.
+-- **SCORE BREAKDOWN:** Terminal capability 10 · Host platforms 10 · Free and entry access 8 · Pricing clarity 8 · Privacy and security 9
+-
+ `#3` `Kt`
+ 
+ ### kitty
+ 
+-**Best for scripting** · **9.0 /10** · [Visit kitty ↗](https://sw.kovidgoyal.net/kitty/)
++**Best for scripting** · **9.2 /10** · [Visit kitty ↗](https://sw.kovidgoyal.net/kitty/)
+ 
+ kitty is a GPU-based terminal emulator for macOS and Linux with tabs, split layouts and a Python extension system called kittens.
+ 
+@@ -193,7 +193,7 @@
+ 
+ Version 0.51.1 is the latest release, dated 2026-11-23 in the [changelog](https://sw.kovidgoyal.net/kitty/changelog/). The [build guide](https://sw.kovidgoyal.net/kitty/build/) says "kitty is designed to run from source, for easy hack-ability."
+ 
+-- **WHY WE PICKED IT:** It ranks #3 of 7 on our rubric and matches Ghostty on terminal capability: the [homepage](https://sw.kovidgoyal.net/kitty/) lists "Programmable tabs, splits and multiple layouts to manage windows." It sits below Ghostty and Warp because its docs cover fewer of our privacy and security checks.
++- **WHY WE PICKED IT:** It ranks #3 of 7, tied with Ghostty on our rubric, and matches it on terminal capability: the [homepage](https://sw.kovidgoyal.net/kitty/) lists "Programmable tabs, splits and multiple layouts to manage windows." Its [changelog](https://sw.kovidgoyal.net/kitty/changelog/) notes a notarized macOS app bundle, and it sits below Rio because it has no Windows build.
+ - **WHO IT'S FOR:** Linux and macOS power users who script their terminal, arrange windows by layout and work in remote SSH sessions.
+ - **STANDOUT FEATURES:**
+   - **Kittens:** add-on tools, since you can "Extend with kittens using the Python language."
+@@ -210,9 +210,42 @@
+   - Pre-built binaries cover macOS and Linux only.
+   - Some options "require a full restart of kitty."
+   - Docs warn against copying the binary out of its install folder.
+-- **SCORE BREAKDOWN:** Terminal capability 10 · Host platforms 8 · Free and entry access 10 · Pricing clarity 10 · Privacy and security 7
++- **SCORE BREAKDOWN:** Terminal capability 10 · Host platforms 8 · Free and entry access 10 · Pricing clarity 10 · Privacy and security 8
++
++`#4` `Wa`
++
++### Warp
++
++**Best for teams** · **9.2 /10** · [Visit Warp ↗](https://www.warp.dev/)
++
++Warp is an open-source, GPU-rendered terminal for macOS, Windows and Linux that groups each command and its output into Blocks.
++
++<!-- END OF CARD -->
++
++[NEEDS HUMAN INPUT: Warp homepage screenshot, caption "Warp homepage on warp.dev, captured <date>"]
++
++Warp's site now leads with Warp Factories for coding agents, and the [homepage](https://www.warp.dev/) lists the terminal separately as "An open-source terminal built for AI-assisted software development."
++
++- **WHY WE PICKED IT:** It ranks #4 of 7 on our rubric and is the only tool here with a team plan and SAML SSO. Signing in is optional, per the [install guide](https://docs.warp.dev/getting-started/quickstart/installation-and-setup/): "Optionally, you can skip this step." Paid plans above $15 a month and metered AI usage hold it below Rio, Ghostty and kitty.
++- **WHO IT'S FOR:** Mixed macOS, Windows and Linux teams that want an AI agent in the terminal and admin controls.
++- **STANDOUT FEATURES:**
++  - **Blocks:** "A Block groups commands and outputs into one atomic unit" ([Blocks docs](https://docs.warp.dev/terminal/blocks/)).
++  - **Settings file:** Warp keeps preferences "in a plain-text file called settings.toml" ([settings docs](https://docs.warp.dev/terminal/settings/)).
++  - **Split panes:** you can "divide a tab into multiple rectangular panes" ([split panes](https://docs.warp.dev/terminal/windows/split-panes/)).
++  - **Bring your own AI:** connect "your own API keys for OpenAI, Anthropic, or Google models" ([pricing](https://www.warp.dev/pricing)).
++- **INTEGRATIONS:** Integrations include zsh, Bash, fish and PowerShell, per Warp's [supported shells](https://docs.warp.dev/getting-started/supported-shells) page, plus Claude Code and Codex in its cloud environments (beta).
++- **PRICING:** As of Dec 2026, Warp's Free plan "Includes core terminal features"; its plan table lists Build at $20/month with $20 of agent usage and Business at $50/user/month.
++- **PROS:**
++  - Telemetry settings sit under Settings > Privacy.
++  - SAML SSO comes with Business and Enterprise plans.
++  - Official builds carry Warp's production code-signing identity.
++- **CONS:**
++  - Extra agent usage is "metered at API rates."
++  - Own-key AI on Free is for organizations "with 10 or fewer employees."
++  - Enterprise is priced through sales only.
++- **SCORE BREAKDOWN:** Terminal capability 10 · Host platforms 10 · Free and entry access 8 · Pricing clarity 8 · Privacy and security 9
+ 
+-`#4` `It`
++`#5` `It`
+ 
+ ### iTerm2
+ 
+@@ -226,7 +259,7 @@
+ 
+ Version 3.7.9, built on November 20, 2026, is a security update that needs macOS 13 or later, per the [downloads page](https://iterm2.com/downloads.html).
+ 
+-- **WHY WE PICKED IT:** It ranks #4 of 7 on our rubric and covers every terminal capability we check, including a [GPU renderer](https://iterm2.com/documentation-preferences-general.html) that "improves drawing performance." Running only on macOS holds it below Ghostty, Warp and kitty.
++- **WHY WE PICKED IT:** It ranks #5 of 7 on our rubric and covers every terminal capability we check, including a [GPU renderer](https://iterm2.com/documentation-preferences-general.html) that "improves drawing performance." Running only on macOS holds it below Rio, Ghostty, kitty and Warp.
+ - **WHO IT'S FOR:** Mac developers who live in tmux or SSH sessions and want shell-aware features in a native app.
+ - **STANDOUT FEATURES:**
+   - **tmux integration:** with tmux -CC, "tmux windows become real iTerm2 windows and tabs" ([features](https://iterm2.com/features.html)).
+@@ -245,39 +278,6 @@
+   - The GPU renderer "may use more energy."
+ - **SCORE BREAKDOWN:** Terminal capability 10 · Host platforms 6 · Free and entry access 10 · Pricing clarity 10 · Privacy and security 8
+ 
+-`#5` `Ri`
+-
+-### Rio
+-
+-**Best free cross-platform** · **8.7 /10** · [Visit Rio ↗](https://rioterm.com/)
+-
+-Rio is an open-source terminal for Windows, macOS, Linux and FreeBSD that renders through WebGPU and supports split panels.
+-
+-<!-- END OF CARD -->
+-
+-[NEEDS HUMAN INPUT: Rio homepage screenshot, caption "Rio homepage on rioterm.com, captured <date>"]
+-
+-Rio is still on 0.x versions: 0.5.32 shipped on 2026-11-15, per the [changelog](https://rioterm.com/changelog). That release bundles a ConPTY build "from the Windows Terminal project" with Rio on Windows.
+-
+-- **WHY WE PICKED IT:** It ranks #5 of 7 on our rubric. It is free on all three desktop systems, and its [renderer](https://rioterm.com/docs/features/rio-is-fast) uses WebGPU, but its docs cover fewer of our privacy and security checks than the four tools above.
+-- **WHO IT'S FOR:** Developers who want one free, GPU-rendered terminal with splits across Windows, macOS and Linux, without an AI layer.
+-- **STANDOUT FEATURES:**
+-  - **Split panels:** "Rio supports split feature and it is enabled by default" ([split panels](https://rioterm.com/docs/features/split-panels)).
+-  - **Tab modes:** choose "Tab (default), NativeTab (macOS only), and Plain" ([navigation](https://rioterm.com/docs/features/navigation)).
+-  - **Command marks:** OSC 133 sequences "power prompt navigation and notify-on-command-finish" ([shell integration](https://rioterm.com/docs/features/shell-integration)).
+-  - **Image protocols:** shows images through Sixel, the iTerm2 image protocol and the Kitty graphics protocol.
+-- **INTEGRATIONS:** Integrations include zsh and fish shell integration, Sixel, the iTerm2 image protocol, the Kitty graphics and keyboard protocols, and RetroArch shaders, per Rio's [features list](https://rioterm.com/docs/features).
+-- **PRICING:** As of Dec 2026, Rio is free with no paid edition, and its [homepage](https://rioterm.com/) calls it "Open source" software.
+-- **PROS:**
+-  - One config.toml file on macOS, Linux and Windows.
+-  - Font features let you turn ligatures off.
+-  - Windows builds come as an MSI or portable executable.
+-- **CONS:**
+-  - Its features page says "Many other features are in development."
+-  - Built-in command marks come from zsh and fish 4 integration.
+-  - Native macOS tabs are a separate, macOS-only mode.
+-- **SCORE BREAKDOWN:** Terminal capability 9 · Host platforms 10 · Free and entry access 10 · Pricing clarity 10 · Privacy and security 6
+-
+ `#6` `Wt`
+ 
+ ### Windows Terminal
+@@ -290,7 +290,7 @@
+ 
+ [NEEDS HUMAN INPUT: Windows Terminal product page screenshot, caption "Windows Terminal page on apps.microsoft.com, captured <date>"]
+ 
+-Microsoft moved the stable channel to 1.24 in its March 5, 2026 [release post](https://devblogs.microsoft.com/commandline/windows-terminal-preview-1-25-release/): "We are also updating Windows Terminal stable to version 1.24."
++Microsoft ships Stable, Preview and Canary builds. Per the [FAQ](https://learn.microsoft.com/en-us/windows/terminal/faq), "New features go into Windows Terminal Preview first, then typically a month after they've been in Preview, those features move into Windows Terminal."
+ 
+ - **WHY WE PICKED IT:** It ranks #6 of 7 on our rubric. The [overview](https://learn.microsoft.com/en-us/windows/terminal/) lists "a GPU accelerated text rendering engine," and shell integration adds command marks, but it runs on Windows only.
+ - **WHO IT'S FOR:** Windows developers and admins who switch between PowerShell, Command Prompt and WSL distributions all day.
+@@ -300,7 +300,7 @@
+   - **Paste warning:** on by default, it stops commands running "without you having time to validate the commands" ([interaction settings](https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction)).
+   - **WSL profiles:** Windows Terminal "will automatically create profiles for you if you have WSL distributions" ([install guide](https://learn.microsoft.com/en-us/windows/terminal/install)).
+ - **INTEGRATIONS:** Integrations include PowerShell, Command Prompt, WSL, Azure Cloud Shell and Git Bash, per the [Windows Terminal FAQ](https://learn.microsoft.com/en-us/windows/terminal/faq).
+-- **PRICING:** As of Dec 2026, Windows Terminal is a free download from the [Microsoft Store](https://apps.microsoft.com/detail/9n0dx20hk701), with no paid edition.
++- **PRICING:** As of Dec 2026, Windows Terminal is a free download from the [Microsoft Store](https://apps.microsoft.com/detail/9n0dx20hk701), with no paid edition; Microsoft's FAQ links its open-source repo.
+ - **PROS:**
+   - Microsoft's FAQ points to its open-source repo.
+   - Stable, Preview and Canary builds keep separate settings files.
+@@ -333,7 +333,7 @@
+   - **Scrollback search:** "Search for any text within the scrollback buffer."
+   - **Multi-window:** "Improve resource usage by using only a single Alacritty process."
+ - **INTEGRATIONS:** Integrations include any shell you set as the program (PowerShell is the Windows default), IPC through alacritty msg, OSC 52 clipboard access and OSC 8 hyperlinks, per the config reference.
+-- **PRICING:** As of Dec 2026, Alacritty is free with no paid edition; the homepage links v0.17.0 installers for macOS and Windows.
++- **PRICING:** As of Dec 2026, Alacritty is free, Apache-2.0-licensed software with no paid edition ([crates.io](https://crates.io/crates/alacritty)); the homepage links v0.17.0 installers for macOS and Windows.
+ - **PROS:**
+   - TOML config file can import other config files.
+   - OSC 52 clipboard access can be limited to copy or paste.

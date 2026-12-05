@@ -1,0 +1,47 @@
+--- draft-v2.md	2026-12-05 17:28:55.503275000 +0530
++++ draft.md	2026-12-05 17:29:11.745444500 +0530
+@@ -20,9 +20,9 @@
+ target_audience: "(proposed) developers, SREs and engineering leads choosing a desktop terminal for themselves or a team"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 3135
++word_count: 3143
+ read_time: "13 min"
+-revision: 1
++revision: 2
+ author: Sameer Misger
+ research: research.md
+ jump_to_tool:
+@@ -51,9 +51,9 @@
+ 
+ Rio is the best terminal emulator on our rubric: it is free, open source, runs on Windows, macOS and Linux, and its docs cover every terminal feature we check.
+ 
+-Pick Ghostty or kitty for a native macOS or Linux app, Warp for an AI agent and team SSO, or Windows Terminal on Windows.
++Pick Ghostty for native tabs and splits on macOS or Linux, kitty for scripting and layouts, Warp for an AI agent and team SSO, or Windows Terminal on Windows.
+ 
+-- **BEST OVERALL** · `Ri` **Rio** · WebGPU rendering, splits and tabs, free on all systems. · [Visit site ↗](https://rioterm.com/)
++- **BEST OVERALL** · `Ri` **Rio** · WebGPU rendering, splits, tabs, free on all three systems. · [Visit site ↗](https://rioterm.com/)
+ - **BEST NATIVE APP** · `Gh` **Ghostty** · Native tabs, splits and GPU rendering on macOS and Linux. · [Visit site ↗](https://ghostty.org/)
+ - **BEST FOR TEAMS** · `Wa` **Warp** · Blocks, a built-in AI agent and SAML SSO on Business. · [Visit site ↗](https://www.warp.dev/)
+ 
+@@ -300,9 +300,9 @@
+   - **Paste warning:** on by default, it stops commands running "without you having time to validate the commands" ([interaction settings](https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction)).
+   - **WSL profiles:** Windows Terminal "will automatically create profiles for you if you have WSL distributions" ([install guide](https://learn.microsoft.com/en-us/windows/terminal/install)).
+ - **INTEGRATIONS:** Integrations include PowerShell, Command Prompt, WSL, Azure Cloud Shell and Git Bash, per the [Windows Terminal FAQ](https://learn.microsoft.com/en-us/windows/terminal/faq).
+-- **PRICING:** As of Dec 2026, Windows Terminal is a free download from the [Microsoft Store](https://apps.microsoft.com/detail/9n0dx20hk701), with no paid edition; Microsoft's FAQ links its open-source repo.
++- **PRICING:** As of Dec 2026, Windows Terminal is a free download from the [Microsoft Store](https://apps.microsoft.com/detail/9n0dx20hk701) with no paid edition, and Microsoft's [FAQ](https://learn.microsoft.com/en-us/windows/terminal/faq) links its open-source repo.
+ - **PROS:**
+-  - Microsoft's FAQ points to its open-source repo.
++  - Its overview lists "a GPU accelerated text rendering engine."
+   - Stable, Preview and Canary builds keep separate settings files.
+   - Settings work in a UI or a settings.json file.
+ - **CONS:**
+@@ -351,7 +351,7 @@
+ ## FAQs about terminal emulators
+ 
+ **Which terminal emulators run on Windows?**
+-Four of these seven do: Warp, Rio, Windows Terminal and Alacritty. Ghostty and kitty cover macOS and Linux, and iTerm2 runs only on macOS.
++Four of these seven do: Rio, Warp, Windows Terminal and Alacritty. Ghostty and kitty cover macOS and Linux, and iTerm2 runs only on macOS.
+ 
+ **Is there a free terminal emulator for commercial work?**
+ Yes. Six of these seven have no paid edition at all, and Warp has a $0 Free plan. Warp's paid plans add AI agent usage and team features such as SSO.

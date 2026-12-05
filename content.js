@@ -194,7 +194,7 @@ const LIVE = {
   '/ai-agent-builders/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/code-editors/': { summary: '7 code editors ranked from official docs and pricing.', date: 'Dec 05' },
   '/android-emulators/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/terminal-emulators/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/terminal-emulators/': { summary: '7 terminal emulators ranked from official docs and pricing.', date: 'Dec 05' },
   '/app-development-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/no-code-app-builders/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/git-clients/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },

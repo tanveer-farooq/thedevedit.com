@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best terminal emulators | TheDevEdit</title>
-<meta name="description" content="The best terminal emulators for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best terminal emulators, including Rio, Ghostty, kitty and Warp, ranked from official docs on features, platforms, price and privacy. Checked Dec 5, 2026.">
 <link rel="canonical" href="https://thedevedit.com/terminal-emulators/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best terminal emulators for 2026",
-   "description": "The best terminal emulators for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
+   "@id": "https://thedevedit.com/terminal-emulators/#article",
+   "headline": "The 7 best terminal emulators for 2026",
+   "description": "The 7 best terminal emulators, including Rio, Ghostty, kitty and Warp, ranked from official docs on features, platforms, price and privacy. Checked Dec 5, 2026.",
    "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,95 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/terminal-emulators/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/terminal-emulators/#list",
+   "name": "The 7 best terminal emulators for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Rio",
+     "url": "https://thedevedit.com/terminal-emulators/#tool-rio"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Ghostty",
+     "url": "https://thedevedit.com/terminal-emulators/#tool-ghostty"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "kitty",
+     "url": "https://thedevedit.com/terminal-emulators/#tool-kitty"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Warp",
+     "url": "https://thedevedit.com/terminal-emulators/#tool-warp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "iTerm2",
+     "url": "https://thedevedit.com/terminal-emulators/#tool-iterm2"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Windows Terminal",
+     "url": "https://thedevedit.com/terminal-emulators/#tool-windows-terminal"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Alacritty",
+     "url": "https://thedevedit.com/terminal-emulators/#tool-alacritty"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/terminal-emulators/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which terminal emulators run on Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Four of these seven do: Rio, Warp, Windows Terminal and Alacritty. Ghostty and kitty cover macOS and Linux, and iTerm2 runs only on macOS."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a free terminal emulator for commercial work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Six of these seven have no paid edition at all, and Warp has a $0 Free plan. Warp's paid plans add AI agent usage and team features such as SSO."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between a terminal emulator and a shell?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The terminal emulator is the window that draws text and passes your keystrokes on, while the shell (bash, zsh or PowerShell) runs your commands. Microsoft calls Windows Terminal \"a modern host application for the command-line shells you already love\" (overview)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Windows Terminal be the integrated terminal in VS Code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Microsoft's FAQ says VS Code's terminal is built on xterm.js in TypeScript, while Windows Terminal is native code. Our VS Code review covers the editor itself."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +126,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from terminal-emulators/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +371,229 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="dev-tools" title="Best terminal emulators" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · DEVELOPER TOOLS</span>
-      <h1>The best terminal emulators <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank terminal emulators against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best terminal emulators <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 terminal emulators cover desktop terminals for macOS, Linux and Windows, from native open-source apps to an AI-focused terminal. We ranked them on one rubric from vendor docs and pricing pages; SSH-only clients are left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 5, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>13 min</dd><dt>Prices checked</dt><dd>Dec 5, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best terminal emulators compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best terminal emulators compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-rio"><span class="mono">01</span>Rio</a><a class="toc-t" href="#tool-ghostty"><span class="mono">02</span>Ghostty</a><a class="toc-t" href="#tool-kitty"><span class="mono">03</span>kitty</a><a class="toc-t" href="#tool-warp"><span class="mono">04</span>Warp</a><a class="toc-t" href="#tool-iterm2"><span class="mono">05</span>iTerm2</a><a class="toc-t" href="#tool-windows-terminal"><span class="mono">06</span>Windows Terminal</a><a class="toc-t" href="#tool-alacritty"><span class="mono">07</span>Alacritty</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Rio is the best terminal emulator on our rubric: it is free, open source, runs on Windows, macOS and Linux, and its docs cover every terminal feature we check. Pick Ghostty for native tabs and splits on macOS or Linux, kitty for scripting and layouts, Warp for an AI agent and team SSO, or Windows Terminal on Windows.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Ri</span></span><span class="pick-n">Rio</span></div><span class="pick-l">GPU rendering, splits, tabs, free on all three systems.</span>
+            <div class="pick-a"><a class="btn" href="https://rioterm.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-rio">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST NATIVE APP</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Gh</span></span><span class="pick-n">Ghostty</span></div><span class="pick-l">Native tabs, splits and GPU rendering on macOS and Linux.</span>
+            <div class="pick-a"><a class="btn" href="https://ghostty.org/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-ghostty">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FOR TEAMS</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Wa</span></span><span class="pick-n">Warp</span></div><span class="pick-l">Blocks, a built-in AI agent and SAML SSO on Business.</span>
+            <div class="pick-a"><a class="btn" href="https://www.warp.dev/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-warp">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best terminal emulators compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best terminal emulators compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Rio"></span>
+                <a class="tdt-tool" href="#tool-rio"><span class="n">01</span><span class="lg"><span class="lg-ini">Ri</span></span><span class="tdt-name"><b>Rio</b><small>Free cross-platform</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (open source)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app: macOS, Windows, Linux, FreeBSD</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://rioterm.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Ghostty"></span>
+                <a class="tdt-tool" href="#tool-ghostty"><span class="n">02</span><span class="lg"><span class="lg-ini">Gh</span></span><span class="tdt-name"><b>Ghostty</b><small>Native macOS and Linux</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (MIT license)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app: macOS, Linux</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://ghostty.org/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare kitty"></span>
+                <a class="tdt-tool" href="#tool-kitty"><span class="n">03</span><span class="lg"><span class="lg-ini">Kt</span></span><span class="tdt-name"><b>kitty</b><small>Scripting and layouts</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app: macOS, Linux</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://sw.kovidgoyal.net/kitty/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare Warp"></span>
+                <a class="tdt-tool" href="#tool-warp"><span class="n">04</span><span class="lg"><span class="lg-ini">Wa</span></span><span class="tdt-name"><b>Warp</b><small>AI agent and teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free plan; Build $20/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app: macOS, Windows, Linux</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.warp.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare iTerm2"></span>
+                <a class="tdt-tool" href="#tool-iterm2"><span class="n">05</span><span class="lg"><span class="lg-ini">It</span></span><span class="tdt-name"><b>iTerm2</b><small>Mac power users</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (GPL v2)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app: macOS</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://iterm2.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Windows Terminal"></span>
+                <a class="tdt-tool" href="#tool-windows-terminal"><span class="n">06</span><span class="lg"><span class="lg-ini">Wt</span></span><span class="tdt-name"><b>Windows Terminal</b><small>Windows shells</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (Microsoft Store)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app: Windows</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://learn.microsoft.com/en-us/windows/terminal/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Alacritty"></span>
+                <a class="tdt-tool" href="#tool-alacritty"><span class="n">07</span><span class="lg"><span class="lg-ini">Al</span></span><span class="tdt-name"><b>Alacritty</b><small>Minimal setups</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app: BSD, Linux, macOS, Windows</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://alacritty.org/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, download page or docs, in USD. Warp Build is shown at its listed $20/month; the other six tools have no paid edition.</span><span><strong>How we rank:</strong> we compare terminal capability, host platforms, free and entry access, pricing clarity, and privacy and security from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Tools that tie on our rubric are listed alphabetically. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best terminal emulators, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best terminal emulators, reviewed</h2><div>
+        <article id="tool-rio" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ri</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Rio</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Rio is an open-source terminal for Windows, macOS, Linux and FreeBSD that renders on the GPU and supports split panels.</p><a class="btn" href="https://rioterm.com/" target="_blank" rel="sponsored noopener">Visit Rio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Rio is still on 0.x versions: 0.5.32 shipped on 2026-11-15, per the <a href="https://rioterm.com/changelog" target="_blank" rel="noopener">changelog</a>. That release bundles a ConPTY build &quot;from the Windows Terminal project&quot; with Rio on Windows.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric. Its docs cover every terminal capability we check on all three desktop systems, including GPU rendering through native Metal on macOS and Vulkan on Linux, per its config docs<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup>, and its changelog<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup> says &quot;Rio stable versions are notarized now.&quot; It has no paid edition.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Developers who want one free, GPU-rendered terminal with splits across Windows, macOS and Linux, without an AI layer.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Split panels:</strong> &quot;Rio supports split feature and it is enabled by default&quot; (split panels<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup>).</li><li><strong>Tab modes:</strong> choose &quot;Tab (default), NativeTab (macOS only), and Plain&quot; (navigation<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup>).</li><li><strong>Command marks:</strong> OSC 133 sequences &quot;power prompt navigation and notify-on-command-finish&quot; (<a href="https://rioterm.com/docs/features/shell-integration" target="_blank" rel="noopener">shell integration</a>).</li><li><strong>Image protocols:</strong> shows images through Sixel, the iTerm2 image protocol and the Kitty graphics protocol.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include zsh and fish 4 shell integration, per the shell integration docs<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup>, plus Sixel, the iTerm2 image protocol, the Kitty graphics and keyboard protocols, and RetroArch shaders from Rio's features list<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Rio is free with no paid edition, and its homepage<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup> calls it &quot;Open source&quot; software.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>One config.toml file on macOS, Linux and Windows.</li><li>Font features let you turn ligatures off.</li><li>Windows builds come as an MSI or portable executable.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Its features page says &quot;Many other features are in development.&quot;</li><li>Built-in command marks come from zsh and fish 4 integration.</li><li>Native macOS tabs are a separate, macOS-only mode.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-ghostty" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Gh</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best native app</span></span><h3>Ghostty</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Ghostty is a free, MIT-licensed terminal emulator for macOS and Linux that pairs native tabs and splits with GPU rendering.</p><a class="btn" href="https://ghostty.org/" target="_blank" rel="sponsored noopener">Visit Ghostty <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Version 1.4.0 shipped on October 27, 2026, per the release notes<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup>. Hack Club, a non-profit, now owns the project, and its <a href="https://ghostty.org/docs/sponsor" target="_blank" rel="noopener">sponsor page</a> says it &quot;remains licensed under the MIT license.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7, tied with kitty on our rubric: its docs cover every terminal capability we check, and its macOS binaries<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup> &quot;are signed and notarized by the Ghostty project.&quot; It sits below Rio because it has no Windows build; Windows support &quot;is planned for the future&quot; (features<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup>).</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>macOS and Linux developers who want native tabs and splits without a multiplexer.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>GPU rendering:</strong> &quot;Ghostty uses Metal on macOS and OpenGL on Linux&quot; to draw the screen.</li><li><strong>Quick Terminal:</strong> a macOS window that &quot;animates down below the menu bar&quot; for instant access.</li><li><strong>Paste protection:</strong> asks for confirmation &quot;before pasting text that appears unsafe&quot; (<a href="https://ghostty.org/docs/config/reference" target="_blank" rel="noopener">option reference</a>).</li><li><strong>Themes:</strong> &quot;Ghostty ships with hundreds of themes&quot; that follow dark or light mode.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include automatic shell integration for bash, elvish, fish, nushell and zsh, per the shell integration docs<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup>, plus a built-in AppleScript dictionary on macOS (features<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup>).</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Ghostty is free with no paid edition: it &quot;is developed as non-profit work, supported by donations&quot; (sponsor page<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>).</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Native UI: AppKit and SwiftUI on macOS, GTK4 on Linux.</li><li>Renders font ligatures and multi-codepoint emoji correctly.</li><li>macOS Secure Input can switch on at password prompts.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>No Windows build yet.</li><li>A text file is &quot;the only way to configure Ghostty&quot; (config docs<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup>).</li><li>macOS's bundled /bin/bash needs shell integration sourced by hand.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-kitty" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Kt</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for scripting</span></span><h3>kitty</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">kitty is a GPU-based terminal emulator for macOS and Linux with tabs, split layouts and a Python extension system called kittens.</p><a class="btn" href="https://sw.kovidgoyal.net/kitty/" target="_blank" rel="sponsored noopener">Visit kitty <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Version 0.51.1 is the latest release, dated 2026-11-23 in the <a href="https://sw.kovidgoyal.net/kitty/changelog/" target="_blank" rel="noopener">changelog</a>. The build guide<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup> says &quot;kitty is designed to run from source, for easy hack-ability.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7, tied with Ghostty on our rubric, and matches it on terminal capability: the homepage<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup> lists &quot;Programmable tabs, splits and multiple layouts to manage windows.&quot; Its changelog<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup> notes a notarized macOS app bundle, and it sits below Rio because it has no Windows build.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Linux and macOS power users who script their terminal, arrange windows by layout and work in remote SSH sessions.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Kittens:</strong> add-on tools, since you can &quot;Extend with kittens using the Python language.&quot;</li><li><strong>Remote files:</strong> &quot;Edit or download remote files in an existing SSH session.&quot;</li><li><strong>Prompt jumping:</strong> &quot;Jump to the previous/next prompt in the scrollback&quot; (<a href="https://sw.kovidgoyal.net/kitty/shell-integration/" target="_blank" rel="noopener">shell integration</a>).</li><li><strong>Live reload:</strong> &quot;The configuration is automatically reloaded when modified&quot; (kitty.conf docs<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include zsh, fish and bash shell integration and the less pager for command output, per kitty's integration guide<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, kitty is free with no paid edition; its support page<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup> asks users to &quot;consider donating&quot; toward development.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Paste confirmation catches text with &quot;terminal control codes.&quot;</li><li>Overview docs list &quot;true color, bold/italic fonts&quot; support.</li><li>Seven built-in window layouts, including Splits.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Pre-built binaries cover macOS and Linux only.</li><li>Some options &quot;require a full restart of kitty.&quot;</li><li>Docs warn against copying the binary out of its install folder.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-warp" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Wa</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best for teams</span></span><h3>Warp</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Warp is an open-source, GPU-rendered terminal for macOS, Windows and Linux that groups each command and its output into Blocks.</p><a class="btn" href="https://www.warp.dev/" target="_blank" rel="sponsored noopener">Visit Warp <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Warp's site now leads with Warp Factories for coding agents, and the <a href="https://www.warp.dev/" target="_blank" rel="noopener">homepage</a> lists the terminal separately as &quot;An open-source terminal built for AI-assisted software development.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric and is the only tool here with a team plan and SAML SSO. Signing in is optional, per the install guide<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>: &quot;Optionally, you can skip this step.&quot; Paid plans above $15 a month and metered AI usage hold it below Rio, Ghostty and kitty.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Mixed macOS, Windows and Linux teams that want an AI agent in the terminal and admin controls.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Blocks:</strong> &quot;A Block groups commands and outputs into one atomic unit&quot; (Blocks docs<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>).</li><li><strong>Settings file:</strong> Warp keeps preferences &quot;in a plain-text file called settings.toml&quot; (settings docs<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup>).</li><li><strong>Split panes:</strong> you can &quot;divide a tab into multiple rectangular panes&quot; (<a href="https://docs.warp.dev/terminal/windows/split-panes/" target="_blank" rel="noopener">split panes</a>).</li><li><strong>Bring your own AI:</strong> connect &quot;your own API keys for OpenAI, Anthropic, or Google models&quot; (pricing<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include zsh, Bash, fish and PowerShell, per Warp's supported shells<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup> page, plus Claude Code and Codex in its cloud environments (beta).</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Warp's Free plan &quot;Includes core terminal features&quot;; its plan table lists Build at $20/month with $20 of agent usage and Business at $50/user/month.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Telemetry settings sit under Settings &gt; Privacy.</li><li>SAML SSO comes with Business and Enterprise plans.</li><li>Official builds carry Warp's production code-signing identity.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Extra agent usage is &quot;metered at API rates.&quot;</li><li>Own-key AI on Free is for organizations &quot;with 10 or fewer employees.&quot;</li><li>Enterprise is priced through sales only.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-iterm2" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">It</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best for macOS</span></span><h3>iTerm2</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">iTerm2 is a free, GPL-licensed macOS terminal with split panes, deep shell integration and native windows and tabs for tmux.</p><a class="btn" href="https://iterm2.com/" target="_blank" rel="sponsored noopener">Visit iTerm2 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Version 3.7.9, built on November 20, 2026, is a security update that needs macOS 13 or later, per the <a href="https://iterm2.com/downloads.html" target="_blank" rel="noopener">downloads page</a>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric and covers every terminal capability we check, including a GPU renderer<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup> that &quot;improves drawing performance.&quot; Running only on macOS holds it below Rio, Ghostty, kitty and Warp.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Mac developers who live in tmux or SSH sessions and want shell-aware features in a native app.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>tmux integration:</strong> with tmux -CC, &quot;tmux windows become real iTerm2 windows and tabs&quot; (features<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup>).</li><li><strong>Claude Code status:</strong> tabs show each <a href="/claude-code-review/">Claude Code</a> session's state, such as &quot;working, waiting for you, done, or failed.&quot;</li><li><strong>Password manager:</strong> stores passwords &quot;securely encrypted in macOS's keychain.&quot;</li><li><strong>Dynamic Profiles:</strong> profiles live &quot;in a file outside the usual macOS settings database&quot; (Dynamic Profiles<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include bash, fish, nushell, tcsh, xonsh and zsh shell integration, plus tmux and Claude Code, per the shell integration docs<sup class="cite"><a href="#src-28" aria-label="Source 28">[28]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, iTerm2 is free; the homepage<sup class="cite"><a href="#src-29" aria-label="Source 29">[29]</a></sup> says &quot;It is free software&quot; and &quot;iTerm2 is licensed under GPL v2.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Secure Keyboard Entry hides your typing from other apps.</li><li>The downloads page posts a PGP-signed release checksum.</li><li>Advanced Paste lets you &quot;edit text before pasting it.&quot;</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Runs on macOS only.</li><li>Ligatures use &quot;a slower text-shaping API.&quot;</li><li>The GPU renderer &quot;may use more energy.&quot;</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-windows-terminal" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Wt</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best for Windows</span></span><h3>Windows Terminal</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Windows Terminal is Microsoft's free, open-source terminal for Windows that hosts PowerShell, Command Prompt and WSL shells in tabs and panes.</p><a class="btn" href="https://learn.microsoft.com/en-us/windows/terminal/" target="_blank" rel="sponsored noopener">Visit Windows Terminal <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Microsoft ships Stable, Preview and Canary builds. Per the <a href="https://learn.microsoft.com/en-us/windows/terminal/faq" target="_blank" rel="noopener">FAQ</a>, &quot;New features go into Windows Terminal Preview first, then typically a month after they've been in Preview, those features move into Windows Terminal.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric. Its docs cover five of the six terminal capabilities we check, including shell integration command marks, but it runs on Windows only.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Windows developers and admins who switch between PowerShell, Command Prompt and WSL distributions all day.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Panes:</strong> &quot;run multiple command-line applications next to each other within the same tab&quot; (panes docs<sup class="cite"><a href="#src-30" aria-label="Source 30">[30]</a></sup>).</li><li><strong>Command marks:</strong> shell integration lets you &quot;Automatically jump between commands&quot; (tutorial<sup class="cite"><a href="#src-31" aria-label="Source 31">[31]</a></sup>).</li><li><strong>Paste warning:</strong> on by default, it stops commands running &quot;without you having time to validate the commands&quot; (<a href="https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction" target="_blank" rel="noopener">interaction settings</a>).</li><li><strong>WSL profiles:</strong> Windows Terminal &quot;will automatically create profiles for you if you have WSL distributions&quot; (install guide<sup class="cite"><a href="#src-32" aria-label="Source 32">[32]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include PowerShell, Command Prompt, WSL, Azure Cloud Shell and Git Bash, per the Windows Terminal FAQ<sup class="cite"><a href="#src-33" aria-label="Source 33">[33]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Windows Terminal is a free download from the Microsoft Store<sup class="cite"><a href="#src-34" aria-label="Source 34">[34]</a></sup> with no paid edition, and Microsoft's FAQ<sup class="cite"><a href="#src-33" aria-label="Source 33">[33]</a></sup> links its open-source repo.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Its overview lists &quot;a GPU accelerated text rendering engine.&quot;</li><li>Stable, Preview and Canary builds keep separate settings files.</li><li>Settings work in a UI or a settings.json file.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Runs on Windows only.</li><li>Admin and non-admin tabs can't share one window.</li><li>Command marks need a setup step for each shell.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-alacritty" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Al</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best minimal option</span></span><h3>Alacritty</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Alacritty is a free OpenGL terminal emulator for BSD, Linux, macOS and Windows that favors integrating with other tools over built-in features.</p><a class="btn" href="https://alacritty.org/" target="_blank" rel="sponsored noopener">Visit Alacritty <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">The <a href="https://alacritty.org/" target="_blank" rel="noopener">homepage</a> says Alacritty &quot;is considered to be at a beta level of readiness.&quot; Version 0.17.0 came out on April 6, 2026 (changelog<sup class="cite"><a href="#src-35" aria-label="Source 35">[35]</a></sup>).</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric. It is free on all three desktop systems, but its site documents the fewest terminal capabilities here, and tabs appear only as macOS-exclusive actions in the config reference<sup class="cite"><a href="#src-36" aria-label="Source 36">[36]</a></sup>.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Developers who want a fast, minimal terminal and already use a multiplexer or tiling window manager for tabs and splits.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Vi mode:</strong> &quot;Move around and create selections using vi bindings.&quot;</li><li><strong>Regex hints:</strong> &quot;Mark any text for mouse or keyboard interaction.&quot;</li><li><strong>Scrollback search:</strong> &quot;Search for any text within the scrollback buffer.&quot;</li><li><strong>Multi-window:</strong> &quot;Improve resource usage by using only a single Alacritty process.&quot;</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include any shell you set as the program (PowerShell is the Windows default), IPC through alacritty msg, OSC 52 clipboard access and OSC 8 hyperlinks, per the config reference.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Alacritty is free, Apache-2.0-licensed software with no paid edition (<a href="https://crates.io/crates/alacritty" target="_blank" rel="noopener">crates.io</a>); the homepage links v0.17.0 installers for macOS and Windows.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>TOML config file can import other config files.</li><li>OSC 52 clipboard access can be limited to copy or paste.</li><li>Runs on BSD, Linux, macOS and Windows.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>&quot;Alacritty doesn't create the config file for you.&quot;</li><li>The alacritty msg IPC socket is Unix-only.</li><li>Window position setting has no effect on Wayland.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about terminal emulators</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best terminal emulators?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Which terminal emulators run on Windows?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Four of these seven do: Rio, Warp, Windows Terminal and Alacritty. Ghostty and kitty cover macOS and Linux, and iTerm2 runs only on macOS.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free terminal emulators?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there a free terminal emulator for commercial work?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. Six of these seven have no paid edition at all, and Warp has a $0 Free plan. Warp's paid plans add AI agent usage and team features such as SSO.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank terminal emulators?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What is the difference between a terminal emulator and a shell?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">The terminal emulator is the window that draws text and passes your keystrokes on, while the shell (bash, zsh or PowerShell) runs your commands. Microsoft calls Windows Terminal &quot;a modern host application for the command-line shells you already love&quot; (<a href="https://learn.microsoft.com/en-us/windows/terminal/" target="_blank" rel="noopener">overview</a>).</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Can Windows Terminal be the integrated terminal in VS Code?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">No. Microsoft's FAQ says VS Code's terminal is built on xterm.js in TypeScript, while Windows Terminal is native code. Our <a href="/vs-code-review/">VS Code review</a> covers the editor itself.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://rioterm.com/docs/config" target="_blank" rel="noopener">rioterm.com/docs/config</a></li>
+          <li id="src-2"><a href="https://rioterm.com/changelog" target="_blank" rel="noopener">rioterm.com/changelog</a></li>
+          <li id="src-3"><a href="https://rioterm.com/docs/features/split-panels" target="_blank" rel="noopener">rioterm.com/docs/features/split-panels</a></li>
+          <li id="src-4"><a href="https://rioterm.com/docs/features/navigation" target="_blank" rel="noopener">rioterm.com/docs/features/navigation</a></li>
+          <li id="src-5"><a href="https://rioterm.com/docs/features/shell-integration" target="_blank" rel="noopener">rioterm.com/docs/features/shell-integration</a></li>
+          <li id="src-6"><a href="https://rioterm.com/docs/features" target="_blank" rel="noopener">rioterm.com/docs/features</a></li>
+          <li id="src-7"><a href="https://rioterm.com/" target="_blank" rel="noopener">rioterm.com</a></li>
+          <li id="src-8"><a href="https://ghostty.org/docs/install/release-notes" target="_blank" rel="noopener">ghostty.org/docs/install/release-notes</a></li>
+          <li id="src-9"><a href="https://ghostty.org/docs/install/binary" target="_blank" rel="noopener">ghostty.org/docs/install/binary</a></li>
+          <li id="src-10"><a href="https://ghostty.org/docs/features" target="_blank" rel="noopener">ghostty.org/docs/features</a></li>
+          <li id="src-11"><a href="https://ghostty.org/docs/features/shell-integration" target="_blank" rel="noopener">ghostty.org/docs/features/shell-integration</a></li>
+          <li id="src-12"><a href="https://ghostty.org/docs/sponsor" target="_blank" rel="noopener">ghostty.org/docs/sponsor</a></li>
+          <li id="src-13"><a href="https://ghostty.org/docs/config" target="_blank" rel="noopener">ghostty.org/docs/config</a></li>
+          <li id="src-14"><a href="https://sw.kovidgoyal.net/kitty/build/" target="_blank" rel="noopener">sw.kovidgoyal.net/kitty/build</a></li>
+          <li id="src-15"><a href="https://sw.kovidgoyal.net/kitty/" target="_blank" rel="noopener">sw.kovidgoyal.net/kitty</a></li>
+          <li id="src-16"><a href="https://sw.kovidgoyal.net/kitty/changelog/" target="_blank" rel="noopener">sw.kovidgoyal.net/kitty/changelog</a></li>
+          <li id="src-17"><a href="https://sw.kovidgoyal.net/kitty/conf/" target="_blank" rel="noopener">sw.kovidgoyal.net/kitty/conf</a></li>
+          <li id="src-18"><a href="https://sw.kovidgoyal.net/kitty/shell-integration/" target="_blank" rel="noopener">sw.kovidgoyal.net/kitty/shell-integration</a></li>
+          <li id="src-19"><a href="https://sw.kovidgoyal.net/kitty/support/" target="_blank" rel="noopener">sw.kovidgoyal.net/kitty/support</a></li>
+          <li id="src-20"><a href="https://docs.warp.dev/getting-started/quickstart/installation-and-setup/" target="_blank" rel="noopener">docs.warp.dev/getting-started/quickstart/installation-and-setup</a></li>
+          <li id="src-21"><a href="https://docs.warp.dev/terminal/blocks/" target="_blank" rel="noopener">docs.warp.dev/terminal/blocks</a></li>
+          <li id="src-22"><a href="https://docs.warp.dev/terminal/settings/" target="_blank" rel="noopener">docs.warp.dev/terminal/settings</a></li>
+          <li id="src-23"><a href="https://www.warp.dev/pricing" target="_blank" rel="noopener">warp.dev/pricing</a></li>
+          <li id="src-24"><a href="https://docs.warp.dev/getting-started/supported-shells" target="_blank" rel="noopener">docs.warp.dev/getting-started/supported-shells</a></li>
+          <li id="src-25"><a href="https://iterm2.com/documentation-preferences-general.html" target="_blank" rel="noopener">iterm2.com/documentation-preferences-general.html</a></li>
+          <li id="src-26"><a href="https://iterm2.com/features.html" target="_blank" rel="noopener">iterm2.com/features.html</a></li>
+          <li id="src-27"><a href="https://iterm2.com/documentation-dynamic-profiles.html" target="_blank" rel="noopener">iterm2.com/documentation-dynamic-profiles.html</a></li>
+          <li id="src-28"><a href="https://iterm2.com/documentation-shell-integration.html" target="_blank" rel="noopener">iterm2.com/documentation-shell-integration.html</a></li>
+          <li id="src-29"><a href="https://iterm2.com/" target="_blank" rel="noopener">iterm2.com</a></li>
+          <li id="src-30"><a href="https://learn.microsoft.com/en-us/windows/terminal/panes" target="_blank" rel="noopener">learn.microsoft.com/en-us/windows/terminal/panes</a></li>
+          <li id="src-31"><a href="https://learn.microsoft.com/en-us/windows/terminal/tutorials/shell-integration" target="_blank" rel="noopener">learn.microsoft.com/en-us/windows/terminal/tutorials/shell-integration</a></li>
+          <li id="src-32"><a href="https://learn.microsoft.com/en-us/windows/terminal/install" target="_blank" rel="noopener">learn.microsoft.com/en-us/windows/terminal/install</a></li>
+          <li id="src-33"><a href="https://learn.microsoft.com/en-us/windows/terminal/faq" target="_blank" rel="noopener">learn.microsoft.com/en-us/windows/terminal/faq</a></li>
+          <li id="src-34"><a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">apps.microsoft.com/detail/9n0dx20hk701</a></li>
+          <li id="src-35"><a href="https://alacritty.org/changelog_0_17_0.html" target="_blank" rel="noopener">alacritty.org/changelog_0_17_0.html</a></li>
+          <li id="src-36"><a href="https://alacritty.org/config-alacritty.html" target="_blank" rel="noopener">alacritty.org/config-alacritty.html</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a developer tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built a terminal emulator?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="#">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +604,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Rio","bestFor":"Free cross-platform","price":"Free (open source)","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app: macOS, Windows, Linux, FreeBSD","sso":false,"priceSort":0,"site":"https://rioterm.com/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Ghostty","bestFor":"Native macOS and Linux","price":"Free (MIT license)","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app: macOS, Linux","sso":false,"priceSort":0,"site":"https://ghostty.org/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"kitty","bestFor":"Scripting and layouts","price":"Free","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app: macOS, Linux","sso":false,"priceSort":0,"site":"https://sw.kovidgoyal.net/kitty/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"Warp","bestFor":"AI agent and teams","price":"Free plan; Build $20/mo","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app: macOS, Windows, Linux","sso":true,"priceSort":0,"site":"https://www.warp.dev/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"iTerm2","bestFor":"Mac power users","price":"Free (GPL v2)","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app: macOS","sso":false,"priceSort":0,"site":"https://iterm2.com/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Windows Terminal","bestFor":"Windows shells","price":"Free (Microsoft Store)","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app: Windows","sso":false,"priceSort":0,"site":"https://learn.microsoft.com/en-us/windows/terminal/"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Alacritty","bestFor":"Minimal setups","price":"Free","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app: BSD, Linux, macOS, Windows","sso":false,"priceSort":0,"site":"https://alacritty.org/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>

@@ -1,0 +1,38 @@
+--- tech-listicle-team/articles/terminal-emulators/draft-v3.md	2026-12-05 17:33:23.805838600 +0530
++++ tech-listicle-team/articles/terminal-emulators/draft.md	2026-12-05 17:33:23.957582600 +0530
+@@ -53,7 +53,7 @@
+ 
+ Pick Ghostty for native tabs and splits on macOS or Linux, kitty for scripting and layouts, Warp for an AI agent and team SSO, or Windows Terminal on Windows.
+ 
+-- **BEST OVERALL** · `Ri` **Rio** · WebGPU rendering, splits, tabs, free on all three systems. · [Visit site ↗](https://rioterm.com/)
++- **BEST OVERALL** · `Ri` **Rio** · GPU rendering, splits, tabs, free on all three systems. · [Visit site ↗](https://rioterm.com/)
+ - **BEST NATIVE APP** · `Gh` **Ghostty** · Native tabs, splits and GPU rendering on macOS and Linux. · [Visit site ↗](https://ghostty.org/)
+ - **BEST FOR TEAMS** · `Wa` **Warp** · Blocks, a built-in AI agent and SAML SSO on Business. · [Visit site ↗](https://www.warp.dev/)
+ 
+@@ -119,7 +119,7 @@
+ 
+ **Best overall** · **9.3 /10** · [Visit Rio ↗](https://rioterm.com/)
+ 
+-Rio is an open-source terminal for Windows, macOS, Linux and FreeBSD that renders through WebGPU and supports split panels.
++Rio is an open-source terminal for Windows, macOS, Linux and FreeBSD that renders on the GPU and supports split panels.
+ 
+ <!-- END OF CARD -->
+ 
+@@ -127,7 +127,7 @@
+ 
+ Rio is still on 0.x versions: 0.5.32 shipped on 2026-11-15, per the [changelog](https://rioterm.com/changelog). That release bundles a ConPTY build "from the Windows Terminal project" with Rio on Windows.
+ 
+-- **WHY WE PICKED IT:** It ranks #1 of 7 on our rubric. Its docs cover every terminal capability we check on all three desktop systems, including a [renderer](https://rioterm.com/docs/features/rio-is-fast) that uses WebGPU, and its [changelog](https://rioterm.com/changelog) says "Rio stable versions are notarized now." It has no paid edition.
++- **WHY WE PICKED IT:** It ranks #1 of 7 on our rubric. Its docs cover every terminal capability we check on all three desktop systems, including GPU rendering through native Metal on macOS and Vulkan on Linux, per its [config docs](https://rioterm.com/docs/config), and its [changelog](https://rioterm.com/changelog) says "Rio stable versions are notarized now." It has no paid edition.
+ - **WHO IT'S FOR:** Developers who want one free, GPU-rendered terminal with splits across Windows, macOS and Linux, without an AI layer.
+ - **STANDOUT FEATURES:**
+   - **Split panels:** "Rio supports split feature and it is enabled by default" ([split panels](https://rioterm.com/docs/features/split-panels)).
+@@ -292,7 +292,7 @@
+ 
+ Microsoft ships Stable, Preview and Canary builds. Per the [FAQ](https://learn.microsoft.com/en-us/windows/terminal/faq), "New features go into Windows Terminal Preview first, then typically a month after they've been in Preview, those features move into Windows Terminal."
+ 
+-- **WHY WE PICKED IT:** It ranks #6 of 7 on our rubric. The [overview](https://learn.microsoft.com/en-us/windows/terminal/) lists "a GPU accelerated text rendering engine," and shell integration adds command marks, but it runs on Windows only.
++- **WHY WE PICKED IT:** It ranks #6 of 7 on our rubric. Its docs cover five of the six terminal capabilities we check, including shell integration command marks, but it runs on Windows only.
+ - **WHO IT'S FOR:** Windows developers and admins who switch between PowerShell, Command Prompt and WSL distributions all day.
+ - **STANDOUT FEATURES:**
+   - **Panes:** "run multiple command-line applications next to each other within the same tab" ([panes docs](https://learn.microsoft.com/en-us/windows/terminal/panes)).
