@@ -9,7 +9,7 @@ const [, , srcPath, headPath, outPath] = process.argv;
 const contentPath = srcPath;
 const d = (await import(pathToFileURL(srcPath).href)).default;
 // Only Zaid Bin Ashraf and Sameer Misger write for the site (user, 2026-12-01); data in AUTHORS in /content.js.
-const { AUTHORS } = await import(new URL('../../content.js', import.meta.url).href);
+const { AUTHORS, LOGOS } = await import(new URL('../../content.js', import.meta.url).href);
 const AU = AUTHORS.find(a => a.name === (d.author || {}).name);
 if (!AU) throw new Error(`author.name must be one of ${AUTHORS.map(a => a.name).join(', ')} (got "${(d.author || {}).name}")`);
 
@@ -133,8 +133,10 @@ const imgPath = path.join(path.dirname(path.resolve(contentPath)), 'images.json'
 const IMAGES = fs.existsSync(imgPath) ? JSON.parse(fs.readFileSync(imgPath, 'utf8')) : {};
 const sentenceCase = l => l[0] + l.slice(1).toLowerCase();
 const nameSize = n => n.length <= 12 ? 22 : n.length <= 16 ? 19 : n.length <= 21 ? 17 : 15;
-const markOf = t => IMAGES[t.id] && IMAGES[t.id].type === 'logo'
-  ? `<img src="${esc(IMAGES[t.id].src)}" alt="" width="32" height="32" style="width:32px;height:32px;object-fit:contain;display:block">`
+// Logo from images.json, else from LOGOS in content.js, else initials.
+const logoSrc = t => IMAGES[t.id] && IMAGES[t.id].type === 'logo' ? IMAGES[t.id].src : LOGOS[t.name];
+const markOf = t => logoSrc(t)
+  ? `<img src="${esc(logoSrc(t))}" alt="" width="32" height="32" style="width:32px;height:32px;object-fit:contain;display:block">`
   : esc(t.initial);
 const TCOLS = `24px minmax(170px,2fr) minmax(150px,1.6fr) minmax(90px,1fr)${hasSso ? " minmax(80px,.9fr)" : ""} 64px 74px`;
 const TSTACK = 640;

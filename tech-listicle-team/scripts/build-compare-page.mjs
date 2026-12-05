@@ -4,6 +4,7 @@
 // "compare more" box stay as they are (Tanveer's placeholder markup); only the content blocks are replaced.
 // Usage: node build-compare-page.mjs <final.md> <page index.html> [out.html]   (out defaults to the page file)
 import fs from 'fs';
+const { LOGOS } = await import(new URL('../../content.js', import.meta.url).href);
 
 const [, , mdPath, pagePath, outArg] = process.argv;
 if (!mdPath || !pagePath) { console.error('Usage: node build-compare-page.mjs <final.md> <page index.html> [out.html]'); process.exit(2); }
@@ -52,6 +53,12 @@ const paras = s => blocksOf(s).filter(b => !/^\|/.test(b) && !/^#/.test(b));
 const sec = id => { const m = page.match(new RegExp(`<section id="${id}"[^>]*>[\\s\\S]*?</section>`)); if (!m) die(`template has no section #${id}`); return m[0]; };
 const logos = [...page.match(/<div class="duel">[\s\S]*?<div class="duel-f">/)[0].matchAll(/<div class="ds">(<span class="lg">(?:<img[^>]*>|<span class="lg-ini">[^<]*<\/span>)<\/span>)<span class="ds-n">([^<]+)<\/span>/g)].map(m => ({ lg: m[1], name: m[2] }));
 if (logos.length !== 2 || logos[0].name !== A || logos[1].name !== B) die(`duel card shows ${logos.map(l => l.name).join(' vs ')}, frontmatter says ${A} vs ${B}`);
+// A tool with an entry in LOGOS (content.js) always shows that logo, even if the template still has its initials.
+for (const l of logos) if (LOGOS[l.name]) {
+  const img = `<span class="lg"><img src="${LOGOS[l.name]}" alt="" width="60" height="60"></span>`;
+  page = page.replace(`<div class="ds">${l.lg}<span class="ds-n">${l.name}</span>`, () => `<div class="ds">${img}<span class="ds-n">${l.name}</span>`);
+  l.lg = img;
+}
 const lgOf = n => logos.find(l => l.name === n).lg;
 const replaceSec = (id, html) => { page = page.replace(sec(id), () => html); };
 const rows = (cls, t) => {

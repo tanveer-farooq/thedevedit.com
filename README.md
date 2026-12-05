@@ -47,7 +47,7 @@ All 23 published Tools posts (`/ai-tools/`, `/siem-tools/` …) use the "Cards" 
 
 - Each post is a static page in its own folder. To add one, copy an existing post's folder and change its `<head>`, content and the `TOOLS` data in its script.
 - The table's columns come from the page: most posts have Pricing, Deployment, SSO and Score; `/ai-tools/` has no SSO column.
-- Logos come from `LOGOS` in `content.js`; tools without one show their initials.
+- Logos come from `LOGOS` in `content.js`; tools without one show their initials. After building or copying any page, run `node tech-listicle-team/scripts/apply-logos.mjs <slug>` so every tool in `LOGOS` shows its logo (`--check` lists what it would change). `missing-logos.md` lists the tools that still need one.
 
 The other design options stay up for reference at `/tools-preview/` (Guide, Editorial, Cards, Bold, and the Cards variations Soft, Compact, Scorecard and Blue), all built from the original `/ai-tools/` content.
 

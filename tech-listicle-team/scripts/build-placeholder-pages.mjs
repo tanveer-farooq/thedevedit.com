@@ -40,7 +40,10 @@ const MORE = { 'playwright-vs-selenium': ['/automation-testing-tools/', 'list of
 
 const SOON = 'Coming soon.';
 const DASH = '—';
-const lg = t => t.logo ? `<span class="lg"><img src="/logos/${t.logo}.svg" alt="" width="60" height="60"></span>` : `<span class="lg"><span class="lg-ini">${t.ini}</span></span>`;
+const { LOGOS: LOGO_OF } = await import(new URL('../../content.js', import.meta.url).href);
+// LOGOS in content.js wins; the logo/initials in PAGES are only a fallback.
+const lg = t => LOGO_OF[t.name] ? `<span class="lg"><img src="${LOGO_OF[t.name]}" alt="" width="60" height="60"></span>`
+  : t.logo ? `<span class="lg"><img src="/logos/${t.logo}.svg" alt="" width="60" height="60"></span>` : `<span class="lg"><span class="lg-ini">${t.ini}</span></span>`;
 const row = (k, a, b, A, B) => `<div class="ct-r" role="row"><span class="ct-k" role="rowheader">${k}</span><span class="rt" role="cell" data-l="${A.name}">${a}</span><span class="rt" role="cell" data-l="${B.name}">${b}</span></div>`;
 const table = (cls, rows, A, B) => `<div class="ct ${cls}" role="table"><div class="ct-r ct-h" role="row"><span role="columnheader"></span><span role="columnheader">${A.name}</span><span role="columnheader">${B.name}</span></div>${rows.map(r => row(r, DASH, DASH, A, B)).join('')}</div>`;
 const side = t => `<div class="ds">${lg(t)}<span class="ds-n">${t.name}</span>${t.review ? `<a class="rl" href="${t.review}">Read review →</a>` : ''}</div>`;

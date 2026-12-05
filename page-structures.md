@@ -53,7 +53,7 @@ These appear on several post types. Use the same wording and format each time.
 | **Terminal block** | Not on any current layout. Use one only for a real test run we did, never for sample results. |
 | **FAQ** | Keyword-led heading `FAQs about <topic>` (user, 2026-11-15, replaces "Questions people actually ask"), 4 to 5 questions as an accordion. Each answer opens with a one-sentence direct answer and runs 2 to 3 sentences, 60 words at most. |
 | **Sponsored box** | Clearly labelled `SPONSORED` / `AD`, with "Sponsorship never affects our rankings." Never inside a ranking or verdict. |
-| **Tool initials** | Two-letter mark (`Pw`, `Tm`, `Cy`) or the tool's logo from `/logos/`. |
+| **Tool initials** | The tool's logo from `/logos/` whenever it has an entry in `LOGOS` in `content.js`; a two-letter mark (`Pw`, `Tm`, `Cy`) only when it has none. Run `tech-listicle-team/scripts/apply-logos.mjs <slug>` after building or copying a page. |
 
 ### Writing style and content limits (user, 2026-11-14)
 

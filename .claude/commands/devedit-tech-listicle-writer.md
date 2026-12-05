@@ -148,7 +148,7 @@ Follow the "Speed rules" in `tech-listicle-team/queue.md`: two articles in fligh
 2. If lint has FAIL lines, or source-check shows broken draft links or MISSING draft quotes, send those lines to the same writer with SendMessage and rerun the scripts. Do this at most twice, then audit anyway.
 3. From cycle 2 on, before each audit write `<folder>/diff-<n>.txt` with `diff -u --strip-trailing-cr draft-v<n-1>.md draft.md`.
 4. Spawn a fresh auditor in delta mode (its "Speed mode" section), naming the folder, the cycle, lint.md, source-check.md and the diff file.
-5. Publish as before: convert, build, test, commit, push, verify live.
+5. Publish as before: convert, build, test, commit, push, verify live. Right after the build (or after copying a page by hand), run `node tech-listicle-team/scripts/apply-logos.mjs <slug>` so every tool with an entry in `LOGOS` in `content.js` shows its logo, not initials (user, 2026-12-05). Before committing, `node tech-listicle-team/scripts/apply-logos.mjs --check` must report 0 swaps. A tool with no logo yet goes on `missing-logos.md`.
 
 **Parallel groups and fresh sources (speed rules v3, user 2026-11-15: "do it ensure quality not to compromise").**
 1. **Lock the structure first.** Confirm page-structures.md and the brief before any writer starts. A layout change after writing forces a second pass.
