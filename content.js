@@ -36,7 +36,7 @@ const RAW = {
   ],
   testing: [
     ['Automation testing tools', 'API testing tools', 'Performance testing tools', 'Visual testing tools', 'Mobile testing tools', 'Regression testing tools', 'Testing tools for Python'],
-    [['Playwright', 'Open-source browser automation from Microsoft', 9.4], ['Cypress', 'Developer-friendly front-end testing', null], ['Selenium', 'The original WebDriver standard', null], ['Postman', 'API design, testing and mocking', null], ['Grafana k6', 'Scriptable load testing in JavaScript', null], ['Katalon', 'Low-code test automation suite', null]],
+    [['Playwright', 'Open-source browser automation from Microsoft', 9.7], ['Cypress', 'Developer-friendly front-end testing', null], ['Selenium', 'The original WebDriver standard', null], ['Postman', 'API design, testing and mocking', null], ['Grafana k6', 'Scriptable load testing in JavaScript', null], ['Katalon', 'Low-code test automation suite', null]],
     ['BrowserStack', 'Cypress', 'Selenium', 'Postman'],
     [['cypress', 'playwright'], ['playwright', 'selenium'], ['jmeter', 'grafana-k6']],
   ],
@@ -146,6 +146,7 @@ const LIVE = {
   '/vs-code-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
   '/postgresql-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
   '/jamf-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
+  '/playwright-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 05' },
   // Placeholder reviews: live pages in the Split layout, content coming soon. No score until the review is written.
   '/android-studio-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/warp-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },

@@ -1,0 +1,40 @@
+--- tech-listicle-team/articles/playwright-review/draft-v3.md	2026-12-05 15:20:02.435971300 +0530
++++ tech-listicle-team/articles/playwright-review/draft.md	2026-12-05 15:20:22.869056200 +0530
+@@ -22,8 +22,8 @@
+ item_count: 1
+ author: Sameer Misger
+ last_updated: 2026-12-05
+-word_count: 1052
+-revision: 3
++word_count: 1056
++revision: 4
+ research: research.md
+ ---
+ 
+@@ -58,7 +58,7 @@
+   - [Trace Viewer](https://playwright.dev/docs/trace-viewer) for "debugging your tests when they fail on CI."
+   - [Sharding](https://playwright.dev/docs/test-sharding) runs one suite "on multiple machines simultaneously."
+   - [Codegen](https://playwright.dev/docs/codegen) writes tests "as you perform actions in the browser."
+-  - Three built-in [Test Agents](https://playwright.dev/docs/test-agents): planner, generator and healer.
++  - Three built-in [Test Agents](https://playwright.dev/docs/test-agents) that guide your AI coding agent: planner, generator, healer.
+   - [Device emulation](https://playwright.dev/docs/emulation) for "a mobile phone or tablet."
+ - **INTEGRATIONS:** The [CI guide](https://playwright.dev/docs/ci) has sample configs for Azure Pipelines, Bitbucket Pipelines, GitLab CI, Google Cloud Build and Drone, plus a [VS Code extension](https://playwright.dev/docs/getting-started-vscode).
+ 
+@@ -82,13 +82,13 @@
+ - **PROS:**
+   - One API drives Chromium, Firefox and WebKit.
+   - Same engine for TypeScript, Python, Java and .NET.
+-  - Parallel workers and sharding need no paid service.
+-  - Trace Viewer, codegen and Test Agents are included free.
++  - Runs locally or in CI, headless or headed.
++  - Trace Viewer, codegen and Test Agent definitions ship free.
+ - **CONS:**
+   - Experimental component-testing packages were removed; migration needed.
+   - Official Docker image is meant for testing and development only.
+-  - Hosted cloud browsers bill per minute through Azure.
+-  - Runs patched WebKit and Firefox builds, not branded Safari.
++  - Hosted cloud browsers are priced per test minute on Azure.
++  - Uses patched builds; branded Safari and Firefox won't run.
+ 
+ `// SCORE BREAKDOWN`
+ 

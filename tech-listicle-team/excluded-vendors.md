@@ -8,6 +8,8 @@ Source: TheDevEdit Sponsor Radar, https://claude.ai/artifact/AWq2BuWeT3ssp1bLofA
 
 **Allowed exceptions** (decided by the user 2026-11-14): **GitHub Copilot**, **Cursor** and **LangChain** may appear in articles and on the site even though GitHub, Cursor and LangChain are listed below. Only these three products are excepted. The rest of GitHub stays excluded, and so does every other listed vendor. **LangChain covers the whole LangChain stack** (user, 2026-11-14 evening): the LangChain framework, LangGraph and LangSmith may all appear.
 
+**Runtimes and operating systems** (decided by the user 2026-12-05): open-source runtimes and operating systems such as Node.js and Linux may be named as plain technical facts (system requirements, supported platforms), even though their foundations (OpenJS Foundation, Linux Foundation) are listed below. They are never list items, reviews, comparisons or alternatives. The foundations themselves stay excluded.
+
 Check every tool name against this list before it goes into research.md or draft.md. When unsure whether a product belongs to a listed company, leave it out and note it in research.md.
 
 | Vendor | Domain | Parent |

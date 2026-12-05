@@ -1,15 +1,198 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Playwright review | TheDevEdit</title>
+<title>Playwright Review 2026: Browsers, Pricing and Verdict</title>
+<meta name="description" content="Playwright review 2026: browsers, languages, parallel runs, Trace Viewer, Test Agents, real cost and our docs-based score of 9.7/10, checked Dec 2026.">
+<link rel="canonical" href="https://thedevedit.com/playwright-review/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Playwright review 2026",
+   "description": "Playwright review 2026: browsers, languages, parallel runs, Trace Viewer, Test Agents, real cost and our docs-based score of 9.7/10, checked Dec 2026.",
+   "datePublished": "2026-11-15",
+   "dateModified": "2026-12-05",
+   "author": {
+    "@type": "Person",
+    "name": "Sameer Misger",
+    "url": "https://thedevedit.com/authors/sameer-misger/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "TheDevEdit",
+    "url": "https://thedevedit.com/"
+   },
+   "mainEntityOfPage": "https://thedevedit.com/playwright-review/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Playwright free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The PyPI page lists \"License expression Apache-2.0\" for the package Microsoft publishes. You pay only for the machines that run it, or for Azure cloud browsers if you add them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Node.js versions and operating systems does Playwright need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Node.js 22, 24 or 26. The installation docs also list Windows 11+, \"macOS 14 (Sonoma) or later\" and recent Debian and Ubuntu releases. The release notes say \"Playwright no longer tests on Node.js 20.\""
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Playwright run under Bun?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, from version 1.65. The release notes say \"The test runner now runs under Bun\" but warn \"There is no watch mode.\" You must pass the --bun flag, or the run falls back to Node.js."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should Playwright run tests in parallel on CI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually one worker per CI job. The CI guide recommends a single worker \"to prioritize stability and reproducibility.\" For more speed, it suggests sharding the suite across several CI jobs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI coding agents drive Playwright?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The MCP docs describe a server \"enabling LLMs to interact with web pages using structured accessibility snapshots.\" No vision model is needed."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <script src="/support.js"></script>
 </head>
 <body>
 <x-dc>
-<dc-import name="Review"></dc-import>
+<!-- Review, "Split" layout of /ollama-review/. Built from tech-listicle-team/articles/playwright-review/final.md (audit-4 PASS). -->
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+  <style>
+@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--ringc:#121212;--ringt:#ECEAE4;--line:#ECEAE4;--serif:'Newsreader',Georgia,serif;--mono:'JetBrains Mono',monospace}
+html,body{margin:0;background:#F5F4F0;color:#121212;font-family:'BDO Grotesk','Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}a{color:#121212}html{scroll-padding-top:24px}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+.tl-faq>summary .tl-sign::before{content:'+'}.tl-faq[open]>summary .tl-sign::before{content:'\2013'}
+.kick{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em;color:#6d6e5f;text-transform:uppercase}
+.blue{color:#336EF6}.dim{color:#7f806f}
+.rt a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}.rt strong{font-weight:600}
+.w{max-width:1320px;margin:0 auto;padding-left:32px;padding-right:32px}
+.lg{flex-shrink:0;display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;width:44px;height:44px}
+.lg img{display:block;width:60%;height:60%;object-fit:contain}.lg-ini{font-family:var(--mono);font-weight:500;font-size:14px}
+h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.2vw,64px);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.dek{margin:0;font-size:18px;line-height:28px;color:#4D4D4D;text-wrap:pretty;max-width:720px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 18px;border-radius:999px;background:#121212;color:#fff;font-size:14px;font-weight:600;text-decoration:none}
+.btn:hover{background:#3C3C3C;color:#fff}
+.btn2{display:inline-flex;align-items:center;min-height:40px;padding:8px 18px;border-radius:999px;border:1px solid #cfcdc6;font-size:14px;font-weight:600;text-decoration:none;background:#fff}.btn2:hover{border-color:#121212}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.ring{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;flex-shrink:0}
+.ring-in{width:calc(100% - 14px);height:calc(100% - 14px);border-radius:50%;background:var(--ringbg,#fff);display:flex;align-items:center;justify-content:center;gap:1px}
+.ring-in b{font-family:var(--mono);font-size:18px;font-weight:500}.ring-in small{font-size:10px;color:#6d6e5f;padding-top:5px}
+.ring.big{width:116px;height:116px}.ring.big .ring-in{width:98px;height:98px}.ring.big b{font-size:30px}.ring.big small{font-size:12px;padding-top:11px}
+.avatar{width:36px;height:36px;border-radius:50%;background:#FFCD00;display:grid;place-items:center;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;flex-shrink:0}.avatar-lg{width:60px;height:60px;font-size:15px}
+.by{display:flex;align-items:center;gap:12px;font-size:14px}.by b{font-weight:600;display:block}
+.fl{margin:0;display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:14px}.fl dt{color:#5a5a5a}.fl dd{margin:0;max-width:170px;justify-self:end;font-family:var(--mono);font-size:13px;text-align:right}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:18px;box-shadow:0 1px 2px rgba(18,18,18,.03),0 10px 28px rgba(18,18,18,.05)}
+.panel h2{margin:0;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.12;letter-spacing:-.01em}
+.h2-sub{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#6d6e5f;text-transform:uppercase;white-space:nowrap;margin-left:8px}
+.short{background:#fff;border:1px solid var(--line);border-left:5px solid #FFCD00;border-radius:16px;padding:26px 28px;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 28px rgba(18,18,18,.05)}
+.short p{margin:0;font-family:var(--serif);font-size:22px;line-height:33px;text-wrap:pretty}
+.lead{margin:0;font-family:var(--serif);font-size:18px;line-height:28px;color:#2b2b2b;text-wrap:pretty}
+.note,.total-l{margin:0;font-size:14px;line-height:22px;color:#5a5a5a}
+.prose ul,.spec-b ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px}.prose li{font-size:16px;line-height:25px;color:#3a3a3a}
+.spec{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid #F0EEE8}.panel>h2+.spec{border-top:0;padding-top:0}.spec+.spec{margin-top:-18px}.score-why .spec+.spec{margin-top:0}
+.spec h3{margin:0;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;line-height:17px;padding-top:4px;font-weight:700;text-transform:uppercase;color:#6d6e5f}
+.spec-b p{margin:0}.spec-b>*+*{margin-top:10px!important}.spec-b p,.spec-b li{font-size:16px;line-height:25px;color:#3a3a3a}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.pc-col{padding:18px 20px;border-radius:12px}.pc-pros{background:#EFF6F0}.pc-cons{background:#FBF0EE}
+.pc h3{margin:0 0 10px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;font-weight:700;text-transform:uppercase}.pc-pros h3{color:#23693a}.pc-cons h3{color:#a3433a}
+.pc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}.pc li{position:relative;padding-left:22px;font-size:15px;line-height:23px;color:#2f2f2f}
+.pc li::before{position:absolute;left:0;top:0;font-family:var(--mono);font-size:16px;font-weight:500}.pc-pros li::before{content:'+';color:#23693a}.pc-cons li::before{content:'\2013';color:#a3433a}
+.bd{display:flex;flex-direction:column;gap:13px}
+.bd-row{display:grid;grid-template-columns:minmax(0,1.25fr) 44px minmax(0,1fr) 36px;gap:14px;align-items:center;font-size:15px;line-height:21px}
+.bd .w{padding:0;margin:0;max-width:none;font-family:var(--mono);font-size:12px;color:#6d6e5f}
+.bd-row .bar{height:8px;border-radius:99px;background:#ECEAE4;overflow:hidden}.bd-row .bar i{display:block;height:8px;border-radius:99px;background:#121212}
+.bd-row b{font-family:var(--mono);font-weight:500;text-align:right}
+.bd-total{display:grid;grid-template-columns:minmax(0,1.25fr) 44px minmax(0,1fr) 36px;gap:14px;align-items:center;border-top:1px solid #121212;padding-top:13px;font-weight:600}
+.alt-t span::first-letter,.score-why .spec-b p::first-letter{text-transform:uppercase}.alt-go{font-size:18px}.bd-total b{grid-column:3/-1;font-family:var(--mono);font-size:22px;font-weight:500;text-align:right}.bd-total small{font-size:12px;color:#6d6e5f}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.plan{background:#FAF8F3;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}.plan .kick{color:#121212;font-weight:700}
+.plan-p{font-size:17px;line-height:23px;font-weight:600;letter-spacing:-.01em}.plan-d{font-size:14px;line-height:21px;color:#4D4D4D}
+.pt{display:flex;flex-direction:column}.pt-row{display:grid;grid-template-columns:minmax(110px,.8fr) minmax(140px,1.1fr) minmax(0,1.5fr);gap:20px;padding:14px 0;border-top:1px solid #F0EEE8;font-size:15px;line-height:22px}.pt-row:first-child{border-top:0;padding-top:0}.pt-row b{font-weight:600}.pt-p{font-weight:600}.pt-row .rt{color:#4D4D4D}
+.alts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.alt{display:flex;align-items:flex-start;gap:14px;border:1px solid var(--line);border-radius:12px;padding:16px}.alt-t{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}.alt-t b{font-size:16px;font-weight:600}.alt-t span{font-size:14px;line-height:21px;color:#4D4D4D}.alt-s{font-family:var(--mono);font-size:12px;color:#6d6e5f;white-space:nowrap}
+.tl-faq+.tl-faq{border-top:1px solid #F0EEE8}.tl-faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;cursor:pointer}.tl-faq:first-child summary{padding-top:0}
+.tl-faq h3{margin:0;font-size:17px;line-height:25px;font-weight:600}.tl-sign{width:28px;height:28px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-family:var(--mono);flex-shrink:0}
+.tl-faq p{margin:0;padding:0 0 18px;font-size:16px;line-height:26px;color:#4D4D4D;max-width:680px}
+.abox{flex-direction:row;align-items:flex-start}.abox>div{display:flex;flex-direction:column;gap:6px}.abox-n{font-family:var(--serif);font-size:24px;font-weight:500}.abox p{margin:0;font-size:15px;line-height:24px;color:#4D4D4D}
+.cta{background:#FFCD00;border-radius:16px;padding:26px 28px;display:flex;flex-direction:column;gap:6px}.cta b{font-family:var(--serif);font-size:26px;line-height:32px;font-weight:500}.cta p{margin:0;font-size:15px;line-height:23px}
+.fine{margin:0;font-size:12.5px;line-height:19px;color:#5a5a5a}
+.glance dl{margin:0;display:flex;flex-direction:column}.glance dl>div{padding:11px 0;border-top:1px solid #F0EEE8;display:flex;flex-direction:column;gap:2px}
+.glance dt{font-size:12.5px;color:#6b6b66}.glance dd{margin:0;font-size:14.5px;line-height:21px;font-weight:500;overflow-wrap:anywhere}
+.stack{display:flex;flex-direction:column;gap:20px;min-width:0}
+.toc-a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--line);font-size:14px;line-height:20px;color:#3a3a3a;text-decoration:none}.toc-a:hover{border-left-color:#121212;color:#121212}
+@media (max-width:700px){.w{padding-left:16px;padding-right:16px}.panel{padding:20px 18px}.panel h2{font-size:26px}.h2-sub{display:block;margin:6px 0 0}.spec{grid-template-columns:minmax(0,1fr);gap:4px}.pc{grid-template-columns:minmax(0,1fr)}.short{padding:20px}.short p{font-size:20px;line-height:30px}
+ .bd-total{grid-template-columns:minmax(0,1fr) 40px 70px}.bd-total b{grid-column:3}.bd-row{grid-template-columns:minmax(0,1fr) 40px 34px;gap:6px 10px}.bd-row .bar{grid-column:1/-1;grid-row:2}.pt-row{grid-template-columns:minmax(0,1fr);gap:3px}.abox{flex-direction:column}}
+
+.w{max-width:1440px}.lay{display:grid;grid-template-columns:340px minmax(0,1fr);gap:40px;align-items:start;padding-top:36px;padding-bottom:88px}
+.sb{position:sticky;top:24px;display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 48px);overflow-y:auto;scrollbar-width:none}
+.sb-c{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:20px}
+.sb-t{display:flex;align-items:center;gap:16px}.sb-t .lg{width:52px;height:52px}.sb-n{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.sb-n b{font-family:var(--serif);font-size:22px;line-height:26px;font-weight:500}
+.sb .ring b{font-family:var(--serif);font-size:23px}.sb .ring small{display:none}.sb .ring{width:66px;height:66px}.sb .ring-in{width:56px;height:56px}
+.sb .glance .kick{display:none}.sb .glance dl>div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:11px 0}.sb .glance dl>div:last-child{padding-bottom:0}.sb .glance dt{font-size:13.5px;line-height:21px}.sb .glance dd{font-size:14px}
+.sb .fine{padding:0 6px}
+.rd{display:flex;flex-direction:column;gap:20px;min-width:0}.rd-h{display:flex;flex-direction:column;gap:16px}.rd .dek{font-family:var(--serif);font-size:21px;line-height:32px;color:#2b2b2b;max-width:760px}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:20px;padding:8px 52px;box-shadow:0 10px 28px rgba(18,18,18,.05)}
+.sheet .panel{border:0;border-radius:0;box-shadow:none;padding:36px 0}.sheet .panel+.panel{border-top:1px solid #121212}.sheet .panel h2{font-size:34px}
+.sheet .spec{grid-template-columns:minmax(0,1fr);gap:6px;border-top:0;padding:8px 0}.sheet .spec+.spec{margin-top:-8px}.sheet .spec h3{font-family:'BDO Grotesk','Manrope',sans-serif;font-size:17px;line-height:24px;letter-spacing:0;text-transform:none;color:#121212;font-weight:600;padding:0}
+.sheet .spec-b p,.sheet .spec-b li,.sheet .prose li{font-family:var(--serif);font-size:18.5px;line-height:29px}.sheet .lead{font-size:20px;line-height:31px}
+.sheet .tl-faq p{font-family:var(--serif);font-size:18px;line-height:28px}
+@media (max-width:980px){.lay{grid-template-columns:minmax(0,1fr)}.rd{display:contents}.rd-h{order:-1}.sb{position:static;max-height:none}}
+@media (max-width:700px){.sheet{padding:4px 18px}.sheet .panel{padding:26px 0}.sheet .panel h2{font-size:28px}.lay{gap:20px}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <div class="w lay">
+    <aside class="sb" aria-label="At a glance"><div class="sb-c"><div class="sb-t"><span class="lg"><img src="/logos/playwright.svg" alt="" width="60" height="60"></span><span class="sb-n"><span class="kick">Our score</span><b>Playwright</b></span><span role="img" aria-label="Score 9.7 out of 10" class="ring " style="background:conic-gradient(var(--ringc) 97%,var(--ringt) 0)"><span class="ring-in"><b>9.7</b><small>/10</small></span></span></div><div class="glance" id="glance"><span class="kick">At a glance</span><dl><div><dt>Best for</dt><dd class="rt">Teams needing three browser engines</dd></div><div><dt>Pricing from</dt><dd class="rt">$0; Azure cloud browsers optional</dd></div><div><dt>Free tier</dt><dd class="rt">Yes, the whole framework</dd></div><div><dt>Deployment</dt><dd class="rt">Local, your CI or Docker</dd></div><div><dt>Languages</dt><dd class="rt">TypeScript, Python, Java, .NET</dd></div><div><dt>Score</dt><dd class="rt">9.7 /10</dd></div></dl></div><a class="btn" href="https://playwright.dev/" target="_blank" rel="noopener">Visit playwright.dev <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div><div></div>
+    </aside>
+    <main class="rd">
+    <header class="rd-h"><dc-import name="Breadcrumb" category="testing" title="Playwright review 2026" hint-size="100%,18px"></dc-import><span class="kick blue">Review · Testing &amp; QA</span><h1>Playwright <span class="dim">review 2026</span></h1><p class="dek rt">Playwright is a free Microsoft end-to-end test framework that drives Chromium, Firefox and WebKit from one API. We read its docs and release notes to judge who it suits and where it falls short.</p>
+        <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span><b><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">Updated DEC 05, 2026 · 5 min read · reviewed from official docs and pricing</span></span></div>
+    </header>
+    <section id="verdict" class="short"><span class="kick">Verdict</span><p class="rt">Playwright gives web teams free cross-browser end-to-end testing, with parallel runs and sharding that need no paid service.</p></section><div class="sheet">
+    <section id="the-review" class="panel"><h2>The review</h2><div class="spec"><h3>Why it scores well</h3><div class="spec-b rt"><p>The <a href="https://playwright.dev/" target="_blank" rel="noopener">home page</a> lists &quot;Auto-wait and web-first assertions,&quot; and workers, sharding and Trace Viewer all ship in the free runner. It lost points only on component testing, which the docs describe without a framework support table.</p></div></div><div class="spec"><h3>Who it's for</h3><div class="spec-b rt"><p>QA and frontend teams that need Chromium, Firefox and WebKit coverage in TypeScript, Python, Java or .NET, run on their own CI.</p></div></div><div class="spec"><h3>Standout features</h3><div class="spec-b rt"><ul><li><a href="https://playwright.dev/docs/trace-viewer" target="_blank" rel="noopener">Trace Viewer</a> for &quot;debugging your tests when they fail on CI.&quot;</li><li><a href="https://playwright.dev/docs/test-sharding" target="_blank" rel="noopener">Sharding</a> runs one suite &quot;on multiple machines simultaneously.&quot;</li><li><a href="https://playwright.dev/docs/codegen" target="_blank" rel="noopener">Codegen</a> writes tests &quot;as you perform actions in the browser.&quot;</li><li>Three built-in <a href="https://playwright.dev/docs/test-agents" target="_blank" rel="noopener">Test Agents</a> that guide your AI coding agent: planner, generator, healer.</li><li><a href="https://playwright.dev/docs/emulation" target="_blank" rel="noopener">Device emulation</a> for &quot;a mobile phone or tablet.&quot;</li></ul></div></div><div class="spec"><h3>Integrations</h3><div class="spec-b rt"><p>The <a href="https://playwright.dev/docs/ci" target="_blank" rel="noopener">CI guide</a> has sample configs for Azure Pipelines, Bitbucket Pipelines, GitLab CI, Google Cloud Build and Drone, plus a <a href="https://playwright.dev/docs/getting-started-vscode" target="_blank" rel="noopener">VS Code extension</a>.</p></div></div></section>
+    <section id="pricing" class="panel"><h2>Pricing</h2><div class="pt"><div class="pt-row"><b>Playwright framework</b><span class="pt-p">$0</span><span class="rt">Test runner, codegen, Trace Viewer and Test Agents; workers and shards included</span></div><div class="pt-row"><b>Your CI runners</b><span class="pt-p">Your provider&#x27;s rates</span><span class="rt">Workers and shards run on machines you already pay for</span></div><div class="pt-row"><b>Playwright Workspaces trial (Azure)</b><span class="pt-p">Free</span><span class="rt">&quot;30 Day free trial (First 100 test minutes)&quot; on the <a href="https://azure.microsoft.com/en-us/pricing/details/app-testing/" target="_blank" rel="noopener">Azure pricing page</a></span></div><div class="pt-row"><b>Playwright Workspaces (Azure)</b><span class="pt-p">Per test minute; see pricing page</span><span class="rt">Cloud browsers on Linux or Windows; Microsoft says &quot;We bill this time by the second&quot; (<a href="https://azure.microsoft.com/en-us/pricing/details/app-testing/" target="_blank" rel="noopener">pricing</a>)</span></div></div><p class="rt" style="margin-top:14px;font-size:14px;color:#6b6a64">Prices checked by hand on Dec 5, 2026 (as of Dec 2026). Playwright Workspaces is Microsoft&#x27;s optional <a href="https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/overview-what-is-microsoft-playwright-workspaces" target="_blank" rel="noopener">managed cloud browser platform</a>; the framework runs without it.</p></section>
+    <section id="pros-and-cons" class="panel"><h2>Pros and cons</h2><div class="pc rt"><div class="pc-col pc-pros"><h3>Pros</h3><ul><li>One API drives Chromium, Firefox and WebKit.</li><li>Same engine for TypeScript, Python, Java and .NET.</li><li>Runs locally or in CI, headless or headed.</li><li>Trace Viewer, codegen and Test Agent definitions ship free.</li></ul></div><div class="pc-col pc-cons"><h3>Cons</h3><ul><li>Experimental component-testing packages were removed; migration needed.</li><li>Official Docker image is meant for testing and development only.</li><li>Hosted cloud browsers are priced per test minute on Azure.</li><li>Uses patched builds; branded Safari and Firefox won&#x27;t run.</li></ul></div></div></section>
+    <section id="score-breakdown" class="panel"><h2>Score breakdown</h2><div class="bd"><div class="bd-row"><span>Stability</span><span class="w">30%</span><span class="bar"><i style="width:100%"></i></span><b>10.0</b></div><div class="bd-row"><span>Authoring speed</span><span class="w">20%</span><span class="bar"><i style="width:85%"></i></span><b>8.5</b></div><div class="bd-row"><span>Browser coverage</span><span class="w">20%</span><span class="bar"><i style="width:100%"></i></span><b>10.0</b></div><div class="bd-row"><span>CI fit</span><span class="w">15%</span><span class="bar"><i style="width:100%"></i></span><b>10.0</b></div><div class="bd-row"><span>Price at scale</span><span class="w">15%</span><span class="bar"><i style="width:100%"></i></span><b>10.0</b></div></div><ul class="rt" style="margin:18px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:10px;font-size:15px"><li><strong>Stability (10):</strong> the <a href="https://playwright.dev/docs/actionability" target="_blank" rel="noopener">auto-waiting docs</a> say &quot;It auto-waits for all the relevant checks to pass and only then performs the requested action.&quot; Trace Viewer ships with the free runner.<br><span style="color:#6b6a64">Rule: Documented auto-wait/retrying assertions = 5; failure replay or trace viewer usable with no paid plan = 5</span></li><li><strong>Authoring speed (8.5):</strong> codegen 3, Test Agents 2 (neither page carries a beta label) and four languages 2. Component testing earned 1.5: the <a href="https://playwright.dev/docs/test-components" target="_blank" rel="noopener">docs</a> name &quot;React, Vue, Svelte, Solid or anything else&quot; in prose, with no support table.<br><span style="color:#6b6a64">Rule: Recorder: GA 3, beta 1.5. AI/natural-language authoring: GA 2, beta 1. Languages: 4+ = 2, 1-2 = 1 (JS and TS count as one). Component testing: official framework support table = 3, documented without a table = 1.5 (max 10)</span></li><li><strong>Browser coverage (10):</strong> the <a href="https://playwright.dev/docs/intro" target="_blank" rel="noopener">installation docs</a> say &quot;Playwright supports Chromium, WebKit and Firefox on Windows, Linux and macOS.&quot; Mobile device emulation adds the last point.<br><span style="color:#6b6a64">Rule: Chromium, Firefox, WebKit: 3 each if documented as supported, 1.5 if marked experimental. Documented mobile device emulation = 1</span></li><li><strong>CI fit (10):</strong> the <a href="https://playwright.dev/docs/test-parallel" target="_blank" rel="noopener">parallelism docs</a> say &quot;Playwright Test runs tests in parallel.&quot; Sharding needs only a CLI flag, and the <a href="https://playwright.dev/docs/docker" target="_blank" rel="noopener">Docker page</a> says &quot;This Docker image is published to Microsoft Artifact Registry.&quot;<br><span style="color:#6b6a64">Rule: Parallel workers on one machine with no service = 4; multi-machine split with no hosted service = 3 (with a free hosted account = 2); official Docker image = 3</span></li><li><strong>Price at scale (10):</strong> workers and shards are options in the free runner, so suite size adds no licence bill. Azure cloud browsers are an optional extra.<br><span style="color:#6b6a64">Rule: No paid plan needed for parallel runs at any volume = 10; free tier capped, paid from up to $100/month = 7; above = 4</span></li></ul><p class="total-l rt">How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted. No hands-on testing.</p></section>
+    <section id="alternatives" class="panel"><h2>Alternatives</h2><div class="alts"><div class="alt"><span class="lg"><img src="/logos/cypress.svg" alt="" width="60" height="60"></span><div class="alt-t"><b>Cypress</b><span class="rt"><a href="https://docs.cypress.io/app/get-started/why-cypress" target="_blank" rel="noopener">its docs</a> call it &quot;a quality platform for teams shipping modern web applications.&quot; See <a href="https://thedevedit.com/cypress-vs-playwright/" target="_blank" rel="noopener">Cypress vs Playwright</a>.</span></div></div><div class="alt"><span class="lg"><span class="lg-ini">Se</span></span><div class="alt-t"><b>Selenium</b><span class="rt"><a href="https://www.selenium.dev/documentation/" target="_blank" rel="noopener">W3C WebDriver tooling</a> plus a grid server, for teams standardized on WebDriver.</span></div></div><div class="alt"><span class="lg"><span class="lg-ini">Pu</span></span><div class="alt-t"><b>Puppeteer</b><span class="rt">a <a href="https://pptr.dev/" target="_blank" rel="noopener">JavaScript library</a> that controls &quot;Chrome or Firefox over the DevTools Protocol or WebDriver BiDi.&quot;</span></div></div></div></section>
+    <section id="faq" class="panel"><h2>FAQs about Playwright</h2><div class="faq"><details class="tl-faq" open="{{ yes }}"><summary><h3>Is Playwright free?</h3><span class="tl-sign" aria-hidden="true"></span></summary><p class="rt">Yes. The <a href="https://pypi.org/project/playwright/" target="_blank" rel="noopener">PyPI page</a> lists &quot;License expression Apache-2.0&quot; for the package Microsoft publishes. You pay only for the machines that run it, or for Azure cloud browsers if you add them.</p></details><details class="tl-faq"><summary><h3>Which Node.js versions and operating systems does Playwright need?</h3><span class="tl-sign" aria-hidden="true"></span></summary><p class="rt">Node.js 22, 24 or 26. The <a href="https://playwright.dev/docs/intro" target="_blank" rel="noopener">installation docs</a> also list Windows 11+, &quot;macOS 14 (Sonoma) or later&quot; and recent Debian and Ubuntu releases. The <a href="https://playwright.dev/docs/release-notes" target="_blank" rel="noopener">release notes</a> say &quot;Playwright no longer tests on Node.js 20.&quot;</p></details><details class="tl-faq"><summary><h3>Can Playwright run under Bun?</h3><span class="tl-sign" aria-hidden="true"></span></summary><p class="rt">Yes, from version 1.65. The <a href="https://playwright.dev/docs/release-notes" target="_blank" rel="noopener">release notes</a> say &quot;The test runner now runs under Bun&quot; but warn &quot;There is no watch mode.&quot; You must pass the <code>--bun</code> flag, or the run falls back to Node.js.</p></details><details class="tl-faq"><summary><h3>Should Playwright run tests in parallel on CI?</h3><span class="tl-sign" aria-hidden="true"></span></summary><p class="rt">Usually one worker per CI job. The <a href="https://playwright.dev/docs/ci" target="_blank" rel="noopener">CI guide</a> recommends a single worker &quot;to prioritize stability and reproducibility.&quot; For more speed, it suggests sharding the suite across several CI jobs.</p></details><details class="tl-faq"><summary><h3>Can AI coding agents drive Playwright?</h3><span class="tl-sign" aria-hidden="true"></span></summary><p class="rt">Yes. The <a href="https://playwright.dev/docs/getting-started-mcp" target="_blank" rel="noopener">MCP docs</a> describe a server &quot;enabling LLMs to interact with web pages using structured accessibility snapshots.&quot; No vision model is needed.</p></details></div></section></div>
+    <section class="abox panel"><img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover"><div><span class="kick">About the author</span><b class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><p class="rt">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></p></div></section>
+    <section class="cta"><b>Built a testing tool? Send it in.</b><p class="rt">We review every submission against the same rubric. Listing is free.</p></section>
+    </main></div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
 </x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic { renderVals() { return { yes: true }; } }
+</script>
 </body>
 </html>
