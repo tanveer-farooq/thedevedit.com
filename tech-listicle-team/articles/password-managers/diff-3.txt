@@ -1,0 +1,81 @@
+--- password-managers/draft-v2.md	2026-12-05 17:25:28.832209000 +0530
++++ password-managers/draft.md	2026-12-05 17:26:00.568860800 +0530
+@@ -20,9 +20,9 @@
+ target_audience: "(proposed) IT leads, security teams and small-business owners choosing a team password manager"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 2817
++word_count: 2782
+ read_time: "13 min"
+-revision: 1
++revision: 2
+ author: Zaid Bin Ashraf
+ research: research.md
+ jump_to_tool:
+@@ -84,7 +84,7 @@
+ | #1 `Bw` Bitwarden | Most teams | Teams $4/user/mo (annual) | Yes (free plan) | Cloud or self-hosted | Yes (Enterprise) | 9.8 | [Visit ↗](https://bitwarden.com/) |
+ | #2 `Pb` Passbolt | Self-hosted team vaults | Pro $4.90/user/mo (annual, 10-user minimum) | Yes (self-hosted Community Edition) | Self-hosted or Passbolt Cloud | Yes (Pro) | 9.3 | [Visit ↗](https://www.passbolt.com/) |
+ | #3 `Rf` RoboForm | Small businesses | Business $3.33/user/mo (annual) | Yes (one device) | Cloud; self-hosting at 1,000+ users | Yes (Business) | 9.0 | [Visit ↗](https://www.roboform.com/) |
+-| #4 `En` Enpass | Vaults in your own cloud | Business plan; price loads by region | Yes (25 items) | Local vault synced via your cloud | Yes (Business) | 8.9 | [Visit ↗](https://www.enpass.io/) |
++| #4 `En` Enpass | Vaults in your own cloud | Business, billed yearly; price set by region | Yes (25 items) | Local vault synced via your cloud | Yes (Business) | 8.9 | [Visit ↗](https://www.enpass.io/) |
+ | #5 `Lp` LastPass | Policy-heavy admins | Teams $4.25/user/mo (annual) | Yes (one device type) | Cloud | Yes (Business, 3 SSO apps) | 8.5 | [Visit ↗](https://www.lastpass.com/) |
+ | #6 `Kp` Keeper | Regulated and air-gapped sites | Business Starter $2/user/mo (annual, 5 to 10 users) | Yes (Keeper Free, one mobile device) | Cloud or Self-Managed Keeper | Yes (Enterprise) | 8.4 | [Visit ↗](https://www.keepersecurity.com/) |
+ | #7 `Dl` Dashlane | Phishing and credential risk | Omnix Password Management $8/user/mo (annual) | No (14-day trial) | Cloud | Yes (Omnix Password Management) | 8.1 | [Visit ↗](https://www.dashlane.com/) |
+@@ -131,7 +131,7 @@
+   - Families plan shares one vault across 6 users at $3.99/month.
+   - Organization-wide two-step login through Duo, per the [business plans](https://bitwarden.com/pricing/business/).
+ - **CONS:**
+-  - SSO login and enterprise policies need the $6 Enterprise plan.
++  - SSO login and enterprise policies need the Enterprise plan.
+   - Paid features on a self-hosted server need a license file.
+   - Large organizations get custom plans only through sales.
+ - **SCORE BREAKDOWN:** Security evidence 10 · Admin and identity 10 · Deployment and data control 10 · Free and entry access 10 · Pricing clarity 9
+@@ -171,7 +171,7 @@
+ 
+ ### RoboForm
+ 
+-**Best for small business** · **9.0 /10** · [Visit RoboForm ↗](https://www.roboform.com/)
++**Best small business** · **9.0 /10** · [Visit RoboForm ↗](https://www.roboform.com/)
+ 
+ RoboForm is a password manager and form filler from Siber Systems, with a business plan priced under $4 per user per month.
+ 
+@@ -179,7 +179,7 @@
+ 
+ [NEEDS HUMAN INPUT: RoboForm homepage screenshot, 1280x800 WebP, /images/password-managers/roboform.webp]
+ 
+-- **WHY WE PICKED IT:** It ranks #3 of 7 on our rubric, with a free plan and a business plan under $4 per user. The [business plan](https://www.roboform.com/pricing-business) lists "Single sign-on (SSO) integration SCIM provisioning Custom security policies Role-based access control" at its entry price.
++- **WHY WE PICKED IT:** It ranks #3 of 7 on our rubric, strongest on admin controls and free and entry access. The [business plan](https://www.roboform.com/pricing-business) lists "Single sign-on (SSO) integration SCIM provisioning Custom security policies Role-based access control" at its entry price.
+ - **WHO IT'S FOR:** Small and midsize businesses that want SSO and SCIM without paying for an enterprise tier.
+ - **STANDOUT FEATURES:**
+   - **Split vaults:** each employee gets separate personal and work password vaults.
+@@ -210,17 +210,15 @@
+ 
+ [NEEDS HUMAN INPUT: Enpass homepage screenshot, 1280x800 WebP, /images/password-managers/enpass.webp]
+ 
+-[NEEDS HUMAN INPUT: US Business and Premium prices, first-year and renewal, from enpass.io/pricing-business/ and enpass.io/pricing/ loaded from a US location; our render showed local (INR) prices]
+-
+ - **WHY WE PICKED IT:** It ranks #4 of 7 on our rubric, held back on pricing clarity because its prices load by region. Its [pricing page](https://www.enpass.io/pricing/) says "Every plan keeps your vault in your own iCloud, Google Drive, OneDrive, Dropbox, Box, or other personal cloud."
+-- **WHO IT'S FOR:** Microsoft 365 or Google Workspace companies that want vaults inside their own tenant at a low per-seat price.
++- **WHO IT'S FOR:** Microsoft 365 or Google Workspace companies that want business vaults kept inside their own tenant.
+ - **STANDOUT FEATURES:**
+   - **Tenant-held vaults:** business vaults live in your Microsoft 365 or Google Workspace environment.
+   - **MCP server:** the [business page](https://www.enpass.io/business/) lists "AI-powered admin insights via the Enpass MCP server."
+   - **UEM/MDM rollout:** Business supports deployment through device management tools.
+   - **Keyfile support:** adds a key file as an extra layer on top of the master password.
+ - **INTEGRATIONS:** Integrations include Microsoft 365, Google Workspace, iCloud, Google Drive, OneDrive, Dropbox, Box and Nextcloud, per Enpass's pricing pages.
+-- **PRICING:** As of Dec 2026, Enpass Free stores 25 items. Premium and Business prices load by region, and Premium shows a first-year discount before its renewal rate.
++- **PRICING:** As of Dec 2026, Enpass Free stores 25 items. Business is billed yearly per user at a price set by region; see its [pricing page](https://www.enpass.io/pricing-business/).
+ - **PROS:**
+   - [Security page](https://www.enpass.io/security/) says "Encryption and decryption always happens locally on your device."
+   - ISO/IEC 27001 certified and SOC 2 Type II audited.
+@@ -259,8 +257,8 @@
+   - Entra ID and Okta sync users through a SCIM API.
+   - Reporting builds shareable audit trails for admins.
+ - **CONS:**
+-  - [2022 breach](https://blog.lastpass.com/posts/notice-of-recent-security-incident): vault backups copied; URLs unencrypted, passwords stayed encrypted.
+-  - UK ICO [fined LastPass £1.2 million](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/password-manager-provider-fined) over the breach in December 2025.
++  - [2022 breach](https://blog.lastpass.com/posts/notice-of-recent-security-incident): vault backups copied; URLs unencrypted, passwords encrypted.
++  - UK ICO [fined LastPass £1.2 million](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/password-manager-provider-fined) (December 2025) over the 2022 breach.
+   - Teams caps out at 50 users and includes no SSO.
+ - **SCORE BREAKDOWN:** Security evidence 8 · Admin and identity 10 · Deployment and data control 6 · Free and entry access 10 · Pricing clarity 8
+ 
