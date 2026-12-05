@@ -151,6 +151,7 @@ const LIVE = {
   '/splunk-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
   '/lastpass-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
   '/okta-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
+  '/browserstack-alternatives/': { summary: '7 BrowserStack alternatives scored from official docs.', date: 'Dec 5' },
 };
 ITEMS.forEach(i => { i.href = LIVE[i.url] ? i.url : (SAMPLE[i.type] || '#'); if (LIVE[i.url]) Object.assign(i, LIVE[i.url], { live: true, pub: Object.keys(LIVE).indexOf(i.url) }); if (ALSO[i.url]) i.also = ALSO[i.url]; });
 

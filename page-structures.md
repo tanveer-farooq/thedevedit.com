@@ -7,9 +7,9 @@ The standard layout for the four post types on TheDevEdit. Every new post of a t
 | Tools (best-of list) | `/ai-tools/` | "Cards" | static page in its folder |
 | Review | `/ollama-review/` | "Split" | static page in its folder |
 | Comparison | `/cursor-vs-github-copilot/` | "Duel" | static page in its folder |
-| Alternatives | `/langchain-alternatives/` | "Switch" | static page in its folder |
+| Alternatives | `/pinecone-alternatives/` | "Switch" | static page in its folder |
 
-These four pages, as Tanveer pushed them (2026-11-18 to 2026-12-01), are the final structures. The old samples `/automation-testing-tools/`, `/playwright-review/` and `/browserstack-alternatives/` still run on the `.dc.html` templates; don't copy them.
+These four pages, as Tanveer pushed them (2026-11-18 to 2026-12-01), are the final structures. The old samples `/automation-testing-tools/` and `/playwright-review/` still run on the `.dc.html` templates; don't copy them.
 
 Writing rules (voice, banned words, sourcing, SEO/AEO/GEO) live in `tech-listicle-team/content.md`. This file only covers what goes on the page and in what order.
 
@@ -494,11 +494,11 @@ White card with a yellow left edge. Label `VERDICT`, then one serif paragraph of
 
 ## 4. Alternatives page
 
-Reference: **`/langchain-alternatives/`** (live page, "Switch" layout, user 2026-11-30 and 2026-12-01). All 7 published alternatives pages use it. `/browserstack-alternatives/` is the old sample on `Alternatives.dc.html`; don't copy it.
+Reference: **`/pinecone-alternatives/`** (live page, "Switch" layout, user 2026-11-30 and 2026-12-01; named the reference for every alternatives page by the user on 2026-12-05). Every alternatives page, including `/browserstack-alternatives/` (moved off `Alternatives.dc.html` on 2026-12-05) and every new one, copies its folder, sections, markup and styles exactly; only the content and brand names change. The other Switch pages (`/langchain-alternatives/` and the rest) share the same markup and styles.
 
 **Purpose**: help someone leaving one tool pick the right replacement, and tell them honestly when to stay.
 
-**Build warning:** these are static pages. Anything that builds them must output the markup of `/langchain-alternatives/`, or a rebuilt page reverts.
+**Build warning:** these are static pages. Anything that builds them must output the markup of `/pinecone-alternatives/`, or a rebuilt page reverts.
 
 **Not on the page:** `//` in labels, a trust line, collapsed or "show more" listings, a separate comparison-table section, screenshots, migration steps we did not run.
 

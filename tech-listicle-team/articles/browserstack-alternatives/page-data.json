@@ -1,0 +1,287 @@
+{
+"crit_labels": ["Test coverage", "Frameworks", "Free and entry", "Pricing clarity", "Admin and data"],
+"page": {
+ "title": "Best BrowserStack alternatives | TheDevEdit",
+ "meta": "The 7 best BrowserStack alternatives in 2026, scored from vendor docs on device coverage, frameworks, pricing and admin controls. Prices checked Dec 5, 2026.",
+ "url": "https://thedevedit.com/browserstack-alternatives/",
+ "h1_plain": "The 7 best BrowserStack alternatives for 2026",
+ "h1": "The 7 best BrowserStack alternatives",
+ "date": "2026-12-05",
+ "cat": "testing",
+ "crumb": "BrowserStack alternatives",
+ "label": "Alternatives · Testing &amp; QA",
+ "mon": "Dec 2026",
+ "dek": "BrowserStack covers real devices and desktop browsers, but SSO, audit logs and data residency need its sales-only Enterprise plan. We ranked 7 alternatives from vendor docs and pricing pages on one rubric for coverage, frameworks, price and admin controls.",
+ "byline": "Updated DEC 5, 2026 · 12 min read · 7 alternatives reviewed · prices checked Dec 5, 2026 · reviewed from official docs and pricing",
+ "base": {
+  "name": "BrowserStack", "ini": "Bs", "score": "9.3",
+  "bestfor": "Real devices and browsers at scale",
+  "price": "Freelancer $12.50/mo; Live Desktop $29/mo, billed annually",
+  "free": "Free trial (30 to 100 minutes)"
+ },
+ "notes": [
+  "Prices checked by hand on Dec 5, 2026 from vendor pricing pages, in USD; Azure rates come from Microsoft's retail price list, and TestingBot showed euros in some fetches.",
+  "How we score: test coverage 30% · framework support 15% · free and entry access 15% · pricing clarity 15% · admin and data controls 25%. Editorial scores from official docs and pricing, not hands-on tests.",
+  "Vendors can't pay for a ranking. Some links earn us a commission."
+ ],
+ "short": [
+  "TestingBot is the best BrowserStack alternative on our rubric (9.6/10). It adds emulators and simulators to real devices and desktop browsers, with a free plan and Live from $20 a month.",
+  "Pick Sauce Labs for SOC 2 and ISO 27001, or AWS Device Farm to pay by the device minute."
+ ],
+ "picks": [
+  {"tag": "BEST OVERALL", "i": 0, "why": "Browsers, real devices and emulators, from $20/mo."},
+  {"tag": "BEST FOR COMPLIANCE", "i": 1, "why": "SOC 2 and ISO 27001, with 7,500+ real devices."},
+  {"tag": "BEST PAY PER MINUTE", "i": 2, "why": "Real devices at $0.17 per minute, no subscription."}
+ ],
+ "h2rev": "The 7 best BrowserStack alternatives, reviewed",
+ "why": [
+  ["Enterprise-only controls", "SAML SSO, audit logs, IP whitelisting and data residency are marked \"no\" for non-Enterprise plans on BrowserStack's [enterprise page](https://www.browserstack.com/enterprise)."],
+  ["Priced per product", "Live, Automate, App Live and App Automate each have their own plans, and automation is sold [per parallel test](https://www.browserstack.com/pricing)."],
+  ["No pay per use", "asked about pay-per-use, BrowserStack's FAQ answers [\"No. We only provide monthly and annual subscriptions.\"](https://www.browserstack.com/support/faq/plans-pricing/usage-plans-pricing/i-dont-require-to-test-frequently-do-you-have-a-pay-per-use-option)"],
+  ["Short trials", "the Automate trial gives [\"60 minutes of automated cross-browser testing\"](https://www.browserstack.com/support/faq/plans-pricing/plans/what-do-i-get-with-a-free-trial), and only Percy has a free plan."]
+ ],
+ "h2method": "Seven BrowserStack alternatives, one published rubric.",
+ "methodlead": "On December 5, 2026 we reviewed each platform's official docs, pricing pages and trust pages. We did not install, run or benchmark any of them, and no vendor saw this article before publication.",
+ "rubric": [
+  ["Test coverage", "30%", "Desktop browsers on Windows and macOS, real iOS devices, real Android devices, emulators or simulators, a tunnel or private link to local apps. 10 = all five, minus 2 each missing, minus 1 each partial."],
+  ["Framework support", "15%", "Selenium, Playwright, Cypress, Appium, Espresso or XCUITest. 10 = all five, minus 2 each missing, minus 1 each partial."],
+  ["Free and entry access", "15%", "10 = free plan or trial plus a paid option from $50/mo or less. 8 = one holds; 6 = neither."],
+  ["Pricing clarity", "15%", "From 10, minus 1 each: sales-only top tier, no published entry price, no published per-user, per-parallel or per-minute rate, cheapest cloud option billed annually only."],
+  ["Admin and data controls", "25%", "From 10, minus 1 each missing: SSO, roles, audit logs, IP allowlisting or private devices, data retention or residency, SOC 2 or ISO 27001 (floor 4)."]
+ ],
+ "cta": "Built a testing tool? Send it in.",
+ "more": "More from TheDevEdit: <a href=\"https://thedevedit.com/testing/\" target=\"_blank\" rel=\"noopener\">testing &amp; QA</a> · <a href=\"https://thedevedit.com/cypress-vs-playwright/\" target=\"_blank\" rel=\"noopener\">Cypress vs Playwright</a>"
+},
+"tools": [
+ {
+  "id": "testingbot", "name": "TestingBot", "ini": "Tb", "score": "9.6", "bd": [10, 10, 10, 9, 9],
+  "bestfor": "Best for full coverage at a low price",
+  "tprice": "Live $20/mo; Automated $50/mo, billed annually", "tfree": "Free plan (100 minutes)",
+  "visit": "https://testingbot.com/pricing", "visitname": "TestingBot",
+  "sum": [
+   "TestingBot is a cloud grid for desktop browsers, real devices, simulators and emulators, and a BrowserStack alternative for small teams that want broad coverage at a lower entry price. TestingBot scores 9.6/10 on our rubric, ranking #1 of 7 BrowserStack alternatives.",
+   "As of Dec 2026, TestingBot has a free plan with 100 testing minutes and Live from $20/month billed annually. One limitation: its trust center says [\"TestingBot is not certified to ISO/IEC 27001 or SOC 2\"](https://trust.testingbot.com/)."
+  ],
+  "sw": "You want real devices, emulators and desktop browsers on one grid, with a free plan to start.",
+  "stay": "Your security review needs a SOC 2 report, which TestingBot says it does not have.",
+  "why": "It takes full marks on coverage and frameworks, with docs for Selenium, Playwright, Cypress, Appium, Espresso and XCUITest. Its [audit logs](https://testingbot.com/support/team/audit-logs) are \"retained for 400 days\" and export as CSV.",
+  "who": "Small QA teams that need desktop browsers and mobile devices without a sales-led contract.",
+  "features": [
+   ["Emulators and real devices", "Appium runs on physical devices [\"alongside iOS simulators and Android emulators for fast iteration.\"](https://testingbot.com/support/app-automate/appium)"],
+   ["Open-source tunnel", "[\"A free, open-source secure proxy\"](https://testingbot.com/support/tunnel) reaches localhost, staging and apps behind a firewall."],
+   ["Minutes that never expire", "pay as you go needs [\"No subscription required\"](https://testingbot.com/pricing); 1,000 minutes cost $60."],
+   ["EU hosting", "[\"TestingBot is built and hosted exclusively in Europe.\"](https://trust.testingbot.com/)"]
+  ],
+  "integ": "Integrations include Jenkins, GitLab CI, Azure DevOps, Bitbucket Pipelines, AWS CodePipeline, Jira, Slack and Linear, per [TestingBot's integrations docs](https://testingbot.com/support/integrations).",
+  "pricing": "As of Dec 2026, [Free includes 100 testing minutes](https://testingbot.com/pricing), Live is $20/month billed annually ($30 monthly), Automated is $50/month for 1,000 minutes, and Enterprise is by quote. Some fetches showed euros; prices exclude VAT.",
+  "pros": [
+   "[Free plan](https://testingbot.com/pricing) with 100 minutes and no credit card.",
+   "Audit logs kept 400 days, exportable as CSV.",
+   "Live and Automated plans also bill [month to month](https://testingbot.com/pricing)."
+  ],
+  "cons": [
+   "[No SOC 2 or ISO 27001 certification](https://trust.testingbot.com/), per its trust center.",
+   "Automated plans stop at the [monthly minute cap](https://testingbot.com/pricing) until next month.",
+   "[RBAC needs the Enterprise plan](https://testingbot.com/support/team/rbac)."
+  ]
+ },
+ {
+  "id": "sauce-labs", "name": "Sauce Labs", "ini": "Sa", "score": "9.5", "bd": [10, 10, 10, 8, 9],
+  "bestfor": "Best for certified enterprise testing",
+  "tprice": "Live Testing $39/mo billed annually; $49 monthly", "tfree": "Free trial (28 days, 60 minutes)",
+  "visit": "https://saucelabs.com/pricing", "visitname": "Sauce Labs",
+  "sum": [
+   "Sauce Labs is a cloud testing platform with desktop browsers, emulators, simulators and real devices, and a BrowserStack alternative for enterprises that need audited security. Sauce Labs scores 9.5/10 on our rubric, ranking #2 of 7 BrowserStack alternatives.",
+   "As of Dec 2026, Sauce Labs Live Testing costs $39/month billed annually or $49 month to month, with unlimited users. One limitation: we found no audit log for its testing cloud in the docs."
+  ],
+  "sw": "You want emulators and simulators alongside 7,500+ real devices, with SOC 2 and ISO 27001 reports.",
+  "stay": "You need audit logs, which BrowserStack documents and we found no Sauce Labs testing docs for.",
+  "why": "It takes full marks on coverage and frameworks, with [\"1700+ emulators and simulators, and 7500+ iOS and Android real devices\"](https://saucelabs.com/platform/supported-browsers-devices). Its [pricing page](https://saucelabs.com/pricing) lists SOC 2 Type II and ISO 27001 reports in its Trust Center.",
+  "who": "Enterprise QA teams that need web and mobile testing at scale behind a security review.",
+  "features": [
+   ["Tunnel on every plan", "each plan includes [\"Secure local tunneling\"](https://saucelabs.com/pricing) through Sauce Connect 5."],
+   ["Regional data centers", "tests run in [US West, US East, EU Central or Asia South](https://docs.saucelabs.com/basics/data-center-endpoints/)."],
+   ["Enforced tunnels", "Enterprise admins can make traffic [\"go through a Sauce Connect Proxy or IPSec VPN tunnel.\"](https://docs.saucelabs.com/basics/acct-team-mgmt/org-settings/)"],
+   ["Visual testing", "Sauce Visual is [\"Included: 500 snapshots / mo.\"](https://saucelabs.com/pricing)"]
+  ],
+  "integ": "Integrations include Jenkins, Azure DevOps, Bitbucket, GitLab, Travis CI, Jira and Slack, per the [Sauce Labs docs](https://docs.saucelabs.com/ci/).",
+  "pricing": "As of Dec 2026, [Live Testing is $39/month](https://saucelabs.com/pricing) billed annually or $49 month to month, with 1 to 5 parallel tests. Enterprise is by demo.",
+  "pros": [
+   "[\"Unlimited users\"](https://saucelabs.com/pricing) and unlimited testing minutes on every plan.",
+   "SOC 2 Type II, ISO 27001 and ISO 27701 badges on its [pricing page](https://saucelabs.com/pricing).",
+   "The entry plan is also sold [month to month](https://saucelabs.com/pricing)."
+  ],
+  "cons": [
+   "SSO and team roles are [\"Enterprise Plans only\"](https://docs.saucelabs.com/basics/sso/setting-up-sso/).",
+   "Self-serve plans cap out at [5 parallel tests](https://saucelabs.com/pricing).",
+   "[XCUITest doesn't run on simulators](https://docs.saucelabs.com/mobile-apps/automated-testing/espresso-xcuitest/) yet."
+  ]
+ },
+ {
+  "id": "aws-device-farm", "name": "AWS Device Farm", "ini": "Aw", "score": "8.5", "bd": [7, 6, 10, 10, 10],
+  "bestfor": "Best for pay-per-minute real devices",
+  "tprice": "$0.17 per device minute; $250 per slot/mo unmetered", "tfree": "Free trial (1,000 device minutes)",
+  "visit": "https://aws.amazon.com/device-farm/pricing/", "visitname": "AWS Device Farm",
+  "sum": [
+   "AWS Device Farm is an AWS service that runs tests on real Android and iOS devices and Windows desktop browsers. It suits AWS teams that want a BrowserStack alternative billed by the minute, scoring 8.5/10 and ranking #3 of 7 BrowserStack alternatives.",
+   "As of Dec 2026, real devices cost $0.17 per device minute and desktop browsers $0.005 per instance minute. One limitation: desktop testing covers [Chrome, Firefox and Edge on Windows](https://docs.aws.amazon.com/devicefarm/latest/testgrid/techref-support.html) only, with no macOS or Safari."
+  ],
+  "sw": "You already run on AWS and want to pay per device minute instead of an annual subscription.",
+  "stay": "You need macOS Safari, Playwright or Cypress, which we found no Device Farm docs for.",
+  "why": "It takes full marks on entry access, pricing clarity and admin controls. Every price is published, and CloudTrail [\"captures all API calls for AWS Device Farm as events.\"](https://docs.aws.amazon.com/devicefarm/latest/developerguide/logging-using-cloudtrail.html)",
+  "who": "AWS teams testing native mobile apps who want usage billing inside their existing AWS account.",
+  "features": [
+   ["Private devices", "[\"This device is exclusive to your AWS account.\"](https://docs.aws.amazon.com/devicefarm/latest/developerguide/working-with-private-devices.html) It can run custom OS images."],
+   ["VPC access", "desktop sessions can reach [\"isolated, non-internet-facing services and apps\"](https://docs.aws.amazon.com/devicefarm/latest/testgrid/techref-vpc.html) through Amazon VPC."],
+   ["Remote Appium", "[\"connect to a Device Farm device from any Appium client environment of your choice\"](https://docs.aws.amazon.com/devicefarm/latest/developerguide/appium-endpoint.html)."],
+   ["Built-in fuzz test", "a [fuzz test for Android and iOS](https://docs.aws.amazon.com/devicefarm/latest/developerguide/test-types.html) runs without test scripts."]
+  ],
+  "integ": "Integrations include a [Jenkins CI plugin](https://docs.aws.amazon.com/devicefarm/latest/developerguide/continuous-integration-jenkins-plugin.html), the AWS CLI and the AWS SDKs, per the Device Farm developer guide.",
+  "pricing": "As of Dec 2026, [real devices cost $0.17 per device minute](https://aws.amazon.com/device-farm/pricing/) after a free trial of 1,000 device minutes. Unmetered slots cost $250/month each, and private devices start at $200/month.",
+  "pros": [
+   "[Free trial](https://aws.amazon.com/device-farm/pricing/) of 1,000 device minutes, for a limited time.",
+   "Listed under AWS [ISO/IEC 27001:2022](https://aws.amazon.com/compliance/iso-certified/) certifications.",
+   "[Logs and videos kept 400 days](https://aws.amazon.com/device-farm/faqs/), deletable any time."
+  ],
+  "cons": [
+   "Real devices only: [\"AWS Device Farm tests are run on real devices.\"](https://aws.amazon.com/device-farm/faqs/)",
+   "No Playwright or Cypress support in its docs.",
+   "Private devices and VPC links work only in [us-west-2](https://docs.aws.amazon.com/devicefarm/latest/developerguide/vpc-eni.html)."
+  ]
+ },
+ {
+  "id": "headspin", "name": "HeadSpin", "ini": "Hs", "score": "8.0", "bd": [8, 7, 8, 7, 9],
+  "bestfor": "Best for on-prem and air-gapped device labs",
+  "tprice": "All plans priced by sales", "tfree": "Free trial on request",
+  "visit": "https://www.headspin.io/pricing", "visitname": "HeadSpin",
+  "sum": [
+   "HeadSpin is a real-device testing platform for mobile, web and smart-TV apps, and a BrowserStack alternative for regulated teams that need devices on-premises or air-gapped. HeadSpin scores 8.0/10 on our rubric, ranking #4 of 7 BrowserStack alternatives.",
+   "As of Dec 2026, HeadSpin lists CloudTest Lite, Go and Pro, all priced through sales with no published figures. Its docs sit behind a login, so we scored it from public pages, pricing and blog posts."
+  ],
+  "sw": "You need dedicated devices on-premises or air-gapped, with real devices in 50+ locations.",
+  "stay": "You want published prices; every HeadSpin plan says \"Contact Sales.\"",
+  "why": "It offers the widest deployment range we found: public cloud, dedicated cloud, on-premises and air-gapped. Devices can be [\"deployed using the HeadSpin PBox with no external connections\"](https://www.headspin.io/global-device-infrastructure), and its [SOC 2 Type II audit](https://www.headspin.io/blog/soc-2-type-ii-compliance-headspin) was run by Coalfire.",
+  "who": "Banks, telecoms and media teams that must keep test devices on their own network.",
+  "features": [
+   ["Performance KPIs", "it [\"captures over 130 performance KPIs automatically during functional testing\"](https://www.headspin.io/faqs)."],
+   ["Global devices", "test on real devices [\"across 50+ global locations\"](https://www.headspin.io/faqs)."],
+   ["HS Tunnel", "connects devices to [\"local or staging environments\"](https://www.headspin.io/blog/a-step-by-step-guide-to-the-hs-tunnel-tool), per a May 2024 HeadSpin post."],
+   ["Smart TV testing", "[\"HeadSpin supports DRM testing through AVBox\"](https://www.headspin.io/faqs) for streaming apps."]
+  ],
+  "integ": "Integrations include Appium, Selenium, Playwright, Espresso, XCTest, Jenkins, Jira, Slack and Grafana, per [HeadSpin's integrations page](https://www.headspin.io/integrations).",
+  "pricing": "As of Dec 2026, [CloudTest Lite, Go and Pro](https://www.headspin.io/pricing) all say \"Contact Sales\", with no published prices. Lite is 1 user and 40 hours a month.",
+  "pros": [
+   "Go and Pro include [unlimited users](https://www.headspin.io/pricing).",
+   "Test data retention is [published per plan](https://www.headspin.io/pricing): 30, 60 or 180 days.",
+   "Automatic data wipes after each session, per its [pricing FAQ](https://www.headspin.io/pricing)."
+  ],
+  "cons": [
+   "No published prices on its [pricing page](https://www.headspin.io/pricing).",
+   "We found no audit logs or emulators on its public pages.",
+   "SSO evidence is a [2022 blog post](https://www.headspin.io/blog/effective-use-of-iam-to-prevent-data-breaches-in-testing-and-automation-okta-and-headspin); docs need a login."
+  ]
+ },
+ {
+  "id": "katalon-testcloud", "name": "Katalon TestCloud", "ini": "Ka", "score": "7.9", "bd": [8, 4, 8, 8, 10],
+  "bestfor": "Best for Katalon Studio teams",
+  "tprice": "Cross Browser session $1,519/yr; True Manual $900/seat/yr", "tfree": "Free trial (30 days, 3 sessions)",
+  "visit": "https://katalon.com/pricing", "visitname": "Katalon",
+  "sum": [
+   "Katalon TestCloud is the cloud grid of the Katalon True platform, covering desktop browsers and real iOS and Android devices. It is a BrowserStack alternative for Katalon Studio teams, scoring 7.9/10 and ranking #5 of 7 BrowserStack alternatives.",
+   "As of Dec 2026, a TestCloud Cross Browser session costs $1,519 a year and is sold only with a Studio or TestOps seat. Playwright runs only on Chrome, and we found no Espresso or XCUITest support."
+  ],
+  "sw": "Your team writes tests in Katalon Studio and wants browsers and real devices in the same platform.",
+  "stay": "You run Cypress, Espresso or XCUITest suites, which we found no TestCloud execution docs for.",
+  "why": "It takes full marks on admin controls, with [SOC 2 Type II and ISO/IEC 27001:2022 audits](https://trust.katalon.com/) completed in August 2026. TestCloud covers [Safari on macOS and real iOS and Android devices](https://docs.katalon.com/katalon-testcloud/supported-environments-for-katalon-testcloud).",
+  "who": "QA teams on Katalon Studio that want low-code tests and a cloud grid in one contract.",
+  "features": [
+   ["Camera injection", "test QR, barcode and document scans by [\"feeding images straight to the camera\"](https://katalon.com/testcloud)."],
+   ["Device sensors", "[\"Set device location by IP or GPS, and simulate fingerprint scans\"](https://katalon.com/testcloud)."],
+   ["Private resources", "the tunnel reaches [\"databases, SSH services, internal APIs\"](https://docs.katalon.com/katalon-testcloud/katalon-testcloud-release-notes)."],
+   ["Flat session pricing", "[\"There are no per-run or usage fees\"](https://katalon.com/pricing)."]
+  ],
+  "integ": "Integrations include Jenkins, Azure DevOps, GitLab CI/CD, Bitbucket, AWS CodeBuild, Jira and Slack, per [Katalon's integrations docs](https://docs.katalon.com/katalon-studio/integrations/integrations-in-katalon-platform).",
+  "pricing": "As of Dec 2026, [TestCloud Cross Browser and Mobile Devices](https://katalon.com/pricing) cost $1,519 per session a year for the first 5. True Manual is $900 per seat a year with 1 session per 5 seats, billed annually only.",
+  "pros": [
+   "[30-day trial](https://katalon.com/pricing) with 3 Cross Browser sessions, no card.",
+   "US and Europe hosting, per its [security page](https://katalon.com/security).",
+   "Sessions include [unlimited runs and minutes](https://katalon.com/pricing)."
+  ],
+  "cons": [
+   "Sessions [\"extend a Studio or TestOps seat and are not sold on their own\"](https://katalon.com/pricing).",
+   "[Playwright runs](https://docs.katalon.com/katalon-platform/integrations/testing-framework/playwright-integration) only on Chrome, from TypeScript projects.",
+   "[SSO needs](https://docs.katalon.com/katalon-platform/administer/administration-and-licensing-alternate/manage-systems/general/general-setting/sso-and-scim) a True Enterprise subscription."
+  ]
+ },
+ {
+  "id": "kobiton", "name": "Kobiton", "ini": "Ko", "score": "7.4", "bd": [7, 6, 8, 8, 8],
+  "bestfor": "Best for mobile-only device testing",
+  "tprice": "Startup from $83/mo (500 minutes)", "tfree": "Free trial (300 minutes)",
+  "visit": "https://kobiton.com/pricing/", "visitname": "Kobiton",
+  "sum": [
+   "Kobiton is a mobile testing cloud with real iOS and Android devices, plus emulators and simulators. It is a BrowserStack alternative for app teams that don't need desktop browsers, scoring 7.4/10 and ranking #6 of 7 BrowserStack alternatives.",
+   "As of Dec 2026, Kobiton's Startup plan starts at $83/month for 500 minutes, with a 300-minute free trial. Kobiton has no cloud desktop browsers, and we found no Playwright or Cypress support."
+  ],
+  "sw": "You only test native mobile apps and want an on-premises or air-gapped device lab as an option.",
+  "stay": "You also test websites on desktop browsers, which Kobiton does not offer.",
+  "why": "It documents the most ways to run a mobile lab: public cloud, hosted private slots and [\"fully on-premises, even in air-gapped environments\"](https://kobiton.com/platform/devices/). Its SSO uses [SAML 2.0](https://docs.kobiton.com/organization/sso-authentication/use-okta), with guides for five identity providers.",
+  "who": "Mobile app teams that test on real devices and may need to run the lab themselves.",
+  "features": [
+   ["XIUM", "its Appium server is [\"designed to be more stable, faster than Appium\"](https://docs.kobiton.com/automation-testing/supported-client-libraries)."],
+   ["Cleanup policies", "[\"A cleanup policy defines the steps performed on a device at the end of a session\"](https://docs.kobiton.com/devices/local-devices/cleanup-policy/manage-device-cleanup-policies)."],
+   ["virtualUSB", "[\"virtualUSB connects dedicated Kobiton devices to your local development environment\"](https://docs.kobiton.com/release-notes/all-releases/2026-10-09)."],
+   ["Device retention", "[\"Retaining a device reserves it for exclusive use\"](https://docs.kobiton.com/manual-testing/retain-a-device) for a set time."]
+  ],
+  "integ": "Integrations include Jenkins, Azure DevOps, GitLab, Jira, Applitools Eyes, Appdome and UiPath, per [Kobiton's integrations docs](https://docs.kobiton.com/integrations/).",
+  "pricing": "As of Dec 2026, [Startup starts at $83/month](https://kobiton.com/pricing/) for 500 minutes, Accelerate at $399/month for 3,000 minutes, Scale from $9,000 a year, and Enterprise is by quote.",
+  "pros": [
+   "[Free trial](https://portal.kobiton.com/register) of 300 minutes, no credit card.",
+   "[SOC 2 Type 2](https://kobiton.com/trust-center/), per its trust center.",
+   "SSO can [pass roles and teams](https://docs.kobiton.com/organization/sso-authentication/sso-enforcement-guide) from your identity provider."
+  ],
+  "cons": [
+   "No built-in tunnel; private access needs [\"a public static IP address\"](https://docs.kobiton.com/devices/local-devices/connect-to-a-private-network).",
+   "SSO and VPN access are Enterprise only, per its [pricing page](https://kobiton.com/pricing/).",
+   "[Emulators need an admin-run Linux server](https://docs.kobiton.com/manual-testing/start-a-virtual-session) with 32 GB RAM."
+  ]
+ },
+ {
+  "id": "azure-app-testing", "name": "Azure App Testing (Playwright Workspaces)", "ini": "Az", "score": "6.0", "bd": [3, 2, 10, 10, 7],
+  "bestfor": "Best for Playwright on Azure",
+  "tprice": "$0.01 per Linux test minute; $0.02 Windows", "tfree": "Free trial (30 days, 100 minutes)",
+  "visit": "https://azure.microsoft.com/pricing/details/app-testing/", "visitname": "Azure App Testing",
+  "sum": [
+   "Azure App Testing runs Playwright tests on Microsoft-hosted cloud browsers through Playwright Workspaces. It is a BrowserStack alternative for teams that already run Playwright suites on Azure, scoring 6.0/10 and ranking #7 of 7 BrowserStack alternatives.",
+   "As of Dec 2026, it bills $0.01 per Linux test minute in US East after a 30-day, 100-minute trial. It replaced [Microsoft Playwright Testing](https://learn.microsoft.com/en-us/rest/api/playwright/includes/retirement-banner), retired on March 8, 2026, and has no real devices or macOS."
+  ],
+  "sw": "Your suite is Playwright only and you want per-minute billing, Entra ID sign-in and in-region data.",
+  "stay": "You need real mobile devices, Safari on macOS, or Selenium, Cypress and Appium.",
+  "why": "It takes full marks on entry access and pricing clarity: usage is billed per test minute with no tiers. The service [\"doesn't store or process customer data outside the region you deploy the workspace in\"](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/overview-what-is-microsoft-playwright-workspaces).",
+  "who": "Teams with an existing Playwright suite and an Azure subscription.",
+  "features": [
+   ["No rewrite", "[\"Integrate your existing Playwright test suite without changing your test code\"](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/overview-run-playwright-tests-at-scale)."],
+   ["Local apps", "test apps [\"on localhost, or that you host on your infrastructure\"](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-test-local-applications)."],
+   ["Take Control", "[\"Take Control enables you to interact directly with the running browser\"](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/overview-what-is-microsoft-playwright-workspaces)."],
+   ["Parallel runs", "run [\"with up to 50 parallel workers\"](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-run-end-to-end-tests)."]
+  ],
+  "integ": "Integrations include Azure Pipelines and the Playwright Test extension for VS Code, per the [Playwright Workspaces quickstarts](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-automate-end-to-end-testing).",
+  "pricing": "As of Dec 2026, Microsoft's [retail price list](https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Azure%20App%20Testing%27) shows $0.01 per Linux test minute and $0.02 per Windows test minute in US East. The first workspace gets a [free trial](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-try-playwright-workspaces-free) of 30 days and 100 minutes.",
+  "pros": [
+   "[Azure RBAC](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-manage-workspace-access) with Reader, Contributor and Owner roles.",
+   "Data stays in one of seven Azure regions.",
+   "Reports go to a [storage account you own](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-observability-with-playwright-workspaces)."
+  ],
+  "cons": [
+   "Browsers on [Linux and Windows only](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/overview-run-playwright-tests-at-scale); no macOS or real devices.",
+   "Playwright only; Selenium, Cypress and Appium aren't in its docs.",
+   "[Private website access](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/private-website-access) is still in preview."
+  ]
+ }
+],
+"faq": [
+ ["Is there a free BrowserStack alternative?", "Yes: TestingBot has a [free plan](https://testingbot.com/pricing) with 100 testing minutes and no credit card. Sauce Labs, AWS Device Farm, HeadSpin, Katalon, Kobiton and Azure App Testing offer free trials instead."],
+ ["Which BrowserStack alternative supports Playwright and Cypress?", "TestingBot and Sauce Labs document both, plus Selenium and Appium. Azure App Testing runs Playwright only, and Katalon runs Playwright projects on Chrome only."],
+ ["Can I pay per minute instead of a subscription?", "Yes: AWS Device Farm bills [$0.17 per device minute](https://aws.amazon.com/device-farm/pricing/) and Azure App Testing about $0.01 per Linux test minute. TestingBot also sells 1,000 minutes for $60 that never expire."],
+ ["Which BrowserStack alternative can run on-premises?", "HeadSpin offers on-premise and air-gapped deployments with dedicated devices, and Kobiton installs fully on-premises, even air-gapped. TestingBot says it does not yet support on-premise deployments."]
+]
+}

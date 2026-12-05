@@ -17,7 +17,7 @@ Every URL is lowercase, hyphenated and ends in a slash. Posts sit at the root, n
 | Post type page | `/tools/`, `/reviews/`, `/alternatives/`, `/compare/` (filter: `?category=testing`) | `Index.dc.html` |
 | Tools post | `/ai-tools/` (no "best", year or count) | none: static page in its folder, "Cards" layout (see below). The `/automation-testing-tools/` sample still uses `Listicle.dc.html` |
 | Review | `/playwright-review/` | `Review.dc.html` |
-| Alternatives | `/browserstack-alternatives/` | `Alternatives.dc.html` |
+| Alternatives | `/browserstack-alternatives/` | none: static page in its folder, "Switch" layout copied from `/pinecone-alternatives/` (see `page-structures.md` section 4) |
 | Comparison | `/cypress-vs-playwright/` (tools in alphabetical order) | none yet |
 | How we test | `/how-we-test/` | `How We Rank.dc.html` |
 | Info pages | `/about/`, `/contact/`, `/advertise/`, `/editorial-policy/`, `/privacy-policy/`, `/cookie-policy/`, `/terms-and-conditions/`, `/accessibility/`, plus `404.html` | none: static page in its folder, styled by `info.css`. Names, emails and legal facts come from `SITE` in `content.js` |

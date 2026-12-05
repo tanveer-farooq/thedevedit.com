@@ -69,6 +69,7 @@ Scores are editorial. Each article states what its scores are based on and when 
 
 ## Alternatives
 
+- [Best BrowserStack alternatives](https://thedevedit.com/browserstack-alternatives/): The 7 best BrowserStack alternatives in 2026, scored from vendor docs on device coverage, frameworks, pricing and admin controls. Prices checked Dec 5, 2026.
 - [Best CrowdStrike alternatives](https://thedevedit.com/crowdstrike-alternatives/): The 7 best CrowdStrike Falcon alternatives in 2026, scored from vendor docs on protection, platforms, pricing and deployment. Prices checked Nov 15, 2026.
 - [Best GitHub Copilot alternatives](https://thedevedit.com/github-copilot-alternatives/): The 7 best GitHub Copilot alternatives in 2026, scored from vendor docs on agent features, surfaces, pricing and admin controls. Prices checked Nov 15, 2026.
 - [Best LangChain alternatives](https://thedevedit.com/langchain-alternatives/): The 7 best LangChain alternatives for building AI agents in 2026, scored from vendor docs on orchestration, languages, RAG, evals and pricing (Nov 2026).
