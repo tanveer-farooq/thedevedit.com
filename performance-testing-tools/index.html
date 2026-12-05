@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best performance testing tools | TheDevEdit</title>
-<meta name="description" content="The best performance testing tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best performance testing tools for 2026, ranked from official docs on test features, hosting, pricing and admin controls. Prices checked Dec 5, 2026.">
 <link rel="canonical" href="https://thedevedit.com/performance-testing-tools/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best performance testing tools for 2026",
-   "description": "The best performance testing tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
+   "@id": "https://thedevedit.com/performance-testing-tools/#article",
+   "headline": "The 7 best performance testing tools for 2026",
+   "description": "The 7 best performance testing tools for 2026, ranked from official docs on test features, hosting, pricing and admin controls. Prices checked Dec 5, 2026.",
    "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/performance-testing-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/performance-testing-tools/#list",
+   "name": "The 7 best performance testing tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Grafana k6",
+     "url": "https://thedevedit.com/performance-testing-tools/#tool-grafana-k6"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "OctoPerf",
+     "url": "https://thedevedit.com/performance-testing-tools/#tool-octoperf"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Gatling",
+     "url": "https://thedevedit.com/performance-testing-tools/#tool-gatling"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Artillery",
+     "url": "https://thedevedit.com/performance-testing-tools/#tool-artillery"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Azure Load Testing",
+     "url": "https://thedevedit.com/performance-testing-tools/#tool-azure-load-testing"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Locust",
+     "url": "https://thedevedit.com/performance-testing-tools/#tool-locust"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "NBomber",
+     "url": "https://thedevedit.com/performance-testing-tools/#tool-nbomber"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/performance-testing-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there a free performance testing tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Grafana k6, Gatling Community Edition and Locust are free to run on your own machines. For hosted runs, Grafana Cloud k6 includes 500 virtual user hours a month free, and OctoPerf's free tier covers 50 concurrent users."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why isn't JMeter on this list?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Apache JMeter hasn't shipped a release in almost three years. Its download page still offers \"Apache JMeter 5.6.3 (Requires Java 8+)\", and the Apache archive dates that build to January 7, 2024. Azure Load Testing and OctoPerf both still run JMeter scripts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happened to LoadRunner?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "OpenText renamed the family. Its Core FAQ says \"LoadRunner Cloud is now called OpenText Core Performance Engineering,\" and asks buyers to \"Contact our team for tailored pricing.\" We list only tools with a published price or an open-source edition."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does load testing differ from performance testing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Load testing is one kind of performance testing. The k6 test types guide describes an average-load test as one that will \"assess how your system performs under expected normal conditions,\" next to stress, spike and soak tests, which push past normal load or run for longer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Grafana k6 or Gatling?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pick Grafana k6 if your team writes JavaScript or TypeScript and wants SAML on every Grafana Cloud plan. Pick Gatling if your team writes Java, or needs Kafka, MQTT, JMS or JDBC tests without adding k6 extensions."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from performance-testing-tools/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,231 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="testing" title="Best performance testing tools" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · TESTING &AMP; QA</span>
-      <h1>The best performance testing tools <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank performance testing tools against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best performance testing tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 performance testing tools range from open-source frameworks to hosted load testing services. We ranked them on one rubric from vendor docs and pricing pages; JMeter, with no release since January 2024, is left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 5, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>14 min</dd><dt>Prices checked</dt><dd>Dec 5, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best performance testing tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best performance testing tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-grafana-k6"><span class="mono">01</span>Grafana k6</a><a class="toc-t" href="#tool-octoperf"><span class="mono">02</span>OctoPerf</a><a class="toc-t" href="#tool-gatling"><span class="mono">03</span>Gatling</a><a class="toc-t" href="#tool-artillery"><span class="mono">04</span>Artillery</a><a class="toc-t" href="#tool-azure-load-testing"><span class="mono">05</span>Azure Load Testing</a><a class="toc-t" href="#tool-locust"><span class="mono">06</span>Locust</a><a class="toc-t" href="#tool-nbomber"><span class="mono">07</span>NBomber</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Grafana k6 is the best performance testing tool for most teams: it is open source, scripted in JavaScript, runs real-browser tests, and Grafana Cloud adds SAML on every plan. Pick OctoPerf to keep running JMeter scripts in a hosted service, or Locust if your team writes Python.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><img src="/logos/k6.svg" alt="" width="60" height="60"></span><span class="pick-n">Grafana k6</span></div><span class="pick-l">Open source, browser tests, SAML on every cloud plan.</span>
+            <div class="pick-a"><a class="btn" href="https://grafana.com/oss/k6/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-grafana-k6">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FOR JMETER</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Op</span></span><span class="pick-n">OctoPerf</span></div><span class="pick-l">Runs JMeter, k6 and Playwright users; free tier.</span>
+            <div class="pick-a"><a class="btn" href="https://octoperf.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-octoperf">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FOR PYTHON</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Lo</span></span><span class="pick-n">Locust</span></div><span class="pick-l">MIT-licensed; tests are plain Python with workers.</span>
+            <div class="pick-a"><a class="btn" href="https://locust.io/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-locust">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best performance testing tools compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best performance testing tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Grafana k6"></span>
+                <a class="tdt-tool" href="#tool-grafana-k6"><span class="n">01</span><span class="lg"><img src="/logos/k6.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Grafana k6</b><small>Most teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free 500 VUh/mo; Pro $19/mo + $0.15/VUh</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted + Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://grafana.com/oss/k6/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare OctoPerf"></span>
+                <a class="tdt-tool" href="#tool-octoperf"><span class="n">02</span><span class="lg"><span class="lg-ini">Op</span></span><span class="tdt-name"><b>OctoPerf</b><small>JMeter scripts</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; €69 per 1,000-VU test; Unlimited from €649/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud + Self-hosted</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://octoperf.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Gatling"></span>
+                <a class="tdt-tool" href="#tool-gatling"><span class="n">03</span><span class="lg"><span class="lg-ini">Ga</span></span><span class="tdt-name"><b>Gatling</b><small>Java teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Basic €89/mo annual or €99 monthly</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted + Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://gatling.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare Artillery"></span>
+                <a class="tdt-tool" href="#tool-artillery"><span class="n">04</span><span class="lg"><span class="lg-ini">Ar</span></span><span class="tdt-name"><b>Artillery</b><small>Playwright load</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Team $199/mo; Business $499/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (your AWS or Azure)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.artillery.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare Azure Load Testing"></span>
+                <a class="tdt-tool" href="#tool-azure-load-testing"><span class="n">05</span><span class="lg"><span class="lg-ini">Az</span></span><span class="tdt-name"><b>Azure Load Testing</b><small>Azure shops</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.15/VUH to 10,000 VUH, then $0.06</b><span class="nofree">Azure trial credit only</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (managed)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://azure.microsoft.com/en-us/products/app-testing/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Locust"></span>
+                <a class="tdt-tool" href="#tool-locust"><span class="n">06</span><span class="lg"><span class="lg-ini">Lo</span></span><span class="tdt-name"><b>Locust</b><small>Python teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (MIT license)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted; hosted via Azure</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://locust.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare NBomber"></span>
+                <a class="tdt-tool" href="#tool-nbomber"><span class="n">07</span><span class="lg"><span class="lg-ini">Nb</span></span><span class="tdt-name"><b>NBomber</b><small>.NET teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Business $1,500/yr; Enterprise $2,500/yr</b><span class="nofree">Personal use only</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://nbomber.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 5, 2026 from each vendor's pricing page. Gatling and OctoPerf price in euros; the others in USD. Gatling and Artillery offer monthly or annual billing, NBomber sells 1-year subscriptions, and usage beyond a plan's allowance bills on top for Grafana Cloud k6.</span><span><strong>How we rank:</strong> we compare load testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Exact ties break alphabetically. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best performance testing tools, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best performance testing tools, reviewed</h2><div>
+        <article id="tool-grafana-k6" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/k6.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Grafana k6</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Grafana k6 is an open-source load testing tool that runs JavaScript tests locally or in Grafana Cloud k6, with browser tests built in.</p><a class="btn" href="https://grafana.com/oss/k6/" target="_blank" rel="sponsored noopener">Visit Grafana k6 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">The <a href="https://grafana.com/docs/k6/latest/using-k6/protocols/" target="_blank" rel="noopener">protocols page</a> says &quot;Out of the box, k6 supports the following protocols&quot;: HTTP/1.1, HTTP/2, WebSockets and gRPC.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric and gives up ground only for its custom-priced Enterprise tier. The thresholds docs<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup> say &quot;Thresholds are the pass/fail criteria that you define for your test metrics,&quot; so a failed threshold fails the run.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Developer and SRE teams that write tests in JavaScript or TypeScript and want one script for laptop, CI and cloud runs.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Browser API:</strong> the k6 docs<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup> say &quot;you can run browser-based performance tests&quot;.</li><li><strong>k6 Operator:</strong> runs distributed k6 tests inside your own cluster, per the distributed setup<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup> guide.</li><li><strong>Outputs:</strong> writes CSV or JSON files, or streams metrics to Grafana Cloud k6, Datadog or InfluxDB.</li><li><strong>Cloud limits:</strong> Grafana Cloud Pro allows 25k virtual users and 1k browser users per test.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Grafana Cloud k6, Datadog, InfluxDB, Amazon CloudWatch, Apache Kafka, Azure Pipelines, GitLab and AWS CodeBuild, per the <a href="https://grafana.com/docs/k6/latest/reference/integrations/" target="_blank" rel="noopener">integrations page</a>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Grafana Cloud pricing<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup> includes 500 virtual user hours (VUh) a month free; Pro costs $19 a month plus usage from $0.15 per VUh.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>The k6 tool itself is free and open source.</li><li>SAML, roles and audit logs on every Grafana Cloud plan.</li><li>Browser and protocol tests run in one script.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Enterprise needs a $25,000 yearly minimum commit.</li><li>The free cloud tier caps tests at 100 virtual users.</li><li>Only official and community extensions<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup> load without a custom xk6 build.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-octoperf" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Op</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best for JMeter scripts</span></span><h3>OctoPerf</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">OctoPerf is a load testing platform, sold as SaaS or a self-hosted Enterprise Edition, that runs JMeter, k6 and Playwright virtual users.</p><a class="btn" href="https://octoperf.com/" target="_blank" rel="sponsored noopener">Visit OctoPerf <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Version 18.0.1 shipped on November 19, 2026, per the release notes<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric, just ahead of Gatling, with every test feature we check plus a free tier and a low-cost single test. Its <a href="https://api.octoperf.com/doc/design/edit-virtual-user/action-types/k6-actions/k6-protocols/" target="_blank" rel="noopener">k6 docs</a> say &quot;A K6 Virtual User runs in the octoperf/k6 image,&quot; so k6 scripts run on the same platform as JMeter ones.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Performance teams with existing JMeter, k6 or Playwright scripts who want hosted runs or a self-hosted install.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>SLA profiles:</strong> set response-time and error-rate criteria for the tested application in one place (SLA docs<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup>).</li><li><strong>CI gates:</strong> the GitLab CI guide<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup> can &quot;stop the build automatically whenever a threshold or SLA exceeds a certain criticality&quot;.</li><li><strong>Real browsers:</strong> Playwright virtual users run at 5 per load generator, against 1,000 for JMeter users.</li><li><strong>Report export:</strong> a PDF for sharing, or Markdown with every value as text (export docs<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include GitLab CI, Azure DevOps, a Maven plugin, InfluxDB, Graphite, Datadog and Jira, per OctoPerf's <a href="https://api.octoperf.com/doc/design/" target="_blank" rel="noopener">documentation</a>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, OctoPerf pricing<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup> lists a free tier for 50 concurrent users, a single 1,000-VU test from €69, and Unlimited from €649 a month.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Free tier needs no credit card or contract.</li><li>Enterprise Edition supports OpenID Connect SSO.</li><li>Workspace roles separate Admins, Testers, Test Executors and Viewers.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Free-tier tests stop after 20 minutes.</li><li>Above 1,000 virtual users, or Unlimited past €649, needs a quote.</li><li>Its security page<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup> lists only its infrastructure provider's certifications, not OctoPerf's own.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-gatling" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ga</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for Java teams</span></span><h3>Gatling</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Gatling is a load testing tool with a free, open-source Community Edition and a paid Enterprise Edition that adds managed load generators.</p><a class="btn" href="https://gatling.io/" target="_blank" rel="sponsored noopener">Visit Gatling <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Gatling Community Edition 3.16.1 is the newest release in the release notes<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric and has every admin control we check (custom SSO, 10 user roles, activity auditing and custom data retention), though SSO and retention need the Enterprise plan. The <a href="https://gatling.io/security" target="_blank" rel="noopener">security page</a> states &quot;Gatling is SOC 2 Type II certified.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Java, JavaScript or TypeScript teams that want tests as code, with an optional managed platform for distributed runs.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Assertions API:</strong> checks global statistics &quot;for a whole simulation&quot; (assertions docs<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup>), with export to JUnit format.</li><li><strong>Protocols:</strong> HTTP, WebSocket, SSE, GraphQL, gRPC, Kafka, MQTT, JMS, AMQP and JDBC.</li><li><strong>Test credits:</strong> on paid plans, one credit is one load generator running for one minute.</li><li><strong>Gatling Studio:</strong> turns recorded browser journeys into Gatling tests.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include GitLab CI, Bamboo, Maven, Gradle, sbt, Datadog, InfluxDB and Jira, per Gatling's edition comparison<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Gatling pricing<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup> lists Basic at €89 a month billed annually (€1,068 a year) or €99 monthly, and Team at €356 a month annually.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Community Edition is free and open source.</li><li>Basic and Team plans can be billed monthly.</li><li>Enterprise offers fully managed or hybrid load generators.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Custom SSO needs the Enterprise plan and a support request.</li><li>Basic includes 1 hour of testing and 1 load generator.</li><li>Testing beyond the base plan means buying extra units.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-artillery" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ar</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best for Playwright load</span></span><h3>Artillery</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Artillery is a load testing CLI and cloud dashboard that runs YAML or Playwright scenarios, distributed from your own AWS or Azure account.</p><a class="btn" href="https://www.artillery.io/" target="_blank" rel="sponsored noopener">Visit Artillery <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Artillery CLI v2.0.34 shipped on August 14, 2026, per the <a href="https://www.artillery.io/changelog" target="_blank" rel="noopener">Artillery changelog</a>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric and is one of four picks with real-browser load tests. It loses ground on hosting and admin: its scaling docs<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup> say &quot;Artillery runs from your team's own AWS account,&quot; and SSO and audit logs are paid add-ons.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams with Playwright suites or YAML-first API tests who want to load test from their own cloud account.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Playwright engine:</strong> &quot;This enables reuse of existing Playwright test suites for load testing&quot; (Playwright docs<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>).</li><li><strong>ensure plugin:</strong> exits with a non-zero code when a metric misses its threshold (ensure docs<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup>).</li><li><strong>Serverless workers:</strong> runs tests on AWS Lambda, AWS Fargate or Azure Container Instances.</li><li><strong>Core Web Vitals:</strong> tracked automatically during Playwright load tests.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure DevOps, GitLab CI/CD, AWS CodeBuild, Datadog, Amazon CloudWatch, Grafana, Honeycomb and InfluxDB, per <a href="https://www.artillery.io/docs" target="_blank" rel="noopener">Artillery's docs</a>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Artillery pricing<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup> lists Free at $0, Team at $199 a month and Business at $499 a month, with 20% off annual billing.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Free plan covers hobby and proof-of-concept projects.</li><li>Load tests and Playwright E2E tests share one subscription.</li><li>Self-service SSO and SCIM onboarding arrived in July 2026.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Enterprise SSO and audit logs start at $1,199 a month.</li><li>The free plan keeps reports for 1 month.</li><li>Free plan caps distributed tests at 5 workers.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-azure-load-testing" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Az</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best on Azure</span></span><h3>Azure Load Testing</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Azure Load Testing is Microsoft's fully managed service for running JMeter and Locust tests at high scale, billed per virtual user hour.</p><a class="btn" href="https://azure.microsoft.com/en-us/products/app-testing/" target="_blank" rel="sponsored noopener">Visit Azure Load Testing <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Microsoft now groups it under Azure App Testing: the <a href="https://learn.microsoft.com/en-us/azure/app-testing/overview-what-is-azure-app-testing" target="_blank" rel="noopener">App Testing overview</a> says it runs &quot;performance tests using Azure Load Testing&quot;.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric, with pure usage pricing and no plan fee. It gives up deployment ground because it is a managed service, so tests run in Azure rather than on your own machines, and its result retention is fixed.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams on Azure that already have JMeter or Locust scripts and want hosted, high-scale runs under Azure access control.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Fail criteria:</strong> set limits on metrics &quot;such as error rate or CPU percentage for an Azure resource&quot; (criteria docs<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>).</li><li><strong>Built-in roles:</strong> Load Test Owner, Load Test Contributor and Load Test Reader through Azure RBAC<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>.</li><li><strong>Pipelines:</strong> &quot;You can automate a load test in Azure Load Testing by creating a CI/CD pipeline&quot; (<a href="https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-configure-load-test-cicd" target="_blank" rel="noopener">pipeline docs</a>).</li><li><strong>Plugins:</strong> JMeter plugins and Locust plugins extend the protocols a test can reach.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure Pipelines, Azure Monitor, Microsoft Entra ID, JMeter plugins and Locust plugins, per Microsoft's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Azure pricing<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup> lists $0.15 per virtual user hour (VUH) up to 10,000 VUH, then $0.06.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>No plan fee; you pay per virtual user hour.</li><li>Activity log events are collected automatically.</li><li>Access runs through Microsoft Entra ID identities.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Runs JMeter and Locust scripts only, per Microsoft's overview<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup>.</li><li>Test results are kept for 6 months.</li><li>Since March 2026, runs bill at least 10 VUs for 10 minutes.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-locust" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Lo</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best for Python</span></span><h3>Locust</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Locust is an MIT-licensed, open-source load testing framework where you write user behavior in plain Python and scale out with workers.</p><a class="btn" href="https://locust.io/" target="_blank" rel="sponsored noopener">Visit Locust <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Locust 2.48.0 was released on December 2, 2026, per <a href="https://pypi.org/project/locust/" target="_blank" rel="noopener">PyPI</a>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric: free, scriptable and distributed out of the box. Its maintainers run no hosted service of their own, so it sits at our rubric's floor for admin and compliance; the hosted testing page<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup> says &quot;Azure Load Testing is a Microsoft-managed load testing service that lets you execute Locust tests in the cloud.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Python teams that want load tests as ordinary code, run from a laptop, a CI job or many worker machines.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Master and workers:</strong> &quot;Locust supports distributed runs out of the box&quot; with <code>--master</code> and <code>--worker</code> flags (distributed docs<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup>).</li><li><strong>Exit codes:</strong> returns exit code 1 on failed samples, and scripts can set their own pass/fail rules.</li><li><strong>CSV stats:</strong> the <code>--csv</code> option will &quot;Store request stats to files in CSV format&quot; (<a href="https://docs.locust.io/en/stable/configuration.html" target="_blank" rel="noopener">configuration docs</a>).</li><li><strong>Headless CI runs:</strong> a single headless instance can run &quot;as part of a CI/CD pipeline&quot; (headless docs<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure Load Testing, Docker, a VS Code extension, and gRPC, MQTT and SocketIO clients, per Locust's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Locust is free; its project page<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup> says &quot;Open source licensed under the MIT license&quot;.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Tests are plain Python, with no domain-specific language.</li><li>Distributed runs need no paid add-on.</li><li>Headless mode suits scheduled and pipeline runs.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Only HTTP/HTTPS is built in; other protocols need wrappers.</li><li>Custom pass/fail rules mean writing Python event code.</li><li>Self-hosted distributed tests need you to run the worker machines.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-nbomber" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Nb</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best for .NET</span></span><h3>NBomber</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">NBomber is a load testing framework for C# and F# that runs on your own infrastructure, with a paid license for organizations.</p><a class="btn" href="https://nbomber.com/" target="_blank" rel="sponsored noopener">Visit NBomber <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">NBomber.Http 7.0.0 shipped on November 25, 2026, per the <a href="https://nbomber.com/blog/2026/11/25/nbomber-http-7.0.0" target="_blank" rel="noopener">NBomber blog</a>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric. It covers every test feature we check, including an experimental WebBrowser package for Playwright and Puppeteer, but its entry license is a 1-year subscription and its hosted service isn't open yet: the pricing page<sup class="cite"><a href="#src-28" aria-label="Source 28">[28]</a></sup> lists NBomber Cloud as &quot;Coming Q1 2027&quot;.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>.NET teams that want load tests in C# or F#, run through xUnit or NUnit and scaled with NBomber Cluster.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Thresholds:</strong> &quot;Thresholds are the pass/fail criteria that you define for your load test&quot; (thresholds docs<sup class="cite"><a href="#src-29" aria-label="Source 29">[29]</a></sup>).</li><li><strong>NBomber Cluster:</strong> runs tests &quot;distributed across multiple nodes&quot; (Cluster docs<sup class="cite"><a href="#src-30" aria-label="Source 30">[30]</a></sup>), on the Enterprise plan.</li><li><strong>Reports:</strong> HTML, CSV, TXT and Markdown output formats.</li><li><strong>Protocols:</strong> HTTP, MQTT, AMQP, WebSockets and WebBrowser.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include xUnit, NUnit, InfluxDB, Datadog and Grafana, per NBomber's <a href="https://nbomber.com/pricing/" target="_blank" rel="noopener">pricing page</a>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Business costs $1,500 a year and Enterprise $2,500 a year, each priced per company rather than per seat.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>One license covers the whole company.</li><li>Personal and academic use is free.</li><li>Business plans carry a 30-day money-back guarantee.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>NBomber's FAQ<sup class="cite"><a href="#src-31" aria-label="Source 31">[31]</a></sup>: &quot;NBomber is not free for organizational use.&quot;</li><li>Production Cluster runs need the $2,500 Enterprise plan.</li><li>The entry plan is sold only as a 1-year subscription.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about performance testing tools</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best performance testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there a free performance testing tool?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. Grafana k6, Gatling Community Edition and Locust are free to run on your own machines. For hosted runs, Grafana Cloud k6 includes 500 virtual user hours a month free, and OctoPerf's free tier covers 50 concurrent users.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free performance testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Why isn't JMeter on this list?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Apache JMeter hasn't shipped a release in almost three years. Its <a href="https://jmeter.apache.org/download_jmeter.cgi" target="_blank" rel="noopener">download page</a> still offers &quot;Apache JMeter 5.6.3 (Requires Java 8+)&quot;, and the Apache archive<sup class="cite"><a href="#src-32" aria-label="Source 32">[32]</a></sup> dates that build to January 7, 2024. Azure Load Testing and OctoPerf both still run JMeter scripts.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank performance testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What happened to LoadRunner?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">OpenText renamed the family. Its Core FAQ<sup class="cite"><a href="#src-33" aria-label="Source 33">[33]</a></sup> says &quot;LoadRunner Cloud is now called OpenText Core Performance Engineering,&quot; and asks buyers to &quot;Contact our team for tailored pricing.&quot; We list only tools with a published price or an open-source edition.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>How does load testing differ from performance testing?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Load testing is one kind of performance testing. The k6 test types guide<sup class="cite"><a href="#src-34" aria-label="Source 34">[34]</a></sup> describes an average-load test as one that will &quot;assess how your system performs under expected normal conditions,&quot; next to stress, spike and soak tests, which push past normal load or run for longer.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Grafana k6 or Gatling?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Pick Grafana k6 if your team writes JavaScript or TypeScript and wants SAML on every Grafana Cloud plan. Pick Gatling if your team writes Java, or needs Kafka, MQTT, JMS or JDBC tests without adding k6 extensions.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://grafana.com/docs/k6/latest/using-k6/thresholds/" target="_blank" rel="noopener">grafana.com/docs/k6/latest/using-k6/thresholds</a></li>
+          <li id="src-2"><a href="https://grafana.com/docs/k6/latest/" target="_blank" rel="noopener">grafana.com/docs/k6/latest</a></li>
+          <li id="src-3"><a href="https://grafana.com/docs/k6/latest/set-up/set-up-distributed-k6/" target="_blank" rel="noopener">grafana.com/docs/k6/latest/set-up/set-up-distributed-k6</a></li>
+          <li id="src-4"><a href="https://grafana.com/pricing/" target="_blank" rel="noopener">grafana.com/pricing</a></li>
+          <li id="src-5"><a href="https://grafana.com/docs/k6/latest/extensions/run/" target="_blank" rel="noopener">grafana.com/docs/k6/latest/extensions/run</a></li>
+          <li id="src-6"><a href="https://api.octoperf.com/doc/release-notes/" target="_blank" rel="noopener">api.octoperf.com/doc/release-notes</a></li>
+          <li id="src-7"><a href="https://api.octoperf.com/doc/design/edit-virtual-user/configuration/sla-profiles/" target="_blank" rel="noopener">api.octoperf.com/doc/design/edit-virtual-user/configuration/sla-profiles</a></li>
+          <li id="src-8"><a href="https://api.octoperf.com/doc/runtime/edit-scenario/integrations-automation/ci-cd/ci/gitlab-ci/" target="_blank" rel="noopener">api.octoperf.com/doc/runtime/edit-scenario/integrations-automation/ci…</a></li>
+          <li id="src-9"><a href="https://api.octoperf.com/doc/analysis/export-bench-report/" target="_blank" rel="noopener">api.octoperf.com/doc/analysis/export-bench-report</a></li>
+          <li id="src-10"><a href="https://octoperf.com/pricing/" target="_blank" rel="noopener">octoperf.com/pricing</a></li>
+          <li id="src-11"><a href="https://api.octoperf.com/doc/security/" target="_blank" rel="noopener">api.octoperf.com/doc/security</a></li>
+          <li id="src-12"><a href="https://docs.gatling.io/release-notes/gatling/whats-new/" target="_blank" rel="noopener">docs.gatling.io/release-notes/gatling/whats-new</a></li>
+          <li id="src-13"><a href="https://docs.gatling.io/concepts/assertions/" target="_blank" rel="noopener">docs.gatling.io/concepts/assertions</a></li>
+          <li id="src-14"><a href="https://gatling.io/community-vs-enterprise" target="_blank" rel="noopener">gatling.io/community-vs-enterprise</a></li>
+          <li id="src-15"><a href="https://gatling.io/pricing" target="_blank" rel="noopener">gatling.io/pricing</a></li>
+          <li id="src-16"><a href="https://www.artillery.io/docs/load-testing-at-scale" target="_blank" rel="noopener">artillery.io/docs/load-testing-at-scale</a></li>
+          <li id="src-17"><a href="https://www.artillery.io/docs/playwright" target="_blank" rel="noopener">artillery.io/docs/playwright</a></li>
+          <li id="src-18"><a href="https://www.artillery.io/docs/reference/extensions/ensure" target="_blank" rel="noopener">artillery.io/docs/reference/extensions/ensure</a></li>
+          <li id="src-19"><a href="https://www.artillery.io/pricing" target="_blank" rel="noopener">artillery.io/pricing</a></li>
+          <li id="src-20"><a href="https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-define-test-criteria" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-defin…</a></li>
+          <li id="src-21"><a href="https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-assign-roles" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-assig…</a></li>
+          <li id="src-22"><a href="https://azure.microsoft.com/en-us/pricing/details/app-testing/" target="_blank" rel="noopener">azure.microsoft.com/en-us/pricing/details/app-testing</a></li>
+          <li id="src-23"><a href="https://learn.microsoft.com/en-us/azure/app-testing/load-testing/overview-what-is-azure-load-testing" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/app-testing/load-testing/overview-wha…</a></li>
+          <li id="src-24"><a href="https://docs.locust.io/en/stable/hosted-load-testing.html" target="_blank" rel="noopener">docs.locust.io/en/stable/hosted-load-testing.html</a></li>
+          <li id="src-25"><a href="https://docs.locust.io/en/stable/running-distributed.html" target="_blank" rel="noopener">docs.locust.io/en/stable/running-distributed.html</a></li>
+          <li id="src-26"><a href="https://docs.locust.io/en/stable/running-without-web-ui.html" target="_blank" rel="noopener">docs.locust.io/en/stable/running-without-web-ui.html</a></li>
+          <li id="src-27"><a href="https://docs.locust.io/en/stable/what-is-locust.html" target="_blank" rel="noopener">docs.locust.io/en/stable/what-is-locust.html</a></li>
+          <li id="src-28"><a href="https://nbomber.com/pricing/" target="_blank" rel="noopener">nbomber.com/pricing</a></li>
+          <li id="src-29"><a href="https://nbomber.com/docs/nbomber/asserts_and_thresholds/" target="_blank" rel="noopener">nbomber.com/docs/nbomber/asserts_and_thresholds</a></li>
+          <li id="src-30"><a href="https://nbomber.com/docs/cluster/overview" target="_blank" rel="noopener">nbomber.com/docs/cluster/overview</a></li>
+          <li id="src-31"><a href="https://nbomber.com/" target="_blank" rel="noopener">nbomber.com</a></li>
+          <li id="src-32"><a href="https://archive.apache.org/dist/jmeter/binaries/" target="_blank" rel="noopener">archive.apache.org/dist/jmeter/binaries</a></li>
+          <li id="src-33"><a href="https://www.opentext.com/products/saas/core-performance-engineering" target="_blank" rel="noopener">opentext.com/products/saas/core-performance-engineering</a></li>
+          <li id="src-34"><a href="https://grafana.com/docs/k6/latest/testing-guides/test-types/" target="_blank" rel="noopener">grafana.com/docs/k6/latest/testing-guides/test-types</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a testing tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built a performance testing tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="#">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +614,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Grafana k6","bestFor":"Most teams","price":"Free 500 VUh/mo; Pro $19/mo + $0.15/VUh","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted + Cloud","sso":true,"priceSort":0,"site":"https://grafana.com/oss/k6/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"OctoPerf","bestFor":"JMeter scripts","price":"Free; €69 per 1,000-VU test; Unlimited from €649/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud + Self-hosted","sso":true,"priceSort":0,"site":"https://octoperf.com/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Gatling","bestFor":"Java teams","price":"Basic €89/mo annual or €99 monthly","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted + Cloud","sso":true,"priceSort":9999,"site":"https://gatling.io/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"Artillery","bestFor":"Playwright load","price":"Free; Team $199/mo; Business $499/mo","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (your AWS or Azure)","sso":true,"priceSort":0,"site":"https://www.artillery.io/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"Azure Load Testing","bestFor":"Azure shops","price":"$0.15/VUH to 10,000 VUH, then $0.06","freeTier":false,"freeLabel":"Azure trial credit only","deployment":"Cloud (managed)","sso":false,"priceSort":0.15,"site":"https://azure.microsoft.com/en-us/products/app-testing/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Locust","bestFor":"Python teams","price":"Free (MIT license)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted; hosted via Azure","sso":false,"priceSort":0,"site":"https://locust.io/"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"NBomber","bestFor":".NET teams","price":"Business $1,500/yr; Enterprise $2,500/yr","freeTier":false,"freeLabel":"Personal use only","deployment":"Self-hosted","sso":false,"priceSort":1500,"site":"https://nbomber.com/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>

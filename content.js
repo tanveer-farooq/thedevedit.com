@@ -199,7 +199,7 @@ const LIVE = {
   '/no-code-app-builders/': { summary: '7 no-code app builders ranked from official docs and pricing.', date: 'Dec 05' },
   '/git-clients/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/api-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/performance-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/performance-testing-tools/': { summary: '7 performance testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/visual-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/mobile-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/regression-testing-tools/': { summary: '7 regression testing tools ranked from official docs and pricing.', date: 'Dec 05' },
