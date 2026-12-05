@@ -87,6 +87,8 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 
 If a category has two ids, use the one whose criteria fit the page. Don't mix rules from the two.
 
+**Exact ties** (lead, 2026-12-05, applied on every alternatives page): when two tools have the same unrounded total, the one with the higher score on the rubric's heaviest (core) criterion ranks first; if that is also equal, alphabetical order decides. Record the tie and the rule in research.md.
+
 ---
 
 ## agentic-ai-platforms
