@@ -233,7 +233,7 @@ const LIVE = {
   '/docker-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/vs-code-alternatives/': { summary: '7 VS Code alternatives ranked from official docs.', date: 'Dec 05' },
   '/bluestacks-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
-  '/cypress-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/cypress-alternatives/': { summary: '7 Cypress alternatives ranked from official docs.', date: 'Dec 05' },
   '/selenium-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/postman-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/datadog-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
