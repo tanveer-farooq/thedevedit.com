@@ -1,0 +1,59 @@
+--- draft-v2.md	2026-12-05 17:22:31.052325700 +0530
++++ draft.md	2026-12-05 17:23:05.799069500 +0530
+@@ -20,9 +20,9 @@
+ target_audience: "(proposed) QA leads, SDETs and engineering managers who run browser UI regression suites in CI"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 2965
++word_count: 2969
+ read_time: "14 min"
+-revision: 1
++revision: 2
+ author: Sameer Misger
+ research: research.md
+ jump_to_tool:
+@@ -191,7 +191,7 @@
+ - **PRICING:** As of Dec 2026, the app is free, Cloud Starter covers 500 test results a month, and Team is "Starting at $67 / month," billed annually ([pricing](https://www.cypress.io/pricing)).
+ - **PROS:**
+   - Test Replay for CI failures is included on free Starter.
+-  - [Auto Cancellation](https://docs.cypress.io/cloud/features/smart-orchestration/run-cancellation) stops a failed run after "1 by default."
++  - On Business, [Auto Cancellation](https://docs.cypress.io/cloud/features/smart-orchestration/run-cancellation) stops a run after failures ("1 by default").
+   - Component and end-to-end tests run in one app.
+ - **CONS:**
+   - Cypress "does not perform image comparison itself" ([visual guide](https://docs.cypress.io/app/tooling/visual-testing)).
+@@ -213,7 +213,7 @@
+ 
+ Version 4.59.2 is the latest, per [PyPI](https://pypi.org/project/seleniumbase/): "Released: Nov 29, 2026." Our [Playwright vs Selenium](/playwright-vs-selenium/) comparison covers the WebDriver trade-offs underneath it.
+ 
+-- **WHY WE PICKED IT:** It ranks #4 of 7 on our rubric, tied with TestCafe on every criterion and listed first alphabetically. Its [visual testing](https://seleniumbase.io/examples/visual_testing/ReadMe/) method `check_window()` can "set visual baselines for comparison," checking HTML tags and attributes rather than pixels.
++- **WHY WE PICKED IT:** It ranks #4 of 7 on our rubric, tied with TestCafe on every criterion and listed first alphabetically. Its [visual testing](https://seleniumbase.io/examples/visual_testing/ReadMe/) method `check_window()` can "set visual baselines for comparison" to catch layout changes between runs.
+ - **WHO IT'S FOR:** Python teams on pytest that want regression reruns, layout checks and multi-browser runs in the WebDriver ecosystem.
+ - **STANDOUT FEATURES:**
+   - **Test reruns:** `--reruns=NUM` will "retry failing tests that many times," with an optional delay ([options](https://seleniumbase.io/help_docs/customizing_test_runs/)).
+@@ -229,7 +229,7 @@
+ - **CONS:**
+   - Baselines compare "HTML tags and attributes," not screenshot pixels.
+   - Docker users build their own image from the project's Dockerfile.
+-  - Mobile mode emulates devices in Chrome only.
++  - `check_window()` is "not very effective for websites that have dynamic content."
+ - **SCORE BREAKDOWN:** Stability 5 · Authoring speed 4 · Browser coverage 10 · CI fit 7 · Price at scale 10
+ 
+ `#5` `Tc`
+@@ -281,7 +281,7 @@
+   - **Smart Wait:** addresses "timing issues in automated web testing" before each step runs ([Smart Wait docs](https://docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-utilities/smart-wait-function)).
+   - **Dynamic suites:** on paid plans, suites "add test cases automatically by search query."
+   - **Web Recorder Plus:** captures "Hover actions" and closed Shadow DOM elements ([recorder docs](https://docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-utilities/katalon-web-recorder-plus)).
+-  - **Katalon Docker Image:** bundles current Chrome, Firefox and Edge for CI, with a Runtime Engine "floating license" ([KDI docs](https://docs.katalon.com/katalon-studio/execute-tests/katalon-runtime-engine/katalon-docker-image)).
++  - **Katalon Docker Image:** bundles current Chrome, Firefox and Edge, but needs an active Runtime Engine "floating license" ([KDI docs](https://docs.katalon.com/katalon-studio/execute-tests/katalon-runtime-engine/katalon-docker-image)).
+ - **INTEGRATIONS:** Integrations include Jira, GitLab, Bitbucket, Azure DevOps, Azure Repos, Slack and TestLink, per Katalon's plan comparison table; the Jira, TestLink and Slack integrations need a paid plan.
+ - **PRICING:** As of Dec 2026, Studio has a free edition; Professional is "$1,800 / seat / year" for the first 5 seats, and Enterprise is custom ([pricing](https://katalon.com/pricing)).
+ - **PROS:**
+@@ -344,7 +344,7 @@
+ Partly. Playwright's `--only-changed` flag runs test files changed since a Git ref, and `--last-failed` reruns the previous failures. Cypress Cloud's Business plan runs previously failed specs first rather than skipping the rest.
+ 
+ **Cypress or Playwright?**
+-Pick Playwright for free screenshot baselines and sharding without a hosted service. Pick Cypress if you want hosted flake analytics and Test Replay. Our [Cypress vs Playwright](/cypress-vs-playwright/) comparison goes feature by feature.
++Pick Playwright for free screenshot baselines and sharding without a hosted service. Pick Cypress if you want hosted flake analytics and Test Replay. For a side-by-side, see our [Cypress vs Playwright](/cypress-vs-playwright/) comparison.
+ 
+ <!-- 1.6 -->
+ 

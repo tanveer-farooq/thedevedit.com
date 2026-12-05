@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best regression testing tools | TheDevEdit</title>
-<meta name="description" content="The best regression testing tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best regression testing tools for 2026: retries, flaky-test handling and screenshot baselines, ranked from official docs. Prices checked Dec 5, 2026.">
 <link rel="canonical" href="https://thedevedit.com/regression-testing-tools/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best regression testing tools for 2026",
-   "description": "The best regression testing tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
+   "@id": "https://thedevedit.com/regression-testing-tools/#article",
+   "headline": "The 7 best regression testing tools for 2026",
+   "description": "The 7 best regression testing tools for 2026: retries, flaky-test handling and screenshot baselines, ranked from official docs. Prices checked Dec 5, 2026.",
    "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/regression-testing-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/regression-testing-tools/#list",
+   "name": "The 7 best regression testing tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Playwright",
+     "url": "https://thedevedit.com/regression-testing-tools/#tool-playwright"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Nightwatch",
+     "url": "https://thedevedit.com/regression-testing-tools/#tool-nightwatch"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cypress",
+     "url": "https://thedevedit.com/regression-testing-tools/#tool-cypress"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "SeleniumBase",
+     "url": "https://thedevedit.com/regression-testing-tools/#tool-seleniumbase"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "TestCafe",
+     "url": "https://thedevedit.com/regression-testing-tools/#tool-testcafe"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Katalon Studio",
+     "url": "https://thedevedit.com/regression-testing-tools/#tool-katalon-studio"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Ghost Inspector",
+     "url": "https://thedevedit.com/regression-testing-tools/#tool-ghost-inspector"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/regression-testing-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the best regression testing tool for testers who don't code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ghost Inspector or Katalon Studio. Ghost Inspector records tests through browser extensions and runs them in its cloud, while Katalon's free edition lists \"Record & playback authoring\" with local runs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a free regression testing tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Playwright, Nightwatch, SeleniumBase and TestCafe are free and open source, and the Cypress app is free too. Cypress Cloud's Starter plan adds 500 recorded test results a month at no cost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do regression testing tools differ from automation testing tools?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They are mostly the same frameworks put to a different job: regression runs repeat existing tests on every change. Our automation testing tools list covers writing tests; this page focuses on retries, flake handling and screenshot baselines."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a regression tool run only the tests affected by a change?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Partly. Playwright's --only-changed flag runs test files changed since a Git ref, and --last-failed reruns the previous failures. Cypress Cloud's Business plan runs previously failed specs first rather than skipping the rest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cypress or Playwright?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pick Playwright for free screenshot baselines and sharding without a hosted service. Pick Cypress if you want hosted flake analytics and Test Replay. For a side-by-side, see our Cypress vs Playwright comparison."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from regression-testing-tools/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,244 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="testing" title="Best regression testing tools" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · TESTING &AMP; QA</span>
-      <h1>The best regression testing tools <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank regression testing tools against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best regression testing tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 tools run browser UI regression suites in CI or on a schedule; we compare their retries, flaky-test handling and screenshot baselines. We ranked them on one rubric from vendor docs and pricing, not hands-on tests; API and load tools are left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 5, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>14 min</dd><dt>Prices checked</dt><dd>Dec 5, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best regression testing tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best regression testing tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-playwright"><span class="mono">01</span>Playwright</a><a class="toc-t" href="#tool-nightwatch"><span class="mono">02</span>Nightwatch</a><a class="toc-t" href="#tool-cypress"><span class="mono">03</span>Cypress</a><a class="toc-t" href="#tool-seleniumbase"><span class="mono">04</span>SeleniumBase</a><a class="toc-t" href="#tool-testcafe"><span class="mono">05</span>TestCafe</a><a class="toc-t" href="#tool-katalon-studio"><span class="mono">06</span>Katalon Studio</a><a class="toc-t" href="#tool-ghost-inspector"><span class="mono">07</span>Ghost Inspector</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Playwright is the best regression testing tool for most web teams. It compares screenshots to baselines, labels flaky tests on retry and can run only changed test files or rerun the last failures, for free. Pick Cypress for hosted flake analytics, or Ghost Inspector if your testers record tests instead of coding them.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><img src="/logos/playwright.svg" alt="" width="60" height="60"></span><span class="pick-n">Playwright</span></div><span class="pick-l">Screenshot baselines, flaky labels and reruns, free.</span>
+            <div class="pick-a"><a class="btn" href="https://playwright.dev/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-playwright">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FLAKE ANALYTICS</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><img src="/logos/cypress.svg" alt="" width="60" height="60"></span><span class="pick-n">Cypress</span></div><span class="pick-l">Cloud flake detection from the $67/month Team plan.</span>
+            <div class="pick-a"><a class="btn" href="https://www.cypress.io/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-cypress">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST CODELESS</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Gi</span></span><span class="pick-n">Ghost Inspector</span></div><span class="pick-l">Recorded tests with screenshot checks on a schedule.</span>
+            <div class="pick-a"><a class="btn" href="https://ghostinspector.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-ghost-inspector">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best regression testing tools compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best regression testing tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Playwright"></span>
+                <a class="tdt-tool" href="#tool-playwright"><span class="n">01</span><span class="lg"><img src="/logos/playwright.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Playwright</b><small>Screenshot baselines in CI</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (open source)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://playwright.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Nightwatch"></span>
+                <a class="tdt-tool" href="#tool-nightwatch"><span class="n">02</span><span class="lg"><span class="lg-ini">Nw</span></span><span class="tdt-name"><b>Nightwatch</b><small>Visual checks plus mobile apps</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (MIT License)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://nightwatchjs.org/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Cypress"></span>
+                <a class="tdt-tool" href="#tool-cypress"><span class="n">03</span><span class="lg"><img src="/logos/cypress.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Cypress</b><small>Hosted flake analytics</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free app; Cloud Team $67/mo (annual)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted + Cypress Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.cypress.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare SeleniumBase"></span>
+                <a class="tdt-tool" href="#tool-seleniumbase"><span class="n">04</span><span class="lg"><span class="lg-ini">Sb</span></span><span class="tdt-name"><b>SeleniumBase</b><small>Python and pytest suites</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (MIT License)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://seleniumbase.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare TestCafe"></span>
+                <a class="tdt-tool" href="#tool-testcafe"><span class="n">05</span><span class="lg"><span class="lg-ini">Tc</span></span><span class="tdt-name"><b>TestCafe</b><small>Quarantining unstable tests</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free (open source)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted (local or CI)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://testcafe.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Katalon Studio"></span>
+                <a class="tdt-tool" href="#tool-katalon-studio"><span class="n">06</span><span class="lg"><span class="lg-ini">Ks</span></span><span class="tdt-name"><b>Katalon Studio</b><small>Recorded regression suites</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Professional $1,800/seat/yr (about $150/mo), first 5 seats</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Desktop app; cloud add-ons</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://katalon.com/katalon-studio" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Ghost Inspector"></span>
+                <a class="tdt-tool" href="#tool-ghost-inspector"><span class="n">07</span><span class="lg"><span class="lg-ini">Gi</span></span><span class="tdt-name"><b>Ghost Inspector</b><small>Codeless scheduled checks</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Starter $109/mo (annual)</b><span class="nofree">14-day trial</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (hosted)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://ghostinspector.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or docs, in USD. Paid plans shown are Cypress Cloud Team, Katalon Studio Professional and Ghost Inspector Starter, all billed annually; Ghost Inspector Starter is $125 billed monthly.</span><span><strong>How we rank:</strong> we compare stability, authoring speed, browser coverage, CI fit and price at scale from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best regression testing tools, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best regression testing tools, reviewed</h2><div>
+        <article id="tool-playwright" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/playwright.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Playwright</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Playwright is Microsoft's open-source test framework, and its runner covers screenshot baselines, flaky-test labels and change-based reruns.</p><a class="btn" href="https://playwright.dev/" target="_blank" rel="sponsored noopener">Visit Playwright <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Our <a href="/playwright-review/">Playwright review</a> covers the whole framework. Version 1.65's release notes<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup> say the test runner &quot;now runs under Bun.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric; no other tool here beats it on any criterion. Its <code>toHaveScreenshot()</code> assertion can &quot;visually compare screenshots&quot; against references made on the first run (visual comparisons<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup>). The CLI<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup> flag <code>--only-changed</code> will &quot;Only run test files that have been changed&quot; since a Git ref.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that gate every pull request on a cross-browser suite written in TypeScript, JavaScript, Python, Java or .NET.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Flaky label:</strong> a test that &quot;failed on the first run, but passed when retried&quot; is marked flaky (retries<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup>).</li><li><strong>Last-failed reruns:</strong> <code>--last-failed</code> will &quot;Only re-run the failures&quot; from the previous run.</li><li><strong>ARIA snapshots:</strong> <code>toMatchAriaSnapshot()</code> checks &quot;the accessible structure of the page&quot; against a stored template (<a href="https://playwright.dev/docs/aria-snapshots" target="_blank" rel="noopener">ARIA docs</a>).</li><li><strong>Trace Viewer:</strong> traces are &quot;a great way for debugging your tests when they fail on CI&quot; (trace docs<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure Pipelines, GitLab CI, Bitbucket Pipelines, Google Cloud Build and Docker, per Playwright's CI setup<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup> guide.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Playwright costs nothing: Microsoft Learn<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup> calls it &quot;an open-source browser automation framework for testing modern web apps.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Sharding<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup> runs one suite &quot;on multiple machines simultaneously.&quot;</li><li><code>--update-snapshots</code> refreshes baselines after an intended UI change.</li><li>Chromium, WebKit and Firefox<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup> run from one config.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Baselines can shift with &quot;host OS, version, settings, hardware&quot; and more.</li><li><code>--only-changed</code> works from Git history: it &quot;Only supports Git.&quot;</li><li>Java suites need a separate runner, &quot;such as JUnit or TestNG&quot; (languages<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup>).</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-nightwatch" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Nw</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best for visual checks</span></span><h3>Nightwatch</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Nightwatch is a free WebDriver-based test framework, maintained at BrowserStack, with a visual regression plugin and test-level retries.</p><a class="btn" href="https://nightwatchjs.org/" target="_blank" rel="sponsored noopener">Visit Nightwatch <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric, level with Playwright on stability, browser coverage and price, but behind on CI fit. Its <a href="https://nightwatchjs.org/guide/writing-tests/visual-regression-testing.html" target="_blank" rel="noopener">VRT plugin</a> &quot;Compares screenshot with baseline&quot; and shows the differences in a report. With trace mode<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup> on, Nightwatch &quot;captures HTML DOM snapshots after every step.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>JavaScript and TypeScript teams that want visual regression checks and native iOS or Android app tests in one framework.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Test retries:</strong> <code>--retries</code> &quot;Retries failed or errored testcases up to the specified number of times&quot; (CLI options<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>).</li><li><strong>Suite retries:</strong> <code>--suiteRetries</code> reruns failed test modules, along with their <code>before</code> and <code>after</code> hooks.</li><li><strong>Assertion retries:</strong> <code>retryAssertionTimeout</code> lets Nightwatch &quot;automatically retry failed assertions&quot; before failing the test (test globals<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup>).</li><li><strong>Recorder import:</strong> you can create tests<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup> from Chrome DevTools Recorder flows.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include BrowserStack, AWS Device Farm, Azure Pipelines, GitLab CI, Bamboo, Slack and Allure, per the <a href="https://nightwatchjs.org/guide/overview/what-is-nightwatch.html" target="_blank" rel="noopener">Nightwatch guide</a>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Nightwatch is free; its homepage<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup> footer says &quot;Code licensed under the MIT License.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Test retries also rerun <code>beforeEach</code> and <code>afterEach</code> hooks.</li><li>Image comparison uses JIMP, a library &quot;with no native dependencies.&quot;</li><li>Native iOS and Android app tests share the same runner.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Workers split by file: &quot;Test concurrency is done at the file level.&quot;</li><li>Visual checks need the separate <code>@nightwatch/vrt</code> plugin installed.</li><li><code>setDeviceDimensions()</code> is limited to &quot;Chromium based browsers&quot; (emulation guide<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup>).</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-cypress" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/cypress.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for flake analytics</span></span><h3>Cypress</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Cypress is a free, open-source JavaScript test app paired with Cypress Cloud, a paid service that adds flake detection and run orchestration.</p><a class="btn" href="https://www.cypress.io/" target="_blank" rel="sponsored noopener">Visit Cypress <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric, held back by &quot;experimental WebKit&quot; support (<a href="https://docs.cypress.io/app/references/launching-browsers" target="_blank" rel="noopener">browser docs</a>) and Cloud-only parallel runs. For regression triage, Flaky Test Management<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup> &quot;automatically detects, scores, and alerts on flaky tests,&quot; with detection on the Team plan and up.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Front-end teams on JavaScript or TypeScript who want flake data and failed-first runs without building their own dashboards.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Test retries:</strong> &quot;By default, tests do not retry when they fail,&quot; so you set <code>retries</code> in config (retries guide<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup>).</li><li><strong>Spec Prioritization:</strong> on Business, it &quot;automatically runs the specs that failed in your previous Cypress run first&quot; (spec docs<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>).</li><li><strong>Test Replay:</strong> developers &quot;replay the run and inspect the DOM&quot; of a CI failure (Test Replay<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include GitLab, Bitbucket, Jira, Slack and Microsoft Teams, per the Cloud docs<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the app is free, Cloud Starter covers 500 test results a month, and Team is &quot;Starting at $67 / month,&quot; billed annually (<a href="https://www.cypress.io/pricing" target="_blank" rel="noopener">pricing</a>).</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Test Replay for CI failures is included on free Starter.</li><li>On Business, Auto Cancellation<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup> stops a run after failures (&quot;1 by default&quot;).</li><li>Component and end-to-end tests run in one app.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Cypress &quot;does not perform image comparison itself&quot; (visual guide<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup>).</li><li>Failed-first runs need Business, from $267/month billed annually.</li><li>Parallelization<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup> &quot;requires recording to Cypress Cloud.&quot;</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-seleniumbase" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Sb</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best for Python teams</span></span><h3>SeleniumBase</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">SeleniumBase is a free Python framework that uses WebDriver APIs and pytest, with layout baselines, test reruns and a recorder.</p><a class="btn" href="https://seleniumbase.io/" target="_blank" rel="sponsored noopener">Visit SeleniumBase <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Version 4.59.2 is the latest, per PyPI<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup>: &quot;Released: Nov 29, 2026.&quot; Our <a href="/playwright-vs-selenium/">Playwright vs Selenium</a> comparison covers the WebDriver trade-offs underneath it.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric, tied with TestCafe on every criterion and listed first alphabetically. Its visual testing<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup> method <code>check_window()</code> can &quot;set visual baselines for comparison&quot; to catch layout changes between runs.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Python teams on pytest that want regression reruns, layout checks and multi-browser runs in the WebDriver ecosystem.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Test reruns:</strong> <code>--reruns=NUM</code> will &quot;retry failing tests that many times,&quot; with an optional delay (options<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup>).</li><li><strong>Auto-wait:</strong> methods &quot;automatically wait for page elements to finish loading before interacting with them&quot; (how it works<sup class="cite"><a href="#src-28" aria-label="Source 28">[28]</a></sup>).</li><li><strong>Recorder Mode:</strong> lets you &quot;record &amp; export browser actions into test automation scripts&quot; (Recorder docs<sup class="cite"><a href="#src-29" aria-label="Source 29">[29]</a></sup>).</li><li><strong>Mobile mode:</strong> <code>--mobile</code> runs tests in &quot;Chrome's mobile device emulator&quot; (<a href="https://seleniumbase.io/help_docs/mobile_testing/" target="_blank" rel="noopener">mobile docs</a>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include pytest, behave, Selenium Grid, Docker and Azure Pipelines, per the SeleniumBase docs<sup class="cite"><a href="#src-30" aria-label="Source 30">[30]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, SeleniumBase is free; PyPI lists its licence as &quot;MIT,&quot; and it installs with <code>pip install seleniumbase</code>.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li><code>-n=NUM</code> runs tests in parallel processes on one machine.</li><li>Browsers include Chrome, Edge, Firefox and Safari.</li><li><code>--visual_baseline</code> rebuilds baselines after an expected layout change.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Baselines compare &quot;HTML tags and attributes,&quot; not screenshot pixels.</li><li>Docker users build their own image from the project's Dockerfile.</li><li><code>check_window()</code> is &quot;not very effective for websites that have dynamic content.&quot;</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-testcafe" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Tc</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best for unstable tests</span></span><h3>TestCafe</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">TestCafe is DevExpress's free, open-source end-to-end framework, with a quarantine mode that reruns failing tests to expose unstable ones.</p><a class="btn" href="https://testcafe.io/" target="_blank" rel="sponsored noopener">Visit TestCafe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric, level with SeleniumBase on every criterion and second in alphabetical order. Its <a href="https://testcafe.io/documentation/402639/reference/command-line-interface" target="_blank" rel="noopener">quarantine mode</a> exists &quot;to eliminate false negatives and detect unstable tests,&quot; repeating failed tests until the results are conclusive.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>JavaScript and TypeScript teams that want flaky-test detection and concurrent browser runs from a single npm package.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Success threshold:</strong> quarantine needs 3 passing attempts by default to confirm a test: &quot;The default value is 3.&quot;</li><li><strong>Concurrency:</strong> one command can run &quot;three Chrome instances and three Firefox instances&quot; (concurrency guide<sup class="cite"><a href="#src-31" aria-label="Source 31">[31]</a></sup>).</li><li><strong>Selector waits:</strong> TestCafe &quot;waits for the target element to appear in the DOM&quot; (wait docs<sup class="cite"><a href="#src-32" aria-label="Source 32">[32]</a></sup>).</li><li><strong>Docker image:</strong> ships &quot;with Chromium and Firefox installed&quot; (Docker guide<sup class="cite"><a href="#src-33" aria-label="Source 33">[33]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure DevOps, AppVeyor, Bitbucket Pipelines, GitLab, Travis CI, BrowserStack and Sauce Labs, per TestCafe's CI guides<sup class="cite"><a href="#src-34" aria-label="Source 34">[34]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, TestCafe &quot;is free and open-source,&quot; per its <a href="https://testcafe.io/documentation/402636/faq/general-info" target="_blank" rel="noopener">FAQ</a>. The separate TestCafe Studio app needs a 12-month subscription per user.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Browsers<sup class="cite"><a href="#src-35" aria-label="Source 35">[35]</a></sup> include Chrome, Edge, Firefox, Opera and Safari.</li><li>Device mode picks phones &quot;from the predefined list&quot; (emulation<sup class="cite"><a href="#src-36" aria-label="Source 36">[36]</a></sup>).</li><li>The homepage<sup class="cite"><a href="#src-37" aria-label="Source 37">[37]</a></sup> covers &quot;multi-window scenarios&quot; in tests.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>TestCafe Studio<sup class="cite"><a href="#src-38" aria-label="Source 38">[38]</a></sup> gets only security updates &quot;until Dec 2027.&quot;</li><li>Release notes<sup class="cite"><a href="#src-39" aria-label="Source 39">[39]</a></sup> stop at v3.7.0; npm shows patch 3.7.8 (Nov 2026).</li><li>Phone emulation runs only in Chromium-based browsers.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-katalon-studio" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ks</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best low-code option</span></span><h3>Katalon Studio</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Katalon Studio is a desktop IDE for web, mobile, API and desktop tests, with a free edition and paid AI self-healing.</p><a class="btn" href="https://katalon.com/katalon-studio" target="_blank" rel="sponsored noopener">Visit Katalon Studio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric. Smart Wait steadies runs and Web Recorder Plus speeds authoring, but parallel suites and CI runs need paid licences. Its <a href="https://docs.katalon.com/katalon-studio/maintain-tests/self-healing-tests-in-katalon-studio" target="_blank" rel="noopener">self-healing docs</a> describe ways to &quot;self-heal broken object locators during executions,&quot; so a changed locator need not fail the run.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>QA teams where testers record regression suites in the IDE and engineers maintain them in Groovy or Java.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Smart Wait:</strong> addresses &quot;timing issues in automated web testing&quot; before each step runs (Smart Wait docs<sup class="cite"><a href="#src-40" aria-label="Source 40">[40]</a></sup>).</li><li><strong>Dynamic suites:</strong> on paid plans, suites &quot;add test cases automatically by search query.&quot;</li><li><strong>Web Recorder Plus:</strong> captures &quot;Hover actions&quot; and closed Shadow DOM elements (recorder docs<sup class="cite"><a href="#src-41" aria-label="Source 41">[41]</a></sup>).</li><li><strong>Katalon Docker Image:</strong> bundles current Chrome, Firefox and Edge, but needs an active Runtime Engine &quot;floating license&quot; (KDI docs<sup class="cite"><a href="#src-42" aria-label="Source 42">[42]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Jira, GitLab, Bitbucket, Azure DevOps, Azure Repos, Slack and TestLink, per Katalon's plan comparison table; the Jira, TestLink and Slack integrations need a paid plan.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Studio has a free edition; Professional is &quot;$1,800 / seat / year&quot; for the first 5 seats, and Enterprise is custom (<a href="https://katalon.com/pricing" target="_blank" rel="noopener">pricing</a>).</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Web, mobile, API and Windows desktop tests share one IDE.</li><li>The free edition records and runs tests locally.</li><li>Enterprise covers SAML SSO, SCIM provisioning, RBAC and audit logs.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Free projects allow &quot;up to 10 Test Suites&quot; since v11.7.0 (release notes<sup class="cite"><a href="#src-43" aria-label="Source 43">[43]</a></sup>).</li><li>Command-line and CI runs need Katalon Runtime Engine licences.</li><li>Since v11.7.0, &quot;Retrying failed tests now requires a paid plan.&quot;</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-ghost-inspector" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Gi</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best codeless option</span></span><h3>Ghost Inspector</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Ghost Inspector is a hosted codeless testing service that records tests, retries failures and compares screenshots to a baseline.</p><a class="btn" href="https://ghostinspector.com/" target="_blank" rel="sponsored noopener">Visit Ghost Inspector <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric, mostly on CI fit and price: tests run on Ghost Inspector's cloud, and plans start above $100 a month. Its <a href="https://ghostinspector.com/features-non-coding/" target="_blank" rel="noopener">codeless features</a> include &quot;Screenshot comparison against your baseline on every run&quot; and schedules &quot;as often as every minute.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>QA testers and product teams who want recorded regression checks on a schedule without maintaining test code or browsers.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Auto-wait:</strong> it &quot;automatically waits for the element in every step before performing that step&quot; (test settings<sup class="cite"><a href="#src-44" aria-label="Source 44">[44]</a></sup>).</li><li><strong>Auto-Retry:</strong> &quot;enabled by default,&quot; it reruns a failed test &quot;when the test was previously passing&quot; and keeps the retry's result.</li><li><strong>Recorder extensions:</strong> record in Chrome, Edge, Safari or Firefox, then sync the test to the cloud.</li><li><strong>Docker images:</strong> a container can &quot;open a tunnel using ngrok&quot; to your app, then run a suite (Docker guide<sup class="cite"><a href="#src-45" aria-label="Source 45">[45]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include GitLab, Bitbucket Pipelines, Azure DevOps, AWS CodePipeline, Travis CI, Jira Cloud, Slack and Microsoft Teams, per the <a href="https://docs.ghostinspector.com/integration/" target="_blank" rel="noopener">integration docs</a>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Starter is $109 a month &quot;billed $1,308 annually&quot; or $125 billed monthly, and &quot;every plan starts with a 14-day free trial&quot; (pricing<sup class="cite"><a href="#src-46" aria-label="Source 46">[46]</a></sup>).</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>&quot;All plans include parallel test running as standard.&quot;</li><li>Comparison sensitivity is adjustable, and dynamic elements can be excluded.</li><li>Failure alerts arrive with a screenshot and video attached.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Runs offer &quot;Google Chrome and Mozilla Firefox options&quot; on Linux (FAQ<sup class="cite"><a href="#src-47" aria-label="Source 47">[47]</a></sup>).</li><li>Every parallel test counts against the plan's monthly run quota.</li><li>SSO is a paid add-on below the Enterprise plan.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about regression testing tools</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best regression testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What is the best regression testing tool for testers who don't code?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Ghost Inspector or Katalon Studio. Ghost Inspector records tests through browser extensions and runs them in its cloud, while Katalon's free edition lists &quot;Record &amp; playback authoring&quot; with local runs.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free regression testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there a free regression testing tool?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. Playwright, Nightwatch, SeleniumBase and TestCafe are free and open source, and the Cypress app is free too. Cypress Cloud's Starter plan adds 500 recorded test results a month at no cost.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank regression testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>How do regression testing tools differ from automation testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">They are mostly the same frameworks put to a different job: regression runs repeat existing tests on every change. Our <a href="/automation-testing-tools/">automation testing tools</a> list covers writing tests; this page focuses on retries, flake handling and screenshot baselines.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Can a regression tool run only the tests affected by a change?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Partly. Playwright's <code>--only-changed</code> flag runs test files changed since a Git ref, and <code>--last-failed</code> reruns the previous failures. Cypress Cloud's Business plan runs previously failed specs first rather than skipping the rest.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Cypress or Playwright?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Pick Playwright for free screenshot baselines and sharding without a hosted service. Pick Cypress if you want hosted flake analytics and Test Replay. For a side-by-side, see our <a href="/cypress-vs-playwright/">Cypress vs Playwright</a> comparison.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://playwright.dev/docs/release-notes" target="_blank" rel="noopener">playwright.dev/docs/release-notes</a></li>
+          <li id="src-2"><a href="https://playwright.dev/docs/test-snapshots" target="_blank" rel="noopener">playwright.dev/docs/test-snapshots</a></li>
+          <li id="src-3"><a href="https://playwright.dev/docs/test-cli" target="_blank" rel="noopener">playwright.dev/docs/test-cli</a></li>
+          <li id="src-4"><a href="https://playwright.dev/docs/test-retries" target="_blank" rel="noopener">playwright.dev/docs/test-retries</a></li>
+          <li id="src-5"><a href="https://playwright.dev/docs/trace-viewer" target="_blank" rel="noopener">playwright.dev/docs/trace-viewer</a></li>
+          <li id="src-6"><a href="https://playwright.dev/docs/ci" target="_blank" rel="noopener">playwright.dev/docs/ci</a></li>
+          <li id="src-7"><a href="https://learn.microsoft.com/en-us/training/modules/build-with-playwright/2-introduction-to-playwright" target="_blank" rel="noopener">learn.microsoft.com/en-us/training/modules/build-with-playwright/2-in…</a></li>
+          <li id="src-8"><a href="https://playwright.dev/docs/test-sharding" target="_blank" rel="noopener">playwright.dev/docs/test-sharding</a></li>
+          <li id="src-9"><a href="https://playwright.dev/docs/intro" target="_blank" rel="noopener">playwright.dev/docs/intro</a></li>
+          <li id="src-10"><a href="https://playwright.dev/docs/languages" target="_blank" rel="noopener">playwright.dev/docs/languages</a></li>
+          <li id="src-11"><a href="https://nightwatchjs.org/guide/reporters/dom-history.html" target="_blank" rel="noopener">nightwatchjs.org/guide/reporters/dom-history.html</a></li>
+          <li id="src-12"><a href="https://nightwatchjs.org/guide/nightwatch-cli/command-line-options.html" target="_blank" rel="noopener">nightwatchjs.org/guide/nightwatch-cli/command-line-options.html</a></li>
+          <li id="src-13"><a href="https://nightwatchjs.org/guide/concepts/test-globals.html" target="_blank" rel="noopener">nightwatchjs.org/guide/concepts/test-globals.html</a></li>
+          <li id="src-14"><a href="https://nightwatchjs.org/guide/writing-tests/chrome-devtools-recorder.html" target="_blank" rel="noopener">nightwatchjs.org/guide/writing-tests/chrome-devtools-recorder.html</a></li>
+          <li id="src-15"><a href="https://nightwatchjs.org/" target="_blank" rel="noopener">nightwatchjs.org</a></li>
+          <li id="src-16"><a href="https://nightwatchjs.org/guide/mobile-web-testing/override-device-dimensions.html" target="_blank" rel="noopener">nightwatchjs.org/guide/mobile-web-testing/override-device-dimensions.…</a></li>
+          <li id="src-17"><a href="https://docs.cypress.io/cloud/features/flaky-test-management" target="_blank" rel="noopener">docs.cypress.io/cloud/features/flaky-test-management</a></li>
+          <li id="src-18"><a href="https://docs.cypress.io/app/guides/test-retries" target="_blank" rel="noopener">docs.cypress.io/app/guides/test-retries</a></li>
+          <li id="src-19"><a href="https://docs.cypress.io/cloud/features/smart-orchestration/spec-prioritization" target="_blank" rel="noopener">docs.cypress.io/cloud/features/smart-orchestration/spec-prioritization</a></li>
+          <li id="src-20"><a href="https://docs.cypress.io/cloud/features/test-replay" target="_blank" rel="noopener">docs.cypress.io/cloud/features/test-replay</a></li>
+          <li id="src-21"><a href="https://docs.cypress.io/cloud/features/smart-orchestration/overview" target="_blank" rel="noopener">docs.cypress.io/cloud/features/smart-orchestration/overview</a></li>
+          <li id="src-22"><a href="https://docs.cypress.io/cloud/features/smart-orchestration/run-cancellation" target="_blank" rel="noopener">docs.cypress.io/cloud/features/smart-orchestration/run-cancellation</a></li>
+          <li id="src-23"><a href="https://docs.cypress.io/app/tooling/visual-testing" target="_blank" rel="noopener">docs.cypress.io/app/tooling/visual-testing</a></li>
+          <li id="src-24"><a href="https://docs.cypress.io/app/continuous-integration/overview" target="_blank" rel="noopener">docs.cypress.io/app/continuous-integration/overview</a></li>
+          <li id="src-25"><a href="https://pypi.org/project/seleniumbase/" target="_blank" rel="noopener">pypi.org/project/seleniumbase</a></li>
+          <li id="src-26"><a href="https://seleniumbase.io/examples/visual_testing/ReadMe/" target="_blank" rel="noopener">seleniumbase.io/examples/visual_testing/ReadMe</a></li>
+          <li id="src-27"><a href="https://seleniumbase.io/help_docs/customizing_test_runs/" target="_blank" rel="noopener">seleniumbase.io/help_docs/customizing_test_runs</a></li>
+          <li id="src-28"><a href="https://seleniumbase.io/help_docs/how_it_works/" target="_blank" rel="noopener">seleniumbase.io/help_docs/how_it_works</a></li>
+          <li id="src-29"><a href="https://seleniumbase.io/help_docs/recorder_mode/" target="_blank" rel="noopener">seleniumbase.io/help_docs/recorder_mode</a></li>
+          <li id="src-30"><a href="https://seleniumbase.io/" target="_blank" rel="noopener">seleniumbase.io</a></li>
+          <li id="src-31"><a href="https://testcafe.io/documentation/403626/guides/intermediate-guides/run-tests-concurrently" target="_blank" rel="noopener">testcafe.io/documentation/403626/guides/intermediate-guides/run-tests…</a></li>
+          <li id="src-32"><a href="https://testcafe.io/documentation/402827/guides/advanced-guides/built-in-wait-mechanisms" target="_blank" rel="noopener">testcafe.io/documentation/402827/guides/advanced-guides/built-in-wait…</a></li>
+          <li id="src-33"><a href="https://testcafe.io/documentation/402838/guides/advanced-guides/use-testcafe-docker-image" target="_blank" rel="noopener">testcafe.io/documentation/402838/guides/advanced-guides/use-testcafe-…</a></li>
+          <li id="src-34"><a href="https://testcafe.io/documentation/402822/guides/continuous-integration/azure-devops" target="_blank" rel="noopener">testcafe.io/documentation/402822/guides/continuous-integration/azure-…</a></li>
+          <li id="src-35"><a href="https://testcafe.io/documentation/402828/guides/intermediate-guides/browsers" target="_blank" rel="noopener">testcafe.io/documentation/402828/guides/intermediate-guides/browsers</a></li>
+          <li id="src-36"><a href="https://testcafe.io/documentation/403584/guides/intermediate-guides/mobile-devices-cloud-browsers-and-emulation" target="_blank" rel="noopener">testcafe.io/documentation/403584/guides/intermediate-guides/mobile-de…</a></li>
+          <li id="src-37"><a href="https://testcafe.io/" target="_blank" rel="noopener">testcafe.io</a></li>
+          <li id="src-38"><a href="https://www.devexpress.com/products/testcafestudio/" target="_blank" rel="noopener">devexpress.com/products/testcafestudio</a></li>
+          <li id="src-39"><a href="https://testcafe.io/release-notes" target="_blank" rel="noopener">testcafe.io/release-notes</a></li>
+          <li id="src-40"><a href="https://docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-utilities/smart-wait-function" target="_blank" rel="noopener">docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-u…</a></li>
+          <li id="src-41"><a href="https://docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-utilities/katalon-web-recorder-plus" target="_blank" rel="noopener">docs.katalon.com/katalon-studio/record-and-spy/webui-record-and-spy-u…</a></li>
+          <li id="src-42"><a href="https://docs.katalon.com/katalon-studio/execute-tests/katalon-runtime-engine/katalon-docker-image" target="_blank" rel="noopener">docs.katalon.com/katalon-studio/execute-tests/katalon-runtime-engine/…</a></li>
+          <li id="src-43"><a href="https://docs.katalon.com/katalon-studio/release-notes/katalon-studio-release-notes-version-11.x" target="_blank" rel="noopener">docs.katalon.com/katalon-studio/release-notes/katalon-studio-release-…</a></li>
+          <li id="src-44"><a href="https://docs.ghostinspector.com/test-settings/" target="_blank" rel="noopener">docs.ghostinspector.com/test-settings</a></li>
+          <li id="src-45"><a href="https://docs.ghostinspector.com/integration/docker/" target="_blank" rel="noopener">docs.ghostinspector.com/integration/docker</a></li>
+          <li id="src-46"><a href="https://ghostinspector.com/pricing/" target="_blank" rel="noopener">ghostinspector.com/pricing</a></li>
+          <li id="src-47"><a href="https://docs.ghostinspector.com/faq/" target="_blank" rel="noopener">docs.ghostinspector.com/faq</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a testing tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built a regression testing tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="#">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +627,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Playwright","bestFor":"Screenshot baselines in CI","price":"Free (open source)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://playwright.dev/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Nightwatch","bestFor":"Visual checks plus mobile apps","price":"Free (MIT License)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://nightwatchjs.org/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Cypress","bestFor":"Hosted flake analytics","price":"Free app; Cloud Team $67/mo (annual)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted + Cypress Cloud","sso":true,"priceSort":0,"site":"https://www.cypress.io/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"SeleniumBase","bestFor":"Python and pytest suites","price":"Free (MIT License)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://seleniumbase.io/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"TestCafe","bestFor":"Quarantining unstable tests","price":"Free (open source)","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted (local or CI)","sso":false,"priceSort":0,"site":"https://testcafe.io/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Katalon Studio","bestFor":"Recorded regression suites","price":"Professional $1,800/seat/yr (about $150/mo), first 5 seats","freeTier":true,"freeLabel":"Yes","deployment":"Desktop app; cloud add-ons","sso":true,"priceSort":1800,"site":"https://katalon.com/katalon-studio"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Ghost Inspector","bestFor":"Codeless scheduled checks","price":"Starter $109/mo (annual)","freeTier":false,"freeLabel":"14-day trial","deployment":"Cloud (hosted)","sso":false,"priceSort":109,"site":"https://ghostinspector.com/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>

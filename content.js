@@ -202,7 +202,7 @@ const LIVE = {
   '/performance-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/visual-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/mobile-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/regression-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/regression-testing-tools/': { summary: '7 regression testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/testing-tools-for-python/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/apm-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/network-monitoring-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },

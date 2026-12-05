@@ -111,9 +111,11 @@ const ctaM = fq.match(/^\*\*(Built [^*?]+\?) Send it in\.\*\*/m);
 const ctaH = ctaM ? ctaM[1] : 'Built a tool?';
 
 // Guard: no score may reach reader-facing text.
-const scoreRe = /\b\d{1,2}(?:\.\d)?\s*\/\s*10\b|\bscor(?:e|ed|es|ing)\b/i;
+// The word check skips verbatim vendor quotes in straight double quotes ("detects, scores, and alerts on
+// flaky tests" is Cypress's wording, not our score); the n/10 check runs on the whole text (lead, 2026-12-05).
+const ratingRe = /\b\d{1,2}(?:\.\d)?\s*\/\s*10\b/i, scoreWordRe = /\bscor(?:e|ed|es|ing)\b/i;
 const visibleTexts = [dek, shortText, ...picks.map(p => p.line), ...notes, ...tools.flatMap(t => [t.lead, ...t.more, t.why, t.who, ...t.feats, t.integ, t.pricing, ...t.pros, ...t.cons]), ...faqs.flatMap(f => [f.q, f.a])];
-const bad = visibleTexts.filter(t => scoreRe.test(plain(t)));
+const bad = visibleTexts.filter(t => { const p = plain(t); return ratingRe.test(p) || scoreWordRe.test(p.replace(/"[^"]*"|“[^”]*”/g, ' ')); });
 if (bad.length) throw new Error('score text in reader-facing copy:\n' + bad.join('\n'));
 
 // ---------- page ----------
