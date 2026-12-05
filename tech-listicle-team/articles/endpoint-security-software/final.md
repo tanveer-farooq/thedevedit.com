@@ -282,7 +282,7 @@ Wazuh is a free, open source security platform that maps endpoint threats to MIT
   - **Active response:** its [active response module](https://wazuh.com/platform/xdr/) acts on threats to cut response time.
   - **Third-party telemetry:** it [ingests telemetry via syslog or APIs](https://wazuh.com/platform/xdr/) from apps, devices and workloads.
   - **Hybrid coverage:** protection spans ["public clouds, private clouds, and on-premises data centers."](https://wazuh.com/)
-- **INTEGRATIONS:** Integrations include OpenSearch, Splunk, Amazon Security Lake, Slack, VirusTotal, Shuffle and Maltiverse, per [Wazuh's integration docs](https://documentation.wazuh.com/current/user-manual/manager/integration-with-external-apis.html).
+- **INTEGRATIONS:** Integrations include Splunk, Amazon Security Lake, Slack, VirusTotal, Shuffle and Maltiverse, per [Wazuh's integration docs](https://documentation.wazuh.com/current/user-manual/manager/integration-with-external-apis.html).
 - **PRICING:** As of Nov 2026, self-hosted is free; [Wazuh Cloud starts at $571/mo](https://wazuh.com/cloud/) for 100 agents, $923 for 250, $1467 for 500.
 - **PROS:**
   - Free and open source to self-host.

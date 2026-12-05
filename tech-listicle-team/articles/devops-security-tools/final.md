@@ -159,7 +159,7 @@ JFrog is an artifact platform that scans binaries, containers and code for vulne
   - **Container scanning:** ["Container Scanning"](https://jfrog.com/pricing/) ships with Enterprise X and above.
   - **Advanced Security:** adds ["Secrets Scanning"](https://jfrog.com/pricing/), IaC scanning and SAST code scanning.
   - **Identity management:** ["OOTB identity management integrations using SAML and SCIM"](https://jfrog.com/pricing/) on Enterprise X.
-- **INTEGRATIONS:** Integrations include Docker, npm, Hugging Face, NVIDIA, Visual Studio Code, ServiceNow and Google Artifact Registry, per [JFrog's integrations page](https://jfrog.com/integrations/).
+- **INTEGRATIONS:** Integrations include Docker, Amazon SageMaker, Hugging Face, NVIDIA, Visual Studio Code, ServiceNow and Google Artifact Registry, per [JFrog's integrations page](https://jfrog.com/integrations/).
 - **PRICING:** As of Nov 2026, [Enterprise X starts at $950/month](https://jfrog.com/pricing/) on SaaS or $51,000/year self-managed; Pro lists $150/month, shown discounted to $50; Enterprise+ is custom.
 - **PROS:**
   - Scans binaries; IDE plugins, CLI and FrogBot on every tier.
@@ -277,7 +277,7 @@ Docker Scout is Docker's image analysis tool that builds an SBOM and matches it 
   - **Live vulnerability matching:** the SBOM is ["matched against a continuously updated vulnerability database"](https://docs.docker.com/scout/).
   - **Three entry points:** use it from [Docker Hub, the Docker CLI and the Docker Scout Dashboard](https://docs.docker.com/scout/).
   - **Access controls:** Business includes [Image and Registry Access Management](https://www.docker.com/pricing/).
-- **INTEGRATIONS:** Integrations include Amazon ECR, Azure Container Registry, JFrog Artifactory, Harbor and Sonatype Nexus, per [Docker Scout docs](https://docs.docker.com/scout/integrations/).
+- **INTEGRATIONS:** Integrations include Amazon ECR, Azure Container Registry, JFrog Artifactory and Sonatype Nexus, per [Docker Scout docs](https://docs.docker.com/scout/integrations/).
 - **PRICING:** As of Nov 2026, [Personal is $0; Pro $9 annual or $11 monthly; Team $15 or $16; Business $24 per user/mo](https://www.docker.com/pricing/).
 - **PROS:**
   - [Personal plan](https://www.docker.com/pricing/) includes one Scout-enabled repo free.

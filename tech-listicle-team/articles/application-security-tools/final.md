@@ -190,7 +190,7 @@ Checkmarx One is an enterprise AppSec platform covering SAST, SCA, DAST, API, co
   - **Professional package:** adds DAST, Container Security and Malicious Package Protection.
   - **Enterprise package:** adds IaC Security, Secrets Detection and Codebashing.
   - **Flexible deployment:** SaaS by default, with self-hosted and on-premises for regulated teams.
-- **INTEGRATIONS:** Integrations include Jenkins, Azure DevOps, Bitbucket, GitLab, AWS CodeBuild, SonarQube, Jira and Slack, per [Checkmarx's integrations page](https://checkmarx.com/integrations/).
+- **INTEGRATIONS:** Integrations include Jenkins, Azure DevOps, Bitbucket, GitLab, AWS CodeBuild, Microsoft Teams, Jira and Slack, per [Checkmarx's integrations page](https://checkmarx.com/why-checkmarx/integrations/).
 - **PRICING:** As of Nov 2026, Checkmarx One is ["priced per package and tailored to your environment"](https://checkmarx.com/pricing/), with no published list price.
 - **PROS:**
   - Covers all seven scan types in our rubric.

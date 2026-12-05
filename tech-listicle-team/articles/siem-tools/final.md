@@ -255,7 +255,7 @@ Wazuh is a free, open source SIEM and XDR platform you can self-install or run a
   - **Threat intelligence:** Wazuh ["integrates threat intelligence feeds"](https://wazuh.com/platform/siem/) when correlating events.
   - **Compliance mapping:** tracks [PCI DSS, NIST 800-53, GDPR, TSC SOC2, and HIPAA](https://wazuh.com/platform/siem/) requirements.
   - **Hosted option:** Wazuh Cloud is its [software as a service (SaaS) solution](https://documentation.wazuh.com/current/getting-started/index.html).
-- **INTEGRATIONS:** Integrations include OpenSearch, Splunk, Amazon Security Lake, Slack, VirusTotal, Shuffle and Maltiverse, per [Wazuh's integration docs](https://documentation.wazuh.com/current/user-manual/manager/integration-with-external-apis.html).
+- **INTEGRATIONS:** Integrations include Splunk, Amazon Security Lake, Slack, VirusTotal, Shuffle and Maltiverse, per [Wazuh's integration docs](https://documentation.wazuh.com/current/user-manual/manager/integration-with-external-apis.html).
 - **PRICING:** As of Nov 2026, self-hosted is free; [Wazuh Cloud](https://wazuh.com/cloud/) starts at $571/month (Small), $923 (Medium), $1467 (Large), custom beyond; 14-day trial, no card.
 - **PROS:**
   - Free and open source, with no license fee.

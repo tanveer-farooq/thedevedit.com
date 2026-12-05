@@ -221,7 +221,7 @@ Datadog Cloud Security is a CSPM inside Datadog that tracks compliance posture a
   - **Security Graph:** used ["to investigate supported attack-path findings"](https://docs.datadoghq.com/security/cloud_security_management/) with a context graph.
   - **Compliance mapping:** DevSecOps Pro includes built-in mapping of resources to compliance frameworks for audits.
   - **Vulnerability management:** [DevSecOps Pro](https://www.datadoghq.com/pricing/?product=cloud-security) covers vulnerabilities in containers and hosts.
-- **INTEGRATIONS:** Integrations include AWS, Azure, Google Cloud, AWS CloudTrail and AWS Fargate, per [Datadog's setup docs](https://docs.datadoghq.com/security/cloud_security_management/setup/csm_enterprise/).
+- **INTEGRATIONS:** Integrations include AWS, Azure, Google Cloud and AWS CloudTrail, per [Datadog's setup docs](https://docs.datadoghq.com/security/cloud_security_management/setup/).
 - **PRICING:** As of Nov 2026, [DevSecOps Pro is $22 per host per month](https://www.datadoghq.com/pricing/?product=cloud-security) billed annually, or $27 on-demand; it bundles Infrastructure Pro.
 - **PROS:**
   - Posture findings sit next to existing Datadog monitoring.
