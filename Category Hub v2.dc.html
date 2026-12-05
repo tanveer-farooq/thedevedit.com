@@ -149,13 +149,13 @@
   </section>
 
   <!-- How we test: the category's test bench, in the brand's voice -->
-  <section id="how-we-test" data-screen-label="How we test" class="hb-wrap" style="padding-top:72px;scroll-margin-top:24px">
+  <section id="how-we-test" data-screen-label="How we rank" class="hb-wrap" style="padding-top:72px;scroll-margin-top:24px">
     <div class="hb-pad hb-bench" style="position:relative;overflow:hidden;background:radial-gradient(50% 90% at 100% 0%, #336EF6 0%, transparent 60%), #121212;color:#fff;padding:40px">
       <div style="position:absolute;inset:0;background-image:{{ grain }};background-size:180px 180px;mix-blend-mode:overlay;opacity:.45;pointer-events:none"></div>
       <div style="position:relative;display:flex;flex-direction:column;gap:16px">
-        <span class="hb-mono" style="color:#FFCD00">// HOW WE TEST {{ caps }}</span>
+        <span class="hb-mono" style="color:#FFCD00">// HOW WE RANK {{ caps }}</span>
         <h2 class="hb-h2" style="font-size:clamp(44px,5.5vw,72px)">{{ hub.tagline }}</h2>
-        <p style="margin:0;font-size:16px;line-height:25px;color:rgba(255,255,255,.82);max-width:46ch">Every tool on this page went through the same test bench, run by {{ hub.editor }}. No vendor demos, no copied spec sheets, and no paid placement in any score.</p>
+        <p style="margin:0;font-size:16px;line-height:25px;color:rgba(255,255,255,.82);max-width:46ch">{{ hub.editor }} ranked every tool on this page against the same criteria, from each vendor’s own docs, pricing and trust pages. No vendor saw a draft, and nobody can pay for a position.</p>
         <a href="/how-we-test/" style="color:#fff;font-size:15px;font-weight:600;text-underline-offset:3px">Read our full methodology →</a>
       </div>
       <ol style="position:relative;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;border-bottom:1px solid rgba(255,255,255,.35)">
@@ -319,7 +319,7 @@ class Component extends DCLogic {
     const browse = [['tools', 'Rankings'], ['reviews', 'Reviews'], ['compare', 'Comparisons'], ['alternatives', 'Alternatives']]
       .map(([ty, label]) => ({ label, n: of(ty).length, href: all(ty) })).filter(b => b.n);
     const faqs = [...hub.faqs, SHARED_FAQ].map(([q, a], i) => ({ q, a, open: !!this.state.faq[i], sign: this.state.faq[i] ? '–' : '+', onToggle: () => this.setState(s => ({ faq: { ...s.faq, [i]: !s.faq[i] } })) }));
-    const jumps = [ranked.length && ['The shortlist', '#shortlist'], ['Field guide', '#types'], ['How we test', '#how-we-test'], (vs.length || alts.length) && ['Head to head', '#decide'], ['Latest', '#latest'], ['FAQ', '#faq']]
+    const jumps = [ranked.length && ['The shortlist', '#shortlist'], ['Field guide', '#types'], ['How we rank', '#how-we-test'], (vs.length || alts.length) && ['Head to head', '#decide'], ['Latest', '#latest'], ['FAQ', '#faq']]
       .filter(Boolean).map(([label, anchor]) => ({ label, anchor }));
 
     return {

@@ -25,8 +25,8 @@
 
   <section style="max-width:1440px;margin:0 auto;padding:80px 32px 64px;display:flex;flex-direction:column;gap:22px;max-width:1100px">
     <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;color:#7f806f">// METHOD</span>
-    <h1 style="margin:0;font-size:clamp(44px,6.5vw,88px);line-height:1.02;font-weight:500;letter-spacing:-.04em;text-wrap:balance">How we test and rank <span style="color:#7f806f">every tool.</span></h1>
-    <p style="margin:0;font-size:20px;line-height:31px;color:#4D4D4D;max-width:680px">A practitioner runs the same task in every tool, we check the price on the day we publish, and nobody can buy a position. Here is the full process.</p>
+    <h1 style="margin:0;font-size:clamp(44px,6.5vw,88px);line-height:1.02;font-weight:500;letter-spacing:-.04em;text-wrap:balance">How we research and rank <span style="color:#7f806f">every tool.</span></h1>
+    <p style="margin:0;font-size:20px;line-height:31px;color:#4D4D4D;max-width:680px">We read each vendor’s own docs, pricing and trust pages, rank every tool on the same written criteria, and nobody can buy a position. Here is the full process.</p>
   </section>
 
   <section style="max-width:1100px;margin:0 auto;padding:0 32px 80px">
@@ -53,8 +53,8 @@
     <div style="max-width:1100px;margin:0 auto;padding:80px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px">
       <div style="display:flex;flex-direction:column;gap:14px">
         <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;color:#7f806f">// SCORING</span>
-        <h2 style="margin:0;font-size:44px;line-height:1.08;font-weight:500;letter-spacing:-.04em">Five weighted criteria, <span style="color:#7f806f">out of 10.</span></h2>
-        <p style="margin:0;font-size:16px;line-height:26px;color:#4D4D4D">Weights change by category. These are the weights for testing tools. Each list shows its own weights above the comparison table.</p>
+        <h2 style="margin:0;font-size:44px;line-height:1.08;font-weight:500;letter-spacing:-.04em">Five weighted criteria, <span style="color:#7f806f">one per category.</span></h2>
+        <p style="margin:0;font-size:16px;line-height:26px;color:#4D4D4D">Each category has one approved rubric, and most follow this shape. Only the named features and price limits change. Review pages show the score out of 10 and every rule. Lists, comparisons and alternatives use the same rubric to set the order and explain it in words.</p>
       </div>
       <div style="border-top:1px solid #121212">
         <sc-for list="{{ weights }}" as="wt" hint-placeholder-count="5">
@@ -74,8 +74,8 @@
       <h2 style="margin:0;font-size:44px;line-height:1.08;font-weight:500;letter-spacing:-.04em;max-width:760px">How we make money, <span style="color:#7f806f">and what it can't buy.</span></h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#2e2d2a;border:1px solid #2e2d2a">
         <div style="background:#121212;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#68d08b">VENDORS CAN</span><span style="font-size:15px;line-height:24px;color:#d6d5d0">Buy a labelled sponsored slot. Pay us a commission when a reader signs up. Send corrections with evidence.</span></div>
-        <div style="background:#121212;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#c0584f">VENDORS CANNOT</span><span style="font-size:15px;line-height:24px;color:#d6d5d0">Change a rank or score. Review a draft before it goes live. Remove a limitation we found in testing.</span></div>
-        <div style="background:#121212;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#e0b457">WE ALWAYS</span><span style="font-size:15px;line-height:24px;color:#d6d5d0">Label sponsored content. Show the date we last tested. Name the person who ran the test.</span></div>
+        <div style="background:#121212;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#c0584f">VENDORS CANNOT</span><span style="font-size:15px;line-height:24px;color:#d6d5d0">Change a rank or score. Review a draft before it goes live. Remove a limitation their own docs show.</span></div>
+        <div style="background:#121212;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;color:#e0b457">WE ALWAYS</span><span style="font-size:15px;line-height:24px;color:#d6d5d0">Label sponsored content. Show the date we checked the sources. Name the author on every page.</span></div>
       </div>
     </div>
   </section>
@@ -113,13 +113,13 @@ class Component extends DCLogic {
     const d = this.state.d;
     return {
       steps: [
-        { n:'01', t:'Build a shortlist', b:'We start from search demand and what readers ask on Reddit and in our inbox, then add every tool with real usage. Usually 15 to 25 per category.', cmd:'$ shortlist --category testing → 22 tools' },
-        { n:'02', t:'Write one shared task', b:'Each category gets a fixed, realistic task. For testing tools it is a 50-step checkout flow on a staging store.', cmd:'$ task show checkout-50 → 50 steps, 3 browsers' },
-        { n:'03', t:'Run it hands-on', b:'A practitioner with at least five years in the field installs each tool and completes the task. We log time, failures and every workaround.', cmd:'$ run --all --runs 3 → 30 runs logged' },
-        { n:'04', t:'Price it by hand', b:'We read every pricing page on the day we publish and price the plan a 20-person team would need, not just the entry tier.', cmd:'$ price --team 20 --parallels 10' },
-        { n:'05', t:'Re-test every month', b:'Prices and features change. Each list is re-run monthly and the date at the top shows the last real test.', cmd:'$ retest --schedule monthly' }
+        { n:'01', t:'Build a shortlist', b:'We start from what buyers search for and the tools teams actually use, then keep the strongest. A page never lists more than seven tools.', cmd:'$ shortlist --category testing --max 7' },
+        { n:'02', t:'Read the primary sources', b:'For every tool we read the vendor’s own documentation, pricing page, changelog and trust or security page. We do not install, run or benchmark tools, and every page says so.', cmd:'$ sources --tool playwright → docs, pricing, changelog, trust' },
+        { n:'03', t:'Rank on one fixed rubric', b:'Every tool in a category is judged on the same written criteria and rules. A tool’s place on a list and its review score come from the same rubric.', cmd:'$ rubric --category testing → 5 criteria' },
+        { n:'04', t:'Check every claim twice', b:'Each claim is logged with the link to its source. A second reviewer checks every claim against that source before the page goes live.', cmd:'$ audit --claims all → every claim sourced' },
+        { n:'05', t:'Date it and keep it current', b:'Each page shows the date we checked the sources. When a price or feature changes, or a reader sends a correction with evidence, we check it again and update the page.', cmd:'$ recheck --on change' }
       ],
-      weights: [['Stability','30%','Pass rate and flaky steps across three runs.'],['Authoring speed','20%','Time for our tester to complete the shared task.'],['Coverage','20%','Browsers, devices and languages supported.'],['CI fit','15%','How cleanly it runs headless in GitHub Actions.'],['Price at scale','15%','Monthly cost for a 20-person team at 10 parallels.']].map(w=>({ k:w[0], w:w[1], d:w[2], bar:(parseInt(w[1])*3)+'%' })),
+      weights: [['Core capability','30%','The five to seven features every buyer in the category needs, each checked in the vendor’s docs.'],['Admin and compliance','25%','SSO, roles, audit logs, data retention and certifications such as SOC 2 or ISO 27001.'],['Deployment options','15%','Managed cloud, self-hosted and one option specific to the category.'],['Free and entry access','15%','A free tier, and a paid plan under the category’s price limit. Trials don’t count.'],['Pricing clarity','15%','Published entry prices and usage rates, with no sales-only top tier.']].map(w=>({ k:w[0], w:w[1], d:w[2], bar:(parseInt(w[1])*3)+'%' })),
       authors: d ? d.AUTHORS.map(a => ({ ...a, href: d.authorUrl(a), roleCaps: a.role.toUpperCase(), hasPhoto: !!a.photo, noPhoto: !a.photo })) : []
     };
   }
