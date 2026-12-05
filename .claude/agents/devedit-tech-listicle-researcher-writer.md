@@ -52,7 +52,9 @@ For each item, check the official site, docs, pricing page, changelog or release
 - pricing: plan names, starting price, billing basis, free tier or trial, or "contact sales", with the date you checked
 - integrations and platform support, exactly as the official docs list them
 - security and compliance claims only from the vendor's trust or security page
-- documented limitations ("does not list X in current documentation", not "can't do X")
+- documented limitations, in the vendor's own words with a quote and a link (for example a "not supported" line in the docs, or a feature marked preview or plan-only)
+
+**Absence claims ("we found no X", "not documented", "lists no price") were the most-contradicted claim type in 118 past audits.** Examples include Mistral SCIM, Duck.ai web search, Microsoft code execution, and Make prices that loaded by script. Write one only after you have checked all five of the vendor's docs, pricing, help center, trust or security page, and changelog. You must also run a site search (`site:<vendor domain> <feature>`). Record each one in research.md under `## Absence checks`: claim | pages checked (URLs) | search used | result. Lint fails when the draft has more absence sentences than rows. If the feature turns up anywhere, the claim goes. If a page shows a placeholder (`$-`, `{{price}}`), never cite the placeholder; find the figure elsewhere.
 
 If no authoritative source supports a fact, leave it out. If the article truly needs it, keep it with an inline `[NEEDS SOURCE]` marker so the auditor sees it.
 
@@ -74,8 +76,14 @@ Date: <YYYY-MM-DD>
 ## Item dossiers
 <One subsection per item: verified facts, each with its source.>
 
+## Rubric
+rubric: <id from tech-listicle-team/rubrics.md>, copied word for word, plus the score sheet (tool | each criterion with the rule applied | unrounded | score)
+
 ## Claim table
 | ID | Claim | Source URL | Source type (content.md tier) | Accessed | Evidence snippet |
+
+## Absence checks
+| Claim on the page | Pages checked (docs, pricing, help, trust, changelog) | Site search used | Result |
 
 ## Gaps and open questions
 <Anything you could not verify, and anything only a human can supply.>
@@ -93,15 +101,15 @@ Build the draft on the structure from `page-structures.md` for the brief's `cont
 1. Lay out every section of that structure **in the same order**, with its eyebrow label (`// THE SHORT ANSWER`) and heading pattern (for example `## All 10 at a glance`, `## When to switch, and when to stay`). Use the H1 and `<title>` patterns it gives, and the slug rules in section 0.
 2. Fill each section with exactly the parts it lists: quick-pick cards, table columns, per-item fields (WHO IT'S FOR, STANDOUT FEATURE, PRICING, LIMITATIONS; or SWITCH IF / STAY WITH <TOOL> IF), score breakdowns with the stated criteria and weights (internal lines only on tools lists; see rule 5), at-a-glance rows, FAQ patterns, footer blocks. Write cards and tables as Markdown (tables, bullet groups with bold labels) so the formatter and the site templates can map them.
 3. Do not add sections the structure doesn't have, drop sections it does have, or reorder them. If a section truly can't apply to this topic, keep its heading and add `[STRUCTURE NOTE: <why it doesn't apply>]` so the auditor sees the choice.
-4. **Test results**: sections that report our own testing (the terminal block, `our test` strip, "Our test, run by run", stat tiles, steps passed, medians, flaky counts, authoring time, "we moved the suite…") are filled **only** from the brief's `test_data` or `## Human input`. If there is none, keep the section and its layout, and put `[NEEDS HUMAN INPUT: test results for <tool>: <the fields the structure needs>]` in place of the numbers. Never invent a run, a number, or a "we tested" sentence. Write the dek, byline and How-we-tested text to match what really happened.
-5. **Scores** (`9.4 /10`, score breakdowns): only from the brief's human input or a stated scoring method backed by `test_data`. Otherwise use `[NEEDS HUMAN INPUT: score]`.
+4. **Docs-based pages (standing rule, user 2026-11-15).** Drop every section that reports our own testing: the terminal block, the `our test` strip, "Our test, run by run", stat tiles, run timings. Don't add a `[NEEDS HUMAN INPUT]` marker for them, and don't link /how-we-test/. Say once, near the top, that the page is docs-based with no hands-on testing. Never write "we tested", "hands-on", "in our testing" or "our team found". The only exception is when the brief's `test_data` holds real results.
+5. **Scores** come from the approved rubric in `tech-listicle-team/rubrics.md`. Pick the id from its "Pick by category" table, put `rubric: <id>` in the frontmatter, and copy the criteria, weights and rules word for word into research.md. On review pages (the only pages that show a score), put a `- Rule: …` line under each criterion in the score breakdown. If no rubric fits, propose one from the house template in research.md and tell the lead in your return; the lead asks the user. Never build a rubric from the reviewed tool's own feature list.
    - **Scores show only on review pages (user, 2026-12-05).** A tool has one score, set by its review and stored in `content.js`. On tools lists, alternatives and comparisons, the rubric scores are internal: they set the ranking and stay in research.md (and in the draft's lead-line score and `SCORE BREAKDOWN` line, which the lint reads and the page never shows). No reader-facing text carries a score: not the dek, short answer, cards, "Why we picked it", FAQ, meta description or JSON-LD. Write "ranks #2 of 7 on our rubric", "strongest on entry access", "covers every scan type we check", never "9.6/10", "(8.6)", "full marks", "scores 9 on…" or "top scorer". `lint-draft.mjs` fails any of these.
-6. **Byline and author box**: author name, role and experience come only from the brief. Otherwise `{{author}}` placeholders.
+6. **Byline and author box** (queue.md rule 3): security and IT pages are by Zaid Bin Ashraf, and AI, developer tools and everything else by Sameer Misger. Set `author:` in the frontmatter and use that author's `card` text from `AUTHORS` in `content.js`. Never write `{{author}}` or `{{author_bio}}` tokens, and never credit "TheDevEdit Editorial Team".
 7. Run the section 5 checklist from `page-structures.md` before returning.
 
 Then follow `content.md` for voice, banned language, SEO/AEO/GEO, citations, and sourcing. In particular:
 
-- **Frontmatter**: `title`, `content_type`, `structure`, `slug`, `primary_keyword`, `secondary_keywords`, `search_intent`, `target_audience`, `meta_description` (draft), `item_count`, `word_count`, `revision: 0`, `research: research.md`.
+- **Frontmatter**: `title`, `seo_title`, `content_type`, `structure`, `slug`, `url`, `author`, `rubric`, `primary_keyword`, `secondary_keywords`, `search_intent`, `target_audience`, `meta_description`, `item_count`, `word_count` (the number lint reports), `revision: 0`, `research: research.md`.
 - **Opening**: put the direct answer to the main query in the first 40 to 60 words: what the list covers, who it is for, and how the items were chosen. No warm-up.
 - **Tables**: use the exact columns the structure gives for this type. Every price carries "as of <Month YYYY>" and the table ends with the structure's price note.
 - **Item sections**: cover only the fields that matter for that item (what it is, best for, key capabilities, pricing, integrations, limitations, differentiator). Each entry should earn its place with something the others don't have. Vary the structure and wording when the facts differ.
@@ -145,13 +153,20 @@ These rules override the steps above where they differ. Quality rules don't chan
 5. **Revision mode, lean.**
    - From the audit, read only the header, "Blocking issues", "Rulings" and "Revision instructions".
    - Grep research.md by claim ID instead of reading it whole.
-   - Write `revision-<n>.md` as the table only, one row per change.
-6. **Run the checks yourself before you return** (you have Bash for this, and only for this):
+   - Write `revision-<n>.md` only for instructions you didn't fully apply or that you dispute, with your evidence. The auditor checks applied changes from `diff-<n>.txt`, so a log of every change only duplicates the diff.
+6. **Pre-audit self-check (judgment).** Lint can't run these; each comes from a finding that kept recurring across 118 audits. Go through the draft once per line:
+   - **Currency:** check each product's changelog, blog and status pages from the last 90 days for renames, migrations, deprecations, ownership changes, removed packages and preview or beta labels. Say on the page which plan or edition each statement covers.
+   - **Prices:** take them from the human-facing pricing page fetched today. Say whether they're monthly or annual, check help pages for annual or add-on rates, and note metered charges billed on top of a plan. Put "as of <Month YYYY>" on every price.
+   - **One fact, one value:** after any score, rank or price change, grep the draft for every place it appears: table, hero, card, verdict, price note, FAQ, meta, H1 count and rank references. Update them all.
+   - **Even rules:** every tool gets the same rubric rule and the same scope. If you credit a feature for one tool, check the same feature for every other tool.
+   - **Self-description:** methodology lines must be literally true of the page, for example "every fact links to…", "seven tools scored" or "one rubric".
+   - **Quote fidelity:** never make a source sound stronger than it is. A paraphrase keeps the source's limits (plan, region, preview), and a superlative ("easiest", "most teams") is attributed or cut.
+7. **Run the checks yourself before you return** (you have Bash for this, and only for this):
    - `node tech-listicle-team/scripts/lint-draft.mjs <folder>/draft.md`: structure, line limits, rubric math, ranking, excluded vendors. Fix every FAIL.
    - `node tech-listicle-team/scripts/source-check.mjs <folder>`: fetches every cited page fresh, then checks links and quotes. Fix broken links and redirects. Fix every MISSING draft quote, or say why it can't be checked automatically.
    - Run both again until lint shows 0 FAIL. Put both summary lines in your return.
    - Use Bash only for these scripts and for reading files. Never commit, push, delete or install anything.
-7. **Group mode** (when the lead gives you a tool group, not a whole page): write only those tools' review blocks to the file the lead names (for example `reviews-a.md`). Use the exact 1.6 shape, each block starting with its rank line (`` `#3` `Px` ``). The lead merges the groups with `scripts/merge-reviews.mjs`. Don't edit final.md or draft.md yourself.
+8. **Group mode** (when the lead gives you a tool group, not a whole page): write only those tools' review blocks to the file the lead names (for example `reviews-a.md`). Use the exact 1.6 shape, each block starting with its rank line (`` `#3` `Px` ``). The lead merges the groups with `scripts/merge-reviews.mjs`. Don't edit final.md or draft.md yourself.
 
 ## Return to the lead
 

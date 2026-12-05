@@ -8,6 +8,7 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
+import os from 'os';
 import { execFile } from 'child_process';
 import { fileURLToPath } from 'url';
 
@@ -35,6 +36,19 @@ const curl = url => new Promise(res => {
     res({ status: +code || 0, finalUrl: eff || url, type: type || '', raw, err: err && !raw ? String(err.message).slice(0, 120) : '' });
   });
 });
+// Pages that fill in prices with JavaScript come back as "$-" placeholders or with no prices at all. Two audits were
+// failed by claims built on that ("hosted compute rates show as $-", "the pricing page didn't display prices"), so such
+// pages are loaded again in headless Chrome and the rendered text is cached instead. One Chrome at a time.
+const CHROME = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe'].find(p => fs.existsSync(p));
+const PLACEHOLDER = /\$\s?-(?!\d)|\$—|\{\{[^}]*\}\}|\bNaN\b|\$undefined/;
+const money = t => (t.match(/[$€£]\s?\d/g) || []).length;
+const needsRender = (url, text) => text.length <= 800 || PLACEHOLDER.test(text) || (/pric|plans?\b|billing|cost/i.test(url) && money(text) < 3);
+let renderQ = Promise.resolve();
+const render = url => (renderQ = renderQ.then(() => new Promise(res => {
+  if (!CHROME) return res('');
+  execFile(CHROME, ['--headless=new', '--disable-gpu', '--no-first-run', '--hide-scrollbars', `--user-data-dir=${path.join(os.tmpdir(), 'source-check-chrome')}`, '--virtual-time-budget=12000', '--lang=en-US', `--user-agent=${UA}`, '--dump-dom', url],
+    { windowsHide: true, timeout: 60000, maxBuffer: 64 * 1024 * 1024 }, (err, out) => res(String(out || '')));
+})));
 async function get(url) {
   const c = index[url];
   if (c && Date.now() - c.fetched < maxAgeH * 3600e3 && fs.existsSync(path.join(CACHE, c.file))) return { ...c, text: fs.readFileSync(path.join(CACHE, c.file), 'utf8'), cached: true };
@@ -44,8 +58,12 @@ async function get(url) {
     r = { status: res.status, finalUrl: res.url || url, type: res.headers.get('content-type') || '', raw: await res.text() };
     if ([401, 403, 406, 429, 503].includes(r.status)) { const c2 = await curl(url); if (c2.status && c2.status < 400) r = c2; }
   } catch (e) { r = await curl(url); }
-  const text = toText(r.raw || '', r.type);
-  const entry = { status: r.status, finalUrl: r.finalUrl, fetched: Date.now(), chars: text.length, file: id(url) + '.txt' };
+  let text = toText(r.raw || '', r.type), rendered = false;
+  if (r.status >= 200 && r.status < 400 && /html/.test(r.type || 'html') && needsRender(url, text)) {
+    const t2 = toText(await render(url), 'text/html');
+    if (t2.length > 800 && (t2.length > text.length || money(t2) > money(text) || PLACEHOLDER.test(text))) { text = t2; rendered = true; }
+  }
+  const entry = { status: r.status, finalUrl: r.finalUrl, fetched: Date.now(), chars: text.length, file: id(url) + '.txt', rendered };
   fs.writeFileSync(path.join(CACHE, entry.file), text); index[url] = entry;
   return { ...entry, text, cached: false };
 }
@@ -101,15 +119,18 @@ const L = [];
 const bad = all.filter(u => { const p = pages[u]; return !p || p.status < 200 || p.status >= 400; });
 const redir = all.filter(u => { const p = pages[u]; return p && p.status < 400 && p.finalUrl && clean(p.finalUrl).replace(/\/$/, '') !== u.replace(/\/$/, '') && !/[?#]/.test(u); });
 const thin = all.filter(u => { const p = pages[u]; return p && p.status < 400 && p.chars <= 800; });
+const rendered = all.filter(u => pages[u]?.rendered);
+const placeholders = all.filter(u => { const p = pages[u]; return p && p.status < 400 && PLACEHOLDER.test(p.text || ''); });
 const cnt = (a, r) => a.filter(x => x.res === r).length;
 L.push(`# Source check: ${path.basename(path.resolve(dir))} (${new Date().toLocaleString('sv-SE').slice(0, 16)})`, '',
-  `**Links:** ${all.length} URLs (${draftUrls.length} in draft.md) · ${bad.length} broken or blocked · ${redir.length} redirect · ${thin.length} with little text`,
+  `**Links:** ${all.length} URLs (${draftUrls.length} in draft.md) · ${bad.length} broken or blocked · ${redir.length} redirect · ${thin.length} with little text · ${rendered.length} read in headless Chrome (JavaScript-filled)`,
   `**research.md quotes:** ${rows.length} rows · ${cnt(rows, 'OK')} OK · ${cnt(rows, 'PARTIAL')} PARTIAL · ${cnt(rows, 'MISSING')} MISSING · ${cnt(rows, 'NO-TEXT')} NO-TEXT (check by hand)`,
   `**draft.md quotes beside a link:** ${dq.length} · ${cnt(dq, 'OK')} OK · ${cnt(dq, 'MISSING')} MISSING · ${cnt(dq, 'NO-TEXT')} NO-TEXT (check by hand)`, '',
   `Cached page text for every URL: tech-listicle-team/cache/ (index.json maps URL to file). Read the cache before refetching.`, '');
 const inDraft = u => draftUrls.includes(u) ? ' (in draft)' : '';
 if (bad.length) L.push('## Broken or blocked links', ...bad.map(u => `- HTTP ${pages[u]?.status || 'error'}: ${u}${inDraft(u)}`), '');
 if (redir.length) L.push('## Redirects (cite the final URL)', ...redir.map(u => `- ${u}${inDraft(u)} -> ${pages[u].finalUrl}`), '');
+if (placeholders.length) L.push('## Pages still showing price placeholders after rendering ($-, {{...}}, NaN)', 'Never write a claim from a placeholder ("shows $-", "lists no price"). Find the figure on another vendor page, or leave the claim out.', ...placeholders.map(u => `- ${u}${inDraft(u)}`), '');
 const flag = rows.filter(r => r.res !== 'OK');
 if (flag.length) L.push('## research.md rows to check by hand', '| ID | Result | URL | Note |', '|---|---|---|---|', ...flag.map(r => `| ${r.id} | ${r.res} | ${r.url} | ${r.note.replace(/\|/g, '/')} |`), '');
 const dflag = dq.filter(r => r.res !== 'OK');

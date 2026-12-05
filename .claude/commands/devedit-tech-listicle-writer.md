@@ -78,6 +78,8 @@ content_type: <tools | review | compare | alternatives>
 structure: page-structures.md section <1 | 2 | 3 | 4>
 tools_covered: <review: the tool; compare: the two tools; otherwise "to be chosen by research">
 test_data: <path or summary of real test results the user supplied, or "not provided">
+rubric: <approved id from tech-listicle-team/rubrics.md, or "proposed: awaiting user approval">
+author: <Zaid Bin Ashraf (security and IT) | Sameer Misger (everything else)>
 primary_keyword: <value or "not provided">
 secondary_keywords: <value or "not provided">
 target_audience: <value or "not provided">
@@ -131,7 +133,13 @@ Read the "Claim-bearing changes" table in `format-log.md`. If it lists any rows,
 
 ## Speed rules (user, 2026-11-14)
 
-Follow the "Speed rules" in `tech-listicle-team/queue.md`: two articles in flight, reuse claims verified within 7 days, Gemini layer off while quota is 0, draft in final format (formatter only when the audit asks), writer self-check before audit. They override the default C5/C6 sequence. The audit gate itself never relaxes.
+Follow the "Speed rules" in `tech-listicle-team/queue.md`: two articles in flight, fresh sources only (no reused facts), Gemini layer off while quota is 0, draft in final format (formatter only when the audit asks), writer self-check before audit. They override the default C5/C6 sequence. The audit gate itself never relaxes.
+
+**First-pass quality (speed rules v4, user 2026-12-05: "optimize the speed without downgrading the quality").** All 34 first audits up to then came back REVISE. Each extra round is a writer run plus an auditor run. About a third of the blockers were mechanical, a quarter were rubric disputes, and absence claims ("we found no X") were the most-contradicted facts. So:
+1. **Rubric at intake.** Pick the rubric id from `tech-listicle-team/rubrics.md` ("Pick by category") and add `rubric: <id>` to brief.md. If none fits, ask the user to approve one built from the house template right away, while research runs. Never let a writer invent a rubric per article.
+2. **Lint covers every page type now.** Review and compare pages get the full checks (caps, byline, absence-check rows, internal links, builder dry run). Review pages also get score math, displayed scores and `Rule:` lines, since they're the only pages that show a score (user, 2026-12-05). On every other type, lint fails any score in reader-facing text. Every FAIL is real: no more "ignore the tools-list FAILs on a review page".
+3. **Source-check renders JavaScript-priced pages** in headless Chrome and lists any page still showing placeholders.
+4. **Files:** `revision-<n>.md` is written only for disputed or partly applied instructions, because `diff-<n>.txt` already shows the changes. The auditor's Gemini and crawler sections live in `tech-listicle-team/auditor-gemini-layer.md` and `auditor-crawler-check.md`, and are read only when they apply.
 
 **Scripted gate between writer and auditor (speed rules v2, 2026-11-14 evening).** These steps cost seconds and no model tokens.
 1. After every writer return (draft or revision), run:

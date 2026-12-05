@@ -1,0 +1,447 @@
+# Approved scoring rubrics
+
+Every scored page uses one rubric from this file. Before 2026-12-05, every article wrote its own, so about 45 rubrics covered 50 pages. Rubric disputes were about a quarter of all audit findings: rubrics built from the reviewed tool's own feature list, criteria named for one thing and scored on another, rules missing from the page, and rules applied unevenly.
+
+## Rules
+
+1. **Name the rubric in the frontmatter:** `rubric: <id>` (the `##` heading below). `lint-draft.mjs` checks the criteria and weights against this file, and fails if the rubric is missing or not approved. It reads them from the page, or from research.md on pages that publish no weights.
+2. **Reuse the category's rubric word for word**, rules included. A review, comparison or alternatives page uses the rubric of the tools list in its category, so a tool's rank on a list and its review score come from the same criteria. Use the "Pick by category" table.
+3. **Scores show only on review pages (user, 2026-12-05; see page-structures.md section 0, Score).**
+   - On tools lists, alternatives and comparisons, the rubric is internal. It sets the ranking and stays in research.md.
+   - The page explains the order in words ("ranks #2 of 7 on our rubric") and shows no score, weight or breakdown.
+   - A tool's one public score is set by its review and stored in `content.js`.
+4. **No rubric fits the category?** The writer proposes one in research.md, built from the house template below, and the lead asks the user to approve it right away. The draft goes ahead, but lint fails until the rubric is added here with `Status: approved (user, <date>)`.
+5. **Fairness tests.** The auditor applies these, and every new rubric must pass them:
+   - Criteria name what a buyer in the category needs, not the reviewed tool's own feature list. Ask whether a strong competitor could score 10 on each criterion.
+   - Every rule is literal: named elements, counts, price thresholds, and a floor.
+   - Each criterion's name matches what its rule measures.
+   - The same rule applies to every tool. Any N/A rule is written into the rubric.
+   - On review pages, each criterion carries its rule as a `Rule:` line under the score table, and every deduction is visible. Other page types keep the rules in research.md.
+6. **Math:** weighted total = sum of weight × score, rounded half up to one decimal. Ties at one decimal go to the unrounded total. Lint recomputes the totals and every score shown on the page.
+
+## House template (for new categories)
+
+Most live tools lists already follow this shape. Only the parameters in angle brackets change by category.
+
+| Criterion | Weight | Rule shape |
+|---|---|---|
+| <Core capability for the category> | 30% | 5 to 7 named elements the category needs. 10, minus 1 for each one not documented, with a floor of 5 or 6. |
+| Deployment options | 15% | Three named options, such as managed cloud, self-hosted, and <a category-specific third>. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a paid plan at or below <threshold, per user or unit per month>. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: <5 or 6 named controls, such as SSO, RBAC, audit logs, retention controls, SOC 2 or ISO 27001> (floor 4). |
+
+## Pick by category
+
+| Category | Rubric id |
+|---|---|
+| General AI assistants, ChatGPT-style tools | `ai-tools`, `ai-tools-like-chatgpt` |
+| Free AI tools | `free-ai-tools` |
+| AI productivity tools | `ai-productivity-tools` |
+| AI coding assistants (Cursor, GitHub Copilot, Claude Code and so on) | `ai-coding-assistants` |
+| AI agents | `ai-agents` |
+| AI automation | `ai-automation-tools` |
+| Agentic AI platforms | `agentic-ai-platforms` |
+| AI governance | `ai-governance-tools` |
+| LLM frameworks (LangChain and so on) | `langchain-alternatives` |
+| Open-source LLMs | `open-source-llms` |
+| Vector databases | `vector-databases` |
+| General cybersecurity | `cyber-security-tools` |
+| SIEM | `siem-tools` |
+| DAST | `dast-tools` |
+| Application security | `application-security-tools` |
+| Cloud security | `cloud-security-tools` |
+| CSPM | `cspm-tools` |
+| DevOps security | `devops-security-tools` |
+| Endpoint security / EDR | `endpoint-security-software`, `crowdstrike-alternatives`, `crowdstrike-vs-sentinelone` |
+| Computer security (consumer and SMB) | `computer-security-software` |
+| Network security | `network-security-tools` |
+| Mobile security | `mobile-security-software` |
+| Penetration testing | `penetration-testing-tools` |
+| Code editors | `vs-code-review` |
+| Browser test frameworks | `playwright-review` (same as `cypress-vs-playwright`) |
+| Databases | `postgresql-review` |
+| Apple device management | `jamf-review` |
+
+If a category has two ids, use the one whose criteria fit the page. Don't mix rules from the two.
+
+---
+
+## agentic-ai-platforms
+Status: approved (passed audit; live at /agentic-ai-platforms/)
+Source page type: tool
+
+| Criterion | Weight | Literal rule |
+|---|---|---|
+| Building blocks | 30% | 10, minus 1 per element not found, floor 6: (1) MCP: agents use tools from MCP servers; (2) memory: state or memory that persists beyond one run; (3) multi-agent: delegation, handoff or agent workflows; (4) human approval: a run pauses for a person, then resumes; (5) tracing: step-level traces you can inspect; (6) evaluation: scoring agent output or traces (not credited if the vendor has deprecated it or made it read-only); (7) managed hosting: the vendor runs your agent with an endpoint |
+| Openness | 15% | 10, minus 1 each not found: (a) vendor docs call its framework or SDK open source; (b) agents can run on your own infrastructure; (c) the platform hosts, traces or evaluates agents built with other vendors' frameworks |
+| Governance | 25% | 10, minus 1 each not found on any plan or configuration a business can buy: SSO through an identity provider; role-based access; audit logs; no training on customer data by default; a compliance certification, attestation or regulated-data program (SOC 2, ISO 27001, HIPAA, FedRAMP) on a vendor page; agent identity (a documented identity or credential service so agents authenticate to tools without shared secrets) |
+| Free start | 15% | E1 = an open-source SDK or a $0 plan with no end date; E2 = a free or no-charge allowance for the vendor-hosted runtime or tracing (model usage may still bill). 10 = both, 8 = one, 6 = trial or credits only, 4 = none |
+| Pricing transparency | 15% | 10, minus 1 each, one deduction per letter: (a) a tier or component priced only through sales; (b) charges in vendor credits or units; (c) a preview, beta, promotional or time-limited price; (d) a billed component whose rate is not shown (placeholder, "additional fee" with no number, "to be announced") |
+
+## ai-agents
+Status: approved (passed audit; live at /ai-agents/)
+Source page type: tool
+
+| Criterion | Weight | Literal scoring rule |
+|---|---|---|
+| Agent jobs | 30% | Count the jobs, out of six, the vendor documents for the agent: (1) **browser actions**: the agent operates a web browser to navigate, click or fill in forms on sites (reading, searching or scraping pages alone doesn't count); (2) **app actions**: reads from and acts in connected business apps (for example sends a message or updates a record) through connectors, plugins or MCP; (3) **code**: writes and runs code or shell commands; (4) **your computer**: works with files or apps on your own computer; (5) **finished files**: creates documents, spreadsheets or slide decks you can open or edit (hosted web pages alone don't count); (6) **unattended runs**: runs on a schedule or a trigger without someone starting it. 10 = six, 9 = five, 8 = four, 7 = three, 6 = two or fewer. |
+| Oversight controls | 20% | Start at 10, minus 1 for each of five controls not found: (a) **approval step**: a documented way to make the agent stop and ask a person before it acts (a built-in prompt, a permission mode or an approval step); (b) **live control**: the user can watch a running task and stop, redirect or take it over; (c) **admin limits**: an admin can limit who uses the agent or which apps, sites, tools or network it can reach; (d) **activity record**: a record of what the agent did that a user or admin can review afterward (run history, step log, or an admin log that covers agent activity); (e) **isolated execution**: the agent's browser, code or tasks run in a documented sandbox, container or isolated environment. |
+| Free and entry access | 15% | 10 = the agent is usable on a free plan (recurring, limits allowed) and the cheapest paid plan for the agent (a separate agent plan, where the vendor sells one) is $25/mo or less. 8 = one of the two: usable on a free plan but the cheapest paid plan with it is above $25/mo, or not on a free plan (a one-time trial doesn't count) but the cheapest paid plan with it is $25/mo or less. 6 = not on a free plan and the cheapest plan with it is above $25/mo, or the agent is sold only on top of another paid subscription. 4 = no published price for any plan that includes the agent. |
+| Pricing clarity | 15% | Start at 10, minus 1 each for: (a) a sales-only top tier; (b) usage credits or metered charges billed on top of a plan price; (c) promotional, time-limited, region-only or account-varying prices; (d) a plan whose billing basis is not stated. Included usage allowances on a fixed price are not a deduction. |
+| Admin and data controls | 20% | Start at 10, minus 1 for each of six elements not found on any plan a business can buy that includes the agent: SSO; SCIM; audit logs; no training on customer data by default; retention controls (an admin or user setting that limits how long data is kept, or a custom retention period); a compliance certification or attestation stated on a vendor trust, security, help or data-protection page. N/A rule (element cannot apply) checked and applied to no tool. |
+
+## ai-automation-tools
+Status: approved (passed audit; live at /ai-automation-tools/)
+Source page type: tool
+
+| Criterion | Weight | Scoring |
+|---|---|---|
+| AI in workflows | 25% | Elements: (a) AI step that sends workflow data to a model; (b) AI agent that runs in or alongside workflows and chooses its own tools; (c) build or edit workflows from a plain-language description; (d) MCP support (platform acts as an MCP server or calls MCP servers); (e) model choice (bring your own key or model, or several providers). 10 = 5, 9 = 4, 8 = 3, 7 = 2, 6 = 1 or 0 |
+| Run controls | 20% | Starts at 10, minus 1 for each element not found: (a) event or webhook triggers and time schedules; (b) error handling (retries, error paths or error workflows); (c) a step that pauses a run until a person approves or responds; (d) per-run history or logs; (e) version history or environments |
+| Integrations | 15% | 6, plus 1 each: (a) vendor-stated catalogue of 1,000+ apps or connectors; (b) generic HTTP request step; (c) code step (JavaScript, Python, C# or VB.NET); (d) build your own connector (SDK or builder) |
+| Free and entry access | 10% | 10 = free plan/edition with no end date and public paid entry at or under $25 (or €25) a month; 8 = free plan/edition with paid entry above $25 or no public paid price; 6 = trial only with a public paid price; 4 = trial only or nothing, no public price |
+| Pricing clarity | 10% | Starts at 10, minus 1 each: (a) one or more paid plans priced only through sales; (b) overage, pay-as-you-go or extra-credit charges beyond included usage; (c) AI steps or agent runs billed at a higher rate than other steps or from a separate usage pool; (d) promotional, time-limited or region-varying list prices; (e) a plan whose billing basis we could not find |
+| Admin and data controls | 20% | Starts at 10, minus 1 for each element not found on any plan a business can buy: SSO (SAML, OIDC or Entra ID sign-in); SCIM; audit logs; role-based access; vendor statement that customer data or prompts aren't used to train AI models; a compliance certification or audit report (for example SOC 2 or ISO 27001) named on a vendor trust, security, compliance or help page |
+
+## ai-coding-assistants
+Status: approved (passed audit; live at /ai-coding-assistants/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Agent capability | 30% | Six jobs: inline completions, multi-file agent edits, runs terminal commands, cloud or background agents, pull request review, MCP or extensions. 10 = all six, minus 1 each missing (floor 5). |
+| Surface coverage | 20% | Five surfaces: editor (own or extension), terminal CLI, web or browser app, desktop or mobile app outside the editor, chat-tool hand-off (Slack, Teams or Linear). 10 = all five, minus 1 each missing (floor 5). |
+| Free and entry access | 15% | 10 = free plan with agent or assistant use plus a paid plan of $20/mo or less. 8 = one holds. 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, usage credits or usage billing on top of the plan, regional or unpublished prices, unstated billing basis. |
+| Admin and data controls | 20% | From 10, minus 1 each missing: SSO, SCIM, audit logs, no training on business data by default, retention controls, a named compliance certification (floor 4). |
+
+## ai-governance-tools
+Status: approved (passed audit; live at /ai-governance-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Inventory and discovery | 20% | From 10, minus 1 each missing: central inventory of AI systems, agents covered, third-party or vendor AI covered, automated discovery or sync. |
+| Risk workflow | 20% | From 10, minus 1 each missing: risk scoring or tiering, assessments, approval or review workflow, risk library or mapped controls. |
+| Framework coverage | 20% | 10 = EU AI Act, NIST AI RMF and ISO/IEC 42001 all named, plus another named framework or a stated library count. 9 = the three only. Minus 1 for each of the three that is missing. |
+| Monitoring and evidence | 20% | From 10, minus 1 each missing: production or runtime monitoring, alerts or incidents, automated evidence, audit trail or exportable report. |
+| Integrations | 10% | 10 = 4 or more named integrations from allowed vendors on official pages. 8 = 1 to 3. 6 = none named. |
+| Pricing transparency | 10% | 10 = a public plan price. 8 = published usage rates or partial public pricing. 6 = contact sales only. |
+
+## ai-productivity-tools
+Status: approved (passed audit; live at /ai-productivity-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| AI features | 30% | Meeting capture or notes, AI chat or search over your content, task or schedule automation, writing or email drafting, API or MCP access. 10 = all five, minus 1 each missing (floor 5). |
+| Integrations | 15% | Allowed apps named on the vendor's page: 10 = six or more, 8 = three to five, 6 = two or fewer. |
+| Free and entry access | 15% | 10 = free plan with AI features plus a paid plan of $12/user/mo or less. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, AI credits or add-ons on top, unclear or conflicting prices on the page, seat minimums on a listed plan or feature. |
+| Admin and data controls | 25% | From 10, minus 1 each missing: SSO, SCIM, audit or activity logs, no-training statement, compliance certification (SOC 2, ISO 27001 or HIPAA), retention or residency controls (floor 4). |
+
+## ai-tools
+Status: approved (passed audit; live at /ai-tools/)
+Source page type: tool
+
+| Criterion | Weight | Literal scoring rule |
+|---|---|---|
+| Capability breadth | 30% | Count the jobs, out of six, that the vendor's own docs or pricing page list as part of the reviewed product's plans: (1) writing and chat, (2) cited research (web research with sources or a deep-research feature), (3) file and data analysis (upload or connect files and analyze them, spreadsheet or data analysis), (4) coding (a coding feature or agent included in the plans), (5) agents and automation (agents that take multi-step actions, scheduled tasks or automated workflows), (6) model hosting. A separate app the product's plans do not include is not counted. 10 = five or more jobs, 9 = four, 8 = three, 7 = two, 6 = one. |
+| Free and entry access | 20% | 10 = free plan usable for the core job and paid entry at or under $10/mo. 8 = free plan usable for the core job and paid entry around $20 (or €20)/mo. 6 = free access only as a limited trial, or only through another paid subscription. 4 = no free option, paid entry at or under $25/mo. |
+| Pricing clarity | 15% | Start at 10 and subtract 1 for each that applies: (a) a sales-only top tier (no public price), (b) usage credits or metered charges billed on top of the plan price, (c) promotional, time-limited or region-only prices, (d) a plan whose billing basis is not stated. Relative usage allowances on a fixed price ("4x more usage") are not a deduction, because the bill does not change. |
+| Integrations | 15% | 6, plus 1 for each documented: (a) named connectors to third-party business apps, (b) MCP support, (c) a developer extension point (plugins, SDK, API, custom agents or code steps), (d) a catalogue the vendor says holds 100+ integrations or connectors. **Revision 2 clarification of (d):** credited only when the vendor states the count (for example "over 100", "400+", "2,000+", "over 950"). We do not count a marketplace page ourselves, because listings overlap across sections and change daily, so our own count would not be reproducible. This rule matches every (d) credit given in revision 1. It is applied to Cursor's marketplace (C138), which states no total. |
+| Admin and data controls | 20% | Start at 10 and subtract 1 for each of six elements not found on any plan the vendor sells to businesses for this product: SSO, SCIM (revision 2, audit-2 R7: "SCIM documented for syncing users or groups from an identity provider"; Gemini Enterprise keeps the credit for SCIM group fetch from Entra ID and user and group autocomplete from Okta, C11b; Microsoft 365 Copilot stays "not found"), audit logs, no training on business data by default, retention controls (an admin or customer setting, or a custom retention period), and a compliance certification or attestation stated on the vendor's trust, security or data-protection page. **N/A rule**: an element that cannot apply to a product (for example no-training for a product where the vendor never receives customer content on any plan) is marked N/A and not deducted. The rule was checked for every tool and applied to none: every tool here processes customer content in a vendor-run cloud service on at least one plan. Hugging Face's earlier no-training waiver is withdrawn. **Revision 2 scope note on "no training":** credited when the vendor states that customer data its AI service handles is not used for training, even if the statement covers one AI surface of the product. This is how Hugging Face (Inference Providers, C144) and n8n (AI Assistant, C140) earn the element. The scope is recorded in each row so the call can be checked. |
+
+## ai-tools-like-chatgpt
+Status: approved (passed audit; live at /ai-tools-like-chatgpt/)
+Source page type: tool
+
+| Criterion | Weight | Literal scoring rule |
+|---|---|---|
+| ChatGPT jobs | 30% | Count the jobs, out of six, that the vendor's own pages document on any plan (free or paid): (1) **chat and writing**; (2) **web research**: answers grounded in live web search, or a deep-research report feature; (3) **file analysis**: upload a document such as a PDF and ask about it; (4) **data analysis**: the vendor documents analyzing spreadsheet or tabular files (CSV, XLSX, Google Sheets), for example summaries, calculations or charts; (5) **image input**: upload a photo or screenshot, or share a camera or screen, and ask about it; (6) **voice conversation**: speak and get spoken replies (dictation or voice-to-text input alone does not count). 10 = six, 9 = five, 8 = four, 7 = three, 6 = two or fewer. |
+| Free and entry access | 20% | 10 = free plan usable for chat, and paid entry at or under $10/mo, or no paid plan at all (the whole product is free). 8 = free plan, and paid entry above $10 and up to $25/mo. 6 = free access only as a trial or through another paid subscription. 4 = no free option. |
+| Pricing clarity | 15% | Start at 10, minus 1 each for: (a) a sales-only top tier, (b) usage credits or metered charges billed on top of a plan price, (c) promotional, time-limited, region-only or account-varying prices, (d) a plan whose billing basis is not stated. Included usage allowances on a fixed price are not a deduction. |
+| Integrations | 15% | 6, plus 1 each for: (a) named connectors to third-party business apps, (b) MCP support documented for the assistant itself, (c) a developer extension point (plugins, custom skills or agents, SDK or API), (d) a catalogue the vendor says holds 100+ integrations or connectors (vendor-stated count only). An MCP feature documented only for the vendor's API counts under (c), not (b). |
+| Admin and data controls | 20% | Start at 10, minus 1 for each of six elements not found on any plan a business can buy for this product: SSO, SCIM, audit logs, no training on customer data by default, retention controls (an admin or user setting that limits how long chats are kept, or a custom retention period), a compliance certification or attestation stated on a vendor trust, security, help or data-protection page. For a product with no business plan, the elements are checked on the plans the vendor does sell. N/A rule (element cannot apply) was checked and applied to no tool. |
+
+## application-security-tools
+Status: approved (passed audit; live at /application-security-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Scan coverage | 30% | SAST, SCA, secrets, DAST, IaC, container, API scanning. 10 = all seven, minus 1 each missing (floor 4). |
+| Deployment options | 15% | 10 = managed cloud plus self-hosted or on-prem; 7 = one. |
+| Free and entry access | 15% | 10 = free tier plus a published paid price; 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published paid price, "up to" or "from" ranges instead of list prices, add-ons not priced. |
+| Admin and compliance | 15% | SSO, audit logs, roles or teams. 10 = all three, minus 2 each missing (floor 4). |
+| Remediation workflow | 10% | Automated fixes, pull request or IDE feedback, CI/CD integration. 10 = all three, minus 2 each missing (floor 4). |
+
+## cloud-security-tools
+Status: approved (passed audit; live at /cloud-security-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Security coverage | 30% | CSPM, workload threat detection (CWPP or CDR), CIEM, container and Kubernetes security, IaC scanning, vulnerability scanning. 10 = all six, minus 1 each not found. |
+| Deployment options | 15% | Agentless scanning, runtime agent or sensor, self-hosted option. 10 = all three, 8 = two, 6 = one or none found. |
+| Free and entry access | 15% | 10 = free tier or free trial plus a published price. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: no published entry price, sales-only top tier or quote-only, usage rates not published. |
+| Admin and compliance | 25% | From 10, minus 1 each not found: compliance framework mapping, AWS + Azure + Google Cloud coverage, SSO, API or SIEM export, governance or remediation workflow (floor 4). |
+
+## computer-security-software
+Status: approved (passed audit; live at /computer-security-software/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Protection coverage | 25% | Anti-malware or next-gen AV, EDR, XDR or SIEM across sources, 24/7 managed detection (MDR), Windows + macOS + Linux agents. 10 = all five, minus 1 each not found. |
+| Independent test evidence | 15% | Named third-party tests cited on vendor pages (MITRE ATT&CK Evaluations, AV-TEST, AV-Comparatives, SE Labs). 10 = two or more, 8 = one, 6 = none. |
+| Deployment options | 15% | Vendor-hosted cloud console, self-hosted or on-prem console. 10 = both, 7 = one. |
+| Free and entry access | 15% | Free tier or free trial; published entry price. 10 = both, 8 = one, 6 = neither. |
+| Pricing clarity | 10% | From 10, minus 1 each: no published entry price, sales-only or unpriced top tier, seat minimum or cap on the entry plan, MDR price unpublished (only if MDR is offered). |
+| Admin and compliance | 20% | From 10, minus 1 each not found: SSO, RBAC, API, SOC 2 report, ISO 27001 (floor 5). |
+
+## crowdstrike-alternatives
+Status: approved (passed audit; live at /crowdstrike-alternatives/)
+Source page type: alternative
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Protection coverage | 30% | NGAV, EDR, device control, host firewall management, threat hunting or MDR. 10 = all five, minus 1 each missing. |
+| Platform coverage | 15% | Windows, macOS, Linux, mobile. 10 = all four, 8 = three, 6 = two or fewer or not listed. |
+| Free and entry access | 15% | 10 = free tier or trial plus entry price of $10 or less per endpoint or user per month. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10: minus 2 no readable entry price, minus 1 sales-only top tier, minus 1 seat minimum. |
+| Deployment and admin | 25% | Cloud console, on-prem console, 24/7 MDR option, automated response. 10 = all four, minus 1.5 each missing. |
+
+## crowdstrike-vs-sentinelone
+Status: approved (passed audit; live at /crowdstrike-vs-sentinelone/)
+Source page type: compare
+
+| Criterion | Weight | CrowdStrike | SentinelOne |
+|---|---|---|---|
+| Detection and response coverage | 25% | 9 | 9 |
+| AI analyst | 15% | 9 | 9 |
+| Deployment flexibility | 20% | 7 | 10 |
+| Pricing transparency | 15% | 10 | 8 |
+| Small-team buying | 15% | 10 | 6 |
+| Data retention and recovery | 10% | 7 | 9 |
+
+## cspm-tools
+Status: approved (passed audit; live at /cspm-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Posture coverage | 30% | Misconfiguration checks, compliance framework mapping, attack path analysis, vulnerability scanning, Kubernetes posture, IaC scanning. 10 = all six, minus 1 each missing. |
+| Cloud coverage | 20% | AWS, Azure and Google Cloud documented, plus another environment (on-prem, other clouds, SaaS). 10 = three plus another; 8 = three; 6 = two; 4 = one or not stated. |
+| Deployment options | 10% | SaaS, self-hosted, open source. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free tier or free plan plus a published paid price. 8 = one holds; 6 = neither. A time-limited trial is not a free tier. |
+| Pricing clarity | 10% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates not published, bundle or minimum required on the entry plan. |
+| Workflow and admin | 15% | Ticketing integration, SIEM or data export, SSO, automated remediation or workflow automation. From 10, minus 1 each missing (floor 6). |
+
+## cyber-security-tools
+Status: approved (passed audit; live at /cyber-security-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Core capability | 30% | Five elements: protection or prevention, detection or scanning, automated response or remediation, reporting or compliance mapping, documented API. 10 = all five, minus 1 each missing. |
+| Deployment options | 15% | Managed cloud, self-hosted, multi-tenant or MSP management. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free tier or free edition plus a paid plan at $10 per user or device a month or less. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only tier, no published entry price, annual-only billing, contract or seat minimum. |
+| Admin and compliance | 25% | 5 plus 1 each documented: SSO, role-based access, audit logs, compliance reports or benchmarks, SOC 2 or ISO 27001 attestation (max 10). |
+
+## cypress-vs-playwright
+Status: approved (passed audit; live at /cypress-vs-playwright/)
+Source page type: compare
+
+| Criterion | Weight | Rule |
+|---|---|---|
+| Stability | 30% | Documented auto-wait/retrying assertions = 5; failure replay or trace viewer usable with no paid plan = 5 |
+| Authoring speed | 20% | Recorder: GA 3, beta 1.5. AI/natural-language authoring: GA 2, beta 1. Languages: 4+ = 2, 1-2 = 1 (JS and TS count as one). Component testing: official framework support table = 3, documented without a table = 1.5 (max 10) |
+| Browser coverage | 20% | Chromium, Firefox, WebKit: 3 each if documented as supported, 1.5 if marked experimental. Documented mobile device emulation = 1 |
+| CI fit | 15% | Parallel workers on one machine with no service = 4; multi-machine split with no hosted service = 3 (with a free hosted account = 2); official Docker image = 3 |
+| Price at scale | 15% | No paid plan needed for parallel runs at any volume = 10; free tier capped, paid from up to $100/month = 7; above = 4 |
+
+## dast-tools
+Status: approved (passed audit; live at /dast-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Scan coverage | 30% | Authenticated scanning, API spec import (OpenAPI or Postman), GraphQL testing, CI/CD integration, scheduled scans. 10 = all five, minus 1 each missing. |
+| Deployment options | 15% | Managed cloud, self-hosted, scanning of internal apps (on-prem engine, agent or VPN). 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free tier or free edition plus a paid plan from $200/mo (or $2,400/yr) or less. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-ons not priced, ambiguous or conflicting figures. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit trail, two-factor login, data residency choice (floor 5). |
+
+## devops-security-tools
+Status: approved (passed audit; live at /devops-security-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Security coverage | 30% | Six checks: SAST, dependency scanning (SCA), secrets (scanning or managed delivery), IaC scanning, container image scanning, DAST or API testing. 10 = all six, minus 1 each missing (floor 5). |
+| Pipeline fit | 15% | Runs in CI/CD, findings in pull or merge requests, CLI or pre-commit hook, IDE feedback. 10 = all four, minus 1 each missing (floor 6). |
+| Deployment options | 10% | 10 = SaaS and self-hosted; 7 = one. |
+| Free and entry access | 15% | 10 = permanent free tier plus a published paid price; 8 = one holds; 6 = neither. |
+| Pricing clarity | 10% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on or security-tier price not published. |
+| Admin and compliance | 20% | From 10, minus 1 each missing: SSO, RBAC, audit logs, SOC 2 or ISO 27001 stated, security policy enforcement (floor 5). |
+
+## endpoint-security-software
+Status: approved (passed audit; live at /endpoint-security-software/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Protection coverage | 30% | Next-gen antivirus, EDR, device control, host firewall management, threat hunting or MDR option. 10 = all five, minus 1 each missing. |
+| Platform coverage | 15% | Windows, macOS, Linux, mobile (iOS or Android). 10 = all four, 8 = three, 6 = two or fewer or not listed. |
+| Free and entry access | 15% | 10 = free tier or free trial plus a published entry price of $10 or less per endpoint or user per month. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10: minus 2 if no entry price is readable on the vendor page, minus 1 for a sales-only top tier, minus 1 for a seat minimum on direct purchase. |
+| Deployment and admin | 25% | Cloud console, self-hosted or on-prem console, 24/7 managed (MDR) option, documented automated response. 10 = all four, minus 1.5 each missing. |
+
+## free-ai-tools
+Status: approved (passed audit; live at /free-ai-tools/)
+Source page type: tool
+
+| Criterion | Weight | Literal scoring rule |
+|---|---|---|
+| Free-plan features | 30% | Five checks, each documented by the vendor for the free plan or free edition. A feature documented with no plan restriction counts as available on the free plan. (a) **Agent or multi-step mode**: the vendor's own deep research, agent mode or AI agent workflow feature. (b) **Your own content**: upload files, work in your codebase, or host or connect your own data. (c) **Connections**: connectors, plugins, MCP, or an API. (d) **Models**: two or more named models available on the free plan (picked by the user or by the app), or a model you bring yourself. (e) **Client apps**: two or more client apps (web, desktop, mobile, editor extension, or an AI command-line tool in which you prompt the product's model or agent) (rev. 1 wording, audit-1 R1). A CLI that only manages the platform (accounts, repositories, files, workflows) is not an AI command-line tool. 10 = five, 9 = four, 8 = three, 7 = two, 6 = one or none. |
+| Free allowance | 20% | 10 = the core AI feature has no vendor usage cap on the free plan (stated as unlimited, or it runs on your own hardware). 8 = capped, and at least one free allowance is published as a number. 6 = capped, and no free allowance is published as a number ("limited", "standard", capacity-based). |
+| Access terms | 15% | Start at 10, minus 1 each for: (a) no documented way to use the core AI feature without an account; (b) a payment card documented as required to start; (c) ads documented on the free plan; (d) you supply the compute or the model yourself (no vendor-hosted free use, or no built-in model access). |
+| Upgrade cost | 15% | Cheapest paid plan for one person, at the lowest monthly rate shown: 10 = $10 or less; 8 = above $10 and up to $25; 6 = above $25, or sales-only. Euro prices compared at face value. |
+| Free-plan data controls | 20% | Start at 10, minus 1 for each element not found for free users: (a) no training on free-plan content by default (a vendor statement, or the data never reaches the vendor); (b) a training opt-out the user sets (met automatically if (a) holds); (c) a retention control on the free plan (temporary or incognito chats, history off, auto-delete, or pruning on your own server); (d) a free way to run it on your own hardware; (e) a compliance certification or attestation on a vendor trust, security, help or privacy page; (f) a business plan with SSO to move to. |
+
+## jamf-review
+Status: approved (passed audit; live at /jamf-review/)
+Source page type: review
+
+| Criterion | Weight | Rule | Jamf | Evidence |
+|---|---|---|---|---|
+| Platform coverage | 30% | 10 = Apple devices plus Windows or Android; 8 = 4+ Apple device families named; 6 = fewer | 8 | C3 |
+| Deployment automation | 20% | 10 = docs cover ADE, app deployment, OS update enforcement, Declarative Device Management; minus 2 per missing | 10 | C22 |
+| Security in the bundle | 20% | score the cheapest tier that includes the management product scored under Deployment automation; 2 pts each for endpoint/EDR, ZTNA, mobile threat defense, vulnerability management, content filtering; add-ons score 0 | 8 | C7 (Jamf for Mac: "Endpoint protection, vulnerability management and content filtering" + "Identity and access management, Zero Trust Network Access"; mobile threat defense only in Jamf for Mobile, C9) |
+| Compliance evidence | 15% | 10 = SOC 2 Type 2 + ISO 27001 + FedRAMP; 8 = SOC 2 + ISO 27001; 5 = one; 2 = none | 8 | C12 (no "Type 2", StateRAMP not FedRAMP) |
+| Price transparency | 15% | 10 = every plan priced publicly; minus 2 per unpriced product line | 8 | C6, C8, C10 (Jamf School unpriced) |
+
+## langchain-alternatives
+Status: approved (passed audit; live at /langchain-alternatives/)
+Source page type: alternative
+
+| Criterion | Weight | Scoring |
+|---|---|---|
+| Agent orchestration | 30% | Multi-agent, graph or workflow control, human-in-the-loop, durable or resumable state, MCP. 10 = all five, minus 1 each not found. |
+| Language support | 15% | 10 = three or more languages, 8 = two, 6 = one. |
+| RAG and data | 15% | 10 = first-party RAG plus data connectors or vector stores; 8 = one; 6 = neither found. |
+| Observability and evals | 20% | 10 = first-party tracing and evals; 8 = one first-party; 6 = neither. |
+| Pricing and licensing | 20% | From 10, minus 1 each: open source not stated on fetched pages, no free tier for a vendor platform, no published price for a paid plan. |
+
+## mobile-security-software
+Status: approved (passed audit; live at /mobile-security-software/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Threat coverage | 30% | Phishing, network (rogue Wi-Fi, MitM), device and OS (jailbreak/root), malicious or risky apps, vulnerability assessment. 10 = all five, minus 1 each missing. |
+| Platform coverage | 15% | iOS, Android, ChromeOS or another OS. 10 = all three, 8 = iOS and Android, 6 = fewer or not stated. |
+| Deployment and BYOD | 15% | Works with MDM/UEM, documented BYOD or personal-device support, an unmanaged (MAM) or on-prem option. 10 = all three, 8 = two, 6 = one or none. |
+| Pricing clarity | 15% | Published price and a free trial. 10 = both, 8 = one, 6 = neither. |
+| Admin and integration | 25% | From 10, minus 1 each missing: SIEM/XDR export, conditional or zero-trust access blocking, unified console with desktops, government or air-gapped option, compliance policy enforcement (floor 5). |
+
+## network-security-tools
+Status: approved (passed audit; live at /network-security-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Network protection coverage | 30% | Access policy or filtering rules, encrypted remote access (VPN or ZTNA), threat detection or prevention (IDS/IPS, inline inspection, DNS filtering or vulnerability scanning), segmentation, device posture checks. 10 = all five, minus 1 each missing. |
+| Deployment options | 15% | Vendor-managed cloud, self-hosted (bare metal, VM or own servers), hardware appliance or cloud marketplace image. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free tier plus a paid entry plan at $10 per user a month or less, or $200 a year per instance or less. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10: minus 2 if no paid price is published, minus 1 for a sales-only top tier, minus 1 for conflicting figures on the pricing page. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, IdP user provisioning (SCIM or group sync), admin audit logs, traffic or flow logs, SOC 2 or ISO 27001 stated (floor 5). |
+
+## open-source-llms
+Status: approved (passed audit; live at /open-source-llms/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| License terms | 25% | 10 = Apache 2.0 or MIT. 8 = MIT-style with added conditions. 6 = custom license with use limits or required acceptance. |
+| Capability evidence | 25% | One point each, from the model card: stated context of 128K or more (documented extension counts), image input, a thinking or reasoning mode. 10 = all three, 8 = two, 6 = one or none. |
+| Size range and hardware fit | 20% | From 10, minus 1 each missing: 3+ sizes in the Ollama library, a size under 10B, a stated single-GPU or memory figure on the card or library page. |
+| Local footprint | 15% | Smallest Ollama download: 10 = under 16GB, 8 = under 70GB, 6 = larger. |
+| Availability | 15% | 10 = publisher weights on Hugging Face plus an Ollama library listing; 6 = only one. |
+
+## penetration-testing-tools
+Status: approved (passed audit; live at /penetration-testing-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Testing coverage | 30% | Web app testing, API testing, network and host discovery, vulnerability scanning with known-CVE checks, exploitation. 10 = all five, minus 1 each missing. |
+| Automation | 15% | Headless/CLI or container runs, CI/CD or file-based pipeline config, an API. 10 = all three, 8 = two, 6 = one, 4 = none found. |
+| Free and entry access | 20% | 10 = free edition plus a paid plan published at $5,000/yr or less. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published price for the entry paid edition. A tool with no paid edition scores 10. |
+| Team and admin controls | 20% | From 10, minus 1 each missing: SSO, RBAC, audit trail, self-hosted option, compliance checks or reporting (floor 4). |
+
+## playwright-review
+Status: approved (passed audit; live at /playwright-review/)
+Source page type: review
+
+| Criterion | Weight | Score | Rule applied | Evidence |
+|---|---|---|---|---|
+| Stability | 30% | 10 | auto-wait 5; Trace Viewer free 5 | P4, P6 |
+| Authoring speed | 20% | 8.5 | codegen GA 3; Test Agents no beta notice 2; 4 languages 2; CT without table 1.5 | P7, P8, P3, P9 |
+| Browser coverage | 20% | 10 | Chromium, Firefox, WebKit 3 each; emulation 1 | P2, P10 |
+| CI fit | 15% | 10 | workers 4; sharding 3; Docker 3 | P5, P11 |
+| Price at scale | 15% | 10 | no paid plan listed | P5, P12 |
+
+## postgresql-review
+Status: approved (passed audit; live at /postgresql-review/)
+Source page type: review
+
+| Criterion | Weight | Literal rule | Evidence | Score |
+|---|---|---|---|---|
+| Data model and SQL features | 30% | 2 pts each documented: JSON/JSONB, full-text search, table partitioning, Serializable isolation, geometry types | C4 (all 5) | 10 |
+| Reliability and recovery | 20% | 2 pts each documented: WAL, synchronous replication, logical replication, PITR, active standbys | C5 (all 5) | 10 |
+| Extensibility | 20% | 2 pts each documented: custom types, procedural languages, foreign data wrappers, extensions, custom table storage | C6 (all 5) | 10 |
+| Operations and upgrades | 15% | 2 pts each documented: 5-year support, at-least-quarterly minor releases, in-place major upgrade tool, minor-release storage compatibility, built-in connection pooler | C8, C9, C11, C12 (4 of 5; no pooler listed in docs checked) | 8 |
+| Cost and licensing | 15% | 5 pts $0 license fee, 5 pts permissive license | C2, C3 | 10 |
+
+## siem-tools
+Status: approved (passed audit; live at /siem-tools/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Detection and response | 30% | Built-in detection rules, behavior analytics (UEBA or anomaly detection), threat intelligence, SOAR or automated playbooks, AI assistant. 10 = all five, minus 1 each missing. |
+| Deployment options | 15% | Managed cloud (SaaS), self-hosted (on-prem or your own VMs), hybrid or hardware appliance. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free edition or free ingest allowance plus a published entry price. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: no published entry price, sales-only top tier, usage or ingest rates not published, entry plan sold only on annual or custom terms. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, retention controls, compliance reporting or framework mapping, SOC 2 or similar attestation (floor 4). |
+
+## vector-databases
+Status: approved (passed audit; live at /vector-databases/)
+Source page type: tool
+
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Search features | 30% | Hybrid dense plus keyword or sparse search, metadata filtering, tenant partitions, server-side reranking or re-scoring, built-in embedding. 10 = all five, minus 1 each missing. |
+| Deployment options | 15% | Managed cloud, self-hosted, deployment in your own cloud account (BYOC or hybrid). 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free tier plus a paid plan from $50/mo or less. 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates not published, monthly minimum on the entry paid plan. |
+| Admin and data controls | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, customer-managed keys, private networking, SOC 2 (floor 4). |
+
+## vs-code-review
+Status: approved (passed audit; live at /vs-code-review/)
+Source page type: review
+
+| Criterion | Weight | Rule |
+|---|---|---|
+| Extensibility | 30% | public marketplace 4; extension security model: signing 1.5, permission scoping or sandboxing 1.5 (0 if extensions run with full editor permissions); admin allow-list or private marketplace 3 |
+| Language support | 20% | built-in languages 4; marketplace language extensions 3; built-in debugger 3 |
+| Platform reach | 20% | Windows, macOS, Linux 2 each; browser version 2 (1 if terminal or debugger missing); remote development 2 |
+| AI features | 15% | agents 3; MCP 2; BYOK or local models 2; free AI tier with numeric allowance 3 (no number 1.5) |
+| Price at scale | 15% | free for commercial use 10; paid per seat 5. Paid AI excluded |

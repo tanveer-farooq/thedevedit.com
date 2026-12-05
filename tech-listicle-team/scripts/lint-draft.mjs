@@ -1,6 +1,9 @@
-// Lints a tools-list draft.md / final.md against page-structures.md (section 0 "Writing style and content limits",
-// 1.1 to 1.9) and the house rules, before the draft goes to audit. Deterministic checks only, so the auditor spends
-// its time on facts and judgment instead of counting words.
+// Lints any draft.md / final.md (tools, alternatives, review, compare) against page-structures.md (section 0 "Writing
+// style and content limits", 1.1 to 1.9 for lists) and the house rules, before the draft goes to audit. Deterministic
+// checks only, so the auditor spends its time on facts and judgment instead of counting words. Since 2026-12-05 it
+// also catches the recurring audit blockers: template tokens, testing claims, byline, unrecorded absence claims,
+// repeated sentences, dead internal links, score-table math and displayed scores on review pages (the only pages that
+// show a score since 2026-12-05), and unapproved rubrics (rubrics.md).
 // FAIL = fix before audit. WARN = check by eye. Writes <draft folder>/lint.md and exits 1 when anything FAILs.
 // Usage: node lint-draft.mjs <draft.md>
 import fs from 'fs';
@@ -54,9 +57,18 @@ const fmv = k => { const m = fm.match(new RegExp('^' + k + ':\\s*(.*)$', 'm')); 
 for (const k of ['title', 'seo_title', 'meta_description', 'slug', 'url', 'word_count']) if (!fmv(k)) fail('frontmatter', `missing ${k}`);
 if (!fmv('canonical')) warn('frontmatter', 'no canonical (converter falls back to https://thedevedit.com + url)');
 const md = fmv('meta_description'); if (md && (md.length < 120 || md.length > 160)) warn('frontmatter', `meta_description is ${md.length} chars (aim 120 to 160)`);
+// Page type decides which sections are required. Before 2026-12-05 review and compare pages got 4 false FAILs here
+// and none of the real checks, so the auditor caught caps and math by hand, one revision round at a time.
+const ct0 = (fmv('content_type') || '').toLowerCase(), slug0 = fmv('slug') || fmv('url');
+const TYPE = /review/.test(ct0) || (!ct0 && /-review\/?$/.test(slug0)) ? 'review'
+  : /compar|vs/.test(ct0) || (!ct0 && /-vs-/.test(slug0)) ? 'compare'
+  : /alternative/.test(ct0) || (!ct0 && /-alternatives\/?$/.test(slug0)) ? 'alternatives' : 'tools';
+const LIST = TYPE === 'tools' || TYPE === 'alternatives';
+info('page type', `${TYPE} (from ${ct0 ? 'content_type' : 'slug'})`);
 // Scores show only on review pages (user, 2026-12-05): "8.8/10", "8.8 /10" or "Pinecone 8.8" in the title or meta fails elsewhere.
 const SCORE = /\b\d{1,2}(?:\.\d)?\s*\/\s*10\b|\b[A-Z][\w+-]*\s(?:10|[1-9])\.\d(?![\d.%])/;
 if (!/^reviews?$/.test(fmv('content_type'))) for (const k of ['title', 'seo_title', 'meta_description']) {
+  if (TYPE === 'review') break; // review pages with no content_type (found from the slug, e.g. /pinecone-review/) keep their score too
   const m = fmv(k).match(SCORE); if (m) fail('frontmatter', `${k} shows a score ("${m[0]}"); scores appear only on review pages`);
 }
 
@@ -130,20 +142,20 @@ if (words(dek) > 48 || chars(dek) > 290) fail('dek', `${words(dek)} words / ${ch
 
 // ---- 1.2 short answer
 const sa = section('THE SHORT ANSWER');
-if (!sa) fail('short answer', 'section missing'); else {
+if (!sa) { if (LIST) fail('short answer', 'section missing'); } else {
   const ps = blocks(sa).filter(b => !isSkip(b) && !isList(b));
   const tw = ps.reduce((a, b) => a + words(b), 0);
   const tc = ps.reduce((a, b) => a + chars(b), 0); if (ps.length > 2 || tw < 35 || tw > 58 || tc > 370) fail('short answer', `${ps.length} paragraphs / ${tw} words / ${tc} characters (3 to 5 lines: 35 to 58 words, 370 characters, 1 or 2 paragraphs)`);
   ps.forEach(b => para('short answer', b));
-  const picks = blocks(sa).filter(isList).flatMap(listItems);
-  if (picks.length !== 3) warn('short answer', `${picks.length} quick picks (page-structures 1.2 has 3)`);
+  const picks = LIST ? blocks(sa).filter(isList).flatMap(listItems) : [];
+  if (LIST && picks.length !== 3) warn('short answer', `${picks.length} quick picks (page-structures 1.2 has 3)`);
   for (const p of picks) { const parts = p.split(' · '); const why = parts[2] || ''; const label = plain(parts[0]).replace(/^-\s*/, ''); if (chars(why) < 45 || chars(why) > 60) fail('quick pick', `why line is ${chars(why)} characters (45 to 60, two lines in every box): "${plain(why)}"`); if (label.length > 20) fail('quick pick', `label "${label}" is ${label.length} characters (20 at most)`); }
 }
 
 // ---- 1.3 how we evaluated: short paragraphs; table cells are exempt from paragraph caps but stay lean
 const hwe = section('HOW WE EVALUATED') ?? section('HOW WE TESTED');
 let weights = [];
-if (!hwe) fail('how we evaluated', 'section missing'); else {
+if (!hwe) { if (LIST) fail('how we evaluated', 'section missing'); } else {
   const ps = blocks(hwe).filter(b => !isSkip(b));
   // How we evaluated no longer renders (user, 2026-11-15); only its rubric table feeds the "How we score" line.
   if (ps.filter(b => !isList(b)).length > 5) warn('how we evaluated', `${ps.filter(b => !isList(b)).length} paragraphs (keep it short: what was reviewed, how tools were chosen and ordered, the caveat)`);
@@ -164,7 +176,7 @@ const ct = section('COMPARISON TABLE') || '';
 const tableRows = ct.split('\n').filter(l => /^\|/.test(l) && !/^\|\s*-/.test(l)).slice(1);
 const rv = section('THE REVIEWS');
 const tools = [];
-if (!rv) fail('reviews', 'section missing'); else {
+if (!rv) { if (LIST) fail('reviews', 'section missing'); } else {
   const parts = rv.split(/^`#\d+`.*$/m).slice(1);
   const ORDER_REQ = ['WHY WE PICKED IT', "WHO IT'S FOR", 'STANDOUT FEATURES', 'PRICING', 'PROS', 'CONS'];
   for (const b of parts) {
@@ -199,8 +211,10 @@ if (!rv) fail('reviews', 'section missing'); else {
     const seq = labs.filter(l => ORDER_REQ.includes(l) || l === 'INTEGRATIONS' || l === 'SCORE BREAKDOWN');
     const want = ['WHY WE PICKED IT', "WHO IT'S FOR", 'STANDOUT FEATURES', 'INTEGRATIONS', 'PRICING', 'PROS', 'CONS', 'SCORE BREAKDOWN'].filter(l => seq.includes(l));
     if (seq.join('|') !== want.join('|')) fail(W, `field order is ${seq.join(' > ')} (1.6 order: ${want.join(' > ')})`);
+    // Alternatives pages (section 4) carry the SWITCH IF / STAY WITH <TOOL> IF pair on top of the one topic field.
+    const pair = l => TYPE === 'alternatives' && /^(SWITCH IF|STAY WITH)/.test(l);
     const extra = labs.filter(l => !want.includes(l) && !['LIMITATIONS', 'STANDOUT FEATURE'].includes(l));
-    if (extra.length > 1) warn(W, `${extra.length} topic fields (${extra.join(', ')}); 1.6 allows one`);
+    if (extra.filter(l => !pair(l)).length > 1) warn(W, `${extra.length} topic fields (${extra.join(', ')}); 1.6 allows one`);
     const F = l => fields.find(f => f.lab === l);
     const cap = (l, maxS, maxW, minS = 1) => { const f = F(l); if (!f) return; if (f.items.length) return fail(W, `${l} should be text, not bullets`); const n = nS(f.text), w = words(f.text); if (n > maxS || n < minS || w > maxW) fail(W, `${l} is ${n} sentences / ${w} words (allowed ${minS} to ${maxS} / ${maxW})`); };
     const list = (l, min, max, maxW) => { const f = F(l); if (!f) return; if (!f.items.length) return fail(W, `${l} needs indented bullets`); if (f.items.length < min || f.items.length > max) fail(W, `${l} has ${f.items.length} bullets (${min === max ? min : min + ' to ' + max})`); for (const it of f.items) if (words(it) > maxW) fail(W, `${l} bullet of ${words(it)} words (max ${maxW}): "${short(it)}"`); };
@@ -230,13 +244,16 @@ if (!rv) fail('reviews', 'section missing'); else {
   const n = tools.length; const hn = +(h1.match(/\b(\d+)\b/) || [])[1];
   if (n > 7) fail('reviews', `${n} tools (user rule: at most 7)`);
   if (hn && hn !== n) fail('header', `H1 says ${hn}, page reviews ${n}`);
-  if (tableRows.length && tableRows.length !== n) fail('table', `${tableRows.length} table rows vs ${n} reviews`);
+  // An alternatives table may also carry the tool being replaced as its first row.
+  if (tableRows.length && tableRows.length !== n && !(TYPE === 'alternatives' && tableRows.length === n + 1)) fail('table', `${tableRows.length} table rows vs ${n} reviews`);
   for (let i = 1; i < tools.length; i++) { const a = tools[i - 1], b = tools[i]; const x = a.total ?? a.score, y = b.total ?? b.score; if (y > x + 1e-9) fail('ranking', `${b.name} (${y.toFixed(3)}) outscores ${a.name} (${x.toFixed(3)}) above it`); }
 }
 
 // ---- scores stay off the page (user, 2026-12-05): only review pages show a tool's score. On a tools list the
 // lead-line score, SCORE BREAKDOWN and the HOW WE EVALUATED rubric are internal data for the ranking check above;
 // no reader-facing text (frontmatter, dek, short answer, table, cards, FAQ) may carry a score or rubric points.
+// Review pages are the exception: they must show the score, and section 7 below checks it.
+if (TYPE !== 'review')
 {
   const SCORE_TALK = /\b\d+(?:\.\d+)?\s*\/\s*10\b|\(\d+\.\d\)|full marks|\b(?:scores?|scored|scoring)\s+(?:\d|full|high|low|well|best|highest|lowest)|\btop scorer\b|highest[- ]scoring|\b(?:editorial|our|its|the top)\s+scores?\b|\bloses? (?:a |one |\d+ )?points?\b/i;
   const visible = (fm + '\n' + text.replace(hwe || '\u0000', ''))
@@ -268,21 +285,139 @@ if (fq) {
 // ---- generic paragraph rule for anything not covered above
 for (const [name, s] of [['about / cta', (text.split('`// FAQ`')[1] || '').split(/^\*\*About the author\*\*/m)[1] || '']]) blocks(s).filter(b => !isSkip(b) && !isList(b)).forEach(b => para(name, b, 3, 60));
 
+// ---- every page type: the recurring audit blockers (analysis of 118 audits, 2026-12-05)
+const allSent = blocks(text).filter(b => !/^\s*(\||`\/\/|<!--|```|<a id=)/.test(b)).flatMap(b => isList(b) ? listItems(b) : [b]).flatMap(b => sentences(b).map(s => s.replace(/^\s*([-*]|\d+\.)\s+/, '')));
+const NEG = /\b(no|not|nothing|none|without|never|didn't|did not|isn't|wasn't|rather than)\b/i;
+{
+  // 1. Leftover template tokens and markers that would be published
+  for (const m of new Set(body.match(/\{\{[^}]*\}\}|\bTODO\b|\bTBD\b|lorem ipsum/gi) || [])) fail('placeholder', `"${m}" would be published`);
+  const ns = (body.match(/\[NEEDS SOURCE[^\]]*\]/g) || []).length; if (ns) fail('sourcing', `${ns} [NEEDS SOURCE] marker(s): source the fact from a primary page or cut it`);
+  // 2. Docs-based rule: no testing claims, no /how-we-test/, no "Our test" sections
+  for (const s of allSent) { const p = plain(s); if (/\bour tests?\b|\bwe (tested|ran|benchmarked|measured|installed|tried|used)\b|\bhands-on\b|\bin our (testing|experience|trials?)\b|\bour team found\b/i.test(p) && !NEG.test(p)) fail('docs-based', `testing claim on a docs-based page: "${short(s)}"`); }
+  if (/how-we-test/.test(body)) fail('docs-based', 'link to /how-we-test/ implies hands-on testing');
+  if (/^#{2,4} .*\bour test/im.test(text)) fail('docs-based', 'an "Our test" heading: drop the section (docs-based rule)');
+  // 3. Byline: only Zaid Bin Ashraf (security and IT) or Sameer Misger (everything else)
+  const AUTH = ['Zaid Bin Ashraf', 'Sameer Misger'], au = fmv('author');
+  if (!au) fail('byline', 'frontmatter has no author: Zaid Bin Ashraf for security and IT, Sameer Misger for everything else');
+  else if (!AUTH.includes(au)) fail('byline', `author "${au}": only ${AUTH.join(' or ')}`);
+  if (/editorial team/i.test(text)) fail('byline', '"Editorial Team" is credited: only Zaid or Sameer');
+  // 4. Absence claims ("we found no X", "not documented"): the most-contradicted claim type in past audits.
+  //    A sentence that quotes and links the vendor's own words is a documented limitation, not an absence claim.
+  const ABS = /\b(we found no|found no|(could not|couldn't|did not|didn't) find|no (public|published|documented|listed|stated)\b|not (listed|documented|published|mentioned|stated)\b|(doesn't|does not|don't|do not) (list|document|mention|publish|say|show|state)\b|lists no|publishes no|(didn't|did not) (display|show|load)|nowhere (in|on))/i;
+  const absent = [...new Set(allSent.filter(s => ABS.test(plain(s)) && !(/"[^"]{6,}"|“[^”]{6,}”/.test(s) && /\]\(https?:/.test(s)) && !/\bmeans (we|that)\b|\bmissing element\b/i.test(plain(s))))];
+  if (absent.length) {
+    const rp = path.join(path.dirname(file), 'research.md'); const res = fs.existsSync(rp) ? fs.readFileSync(rp, 'utf8').replace(/\r\n/g, '\n') : '';
+    const sec = (res.split(/^## Absence checks/m)[1] || '').split(/^## /m)[0];
+    const rows = Math.max(0, sec.split('\n').filter(l => /^\|/.test(l) && !/^\|\s*-/.test(l)).length - 1);
+    const msg = `${absent.length} absence sentence(s); research.md "## Absence checks" has ${rows} row(s). Each needs a row: the claim, every page searched (docs, pricing, help, trust, changelog), the site search used, and the result.`;
+    if (rows < absent.length) fail('absence claims', msg); else info('absence claims', msg);
+    absent.forEach(s => warn('absence claim', `"${short(s)}"`));
+  }
+  // 5. Say it once: the same sentence twice
+  const seen = new Map(); for (const s of allSent) { const k = plain(s).toLowerCase().replace(/[^a-z0-9 ]/g, '').trim(); if (k.split(' ').length >= 8) seen.set(k, (seen.get(k) || 0) + 1); }
+  for (const [k, n] of seen) if (n > 1) warn('say it once', `sentence appears ${n} times: "${k.slice(0, 70)}…"`);
+  // 6. Internal links must point at a page that exists (else use [LINK PENDING: /slug/])
+  const live = [...fs.readFileSync(path.join(ROOT, 'content.js'), 'utf8').matchAll(/'(\/[a-z0-9-]+\/)':/g)].map(m => m[1]);
+  for (const m of new Set([...body.matchAll(/\]\((?:https?:\/\/(?:www\.)?thedevedit\.com)?(\/[a-z0-9-]+\/)(?:#[^)]*)?\)/g)].map(m => m[1])))
+    if (m !== fmv('url') && !live.includes(m) && !fs.existsSync(path.join(ROOT, m, 'index.html'))) fail('links', `internal link ${m} has no page: use [LINK PENDING: ${m}]`);
+}
+// 7. Review and comparison pages: paragraph caps everywhere. Review pages only (the one type that shows a score since
+//    2026-12-05): the weighted score table's math, every score shown, and a Rule: line per criterion.
+if (!LIST) {
+  const faqAt = text.indexOf('`// FAQ`'), authorAt = text.search(/^\*\*About the author/m);
+  let where = 'page';
+  for (const b of blocks(text.slice(0, faqAt < 0 ? undefined : faqAt))) {
+    const e = b.match(EYE); if (e) { where = e[1].toLowerCase(); continue; }
+    if (isSkip(b)) continue;
+    // A label line ("Choose Cypress if:", "**WHAT WE LIKED**") followed by bullets: cap the label as text, each bullet alone.
+    const ls = b.split('\n'), li = ls.findIndex(l => /^\s*([-*]|\d+\.) /.test(l));
+    const head = li < 0 ? b : ls.slice(0, li).join(' ').trim();
+    if (head) para(where, head);
+    if (li >= 0) for (const it of listItems(ls.slice(li).join('\n'))) if (words(it) > 45) fail(where, `bullet of ${words(it)} words (max 45): "${short(it)}"`);
+  }
+  if (authorAt > 0) blocks(text.slice(authorAt)).filter(b => !isSkip(b) && !isList(b)).slice(1).forEach(b => para('about', b, 3, 60));
+}
+if (TYPE === 'review') {
+  const tables = []; { const L = text.split('\n'); for (let i = 0; i < L.length; i++) { if (!/^\|.*\bWeight\b/i.test(L[i])) continue; const t = []; while (i < L.length && /^\|/.test(L[i])) t.push(L[i++]); tables.push(t.filter(l => !/^\|\s*-/.test(l)).map(l => l.split('|').slice(1, -1).map(c => plain(c)))); } }
+  if (!tables.length) fail('score', 'no weighted score table (Criterion | Weight | Score | Total)');
+  const totals = [];
+  for (const t of tables.slice(0, 1)) {
+    const hdr = t[0].map(h => h.toLowerCase()), wi = hdr.findIndex(h => h.startsWith('weight'));
+    const cols = hdr.map((h, i) => i).filter(i => i > wi && !/winner|rule|note|why/.test(hdr[i]));
+    const rows = t.slice(1).filter(r => !/total|overall/i.test(r[0])), tot = t.slice(1).find(r => /total|overall/i.test(r[0]));
+    const ws = rows.map(r => parseFloat(r[wi]) / 100); weights = rows.map((r, k) => [r[0].toLowerCase(), ws[k]]);
+    const wsum = ws.reduce((a, b) => a + b, 0); if (Math.abs(wsum - 1) > 1e-6) fail('rubric', `weights add up to ${Math.round(wsum * 100)}%`);
+    if (!tot) fail('score', 'score table has no Total row');
+    for (const c of cols) {
+      const sc = rows.map(r => parseFloat(r[c])); if (sc.some(isNaN)) continue;
+      if (sc.some(s => s < 0 || s > 10)) fail('rubric', `${t[0][c]}: a criterion score is outside 0 to 10`);
+      const tt = sc.reduce((a, s, k) => a + s * ws[k], 0), r1 = Math.round(tt * 10 + 1e-9) / 10, shown = tot ? parseFloat(tot[c]) : NaN;
+      if (!isNaN(shown) && Math.abs(shown - r1) > 1e-9) fail('rubric math', `${t[0][c]}: weighted total ${tt.toFixed(3)} rounds to ${r1.toFixed(1)}, table says ${shown}`);
+      totals.push(r1.toFixed(1));
+    }
+    // Every score shown above the breakdown, and in the meta, must be a rubric total.
+    const top = text.slice(0, Math.max(0, text.indexOf('`// SCORE BREAKDOWN`')) || text.length);
+    const tset = new Set(totals);
+    for (const m of top.matchAll(/(\d{1,2}(?:\.\d)?) ?\/ ?10\b/g)) if (tset.size && !tset.has((+m[1]).toFixed(1))) fail('score', `page shows ${m[1]} /10, rubric total(s) ${[...tset].join(', ')}`);
+    for (const m of (fmv('meta_description') + ' ' + fmv('seo_title') + ' ' + fmv('title')).matchAll(/(?:[Ss]cored?|score of)\s+(\d{1,2}(?:\.\d)?)/g)) if (tset.size && !tset.has((+m[1]).toFixed(1))) fail('score', `meta says scored ${m[1]}, rubric total(s) ${[...tset].join(', ')}`);
+    const ruleLines = (text.match(/^\s*[-*]\s+Rule:/gm) || []).length;
+    if (ruleLines < rows.length) fail('rubric', `${rows.length} criteria but ${ruleLines} "Rule:" lines on the page: show each criterion's literal rule under the table`);
+  }
+}
+// 8. The rubric must be an approved one from rubrics.md, with the same criteria and weights. Weights come from the page
+//    (tools-list HOW WE EVALUATED table, review score table) or, on pages that publish no weights (comparisons and
+//    alternatives since 2026-12-05), from the rubric table in the article's research.md.
+{
+  const rid = fmv('rubric'), rf = path.join(TEAM, 'rubrics.md');
+  let from = 'Page';
+  if (!weights.length) {
+    const rp = path.join(path.dirname(file), 'research.md');
+    if (fs.existsSync(rp)) {
+      const L = fs.readFileSync(rp, 'utf8').replace(/\r\n/g, '\n').split('\n'), i = L.findIndex(l => /^\|.*\bWeight\b/i.test(l));
+      if (i >= 0) {
+        const wi = L[i].split('|').map(c => c.trim().toLowerCase()).findIndex(h => h.startsWith('weight'));
+        for (let k = i + 1; k < L.length && /^\|/.test(L[k]); k++) { const c = L[k].split('|').map(x => x.trim()); const w = parseFloat(c[wi]); if (!/^\|\s*-/.test(L[k]) && !isNaN(w) && !/total|overall/i.test(c[1])) weights.push([plain(c[1]).toLowerCase(), w / 100]); }
+        if (weights.length) from = 'research.md';
+      }
+    }
+  }
+  if (!rid) fail('rubric', 'no "rubric:" in frontmatter: use an approved id from tech-listicle-team/rubrics.md ("Pick by category")');
+  else if (!weights.length) fail('rubric', `no rubric weights found on the page or in research.md: copy rubric "${rid}" from rubrics.md into research.md`);
+  else {
+    const rs = fs.existsSync(rf) ? fs.readFileSync(rf, 'utf8').replace(/\r\n/g, '\n') : '';
+    const sec = (rs.split(new RegExp('^## ' + rid.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*$', 'm'))[1] || '').split(/^## /m)[0];
+    if (!sec) fail('rubric', `"${rid}" is not in rubrics.md: a new rubric needs the user's approval first`);
+    else {
+      const st = (sec.match(/^Status:\s*(.+)$/m) || [, ''])[1]; if (!/^approved/i.test(st)) fail('rubric', `"${rid}" status is "${st}", not approved`);
+      const want = sec.split('\n').filter(l => /^\|/.test(l) && !/^\|\s*-/.test(l)).slice(1).map(l => l.split('|').map(c => c.trim())).map(c => [plain(c[1]).toLowerCase(), parseFloat(c[2]) / 100]);
+      const got = weights.map(([n, w]) => `${n} ${Math.round(w * 100)}%`).join(', '), exp = want.map(([n, w]) => `${n} ${Math.round(w * 100)}%`).join(', ');
+      const norm2 = s => s.replace(/\s*\([^)]*\)/g, '').trim();
+      if (want.length !== weights.length || want.some(([n, w], k) => Math.abs(w - weights[k][1]) > 1e-6 || norm2(n) !== norm2(weights[k][0]))) fail('rubric', `criteria and weights differ from rubrics.md "${rid}". ${from}: ${got}. Approved: ${exp}`);
+    }
+  }
+}
+
 // ---- length, read time
 const bodyWords = words(text.replace(/^\|.*$/gm, m => m));
-const wc = +fmv('word_count'); if (wc && Math.abs(wc - bodyWords) / bodyWords > 0.05) warn('word count', `frontmatter word_count ${wc}, lint counts about ${bodyWords} (recount)`);
+const wc = +fmv('word_count'); if (wc && Math.abs(wc - bodyWords) / bodyWords > 0.05) fail('word count', `frontmatter word_count ${wc}, lint counts about ${bodyWords}: set it to ${bodyWords}`);
 const rt = +((text.match(/(\d+) min read/) || [])[1]); const want = Math.round((wc || bodyWords) / 225);
 if (rt && Math.abs(rt - want) > 1) warn('read time', `${rt} min read, words ÷ 225 gives ${want}`);
 if (bodyWords > 3600) warn('length', `about ${bodyWords} words (target 3,000 to 3,400 under the 1.6 caps)`);
 
 // ---- the converter must accept it
-try {
+if (!LIST) try {
+  // Review and comparison pages are built by build-article-page.mjs, not the tools-list converter.
+  const tmp = path.join(os.tmpdir(), 'lint-' + process.pid + '.html');
+  execFileSync(process.execPath, [path.join(HERE, 'build-article-page.mjs'), file, tmp], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  fs.rmSync(tmp, { force: true });
+} catch (e) { fail('builder', String(e.stderr || e.message).split('\n').find(l => /^\s*\w*Error:/.test(l)) || 'build-article-page.mjs failed'); }
+else try {
   const tmp = path.join(os.tmpdir(), 'lint-' + process.pid + '.mjs');
   // Older pages take SSO / score breakdowns from their published page-content.mjs (the converter's base argument).
   const basePc = path.join(path.dirname(file), 'page-content.mjs');
   const err = execFileSync(process.execPath, [path.join(HERE, 'final-to-content.mjs'), file, tmp, new Date().toISOString().slice(0, 10), ...(fs.existsSync(basePc) ? [basePc] : [])], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   fs.rmSync(tmp, { force: true });
-} catch (e) { fail('converter', String(e.stderr || e.message).split('\n').find(l => /Error/.test(l)) || 'final-to-content.mjs failed'); }
+} catch (e) { fail('converter', String(e.stderr || e.message).split('\n').find(l => /^\s*\w*Error:/.test(l)) || 'final-to-content.mjs failed'); }
 
 // ---- report
 const out = [`# Lint: ${path.basename(file)} (${new Date().toLocaleString('sv-SE').slice(0, 16)})`, '',
