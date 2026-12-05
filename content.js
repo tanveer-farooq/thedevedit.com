@@ -295,7 +295,7 @@ export const LOGOS = {
   'Check Point Harmony Mobile': '/logos/check-point.png', Chroma: '/logos/chroma.png', 'Credo AI': '/logos/credo-ai.png', dbt: '/logos/dbt.png',
   DeepSource: '/logos/deepsource.svg', Detectify: '/logos/detectify.png', Doppler: '/logos/doppler.svg', Fathom: '/logos/fathom.png', Fivetran: '/logos/fivetran.png',
   Freshservice: '/logos/freshservice.png', Genymotion: '/logos/genymotion.png', 'Ghost Inspector': '/logos/ghost-inspector.png', GitGuardian: '/logos/gitguardian.png',
-  'gpt-oss': '/logos/openai.svg', 'Greenbone OpenVAS': '/logos/greenbone.png', Grok: '/logos/grok.png', HeadSpin: '/logos/headspin.png',
+  'gpt-oss': '/logos/openai.svg', 'Greenbone OpenVAS': '/logos/greenbone.png', Grok: '/logos/grok.png', 'Grok Build': '/logos/grok.png', 'Grok Build (formerly Cursor)': '/logos/grok.png', HeadSpin: '/logos/headspin.png',
   'Holistic AI': '/logos/holistic-ai.png', Huntress: '/logos/huntress.png', Infisical: '/logos/infisical.png', 'Ivanti Mobile Threat Defense': '/logos/ivanti.png',
   Jamf: '/logos/jamf.png', 'Jamf for Mobile': '/logos/jamf.png', Kandji: '/logos/kandji.svg', Katalon: '/logos/katalon.svg', 'Katalon Studio': '/logos/katalon.svg',
   'Katalon TestCloud': '/logos/katalon.svg', Kiro: '/logos/kiro.svg', Kobiton: '/logos/kobiton.png', 'llama.cpp': '/logos/llama-cpp.jpg',
