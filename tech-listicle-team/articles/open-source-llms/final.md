@@ -183,16 +183,16 @@ Mistral Small 3.2 is a 24B Apache 2.0 model from Mistral AI with image input and
   - **Vision input:** the card shows how to ["Leverage the vision capabilities"](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506) of the model.
   - **Fewer repetitions:** it ["produces less infinite generations or repetitive answers"](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506).
   - **Stated memory figure:** it needs about 55 GB of GPU RAM in bf16 or fp16.
-- **INTEGRATIONS:** vLLM (recommended) and Hugging Face Transformers, per the [Mistral Small 3.2 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506).
-- **PRICING:** As of Nov 2026, the weights are free to download under Apache 2.0; you pay only for your own hardware.
+- **INTEGRATIONS:** vLLM (recommended) and Hugging Face Transformers, per the [Mistral Small 3.2 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506), plus a 24B [Ollama library build](https://ollama.com/library/mistral-small3.2).
+- **PRICING:** As of Nov 2026, the weights are free to download under Apache 2.0; you pay only for hardware. Mistral's API [deprecated it](https://docs.mistral.ai/models/mistral-small-3-2-25-06) for Mistral Small 4 on April 30, 2026.
 - **PROS:**
   - Apache 2.0 with image input.
   - 15GB Ollama download.
   - Function calling examples on the card.
 - **CONS:**
   - Only one size, 24B.
+  - Deprecated on Mistral's API since April 30, 2026.
   - The card doesn't state a context length.
-  - The card doesn't state a thinking mode.
 - **SCORE BREAKDOWN:** License terms 10 · Capability evidence 6 · Size range and hardware 8 · Local footprint 10 · Availability 10
 
 `#4` `Ge`

@@ -340,11 +340,11 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "vLLM (recommended) and Hugging Face Transformers, per the [Mistral Small 3.2 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)."
+     "vLLM (recommended) and Hugging Face Transformers, per the [Mistral Small 3.2 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506), plus a 24B [Ollama library build](https://ollama.com/library/mistral-small3.2)."
     ],
     [
      "PRICING",
-     "As of Nov 2026, the weights are free to download under Apache 2.0; you pay only for your own hardware."
+     "As of Nov 2026, the weights are free to download under Apache 2.0; you pay only for hardware. Mistral's API [deprecated it](https://docs.mistral.ai/models/mistral-small-3-2-25-06) for Mistral Small 4 on April 30, 2026."
     ],
     [
      "PROS",
@@ -358,8 +358,8 @@ export default {
      "CONS",
      [
       "Only one size, 24B.",
-      "The card doesn't state a context length.",
-      "The card doesn't state a thinking mode."
+      "Deprecated on Mistral's API since April 30, 2026.",
+      "The card doesn't state a context length."
      ]
     ]
    ],
