@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best visual testing tools | TheDevEdit</title>
-<meta name="description" content="The best visual testing tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best visual testing tools for 2026, ranked from official docs on diffing, review, browsers, deployment, price and admin. Prices checked Dec 5, 2026.">
 <link rel="canonical" href="https://thedevedit.com/visual-testing-tools/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best visual testing tools for 2026",
-   "description": "The best visual testing tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
+   "@id": "https://thedevedit.com/visual-testing-tools/#article",
+   "headline": "The 7 best visual testing tools for 2026",
+   "description": "The 7 best visual testing tools for 2026, ranked from official docs on diffing, review, browsers, deployment, price and admin. Prices checked Dec 5, 2026.",
    "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/visual-testing-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/visual-testing-tools/#list",
+   "name": "The 7 best visual testing tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Percy",
+     "url": "https://thedevedit.com/visual-testing-tools/#tool-percy"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Argos",
+     "url": "https://thedevedit.com/visual-testing-tools/#tool-argos"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Chromatic",
+     "url": "https://thedevedit.com/visual-testing-tools/#tool-chromatic"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Happo",
+     "url": "https://thedevedit.com/visual-testing-tools/#tool-happo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Vizzly",
+     "url": "https://thedevedit.com/visual-testing-tools/#tool-vizzly"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Applitools Eyes",
+     "url": "https://thedevedit.com/visual-testing-tools/#tool-applitools-eyes"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Sauce Visual",
+     "url": "https://thedevedit.com/visual-testing-tools/#tool-sauce-visual"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/visual-testing-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there a free visual testing tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. As of Dec 2026, Percy, Chromatic and Argos each give 5,000 free screenshots or snapshots a month, and Vizzly's free plan allows 3 members. Happo, Applitools Eyes and Sauce Visual start with trials instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a visual testing tool if I already use Playwright?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not always. Playwright's toHaveScreenshot assertion generates reference screenshots on the first run, and you replace them by re-running with --update-snapshots. Hosted tools add a shared approval step and PR checks; our Playwright review covers the framework itself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between AI and pixel-based visual diffing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pixel-based tools compare each pixel with its baseline and use a color threshold to skip noise. AI-based tools, such as Applitools Eyes and Percy, use trained models to judge which changes a person would notice. Pixel diffs are easier to explain; AI diffs aim to cut false alarms from dynamic content."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do visual testing tools differ from regression testing tools?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Visual tools check how the UI looks; functional regression suites check that features still work. Most teams run both on the same pull requests. Our regression testing tools and automation testing tools lists cover the functional side."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Percy or Chromatic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pick Chromatic if your components already live in Storybook, since the Storybook team builds it. Pick Percy for page-level tests across many frameworks, or if your team already buys BrowserStack products. Both have free plans, so you can try each on one project."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from visual-testing-tools/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,229 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="testing" title="Best visual testing tools" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · TESTING &AMP; QA</span>
-      <h1>The best visual testing tools <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank visual testing tools against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best visual testing tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 visual testing tools compare screenshots of your UI against approved baselines, from free plans to enterprise platforms. We ranked them on one rubric from vendor docs and pricing pages; Playwright's built-in snapshots and sunsetting tools are left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 5, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>14 min</dd><dt>Prices checked</dt><dd>Dec 5, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best visual testing tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best visual testing tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-percy"><span class="mono">01</span>Percy</a><a class="toc-t" href="#tool-argos"><span class="mono">02</span>Argos</a><a class="toc-t" href="#tool-chromatic"><span class="mono">03</span>Chromatic</a><a class="toc-t" href="#tool-happo"><span class="mono">04</span>Happo</a><a class="toc-t" href="#tool-vizzly"><span class="mono">05</span>Vizzly</a><a class="toc-t" href="#tool-applitools-eyes"><span class="mono">06</span>Applitools Eyes</a><a class="toc-t" href="#tool-sauce-visual"><span class="mono">07</span>Sauce Visual</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Percy is the best visual testing tool for most teams: machine-learning diffs, a free plan with 5,000 screenshots a month, and enterprise options for SSO and audit logs. Pick Argos for a low-cost open-source start, or Chromatic if your components live in Storybook.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Pe</span></span><span class="pick-n">Percy</span></div><span class="pick-l">AI diffs, free plan, enterprise admin controls.</span>
+            <div class="pick-a"><a class="btn" href="https://www.browserstack.com/percy" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-percy">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FOR STORYBOOK</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Ch</span></span><span class="pick-n">Chromatic</span></div><span class="pick-l">Built by the Storybook team; tests in four browsers.</span>
+            <div class="pick-a"><a class="btn" href="https://www.chromatic.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-chromatic">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FOR ON-PREMISES</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Ha</span></span><span class="pick-n">Happo</span></div><span class="pick-l">Runs on-premises; four browsers on every plan.</span>
+            <div class="pick-a"><a class="btn" href="https://happo.io/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-happo">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best visual testing tools compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best visual testing tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Percy"></span>
+                <a class="tdt-tool" href="#tool-percy"><span class="n">01</span><span class="lg"><span class="lg-ini">Pe</span></span><span class="tdt-name"><b>Percy</b><small>Most teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Desktop $199/mo billed annually</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.browserstack.com/percy" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Argos"></span>
+                <a class="tdt-tool" href="#tool-argos"><span class="n">02</span><span class="lg"><span class="lg-ini">Ar</span></span><span class="tdt-name"><b>Argos</b><small>Open-source teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Pro from $100/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (MIT-licensed code)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://argos-ci.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Chromatic"></span>
+                <a class="tdt-tool" href="#tool-chromatic"><span class="n">03</span><span class="lg"><span class="lg-ini">Ch</span></span><span class="tdt-name"><b>Chromatic</b><small>Storybook teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Starter $179/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.chromatic.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare Happo"></span>
+                <a class="tdt-tool" href="#tool-happo"><span class="n">04</span><span class="lg"><span class="lg-ini">Ha</span></span><span class="tdt-name"><b>Happo</b><small>On-premises installs</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$4 per 1,000 snapshots; Team $199/mo</b><span class="nofree">14-day free period</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud + on-premises</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://happo.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare Vizzly"></span>
+                <a class="tdt-tool" href="#tool-vizzly"><span class="n">05</span><span class="lg"><span class="lg-ini">Vz</span></span><span class="tdt-name"><b>Vizzly</b><small>Per-seat pricing</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Starter $12/user/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud + local TDD mode</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://vizzly.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Applitools Eyes"></span>
+                <a class="tdt-tool" href="#tool-applitools-eyes"><span class="n">06</span><span class="lg"><span class="lg-ini">Ap</span></span><span class="tdt-name"><b>Applitools Eyes</b><small>Visual AI at scale</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Starter $667/mo paid annually</b><span class="nofree">Free trial</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, private cloud, on-premises</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://applitools.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Sauce Visual"></span>
+                <a class="tdt-tool" href="#tool-sauce-visual"><span class="n">07</span><span class="lg"><span class="lg-ini">Sa</span></span><span class="tdt-name"><b>Sauce Visual</b><small>Sauce Labs users</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>From $39/mo billed annually (live testing only); automated from $59/mo billed annually</b><span class="nofree">Free trial</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://docs.saucelabs.com/visual-testing/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, in USD. Percy Desktop and Applitools Starter are shown billed annually; Chromatic, Argos and Vizzly list monthly prices, Happo takes 10% off yearly, and Sauce Labs offers both.</span><span><strong>How we rank:</strong> we compare visual testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best visual testing tools, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best visual testing tools, reviewed</h2><div>
+        <article id="tool-percy" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Pe</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Percy</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Percy is BrowserStack's visual testing and review platform, with machine-learning diffs and a free plan of 5,000 screenshots a month.</p><a class="btn" href="https://www.browserstack.com/percy" target="_blank" rel="sponsored noopener">Visit Percy <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Percy's <a href="https://www.browserstack.com/pricing?product=percy" target="_blank" rel="noopener">pricing page</a> says &quot;Percy uses computer vision and machine learning for visual diffs.&quot; Teams leaving BrowserStack's wider platform can see our <a href="/browserstack-alternatives/">BrowserStack alternatives</a>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric: it covers all seven visual testing elements we check and every admin control, from SSO to audit logs. Its regions<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup> rules (Ignore, Layout, Intelli Ignore, Standard) &quot;Cut review time by ignoring non-critical visual differences like timestamps or ads.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want a free start and a path to enterprise SSO, role-based access and audit logs without switching tools.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Visual AI:</strong> can &quot;Suppress minor text and layout changes caused by new elements with Visual AI&quot; (Percy<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup>).</li><li><strong>Responsive testing:</strong> &quot;Resize screen to customizable widths before taking a snapshot,&quot; per the pricing page.</li><li><strong>Visual Review Agent:</strong> on Desktop plans, it highlights &quot;only the meaningful visual changes&quot; for reviewers.</li><li><strong>SCM statuses:</strong> Percy can &quot;post status updates to Bitbucket Cloud repositories&quot; (<a href="https://www.browserstack.com/docs/percy/integrations/source-control/bitbucket-cloud" target="_blank" rel="noopener">Bitbucket docs</a>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Storybook, Cypress, Playwright, Puppeteer, Bitbucket Cloud and Azure DevOps, per Percy's SDK docs<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Free is $0 for 5,000 screenshots a month; Desktop is $199 a month billed annually for 10,000, then $0.036 per screenshot.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Free plan includes unlimited users and cross-browser support.</li><li>BrowserStack is SOC2 Type 2 compliant, per its security page<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup>.</li><li>BrowserStack's organization audit log keeps up to 180 days of activity.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>RBAC<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup> &quot;is available only on paid plans of Percy.&quot;</li><li>Single sign-on comes only with the Enterprise add-on.</li><li>Desktop's $199 monthly rate is billed annually.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-argos" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ar</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best open source</span></span><h3>Argos</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Argos is an open-source visual testing platform run as a managed cloud service, with a free Hobby plan of 5,000 screenshots a month.</p><a class="btn" href="https://argos-ci.com/" target="_blank" rel="sponsored noopener">Visit Argos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">The <a href="https://argos-ci.com/docs/overview.md" target="_blank" rel="noopener">overview docs</a> say &quot;Argos is open source&quot; under the MIT license, and that &quot;Self-hosting is not officially supported or documented.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric, covering all seven visual testing elements we check, with a free plan and paid plans from $100 a month. Argos measures each change<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup> &quot;the way the eye perceives it,&quot; yet calls its method &quot;not AI-based visual comparison.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Small teams and open-source maintainers who want a free start, clear per-screenshot rates and readable diff rules.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>ARIA snapshots:</strong> Playwright captures can &quot;catch regressions invisible in pixels,&quot; per the same docs.</li><li><strong>Summary checks:</strong> one commit status that &quot;combines the result of all Argos builds on a commit&quot; (<a href="https://argos-ci.com/docs/learn/review-workflow/summary-checks.md" target="_blank" rel="noopener">docs</a>).</li><li><strong>Responsive viewports:</strong> &quot;capture the same page at multiple breakpoints with a single test&quot; (guide<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup>).</li><li><strong>Several browsers:</strong> Storybook runs in Chromium, Firefox or WebKit; each browser &quot;gets its own Argos build and baseline&quot; (reference<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Playwright, Cypress, Storybook, Vitest, GitLab, Slack and Microsoft Teams, per Argos's docs<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Hobby<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup> is $0 for up to 5,000 screenshots; Pro starts at $100 a month with 35,000, then $0.004 each.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Hobby allows commercial work and private repositories.</li><li>SOC 2 Type II<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup> compliant, audited by Prescient Security.</li><li>Storybook screenshots cost $0.0015 each beyond the allowance.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Hobby belongs to one person; team review needs Pro.</li><li>SAML SSO and SCIM cost $200 a month on Pro.</li><li>Argos says &quot;There is no data residency option&quot; for stored data.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-chromatic" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ch</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for Storybook</span></span><h3>Chromatic</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Chromatic is a cloud visual testing service from the Storybook team, covering stories plus Playwright, Cypress and Vitest tests.</p><a class="btn" href="https://www.chromatic.com/" target="_blank" rel="sponsored noopener">Visit Chromatic <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">The <a href="https://www.chromatic.com/docs/visual" target="_blank" rel="noopener">visual testing docs</a> say snapshots are captured &quot;within a cloud browser environment&quot; and that &quot;Chromatic is built and maintained by the team behind Storybook.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric: it matches Percy on visual testing but trails it on admin controls, and trails Argos on entry price. Its threshold docs<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup> explain the diff: &quot;It measures the color distance in a 3D color space (YIQ).&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Frontend and design-system teams who write Storybook stories and want visual, interaction and accessibility checks in one service.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>TurboSnap:</strong> &quot;tracks file changes to determine which tests are affected&quot; (pricing<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup>), then snapshots only those.</li><li><strong>Four browsers:</strong> Chrome, Firefox, Safari and Edge, enabled per project from the Manage screen.</li><li><strong>Ignore elements:</strong> add the <code>.chromatic-ignore</code> class to skip an element's pixels when diffing.</li><li><strong>PR checks:</strong> &quot;Chromatic provides status checks directly on your pull requests&quot; (<a href="https://www.chromatic.com/docs/mandatory-pr-checks" target="_blank" rel="noopener">PR checks</a>).</li><li><strong>Review:</strong> reviewers &quot;approve or reject the change&quot; for each snapshot (quickstart<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Storybook, Playwright, Cypress, Vitest, React Native, GitLab, Bitbucket and Azure DevOps, per Chromatic's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Free is $0 for 5,000 snapshots on Chrome; Starter is $179 a month for 35,000, then $0.008 per snapshot.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Starter adds Safari, Firefox and Edge testing.</li><li>Builds and snapshots are kept at least 12 months.</li><li>SOC 2 Type 2 compliant, per Chromatic's security page.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>&quot;Single Sign-On (SSO) is available on the Enterprise plan&quot; (SSO docs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup>).</li><li>The Free plan tests in Chrome only.</li><li>Self-serve plans bill monthly; annual billing needs Enterprise.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-happo" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ha</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best for on-premises</span></span><h3>Happo</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Happo is a screenshot testing service that renders UI in Chrome, Firefox, Safari and Edge on every plan, including pay as you go.</p><a class="btn" href="https://happo.io/" target="_blank" rel="sponsored noopener">Visit Happo <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric, and is the only tool here at the top of visual testing, deployment and pricing clarity together. Happo's <a href="https://happo.io/blog/total-control-and-security-with-happo-on-premise-solutions" target="_blank" rel="noopener">on-premise offer</a> is &quot;a full bundle including workers, web server, comparison engine, and database, installed within your own infrastructure.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that need visual tests inside their own network, or want to pay only for the snapshots they take.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Perceptual diffing:</strong> the default algorithm &quot;computes the perceptual color difference between pixels&quot; (threshold docs<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup>).</li><li><strong>Per-diff review:</strong> accept or reject each diff; one decision covers a group of identical changes.</li><li><strong>Budgets:</strong> set a spending cap per period, and runs pause when you reach it.</li><li><strong>Ignore content:</strong> a <code>hideBehavior</code> setting of &quot;ignore&quot; keeps an element visible but out of the comparison.</li><li><strong>PR status:</strong> after comparing, the CLI can &quot;post back a status to the commit/PR&quot; (CI docs<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Storybook, Playwright, Cypress, Vitest, GitLab CI, Azure DevOps and Bitbucket Pipelines, per Happo's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, pay as you go is $4 per 1,000 snapshots with no monthly fee; Team is $199 a month for 66,000, 10% off yearly.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Unlimited users and concurrent runs on every plan.</li><li>Overage stays at your own plan's per-1,000 rate.</li><li>Data is &quot;encrypted in transit and at rest,&quot; per its <a href="https://happo.io/security" target="_blank" rel="noopener">security policy</a>.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>iOS Safari<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup> is on &quot;Happo's earlier plans only&quot;.</li><li>SAML single sign-on starts at the $599-a-month Pro plan.</li><li>Free use is a 14-day calibration period, not a free plan.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-vizzly" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Vz</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best per-seat pricing</span></span><h3>Vizzly</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Vizzly is a visual regression testing service priced per team member, with a local TDD mode and cloud review of screenshot changes.</p><a class="btn" href="https://vizzly.dev/" target="_blank" rel="sponsored noopener">Visit Vizzly <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Vizzly is made by Stubborn Mule Software LLC, and its CLI reached v0.40.0 on November 6, 2026, per the release history<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric. It ties for the top on deployment and entry access, but trails on admin and compliance. The pricing page<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup> says &quot;You pay per team member, not per screenshot.&quot;</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Small product teams and open-source projects that capture many screenshots and want a predictable per-seat bill.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>TDD mode:</strong> &quot;Use TDD mode to check UI changes against local baselines&quot; (<a href="https://docs.vizzly.dev/features/local-development/" target="_blank" rel="noopener">local docs</a>).</li><li><strong>Perceptual threshold:</strong> &quot;Vizzly uses a CIEDE2000 Delta E threshold for color differences&quot; (settings<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>).</li><li><strong>PR checks:</strong> &quot;It also posts check results on commits and pull requests&quot; (docs<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup>).</li><li><strong>Per-browser baselines:</strong> Vizzly matches baselines by &quot;the screenshot name, captured image width, and browser&quot; (settings<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>).</li><li><strong>Agent access:</strong> coding agents read the same baselines, comments and review decisions through MCP or the CLI.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Vitest, Storybook, static sites, Ruby, Swift and Ember SDKs, per Vizzly's docs<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Free is $0 for 3 members and 1 private project; Starter is $12 per user a month; Team is $21.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>A free plan covers public open-source projects.</li><li>Local runs need no account, per the Vizzly homepage.</li><li><code>vizzly run --wait</code> fails the CI job on failed comparisons.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>The Free plan keeps history for 30 days.</li><li>SSO domain auto-join is an Enterprise feature.</li><li>Storage caps apply: 10GB on Free, 75GB on Starter.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-applitools-eyes" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ap</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best for Visual AI</span></span><h3>Applitools Eyes</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Applitools Eyes is a Visual AI testing tool that compares checkpoints by match level and renders them across browsers on its Ultrafast Grid.</p><a class="btn" href="https://applitools.com/" target="_blank" rel="sponsored noopener">Visit Applitools Eyes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric: it ties for the top on visual testing and deployment, but entry price pulls it down. Its <a href="https://applitools.com/platform-pricing/" target="_blank" rel="noopener">pricing page</a> lists &quot;Custom on-premises deployment&quot; as an Enterprise add-on, and Enterprise includes SSO.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>QA and digital teams in regulated industries that need Visual AI, private cloud or on-premises hosting, and an annual contract.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Match levels:</strong> Strict, Layout, Ignore Colors and Dynamic, applied to a whole checkpoint or a region.</li><li><strong>Ignore regions:</strong> &quot;Ignore regions will prevent Visual AI comparison from occurring in the specified section&quot; (docs<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup>).</li><li><strong>Ultrafast Grid:</strong> tests run &quot;across multiple browsers and devices in seconds&quot; (UFG docs<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup>).</li><li><strong>Bitbucket status:</strong> the pull request panel shows &quot;the latest visual UI test results&quot; (Bitbucket docs<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Selenium, Cypress, Playwright, Appium, Storybook, GitLab and Jira, per Applitools' llms.txt<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup> overview.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Starter is $667 a month, paid annually, for 100,000 component or 1,000 page checkpoints; higher tiers are quoted.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Unlimited users on every listed plan.</li><li>ISO 27001 certified and SOC 2 Type II compliant.</li><li>Private Cloud adds customizable data retention policies.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Starter costs more than three times Percy's Desktop plan.</li><li>Access starts with a free trial rather than a free plan.</li><li>Professional's SSO needs the unpriced &quot;Private cloud &amp; SSO&quot; add-on.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-sauce-visual" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Sa</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best for Sauce Labs users</span></span><h3>Sauce Visual</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Sauce Visual is the visual testing product inside Sauce Labs plans, with 500 snapshots a month included and reviews in the Sauce UI.</p><a class="btn" href="https://docs.saucelabs.com/visual-testing/" target="_blank" rel="sponsored noopener">Visit Sauce Visual <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric: admin and compliance are strong, but its <a href="https://docs.saucelabs.com/visual-testing/faq/" target="_blank" rel="noopener">FAQ</a> says diffing is &quot;Pixel-based by default.&quot; With DOM capture on, selective diffing<sup class="cite"><a href="#src-28" aria-label="Source 28">[28]</a></sup> can ignore only certain change types, such as content, position or style.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams already running Selenium or Cypress suites on Sauce Labs who want visual checks on the same account.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Review workflow:</strong> &quot;responsible for approving or rejecting detected changes between a snapshot and a baseline&quot; (overview<sup class="cite"><a href="#src-29" aria-label="Source 29">[29]</a></sup>).</li><li><strong>Ignore regions:</strong> set &quot;by specifying the locator of a Web Element or by setting the coordinates of a rectangle&quot;.</li><li><strong>Cross-browser baselines:</strong> overrides let you &quot;test visual snapshots across devices, operating systems, and browsers&quot; (docs<sup class="cite"><a href="#src-30" aria-label="Source 30">[30]</a></sup>).</li><li><strong>Storybook:</strong> tests &quot;are run in a headless browser on your local machine or CI pipeline&quot; (Storybook docs<sup class="cite"><a href="#src-31" aria-label="Source 31">[31]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Cypress, Nightwatch, Java, C#/.Net, Python, Robot Framework and Storybook, per the Sauce Visual docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, live-only <a href="https://saucelabs.com/pricing" target="_blank" rel="noopener">plans</a> start at $39 a month billed annually; automated, $59 a month billed annually ($79 month-to-month). Sauce Visual's 10,000-snapshot monthly upgrade costs $79.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>The pricing page lists SOC 2 Type II and ISO 27001.</li><li>SAML SSO supports IdP- and SP-initiated sign-in.</li><li>Every plan includes unlimited users and testing minutes.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SAML SSO<sup class="cite"><a href="#src-32" aria-label="Source 32">[32]</a></sup> &quot;is available to invoiced accounts&quot;.</li><li>Self-serve plans include 500 Visual snapshots a month; Enterprise is unlimited.</li><li>Admins can edit user roles on Enterprise plans only.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about visual testing tools</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best visual testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there a free visual testing tool?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. As of Dec 2026, Percy, Chromatic and Argos each give 5,000 free screenshots or snapshots a month, and Vizzly's free plan allows 3 members. Happo, Applitools Eyes and Sauce Visual start with trials instead.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free visual testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Do I need a visual testing tool if I already use Playwright?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Not always. Playwright's <a href="https://playwright.dev/docs/test-snapshots" target="_blank" rel="noopener">toHaveScreenshot</a> assertion generates reference screenshots on the first run, and you replace them by re-running with <code>--update-snapshots</code>. Hosted tools add a shared approval step and PR checks; our <a href="/playwright-review/">Playwright review</a> covers the framework itself.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank visual testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What is the difference between AI and pixel-based visual diffing?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Pixel-based tools compare each pixel with its baseline and use a color threshold to skip noise. AI-based tools, such as Applitools Eyes and Percy, use trained models to judge which changes a person would notice. Pixel diffs are easier to explain; AI diffs aim to cut false alarms from dynamic content.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>How do visual testing tools differ from regression testing tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Visual tools check how the UI looks; functional regression suites check that features still work. Most teams run both on the same pull requests. Our <a href="/regression-testing-tools/">regression testing tools</a> and <a href="/automation-testing-tools/">automation testing tools</a> lists cover the functional side.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Percy or Chromatic?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Pick Chromatic if your components already live in Storybook, since the Storybook team builds it. Pick Percy for page-level tests across many frameworks, or if your team already buys BrowserStack products. Both have free plans, so you can try each on one project.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://www.browserstack.com/docs/percy/set-regions/overview" target="_blank" rel="noopener">browserstack.com/docs/percy/set-regions/overview</a></li>
+          <li id="src-2"><a href="https://www.browserstack.com/percy" target="_blank" rel="noopener">browserstack.com/percy</a></li>
+          <li id="src-3"><a href="https://www.browserstack.com/docs/percy/integrate/overview" target="_blank" rel="noopener">browserstack.com/docs/percy/integrate/overview</a></li>
+          <li id="src-4"><a href="https://www.browserstack.com/security" target="_blank" rel="noopener">browserstack.com/security</a></li>
+          <li id="src-5"><a href="https://www.browserstack.com/docs/percy/advanced/role-based-access-control" target="_blank" rel="noopener">browserstack.com/docs/percy/advanced/role-based-access-control</a></li>
+          <li id="src-6"><a href="https://argos-ci.com/docs/learn/platform-fundamentals/how-argos-detects-visual-differences.md" target="_blank" rel="noopener">argos-ci.com/docs/learn/platform-fundamentals/how-argos-detects-visua…</a></li>
+          <li id="src-7"><a href="https://argos-ci.com/docs/learn/how-to-guides/visual-coverage/responsive-viewports.md" target="_blank" rel="noopener">argos-ci.com/docs/learn/how-to-guides/visual-coverage/responsive-view…</a></li>
+          <li id="src-8"><a href="https://argos-ci.com/docs/reference/storybook.md" target="_blank" rel="noopener">argos-ci.com/docs/reference/storybook.md</a></li>
+          <li id="src-9"><a href="https://argos-ci.com/docs/llms.txt" target="_blank" rel="noopener">argos-ci.com/docs/llms.txt</a></li>
+          <li id="src-10"><a href="https://argos-ci.com/pricing" target="_blank" rel="noopener">argos-ci.com/pricing</a></li>
+          <li id="src-11"><a href="https://argos-ci.com/docs/learn/required-sign-in-method/security-and-compliance.md" target="_blank" rel="noopener">argos-ci.com/docs/learn/required-sign-in-method/security-and-complian…</a></li>
+          <li id="src-12"><a href="https://www.chromatic.com/docs/threshold" target="_blank" rel="noopener">chromatic.com/docs/threshold</a></li>
+          <li id="src-13"><a href="https://www.chromatic.com/pricing" target="_blank" rel="noopener">chromatic.com/pricing</a></li>
+          <li id="src-14"><a href="https://www.chromatic.com/docs/quickstart" target="_blank" rel="noopener">chromatic.com/docs/quickstart</a></li>
+          <li id="src-15"><a href="https://www.chromatic.com/docs/access/sso" target="_blank" rel="noopener">chromatic.com/docs/access/sso</a></li>
+          <li id="src-16"><a href="https://docs.happo.io/docs/compare-threshold" target="_blank" rel="noopener">docs.happo.io/docs/compare-threshold</a></li>
+          <li id="src-17"><a href="https://docs.happo.io/docs/continuous-integration" target="_blank" rel="noopener">docs.happo.io/docs/continuous-integration</a></li>
+          <li id="src-18"><a href="https://docs.happo.io/docs/browsers" target="_blank" rel="noopener">docs.happo.io/docs/browsers</a></li>
+          <li id="src-19"><a href="https://docs.vizzly.dev/integration/cli/release-history/" target="_blank" rel="noopener">docs.vizzly.dev/integration/cli/release-history</a></li>
+          <li id="src-20"><a href="https://vizzly.dev/pricing" target="_blank" rel="noopener">vizzly.dev/pricing</a></li>
+          <li id="src-21"><a href="https://docs.vizzly.dev/features/visual-testing/" target="_blank" rel="noopener">docs.vizzly.dev/features/visual-testing</a></li>
+          <li id="src-22"><a href="https://docs.vizzly.dev/features/github-integration/" target="_blank" rel="noopener">docs.vizzly.dev/features/github-integration</a></li>
+          <li id="src-23"><a href="https://docs.vizzly.dev/" target="_blank" rel="noopener">docs.vizzly.dev</a></li>
+          <li id="src-24"><a href="https://applitools.com/docs/eyes/concepts/working-with-eyes/match-levels" target="_blank" rel="noopener">applitools.com/docs/eyes/concepts/working-with-eyes/match-levels</a></li>
+          <li id="src-25"><a href="https://applitools.com/docs/eyes/concepts/test-execution/ultrafast-grid" target="_blank" rel="noopener">applitools.com/docs/eyes/concepts/test-execution/ultrafast-grid</a></li>
+          <li id="src-26"><a href="https://applitools.com/docs/eyes/integrations/source-control/bitbucket" target="_blank" rel="noopener">applitools.com/docs/eyes/integrations/source-control/bitbucket</a></li>
+          <li id="src-27"><a href="https://applitools.com/llms.txt" target="_blank" rel="noopener">applitools.com/llms.txt</a></li>
+          <li id="src-28"><a href="https://docs.saucelabs.com/visual-testing/selective-diffing/" target="_blank" rel="noopener">docs.saucelabs.com/visual-testing/selective-diffing</a></li>
+          <li id="src-29"><a href="https://docs.saucelabs.com/visual-testing/" target="_blank" rel="noopener">docs.saucelabs.com/visual-testing</a></li>
+          <li id="src-30"><a href="https://docs.saucelabs.com/visual-testing/workflows/cross-browser-os/" target="_blank" rel="noopener">docs.saucelabs.com/visual-testing/workflows/cross-browser-os</a></li>
+          <li id="src-31"><a href="https://docs.saucelabs.com/visual-testing/integrations/storybook/" target="_blank" rel="noopener">docs.saucelabs.com/visual-testing/integrations/storybook</a></li>
+          <li id="src-32"><a href="https://docs.saucelabs.com/basics/sso/setting-up-sso/" target="_blank" rel="noopener">docs.saucelabs.com/basics/sso/setting-up-sso</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a testing tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built a visual testing tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="#">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +612,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Percy","bestFor":"Most teams","price":"Free; Desktop $199/mo billed annually","freeTier":true,"freeLabel":"Yes","deployment":"Cloud","sso":true,"priceSort":0,"site":"https://www.browserstack.com/percy"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Argos","bestFor":"Open-source teams","price":"Free; Pro from $100/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud (MIT-licensed code)","sso":false,"priceSort":0,"site":"https://argos-ci.com/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Chromatic","bestFor":"Storybook teams","price":"Free; Starter $179/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud","sso":true,"priceSort":0,"site":"https://www.chromatic.com/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"Happo","bestFor":"On-premises installs","price":"$4 per 1,000 snapshots; Team $199/mo","freeTier":false,"freeLabel":"14-day free period","deployment":"Cloud + on-premises","sso":false,"priceSort":4,"site":"https://happo.io/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"Vizzly","bestFor":"Per-seat pricing","price":"Free; Starter $12/user/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud + local TDD mode","sso":true,"priceSort":0,"site":"https://vizzly.dev/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Applitools Eyes","bestFor":"Visual AI at scale","price":"Starter $667/mo paid annually","freeTier":false,"freeLabel":"Free trial","deployment":"Cloud, private cloud, on-premises","sso":true,"priceSort":667,"site":"https://applitools.com/"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Sauce Visual","bestFor":"Sauce Labs users","price":"From $39/mo billed annually (live testing only); automated from $59/mo billed annually","freeTier":false,"freeLabel":"Free trial","deployment":"Cloud","sso":true,"priceSort":39,"site":"https://docs.saucelabs.com/visual-testing/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>

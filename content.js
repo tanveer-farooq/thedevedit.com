@@ -200,7 +200,7 @@ const LIVE = {
   '/git-clients/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/api-testing-tools/': { summary: '7 API testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/performance-testing-tools/': { summary: '7 performance testing tools ranked from official docs and pricing.', date: 'Dec 05' },
-  '/visual-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/visual-testing-tools/': { summary: '7 visual testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/mobile-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/regression-testing-tools/': { summary: '7 regression testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/testing-tools-for-python/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
