@@ -191,7 +191,7 @@ const LIVE = {
   '/okta-alternatives/': { summary: 'Alternatives scored from official docs and pricing.', date: 'Nov 15' },
   '/browserstack-alternatives/': { summary: '7 BrowserStack alternatives scored from official docs.', date: 'Dec 5' },
   // Placeholder tools lists: live pages in the Cards layout, content coming soon. No picks until the list is written.
-  '/ai-agent-builders/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/ai-agent-builders/': { summary: '7 AI agent builders ranked from official docs and pricing.', date: 'Dec 05' },
   '/code-editors/': { summary: '7 code editors ranked from official docs and pricing.', date: 'Dec 05' },
   '/android-emulators/': { summary: '7 Android emulators ranked from official docs and pricing.', date: 'Dec 05' },
   '/terminal-emulators/': { summary: '7 terminal emulators ranked from official docs and pricing.', date: 'Dec 05' },

@@ -1,0 +1,50 @@
+--- draft-v2.md	2026-12-05 17:45:06.345261600 +0530
++++ draft.md	2026-12-05 17:45:40.103604400 +0530
+@@ -20,9 +20,9 @@
+ target_audience: "(proposed) ops, support, product and IT teams at B2B companies who build AI agents in a visual or low-code builder"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 3170
++word_count: 3180
+ read_time: "14 min"
+-revision: 1
++revision: 2
+ author: Sameer Misger
+ research: research.md
+ jump_to_tool:
+@@ -97,7 +97,7 @@
+ | #4 `CS` Microsoft Copilot Studio | Microsoft 365 orgs | $200/mo per 25,000 Copilot Credits | Free trial | Cloud | Yes (Microsoft Entra ID) | 8.7 | [Visit ↗](https://www.microsoft.com/en-us/copilot/pricing/copilot-studio) |
+ | #5 `Gl` Gumloop | Business teams | Pro $37/mo | 14-day trial | Cloud; your own cloud (VPC) on Enterprise | Yes (Enterprise) | 8.6 | [Visit ↗](https://www.gumloop.com/) |
+ | #6 `Vf` Voiceflow | Chat and voice agents | Plan prices shown in the app | Yes (one-time credits) | Cloud; private or your own cloud | Yes (Enterprise) | 8.5 | [Visit ↗](https://www.voiceflow.com/) |
+-| #7 `Bp` Botpress | Support chatbots | Plus $150/mo (annual) | Yes (100 conversations) | Cloud | Not on pricing page | 8.2 | [Visit ↗](https://botpress.com/) |
++| #7 `Bp` Botpress | Support chatbots | Plus $150/mo (annual) | Yes (100 conversations) | Cloud | Not on pricing page | 8.5 | [Visit ↗](https://botpress.com/) |
+ 
+ Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or billing docs, in USD except n8n (EUR). Dify, n8n and Botpress prices shown are annual billing; model usage, credits or overages can bill on top.
+ 
+@@ -309,7 +309,7 @@
+ 
+ ### Botpress
+ 
+-**Best for support chatbots** · **8.2 /10** · [Visit Botpress ↗](https://botpress.com/)
++**Best for support chatbots** · **8.5 /10** · [Visit Botpress ↗](https://botpress.com/)
+ 
+ Botpress is a visual AI agent builder for customer support, priced by conversation with a free plan and three paid tiers.
+ 
+@@ -319,7 +319,7 @@
+ 
+ Botpress has sunset its self-hosted versions: the [v12 page](https://botpress.com/docs/studio/guides/advanced/v12.md) says they are "no longer available for purchase, download, or new deployments."
+ 
+-- **WHY WE PICKED IT:** It ranks #7 of 7 on our rubric, held back by building blocks. It is strongest on free start, with a $0 plan that includes 100 hosted conversations.
++- **WHY WE PICKED IT:** It ranks #7 of 7 on our rubric: it ties Voiceflow overall and on governance, and Voiceflow's stronger building blocks break the tie. It is strongest on free start, with a $0 plan that includes 100 hosted conversations.
+ - **WHO IT'S FOR:** Support teams that want a website or WhatsApp agent with human hand-off, priced per conversation rather than per seat.
+ - **STANDOUT FEATURES:**
+   - **Autonomous Node:** uses "a Large Language Model (LLM) to decide when to execute tools" ([node docs](https://botpress.com/docs/studio/concepts/nodes/autonomous-node.md)).
+@@ -336,7 +336,7 @@
+   - Extra Plus conversations come in "packs of 100 for $65" ([pricing](https://botpress.com/pricing)).
+   - The HITL Agent "is no longer available to new accounts" ([HITL docs](https://botpress.com/docs/studio/concepts/agents/hitl-agent.md)).
+   - Enterprise pricing is custom, through sales.
+-- **SCORE BREAKDOWN:** Building blocks 7 · Openness 8 · Governance 8 · Free start 10 · Pricing transparency 9
++- **SCORE BREAKDOWN:** Building blocks 8 · Openness 8 · Governance 8 · Free start 10 · Pricing transparency 9
+ 
+ <!-- 1.5 -->
+ 
