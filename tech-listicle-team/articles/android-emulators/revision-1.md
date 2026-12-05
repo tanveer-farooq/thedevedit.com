@@ -1,0 +1,12 @@
+# Revision 1 (response to audit-1-a.md, audit-1-b.md, audit-1-c.md)
+Only instructions applied partly or not as written. Everything else is applied in full (see diff against draft-v1.md).
+
+| Instruction | Action taken | Status | Evidence or reason |
+|---|---|---|---|
+| audit-1-c R1: move LDPlayer to #5, Appetize to #6 | LDPlayer's score set to 8.2 (Security and maintenance 7, L10, L11), but it stays #6 | partly | The lead's ruling 1 also credits Appetize's release point (audit-1-b R1), so Appetize moves to 8.40. Recomputing all findings together gives Appetize 8.40 > LDPlayer 8.20, so the order is unchanged. LDPlayer's WHY line uses the audit's wording with "#6". |
+| audit-1-a R1: credit MEmu's device profiles and rotation | Not credited; Emulation capability stays 8; nothing about it on the page | not done | Lead ruling 2: the evidence is a 2020 blog post (more than 2 years old). The current /business page has only the heading "Customize the device profiles", with no screen-size or Android-version detail. Under the same rule, Appetize's 2-year-old mock-location page was replaced by the SDK session reference (updated 1 month ago, P14). |
+| audit-1-c R2 and R4: SSO cells "No (no SSO listed)" and "No (consumer LD Premium only)" | Set to "No" | partly | Lead ruling 6 and audit-1-a R2 set "No" for every tool except Genymotion ("No SSO listed") and Appetize ("Yes (Enterprise)"). |
+| audit-1-c R2: MEmu score 7.6 | Applied: 8 · 6 · 8 · 9 · 7 = 7.60 | done | Lead ruling 3. |
+| audit-1-c R9: add a new MEmu con about ad networks | Added, replacing "Its homepage and downloads target Windows PCs." | partly | Cons are capped at 3 bullets. The Windows point is already in WHY WE PICKED IT ("built for Windows") and in the table. |
+| audit-1-b R3, audit-1-c R6, the R1 optional pro, R9 con: exact bullet wording | Shortened to fit the 12-word cap for Pros and Cons (page-structures 1.4): "Plans bill every 30, 90 or 365 days; cancel anytime.", "LDPlayer 9 and 14 instance 0 both claim ADB port 5555.", "[Version history] lists six LDPlayer 14 builds, Oct 10 to Nov 26.", "Its privacy policy lists ad networks among data recipients." | partly | The facts and sources are unchanged; lint fails bullets over 12 words. |
+| audit-1-c R7: "The homepage still labels LDPlayer 14 'Beta'." | Applied. "beta" also removed from the LDPlayer card lead to avoid saying it twice | done | Homepage "LDPlayer 14 Beta" (L1b). |

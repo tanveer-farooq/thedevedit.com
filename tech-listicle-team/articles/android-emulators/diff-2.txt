@@ -1,0 +1,228 @@
+--- android-emulators/draft-v1.md	2026-12-05 17:23:10.164324700 +0530
++++ android-emulators/draft.md	2026-12-05 17:25:55.124184300 +0530
+@@ -20,9 +20,9 @@
+ target_audience: "(proposed) developers, QA engineers and IT teams choosing an Android emulator for app development, testing or running Android apps on a desktop"
+ last_updated: 2026-12-05
+ item_count: 7
+-word_count: 3130
++word_count: 3205
+ read_time: "14 min"
+-revision: 0
++revision: 1
+ author: Sameer Misger
+ research: research.md
+ jump_to_tool:
+@@ -91,16 +91,18 @@
+ 
+ | TOOL | BEST FOR | PRICING (as of Dec 2026) | FREE TIER | DEPLOYMENT | BUSINESS PLAN WITH SSO | SCORE (INTERNAL) | |
+ |---|---|---|---|---|---|---|---|
+-| #1 `Ae` Android Emulator | App developers | Free with Android Studio | Yes (free licence) | Desktop (Windows, macOS, Linux, ChromeOS) | No paid plan | 9.8 | [Visit ↗](https://developer.android.com/studio/run/emulator) |
+-| #2 `Gm` Genymotion | QA and CI teams | Indie $239.99/yr per computer; SaaS $0.06/min | Yes (personal use only) | Desktop + cloud (SaaS, PaaS, self-hosted) | Business licence | 9.4 | [Visit ↗](https://www.genymotion.com/) |
+-| #3 `Bs` BlueStacks | PC and Mac gaming | Prime $7.99/mo | Yes (with ads) | Desktop (Windows, macOS) | Prime membership (consumer) | 9.0 | [Visit ↗](https://www.bluestacks.com/) |
+-| #4 `Mu` MuMu Player | Windows and Mac play | Premium $10.00/30 days (promo) | Yes (Windows, with ads) | Desktop (Windows, Windows on ARM, macOS) | VIP and SVIP (consumer) | 9.0 | [Visit ↗](https://www.mumuplayer.com/) |
+-| #5 `Ap` Appetize | Browser demos and tests | Starter $59/mo (annual) or $89 monthly | Yes (30 min/month) | Cloud (browser); private cloud or self-hosted on Enterprise | Yes (Enterprise) | 8.2 | [Visit ↗](https://appetize.io/) |
+-| #6 `Ld` LDPlayer | Windows multi-instance | LD Premium (price at checkout) | Yes (with ads) | Desktop (Windows) | LD Premium (consumer) | 8.0 | [Visit ↗](https://www.ldplayer.net/) |
+-| #7 `Me` MEmu | Free Windows play | Free | Yes (may contain ads) | Desktop (Windows) | No paid plan | 7.8 | [Visit ↗](https://www.memuplay.com/) |
++| #1 `Ae` Android Emulator | App developers | Free with Android Studio | Yes (free licence) | Desktop (Windows, macOS, Linux, ChromeOS) | No | 9.8 | [Visit ↗](https://developer.android.com/studio/run/emulator) |
++| #2 `Gm` Genymotion | QA and CI teams | Indie $239.99/yr per computer; SaaS $0.06/min | Yes (personal use only) | Desktop + cloud (SaaS, PaaS, self-hosted) | No SSO listed | 9.4 | [Visit ↗](https://www.genymotion.com/) |
++| #3 `Bs` BlueStacks | PC and Mac gaming | Free; Prime $7.99/mo listed (coming soon) | Yes (with ads) | Desktop (Windows, macOS) | No | 9.0 | [Visit ↗](https://www.bluestacks.com/) |
++| #4 `Mu` MuMu Player | Windows and Mac play | Premium $10.00/30 days (promo) | Yes (Windows, with ads) | Desktop (Windows, Windows on ARM, macOS) | No | 9.0 | [Visit ↗](https://www.mumuplayer.com/) |
++| #5 `Ap` Appetize | Browser demos and tests | Starter $59/mo (annual) or $89 monthly | Yes (30 min/month) | Cloud (browser); private cloud or self-hosted on Enterprise | Yes (Enterprise) | 8.4 | [Visit ↗](https://appetize.io/) |
++| #6 `Ld` LDPlayer | Windows multi-instance | LD Premium (no public price) | Yes (with ads) | Desktop (Windows) | No | 8.2 | [Visit ↗](https://www.ldplayer.net/) |
++| #7 `Me` MEmu | No-subscription play | Free; Business by contact form | Yes (may contain ads) | Desktop (Windows) | No | 7.6 | [Visit ↗](https://www.memuplay.com/) |
+ 
+ Prices checked by hand on Dec 5, 2026 from each vendor's pricing or help pages, in USD. Genymotion Indie and Appetize Starter are billed annually; MuMu Player's $10.00 is a promotional price (standard $12.00).
+ 
++BlueStacks and MuMu Player tie exactly on our rubric, so they are listed alphabetically.
++
+ **How we rank:** we compare emulation capability, host platforms, free and entry access, pricing clarity, and security and maintenance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+ 
+ <!-- Empty filter state (template text): "No tools match this filter." -->
+@@ -160,7 +162,7 @@
+ 
+ Desktop 3.11.0 links the two products: its [changelog](https://docs.genymotion.com/changelog/desktop/3_x/) says "You can now create and delete Genymotion SaaS virtual devices directly within the app."
+ 
+-- **WHY WE PICKED IT:** It ranks #2 of 7 on our rubric, level with Android Emulator on features and platforms but behind it on entry price. The [desktop page](https://www.genymotion.com/product-desktop/) lists "Over 40 ready-to-use customizable phone & tablet templates with Android 5.1 to the latest stable version."
++- **WHY WE PICKED IT:** It ranks #2 of 7 on our rubric, level with Android Emulator on features and platforms but behind it on entry price and billing terms (annual-only Indie, sales-only Premium). The [desktop page](https://www.genymotion.com/product-desktop/) lists "Over 40 ready-to-use customizable phone & tablet templates with Android 5.1 to the latest stable version."
+ - **WHO IT'S FOR:** QA teams that want the same virtual devices on laptops, in Genymotion's cloud and in their own AWS, GCP or Azure accounts.
+ - **STANDOUT FEATURES:**
+   - **Sensor widgets:** GPS spoofing, camera and media injection, and biometrics controls.
+@@ -170,8 +172,8 @@
+ - **INTEGRATIONS:** Integrations include Android Studio, AWS, Google Cloud, Microsoft Azure and Alibaba Cloud, per Genymotion's site.
+ - **PRICING:** As of Dec 2026, Personal Use is free; Indie costs $239.99 a year per computer, and SaaS costs $0.06 a minute per device ([pricing page](https://www.genymotion.com/pricing/)).
+ - **PROS:**
+-  - Desktop runs on Windows, Linux and macOS, with native ARM64 Mac images.
+-  - Every desktop tier is ticked "No Ads / No Adware".
++  - Runs on Windows, Linux and macOS, with native ARM64 Mac images.
++  - Every desktop tier ticks "No Ads / No Adware".
+   - A [privacy notice](https://www.genymotion.com/privacy-statement/) explains product usage data.
+ - **CONS:**
+   - Personal Use drops quick boot, media injection and the latest Android version.
+@@ -193,21 +195,21 @@
+ 
+ BlueStacks 16 entered beta on Nov 4, 2026, and its [product page](https://www.bluestacks.com/products/bluestacks16) says it "runs Android 16 on your PC, with separate app windows, high-refresh gameplay and Smart App Archiving."
+ 
+-- **WHY WE PICKED IT:** It ranks #3 of 7 on our rubric, tied with MuMu Player and placed first alphabetically. It documents every emulation feature we check, and its paid tier costs under $10 a month.
+-- **WHO IT'S FOR:** Gamers and support staff who run Google Play apps on a Windows PC or an Apple silicon Mac.
++- **WHY WE PICKED IT:** It ranks #3 of 7 on our rubric, tied with MuMu Player and placed first alphabetically. It documents every emulation feature we check and is free on Windows and Apple silicon Macs.
++- **WHO IT'S FOR:** Gamers who run Google Play games on a Windows PC or an Apple silicon Mac, often in several instances at once.
+ - **STANDOUT FEATURES:**
+   - **Multi-Instance Manager:** create, launch and remove [game instances](https://www.bluestacks.com/features/multi-instance.html) "in batches", or clone one with the same Google Play account.
+   - **Device profiles:** the [settings guide](https://support.bluestacks.com/hc/en-us/articles/360053245871-How-to-use-the-BlueStacks-5-Settings-menu) says "you can select your device profile and/or mobile network provider."
+   - **ADB access:** an Advanced-tab toggle turns on [Android Debug Bridge](https://support.bluestacks.com/hc/en-us/articles/23925869130381-How-to-enable-Android-Debug-Bridge-on-BlueStacks-5) for shell debugging.
+   - **Hyper-V support:** BlueStacks 5.20 and later runs "with Hyper-V enabled or disabled" ([requirements](https://support.bluestacks.com/hc/en-us/articles/4415238471053-System-requirements-for-BlueStacks-5-on-Hyper-V-enabled-Windows-10-and-11)).
+ - **INTEGRATIONS:** Integrations include Google Play, gamepads, Windows Hyper-V and Android Debug Bridge, per BlueStacks' support pages.
+-- **PRICING:** As of Dec 2026, BlueStacks and BlueStacks Air are free; [BlueStacks Prime](https://now.gg/myaccount/nowbux?tab=prime&source=bluestacks_website) "costs $7.99/month" and adds ad-free play.
++- **PRICING:** As of Dec 2026, BlueStacks and BlueStacks Air are free; [BlueStacks Prime](https://now.gg/myaccount/nowbux?tab=prime&source=bluestacks_website) lists ad-free play at $7.99/month, but its subscribe button read "Coming Soon" on Dec 5.
+ - **PROS:**
+   - [BlueStacks Air](https://www.bluestacks.com/mac) is built for Apple silicon Macs.
+   - The [Windows download](https://www.bluestacks.com/download.html) offers an Android 13 64-bit beta.
+-  - Prime bills monthly and can be cancelled anytime.
++  - BlueStacks 5 supports display resolutions up to 3840 x 2160 (4K).
+ - **CONS:**
+-  - Ad-free play needs a paid Prime membership.
++  - Ad-free play needs Prime, marked "Coming Soon" on Dec 5.
+   - BlueStacks 16 still carries a beta label.
+   - From 5.22.288, new Nougat 64-bit and Android 11 instances are gone.
+ - **SCORE BREAKDOWN:** Emulation capability 10 · Host platforms 8 · Free and entry access 10 · Pricing clarity 10 · Security and maintenance 7
+@@ -226,7 +228,7 @@
+ 
+ NetEase brands it MuMuPlayer, and the Windows build reached V 6.8.20 on Dec 3, 2026, per the [download page](https://www.mumuplayer.com/download/).
+ 
+-- **WHY WE PICKED IT:** It ranks #4 of 7 on our rubric, level with BlueStacks: it documents every emulation feature we check, and Premium costs $10.00 a month during a promotion. Its [developer manual](https://www.mumuplayer.com/help/win/developers-essentials-manual.html) connects ADB with "adb connect 127.0.0.1:7555".
++- **WHY WE PICKED IT:** It ranks #4 of 7 on our rubric, tied exactly with BlueStacks and placed second alphabetically: it documents every emulation feature we check, and Premium costs $10.00 a month during a promotion. Its [developer manual](https://www.mumuplayer.com/help/win/developers-essentials-manual.html) connects ADB with "adb connect 127.0.0.1:7555".
+ - **WHO IT'S FOR:** Windows gamers and testers who want many instances at once, plus Mac users willing to pay for SVIP.
+ - **STANDOUT FEATURES:**
+   - **Unlimited instances:** the homepage says you can run "unlimited instances with Android 15 and Android 12 simultaneously."
+@@ -234,10 +236,10 @@
+   - **Virtual Location:** the [release notes](https://www.mumuplayer.com/update/) fixed "the Virtual Location page" in V6.7.1.
+   - **Remote control:** members manage emulators from the MuMuPlayer Mobile app on iOS or Android.
+ - **INTEGRATIONS:** Integrations include Android Debug Bridge, gamepads, Mac touchpad gestures and the MuMuPlayer Mobile app, per MuMu's site.
+-- **PRICING:** As of Dec 2026, the Windows app is free; [Premium](https://www.mumuplayer.com/help/win/membership-benefits.html) is "$10.00 every 30 days (standard price: $12.00)" or $72.00 a year.
++- **PRICING:** As of Dec 2026, the Windows app is free; [Premium](https://www.mumuplayer.com/help/win/membership-benefits.html) is "$10.00 every 30 days (standard price: $12.00)" or $72.00 a year (standard $144.00), both promotional prices.
+ - **PROS:**
+   - A Windows on ARM build is available in beta.
+-  - Quarterly and annual plans cut the monthly equivalent to $9 and $6.
++  - Plans bill every 30, 90 or 365 days; cancel anytime.
+   - Members add game translation, a network booster and skins.
+ - **CONS:**
+   - The macOS app requires an SVIP membership.
+@@ -249,7 +251,7 @@
+ 
+ ### Appetize
+ 
+-**Best in the browser** · **8.2 /10** · [Visit Appetize ↗](https://appetize.io/)
++**Best in the browser** · **8.4 /10** · [Visit Appetize ↗](https://appetize.io/)
+ 
+ Appetize is a cloud service that streams Android emulators and iOS simulators to a browser tab, for demos, support and automated tests.
+ 
+@@ -257,11 +259,11 @@
+ 
+ [NEEDS HUMAN INPUT: screenshot of the Appetize homepage on appetize.io, 1280×800 WebP, per page-structures 1.4]
+ 
+-- **WHY WE PICKED IT:** It ranks #5 of 7 on our rubric: it runs in any browser and publishes its usage rates, but it is cloud-only and paid plans start above $10 a month. Its [device list](https://docs.appetize.io/features/devices-and-os-versions) includes Android 16 on the Pixel 9 Pro.
++- **WHY WE PICKED IT:** It ranks #5 of 7 on our rubric: it runs in any browser and publishes its usage rates, but it is cloud-only and paid plans start above $10 a month. Its [changelog](https://docs.appetize.io/changelog) added Android 17 and the Pixel 11 Pro in August 2026.
+ - **WHO IT'S FOR:** Product, support and QA teams that need to share or embed a running Android build without installing anything.
+ - **STANDOUT FEATURES:**
+   - **ADB tunnel:** sessions appear "as if it were a device plugged into your computer via USB" ([ADB docs](https://docs.appetize.io/features/advanced-features/android/adb-tunnel)).
+-  - **Mock location:** "Appetize supports simulating device location" through a URL parameter or the SDK ([location docs](https://docs.appetize.io/features/mock-location)).
++  - **Mock location:** the SDK's `setLocation()` "Sets the simulated location of the device" ([session API](https://docs.appetize.io/javascript-sdk/api-reference/session)).
+   - **Playwright automation:** the pricing page lists "Automation with AppRecorder & Playwright" as a plan feature.
+   - **Hosting choices:** Enterprise offers "Global Cloud, Private Cloud, and Self-Hosting" ([hosting options](https://docs.appetize.io/infrastructure/enterprise-hosting-options)).
+ - **INTEGRATIONS:** Integrations include Playwright, Android Studio through ADB, SAML, OpenID Connect, Azure Active Directory and Google Workspace, per Appetize's docs.
+@@ -274,15 +276,15 @@
+   - Free-plan sessions stop after 3 minutes.
+   - [App uploads](https://docs.appetize.io/platform/app-management/uploading-apps/android) take .apk or .apks files, so convert AAB builds first.
+   - [Single sign-on](https://docs.appetize.io/account/single-sign-on) is "only available on our Enterprise plans."
+-- **SCORE BREAKDOWN:** Emulation capability 9 · Host platforms 6 · Free and entry access 8 · Pricing clarity 9 · Security and maintenance 8
++- **SCORE BREAKDOWN:** Emulation capability 9 · Host platforms 6 · Free and entry access 8 · Pricing clarity 9 · Security and maintenance 9
+ 
+ `#6` `Ld`
+ 
+ ### LDPlayer
+ 
+-**Best for Windows multi-instance** · **8.0 /10** · [Visit LDPlayer ↗](https://www.ldplayer.net/)
++**Best for Windows multi-instance** · **8.2 /10** · [Visit LDPlayer ↗](https://www.ldplayer.net/)
+ 
+-LDPlayer is a free, ad-supported Android emulator for Windows, offered as LDPlayer 9 on Android 9 and LDPlayer 14 beta on Android 14.
++LDPlayer is a free, ad-supported Android emulator for Windows, offered as LDPlayer 9 on Android 9 and LDPlayer 14 on Android 14.
+ 
+ <!-- END OF CARD -->
+ 
+@@ -290,7 +292,7 @@
+ 
+ LDPlayer says it doesn't claim to be fully ad-free, because "ads help keep our emulator completely free to use" ([ad policy post](https://www.ldplayer.net/blog/ldplayer-vs-bluestacks-ad-experience.html)).
+ 
+-- **WHY WE PICKED IT:** It ranks #6 of 7 on our rubric: it documents every emulation feature we check, but runs only on Windows and shows ads unless you pay. Its [ldconsole guide](https://www.ldplayer.net/support/ldplayer-ldconsole-command-line-developer-usage-guide.html) covers app installs, GPS location and screen resolution per instance.
++- **WHY WE PICKED IT:** It ranks #6 of 7 on our rubric: it documents every emulation feature we check and posts dated releases every few weeks, but runs only on Windows and shows ads unless you pay. Its [ldconsole guide](https://www.ldplayer.net/support/ldplayer-ldconsole-command-line-developer-usage-guide.html) covers app installs, GPS location and screen resolution per instance.
+ - **WHO IT'S FOR:** Windows users who run several Android instances at once, and developers who script them from the command line.
+ - **STANDOUT FEATURES:**
+   - **ADB per instance:** "Each LDPlayer instance is exposed through an ADB debugging port" ([ADB guide](https://www.ldplayer.net/support/ldplayer-adb-command-usage-guide.html)).
+@@ -300,20 +302,20 @@
+ - **INTEGRATIONS:** Integrations include Android Debug Bridge, ldconsole, game controllers and keymapping presets, per LDPlayer's site and support guides.
+ - **PRICING:** As of Dec 2026, LDPlayer is free with ads; [LD Premium](https://www.ldplayer.net/support/membership-system-introduction.html) removes them, but we found no price on LDPlayer's site.
+ - **PROS:**
+-  - LDPlayer 14 moves to an Android 14 base.
++  - [LDPlayer 9](https://www.ldplayer.net/support/ldplayer9-faster-higher-smother-android-emulator.html) is "Based on Android 9 aka Pie OS".
+   - The [VT guide](https://www.ldplayer.net/support/how-to-enable-vt.html) covers setup on Windows 10 and 11.
+-  - The ADB guide was updated in September 2026 for LDPlayer 14.
++  - [Version history](https://www.ldplayer.net/other/version-history-and-release-notes.html) lists six LDPlayer 14 builds, Oct 10 to Nov 26.
+ - **CONS:**
+-  - Running LDPlayer 9 and 14 together clashes on port 5555.
++  - LDPlayer 9 and 14 instance 0 both claim ADB port 5555.
+   - LD Premium subscriptions are non-refundable.
+-  - LDPlayer 14 still carries a beta label.
+-- **SCORE BREAKDOWN:** Emulation capability 10 · Host platforms 6 · Free and entry access 8 · Pricing clarity 9 · Security and maintenance 6
++  - The homepage still labels LDPlayer 14 "Beta".
++- **SCORE BREAKDOWN:** Emulation capability 10 · Host platforms 6 · Free and entry access 8 · Pricing clarity 9 · Security and maintenance 7
+ 
+ `#7` `Me`
+ 
+ ### MEmu
+ 
+-**Best free Windows player** · **7.8 /10** · [Visit MEmu ↗](https://www.memuplay.com/)
++**Best for no-subscription Windows play** · **7.6 /10** · [Visit MEmu ↗](https://www.memuplay.com/)
+ 
+ MEmu is Microvirt's free Android emulator for Windows, with Android 9 and Android 12 instances and a Multi-MEmu manager for parallel sessions.
+ 
+@@ -321,7 +323,7 @@
+ 
+ [NEEDS HUMAN INPUT: screenshot of the MEmu homepage on memuplay.com, 1280×800 WebP, per page-structures 1.4]
+ 
+-Version 9.5.9 shipped on Nov 19, 2026, and its [release notes](https://www.memuplay.com/blog/memu-9-5-9-is-officially-released.html) fix a bug that "prevented ADB connections when using Bridged Networking on Android 9 and above."
++MEmu's 9.5.9 [release notes](https://www.memuplay.com/blog/memu-9-5-9-is-officially-released.html), dated Nov 19, 2026, fix a bug that "prevented ADB connections when using Bridged Networking on Android 9 and above."
+ 
+ - **WHY WE PICKED IT:** It ranks #7 of 7 on our rubric: it is free and shipped releases in October and November 2026, but it is built for Windows and its newest documented image is Android 12. The homepage also says it "may contain advertisements."
+ - **WHO IT'S FOR:** Windows users who want a free player for Google Play games and apps and don't need Android 13 or later.
+@@ -330,16 +332,16 @@
+   - **Google Play search:** the [9.5.8 notes](https://www.memuplay.com/blog/memu-9-5-8-is-officially-released.html) fixed an app missing "from appearing in Google Play search results."
+   - **Keymapping:** 9.5.8 improved skill-casting accuracy and added a Show FPS toggle.
+ - **INTEGRATIONS:** Integrations include Google Play, Android Debug Bridge, keyboard and mouse key mapping, and OpenGL or DirectX rendering, per MEmu's site.
+-- **PRICING:** As of Dec 2026, MEmu is free, and we found no paid plan or ad-free tier on memuplay.com.
++- **PRICING:** As of Dec 2026, MEmu is free with ads; [MEmu for Business](https://www.memuplay.com/business) offers ad removal and custom builds through a contact form, with no public price.
+ - **PROS:**
+-  - Releases shipped on Oct 16 and Nov 19, 2026.
++  - Release notes are dated Oct 16 and Nov 19, 2026.
+   - Instances can run different games at the same time.
+-  - A [privacy policy](https://www.memuplay.com/privacy.html) lists the data MEmu collects.
++  - A [privacy policy](https://www.memuplay.com/privacy.html), last updated Sep 2019, lists the data MEmu collects.
+ - **CONS:**
+-  - Its homepage and downloads target Windows PCs.
++  - Its privacy policy lists ad networks among data recipients.
+   - The newest instance in its release notes is Android 12.
+-  - The 9.5.9 download link points to a Google Drive file.
+-- **SCORE BREAKDOWN:** Emulation capability 8 · Host platforms 6 · Free and entry access 10 · Pricing clarity 10 · Security and maintenance 6
++  - Release notes link the 9.5.9 download to a Google Drive file.
++- **SCORE BREAKDOWN:** Emulation capability 8 · Host platforms 6 · Free and entry access 8 · Pricing clarity 9 · Security and maintenance 7
+ 
+ <!-- 1.5 -->
+ 
+@@ -351,7 +353,7 @@
+ Android Emulator is the default choice, because it comes with Android Studio and works with Gradle Managed Devices for test runs. Genymotion suits teams that also want the same devices in a hosted cloud or their own AWS account.
+ 
+ **Is there a free Android emulator without ads?**
+-Yes. Genymotion's pricing table ticks "No Ads / No Adware" for its free Personal Use edition, which is for personal use only. BlueStacks, MuMu Player and LDPlayer remove ads only on paid memberships.
++Yes. Android Emulator comes free with Android Studio, and Genymotion's pricing table ticks "No Ads / No Adware" for its free Personal Use edition, which is for personal use only. BlueStacks, MuMu Player and LDPlayer remove ads only with paid memberships.
+ 
+ **Do Android emulators work on Apple silicon Macs?**
+ Several do. Google lists Apple silicon among supported processors, Genymotion ships native ARM64 images for Mac M series, and BlueStacks Air is built for Apple silicon. MuMu Player's macOS app needs an SVIP membership.
