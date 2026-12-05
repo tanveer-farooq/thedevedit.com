@@ -284,7 +284,7 @@ Zed is an open-source code editor with a native agent, edit predictions and supp
   - **Edit Prediction:** you can ["accept AI completions while you type"](https://zed.dev/docs/ai/overview) inside the editor.
   - **Parallel agents:** ["run multiple threads across projects and worktrees"](https://zed.dev/docs/ai/overview) from one sidebar.
   - **No retention by default:** ["Zed does not retain your prompts or code context by default."](https://zed.dev/docs/ai/privacy-and-security)
-- **INTEGRATIONS:** Bring your own keys from [Amazon Bedrock, Anthropic, Deepseek, Google AI, Mistral, Ollama and OpenAI](https://zed.dev/pricing), plus MCP servers and external agents.
+- **INTEGRATIONS:** Bring your own keys from [Amazon Bedrock, Anthropic, Deepseek, Google AI, Mistral, Ollama and OpenAI](https://zed.dev/pricing), plus MCP servers.
 - **PRICING:** As of Nov 2026, Personal is free; [Pro is $10 per month](https://zed.dev/pricing) with $5 of tokens, then usage at API list price +10%; Business is $30 per seat.
 - **SWITCH IF:** You want a fast native editor and the freedom to plug in your own model keys or agents.
 - **STAY WITH GITHUB COPILOT IF:** You need SSO, SCIM or cloud agents that open pull requests for you.

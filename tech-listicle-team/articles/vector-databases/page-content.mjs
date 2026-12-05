@@ -445,7 +445,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Optional client-side embedding models include Cohere, Google Gemini and Voyage AI, shown in the [turbopuffer quickstart](https://turbopuffer.com/docs/quickstart), plus SDKs for Python, TypeScript, Go, Java, Ruby, Rust and C#."
+     "Optional client-side embedding models include Cohere, Google Gemini and Voyage AI, shown in the [turbopuffer quickstart](https://turbopuffer.com/docs/quickstart), plus SDKs for languages including Python, TypeScript, Go, Java and Ruby."
     ],
     [
      "PRICING",

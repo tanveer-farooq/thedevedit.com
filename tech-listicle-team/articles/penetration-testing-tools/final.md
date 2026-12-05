@@ -128,7 +128,7 @@ Burp Suite is a web security testing toolkit with a free manual edition, a $499 
   - **CI step and API:** ["Plug Burp Suite DAST into your CI as a step"](https://portswigger.net/burp/enterprise), driven by a GraphQL API.
   - **Audit trails:** ["Audit trails on every scan and every issue change."](https://portswigger.net/burp/enterprise)
   - **BApp store:** a ["thriving BApp store"](https://portswigger.net/burp/pro) adds user-created extensions.
-- **INTEGRATIONS:** Integrations include Jenkins, GitLab CI, Azure DevOps, Bitbucket Pipelines, Jira, ServiceNow, Okta, Microsoft Entra ID and HashiCorp Vault, per [PortSwigger's DAST page](https://portswigger.net/burp/enterprise).
+- **INTEGRATIONS:** Integrations include Jenkins, GitLab CI, Azure DevOps, Bitbucket Pipelines, Jira, ServiceNow, Okta and Microsoft Entra ID, per [PortSwigger's DAST page](https://portswigger.net/burp/enterprise).
 - **PRICING:** As of Nov 2026, Community Edition is free and [Professional shows "$499"](https://portswigger.net/burp/pro) with no billing period stated; DAST is priced by quote.
 - **PROS:**
   - Free Community Edition covers core manual testing.

@@ -222,7 +222,7 @@ turbopuffer says it uses ["only object storage for state and NVMe SSD with memor
   - **Filtered search:** filters run ["against an inverted index"](https://turbopuffer.com/docs) alongside vector and full-text queries.
   - **Built-in embedding:** the [quickstart](https://turbopuffer.com/docs/quickstart) says ["turbopuffer embeds your text on writes and queries"](https://turbopuffer.com/docs/quickstart).
   - **BYOC:** deploy [into your own AWS, GCP, or Azure account](https://turbopuffer.com/docs/byoc) with Standard or Managed BYOC.
-- **INTEGRATIONS:** Optional client-side embedding models include Cohere, Google Gemini and Voyage AI, shown in the [turbopuffer quickstart](https://turbopuffer.com/docs/quickstart), plus SDKs for Python, TypeScript, Go, Java, Ruby, Rust and C#.
+- **INTEGRATIONS:** Optional client-side embedding models include Cohere, Google Gemini and Voyage AI, shown in the [turbopuffer quickstart](https://turbopuffer.com/docs/quickstart), plus SDKs for languages including Python, TypeScript, Go, Java and Ruby.
 - **PRICING:** As of Nov 2026, [launch has a $16/mo minimum usage](https://turbopuffer.com/pricing); scale has a $256/mo minimum; enterprise starts at $4,096/mo with a 35% usage premium.
 - **PROS:**
   - [SOC 2 report and GDPR-ready DPA](https://turbopuffer.com/pricing) on every plan.

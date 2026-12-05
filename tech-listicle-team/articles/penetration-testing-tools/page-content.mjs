@@ -181,7 +181,7 @@ export default {
     ],
     [
      "INTEGRATIONS",
-     "Integrations include Jenkins, GitLab CI, Azure DevOps, Bitbucket Pipelines, Jira, ServiceNow, Okta, Microsoft Entra ID and HashiCorp Vault, per [PortSwigger's DAST page](https://portswigger.net/burp/enterprise)."
+     "Integrations include Jenkins, GitLab CI, Azure DevOps, Bitbucket Pipelines, Jira, ServiceNow, Okta and Microsoft Entra ID, per [PortSwigger's DAST page](https://portswigger.net/burp/enterprise)."
     ],
     [
      "PRICING",

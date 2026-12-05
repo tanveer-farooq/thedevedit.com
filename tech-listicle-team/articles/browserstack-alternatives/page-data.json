@@ -168,7 +168,7 @@
    ["HS Tunnel", "connects devices to [\"local or staging environments\"](https://www.headspin.io/blog/a-step-by-step-guide-to-the-hs-tunnel-tool), per a May 2024 HeadSpin post."],
    ["Smart TV testing", "[\"HeadSpin supports DRM testing through AVBox\"](https://www.headspin.io/faqs) for streaming apps."]
   ],
-  "integ": "Integrations include Appium, Selenium, Playwright, Espresso, XCTest, Jenkins, Jira, Slack and Grafana, per [HeadSpin's integrations page](https://www.headspin.io/integrations).",
+  "integ": "Integrations include Appium, Selenium, Playwright, Espresso, XCTest, Jenkins, Jira and Slack, per [HeadSpin's integrations page](https://www.headspin.io/integrations).",
   "pricing": "As of Dec 2026, [CloudTest Lite, Go and Pro](https://www.headspin.io/pricing) all say \"Contact Sales\", with no published prices. Lite is 1 user and 40 hours a month.",
   "pros": [
    "Go and Pro include [unlimited users](https://www.headspin.io/pricing).",
