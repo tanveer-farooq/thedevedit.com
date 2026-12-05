@@ -49,7 +49,7 @@
               <span style="font-size:14px;line-height:20px;color:#4D4D4D">{{ it.summary }}</span>
               <span style="font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.06em;color:#7f806f;margin-top:4px">{{ it.catName }}</span>
             </span>
-            <span style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-size:22px;line-height:1;font-weight:500;letter-spacing:-.03em">{{ it.rating }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#666">/10</span></span>
+            <sc-if value="{{ it.rated }}" hint-placeholder-val="{{ true }}"><span style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-size:22px;line-height:1;font-weight:500;letter-spacing:-.03em">{{ it.rating }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#666">/10</span></span></sc-if><sc-if value="{{ it.unrated }}" hint-placeholder-val="{{ false }}"><span style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-size:22px;line-height:1;font-weight:500;letter-spacing:-.03em;color:#9a9a94" aria-label="Score coming soon">—</span></span></sc-if>
           </a>
         </sc-for>
       </div>
@@ -91,7 +91,7 @@ class Component extends DCLogic {
     const ofType = d ? d.ITEMS.filter(i => i.type === type) : [];
     const cat = this.state.cat;
     const name = s => d ? d.catBySlug(s).name : '';
-    const items = ofType.filter(i => !cat || d.inCat(i, cat)).map(i => ({ ...i, catName: name(i.cat).toUpperCase() }));
+    const items = ofType.filter(i => !cat || d.inCat(i, cat)).map(i => ({ ...i, catName: name(i.cat).toUpperCase(), rated: !!i.rating, unrated: !i.rating }));
     const cats = d ? d.CATEGORIES : [];
     const f = (slug, label, n) => { const on = (cat || null) === slug; return { label, n, on, bar: on ? '#121212' : 'transparent', fw: on ? 600 : 500, color: on ? '#121212' : '#4D4D4D', onClick: () => this.setCat(slug) }; };
     return {

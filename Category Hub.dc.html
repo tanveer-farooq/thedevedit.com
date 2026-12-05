@@ -91,7 +91,7 @@
         <span style="font-size:15px;padding-left:10px">By
           <sc-for list="{{ byline }}" as="p" hint-placeholder-count="1"><a href="{{ p.href }}" style="font-weight:600;text-underline-offset:3px">{{ p.name }}</a>{{ p.sep }}</sc-for>
         </span>
-        <span class="gd-kick">· UPDATED {{ updated }} · {{ toolCount }} TOOLS REVIEWED</span>
+        <span class="gd-kick">· UPDATED {{ updated }} · {{ toolCount }}</span>
       </div>
     </div>
   </header>
@@ -299,10 +299,11 @@ class Component extends DCLogic {
     const rows = [], seen = new Set();
     const add = r => { const k = r.title + '|' + r.href; if (!seen.has(k)) { seen.add(k); rows.push(r); } };
     m.ranked.forEach(r => add({ title: r.tool, sub: `${r.best || 'Reviewed'} · ${r.rating}/10`, kind: 'TOOL', href: r.href, lg: r.lg, terms: [r.tool, r.best, ...r.kinds] }));
+    (m.upcoming || []).forEach(r => add({ title: r.tool, sub: 'Review coming soon', kind: 'TOOL', href: r.href, lg: r.lg, terms: [r.tool] }));
     // A tool picked in several rankings gets one row, linked to the first ranking it appears in.
     const picked = new Map();
     m.types.filter(t => t.live).forEach(t => t.picks.forEach(p => {
-      if (m.byTool[p.name]) return;
+      if (m.byTool[p.name] || (m.upcoming || []).some(u => u.tool === p.name)) return;
       if (!picked.has(p.name)) picked.set(p.name, { p, lists: [] });
       picked.get(p.name).lists.push(t);
     }));
@@ -342,7 +343,7 @@ class Component extends DCLogic {
       resultLabel: hits.length > MAX_RESULTS ? `TOP ${MAX_RESULTS} OF ${hits.length} MATCHES` : `${hits.length} ${hits.length === 1 ? 'MATCH' : 'MATCHES'}`,
       tryType: m.types[0] ? lower1(m.types[0].name).split(' ')[0] : 'tools',
       byline: m.byline.map((p, i, a) => ({ ...p, sep: i < a.length - 2 ? ', ' : i === a.length - 2 ? ' and ' : '' })),
-      updated: m.updated.toUpperCase(), toolCount: ranked.length,
+      updated: m.updated.toUpperCase(), toolCount: `${ranked.length} ${ranked.length === 1 ? 'TOOL' : 'TOOLS'} REVIEWED`,
       toc: [ranked.length && ['Our picks', '#picks'], ranked.length && ['Compare at a glance', '#glance'], ['Which type do you need?', '#types'], ['How we score', '#method'], (hasVs || hasAlts) && ['Comparing or switching?', '#decide'], ['Questions we get', '#faq'], ['Recently updated', '#more']].filter(Boolean).map(([label, anchor]) => ({ label, anchor })),
       hasPicks: ranked.length > 0, picks: ranked.slice(0, 3), hasMore: ranked.length > 3, more: ranked.slice(3), ranked,
       types: m.types, hasDecide: hasVs || hasAlts, hasVs, vs: m.vs, hasAlts, alts: m.alts,

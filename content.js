@@ -30,25 +30,25 @@ const RAW = {
   ],
   'dev-tools': [
     ['Code editors', 'Android emulators', 'Terminal emulators', 'App development software', 'No-code app builders', 'Git clients'],
-    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', 8.7], ['Warp', 'Modern terminal with blocks and AI commands', 8.3], ['Docker', 'Container builds and local dev environments', 8.9], ['Podman', 'Daemonless, rootless Docker-compatible containers', 8.2], ['GitHub', 'Code hosting, reviews and Actions in one place', 9.0]],
+    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', null], ['Warp', 'Modern terminal with blocks and AI commands', null], ['Docker', 'Container builds and local dev environments', null], ['Podman', 'Daemonless, rootless Docker-compatible containers', null], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
     ['Docker', 'VS Code', 'BlueStacks'],
     [['docker', 'podman'], ['jetbrains', 'vs-code']],
   ],
   testing: [
     ['Automation testing tools', 'API testing tools', 'Performance testing tools', 'Visual testing tools', 'Mobile testing tools', 'Regression testing tools', 'Testing tools for Python'],
-    [['Playwright', 'Open-source browser automation from Microsoft', 9.4], ['Cypress', 'Developer-friendly front-end testing', 8.7], ['Selenium', 'The original WebDriver standard', 8.2], ['Postman', 'API design, testing and mocking', 8.6], ['Grafana k6', 'Scriptable load testing in JavaScript', 8.4], ['Katalon', 'Low-code test automation suite', 7.9]],
+    [['Playwright', 'Open-source browser automation from Microsoft', 9.4], ['Cypress', 'Developer-friendly front-end testing', null], ['Selenium', 'The original WebDriver standard', null], ['Postman', 'API design, testing and mocking', null], ['Grafana k6', 'Scriptable load testing in JavaScript', null], ['Katalon', 'Low-code test automation suite', null]],
     ['BrowserStack', 'Cypress', 'Selenium', 'Postman'],
     [['cypress', 'playwright'], ['playwright', 'selenium'], ['jmeter', 'grafana-k6']],
   ],
   devops: [
     ['APM tools', 'Network monitoring tools', 'Incident management software', 'CI/CD tools', 'Log management tools', 'Alert management software'],
-    [['Datadog', 'Full-stack observability, priced per host', 8.6], ['Grafana', 'Open dashboards over any data source', 8.8], ['PagerDuty', 'On-call scheduling and incident response', 8.5], ['New Relic', 'APM with a generous free tier', 8.2], ['GitHub Actions', 'CI/CD built into your repo', 8.9], ['Sentry', 'Error tracking with performance traces', 8.7]],
+    [['Datadog', 'Full-stack observability, priced per host', null], ['Grafana', 'Open dashboards over any data source', null], ['PagerDuty', 'On-call scheduling and incident response', null], ['New Relic', 'APM with a generous free tier', null], ['GitHub Actions', 'CI/CD built into your repo', null], ['Sentry', 'Error tracking with performance traces', null]],
     ['Datadog', 'PagerDuty', 'Jenkins'],
     [['datadog', 'new-relic'], ['github-actions', 'gitlab-ci']],
   ],
   data: [
     ['ETL tools', 'Data integration tools', 'Data visualization tools', 'Data governance tools', 'Database software', 'Data replication software'],
-    [['Fivetran', 'Managed connectors for 500+ sources', 8.6], ['dbt', 'SQL transformations with tests and docs', 9.0], ['Airbyte', 'Open-source ELT with a large connector catalog', 8.3], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', 8.8], ['PostgreSQL', 'The default open-source relational database', 9.7], ['Tableau', 'Drag-and-drop dashboards for analysts', 8.1]],
+    [['Fivetran', 'Managed connectors for 500+ sources', null], ['dbt', 'SQL transformations with tests and docs', null], ['Airbyte', 'Open-source ELT with a large connector catalog', null], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', null], ['PostgreSQL', 'The default open-source relational database', 9.7], ['Tableau', 'Drag-and-drop dashboards for analysts', null]],
     ['Fivetran', 'Tableau', 'Snowflake'],
     [['airbyte', 'fivetran'], ['bigquery', 'snowflake']],
   ],
@@ -60,13 +60,13 @@ const RAW = {
   ],
   'it-management': [
     ['Remote desktop software', 'MDM software', 'RMM software', 'Virtualization software', 'IT asset management software', 'Help desk software'],
-    [['TeamViewer', 'Cross-platform remote access and support', 8.2], ['AnyDesk', 'Fast, lightweight remote desktop', 8.4], ['Jamf', 'Apple device management for business', 8.4], ['NinjaOne', 'RMM and patching for MSPs and IT teams', 8.7], ['VMware Workstation', 'Desktop virtualization for Windows and Linux', 8.1], ['Freshservice', 'ITSM help desk with asset tracking', 8.3]],
+    [['TeamViewer', 'Cross-platform remote access and support', null], ['AnyDesk', 'Fast, lightweight remote desktop', null], ['Jamf', 'Apple device management for business', 8.4], ['NinjaOne', 'RMM and patching for MSPs and IT teams', null], ['VMware Workstation', 'Desktop virtualization for Windows and Linux', null], ['Freshservice', 'ITSM help desk with asset tracking', null]],
     ['TeamViewer', 'Jamf', 'ServiceNow'],
     [['anydesk', 'teamviewer'], ['jamf', 'kandji']],
   ],
   productivity: [
     ['Project management software', 'Wiki software', 'Note-taking apps', 'Team chat apps', 'Whiteboard tools', 'Documentation tools'],
-    [['Notion', 'Docs, wikis and databases in one workspace', 8.8], ['Linear', 'Fast issue tracking built for software teams', 9.2], ['Jira', 'Configurable tracking for large orgs', 8.0], ['Slack', 'Team chat with the deepest integrations', 8.6], ['Confluence', 'Wiki that lives next to Jira', 7.8], ['Miro', 'Infinite whiteboard for workshops', 8.5]],
+    [['Notion', 'Docs, wikis and databases in one workspace', null], ['Linear', 'Fast issue tracking built for software teams', null], ['Jira', 'Configurable tracking for large orgs', null], ['Slack', 'Team chat with the deepest integrations', null], ['Confluence', 'Wiki that lives next to Jira', null], ['Miro', 'Infinite whiteboard for workshops', null]],
     ['Notion', 'Jira', 'Confluence'],
     [['linear', 'jira'], ['notion', 'obsidian'], ['miro', 'mural']],
   ],
@@ -84,7 +84,7 @@ const ALSO = { '/docker-review/': ['devops'], '/docker-alternatives/': ['devops'
 export const ITEMS = [];
 for (const [cat, [lists, reviews, alts, comps]] of Object.entries(RAW)) {
   lists.forEach((t, i) => ITEMS.push({ type: 'tools', cat, topic: t, title:`Best ${t.replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())}`, summary: `${7 + (i % 4)} tools ranked from official docs and pricing.`, url: `/${slug(t)}/`, date: DATES[i % 8] }));
-  reviews.forEach(([n, d, r], i) => ITEMS.push({ type: 'reviews', cat, title: n, tool: n, logo: ini(n), summary: d, rating: r.toFixed(1), url: `/${slug(n)}-review/`, date: DATES[(i + 2) % 8] }));
+  reviews.forEach(([n, d, r], i) => ITEMS.push({ type: 'reviews', cat, title: n, tool: n, logo: ini(n), summary: d, rating: r == null ? '' : r.toFixed(1), url: `/${slug(n)}-review/`, date: DATES[(i + 2) % 8] }));
   alts.forEach((n, i) => ITEMS.push({ type: 'alternatives', cat, title: `${n} alternatives`, tool: n, logo: ini(n), summary: '7 replacements, with migration notes.', url: `/${slug(n)}-alternatives/`, date: DATES[(i + 1) % 8] }));
   comps.forEach(([a, b], i) => { const [x, y] = [a, b].sort(); ITEMS.push({ type: 'compare', cat, title: `${pretty(x)} vs ${pretty(y)}`, summary: 'Side by side from official docs and pricing.', url: `/${x}-vs-${y}/`, date: DATES[(i + 3) % 8], la: ini(pretty(x)), lb: ini(pretty(y)) }); });
 }
@@ -143,6 +143,42 @@ const LIVE = {
   '/bitwarden-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
   '/nessus-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
   '/microsoft-sentinel-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
+  '/vs-code-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
+  '/postgresql-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
+  '/jamf-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Nov 15' },
+  // Placeholder reviews: live pages in the Split layout, content coming soon. No score until the review is written.
+  '/android-studio-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/warp-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/docker-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/podman-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/github-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/cypress-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/selenium-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/postman-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/grafana-k6-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/katalon-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/datadog-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/grafana-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/pagerduty-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/new-relic-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/github-actions-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/sentry-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/fivetran-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/dbt-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/airbyte-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/snowflake-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/tableau-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/teamviewer-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/anydesk-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/ninjaone-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/vmware-workstation-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/freshservice-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/notion-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/linear-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/jira-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/slack-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/confluence-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/miro-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/crowdstrike-vs-sentinelone/': { summary: 'Side by side from official docs and pricing.', date: 'Nov 15' },
   '/microsoft-sentinel-vs-splunk/': { summary: 'Side by side from official docs and pricing.', date: 'Nov 15' },
   '/microsoft-entra-id-vs-okta/': { summary: 'Side by side from official docs and pricing.', date: 'Nov 15' },
@@ -471,7 +507,7 @@ export const authorUrl = a => `/authors/${a.slug}/`;
 
 export const catBySlug = s => CATEGORIES.find(c => c.slug === s) || CATEGORIES[2];
 export const inCat = (i, c) => i.cat === c || (i.also || []).includes(c);
-export const reviewHref = name => ITEMS.find(i => i.type === 'reviews' && i.tool === name) ? SAMPLE.reviews : '#';
+export const reviewHref = name => (ITEMS.find(i => i.type === 'reviews' && i.tool === name) || {}).href || '#';
 export const reviewUrl = name => `/${slug(name)}-review/`;
 export const qs = k => { try { return new URLSearchParams(location.search).get(k); } catch (e) { return null; } };
 export const load = () => Promise.resolve({ CATEGORIES, TYPES, ITEMS, catBySlug, qs, reviewUrl });
@@ -490,11 +526,13 @@ export const hubModel = want => {
     // Picks only show for published lists; unpublished ones still point at the sample page.
     return { n: pad(n + 1), name: t.topic, blurb, href: t.href, date: t.date, count: parseInt(t.summary, 10) || 0, picks: picks.map(logo), live: !!t.live, showPicks: !!t.live && picks.length > 0 };
   });
-  const ranked = of('reviews').slice().sort((a, b) => b.rating - a.rating).map((r, n) => ({
+  const ranked = of('reviews').filter(r => r.rating).sort((a, b) => b.rating - a.rating).map((r, n) => ({
     ...r, rank: pad(n + 1), best: hub.bestFor[r.tool] || home(r).bestFor[r.tool] || '', lg: logo(r.tool),
     kinds: types.filter(t => t.picks.some(p => p.name === r.tool)).map(t => t.name),
   }));
   const byTool = Object.fromEntries(ranked.map(r => [r.tool, r]));
+  // Review cards whose review isn't written yet: searchable, never ranked or scored.
+  const upcoming = of('reviews').filter(r => !r.rating).map(r => ({ ...r, lg: logo(r.tool) }));
   const side = n => ({ ...logo(n), rating: byTool[n] ? byTool[n].rating : '' });
   const vs = of('compare').map(i => { const [a, b] = i.title.split(' vs '); return { ...i, a: side(a), b: side(b) }; });
   const alts = of('alternatives').map(i => ({ ...i, lg: logo(i.tool) }));
@@ -504,7 +542,7 @@ export const hubModel = want => {
   const byline = (writers.length ? writers : AUTHORS)
     .map(a => ({ name: a.name, ini: a.ini, photo: a.photo, hasPhoto: !!a.photo, noPhoto: !a.photo, href: authorUrl(a) }));
   return {
-    cat, slug, num: pad(CATEGORIES.indexOf(cat) + 1), hub, types, ranked, byTool, vs, alts, latest, byline,
+    cat, slug, num: pad(CATEGORIES.indexOf(cat) + 1), hub, types, ranked, upcoming, byTool, vs, alts, latest, byline,
     updated: latest.length ? latest[0].date : '',
     faqs: [...hub.faqs, ['Can vendors pay for a ranking?', 'No. Some links earn a commission, and sponsored slots are always labelled. Neither changes a score.']],
     related: hub.related.map(s => ({ ...catBySlug(s), href: `/${s}/`, total: ITEMS.filter(i => i.cat === s).length })),

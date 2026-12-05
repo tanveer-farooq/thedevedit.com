@@ -135,7 +135,7 @@
               <sc-if value="{{ dk.top.hasLogo }}" hint-placeholder-val="{{ true }}"><img src="{{ dk.top.logoSrc }}" alt="" width="32" height="32" style="display:block"></sc-if>
               <sc-if value="{{ dk.top.noLogo }}" hint-placeholder-val="{{ false }}"><span style="width:52px;height:52px;background:#121212;color:#fff;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:16px">{{ dk.top.ini }}</span></sc-if>
             </span>
-            <span style="display:flex;flex-direction:column;align-items:flex-start;gap:6px"><span style="font-size:21px;line-height:24px;font-weight:600;letter-spacing:-.015em">{{ dk.top.tool }}</span><span style="background:#121212;color:#FFCD00;padding:2px 6px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700">{{ dk.top.rating }}/10</span></span>
+            <span style="display:flex;flex-direction:column;align-items:flex-start;gap:6px"><span style="font-size:21px;line-height:24px;font-weight:600;letter-spacing:-.015em">{{ dk.top.tool }}</span><span style="background:#121212;color:#FFCD00;padding:2px 6px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700">{{ dk.top.scoreLabel }}</span></span>
           </a>
           <a href="{{ dk.href }}" style="font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.06em;color:#7f806f;text-decoration:none" style-hover="color:#121212;text-decoration:underline;text-underline-offset:3px">{{ dk.caps }}</a>
           <span class="dk-row-why" style="font-size:14px;line-height:21px;color:#4D4D4D">{{ dk.top.summary }}</span>
@@ -291,15 +291,16 @@ class Component extends DCLogic {
     const sel = this.state.desk;
     const desk = d.CATEGORIES.map((c, n) => {
       const mine = I.filter(i => i.cat === c.slug), of = ty => mine.filter(i => i.type === ty);
-      const top = of('reviews').sort((a, b) => b.rating - a.rating)[0], alt = of('alternatives')[0], vsPage = of('compare')[0];
+      // Top-rated written review; a category with none yet falls back to its first review card (score coming soon).
+      const top = of('reviews').filter(r => r.rating).sort((a, b) => b.rating - a.rating)[0] || of('reviews')[0], alt = of('alternatives')[0], vsPage = of('compare')[0];
       // Newest published article in this category (other than the lead list) gets a "NEW" row on the homepage card.
       const fresh = mine.filter(i => i.live && i !== of('tools')[0]).sort((a, b) => b.pub - a.pub)[0];
       return {
         n: String(n + 1).padStart(2, '0'), name: c.name, caps: c.name.toUpperCase(), desc: c.desc, href: '/' + c.slug + '/', total: mine.length,
         mix: `${of('tools').length} LISTS · ${of('reviews').length} REVIEWS · ${of('compare').length} VS · ${of('alternatives').length} SWITCHING`,
         lead: of('tools')[0],
-        top: { ...top, logoSrc: TOOL_LOGOS[top.tool] || '', hasLogo: !!TOOL_LOGOS[top.tool], noLogo: !TOOL_LOGOS[top.tool], ini: initials(top.tool) },
-        links: [fresh && { k: 'NEW', title: t(fresh), href: fresh.href, note: fresh.date }, { k: 'TOP-RATED REVIEW', title: `${top.tool} review`, href: top.href, note: `${top.rating}/10` }, alt && { k: 'SWITCHING', title: alt.title, href: alt.href, note: '' }, vsPage && { k: 'HEAD TO HEAD', title: vsPage.title, href: vsPage.href, note: '' }].filter(Boolean),
+        top: { ...top, scoreLabel: top.rating ? `${top.rating}/10` : 'Review soon', logoSrc: TOOL_LOGOS[top.tool] || '', hasLogo: !!TOOL_LOGOS[top.tool], noLogo: !TOOL_LOGOS[top.tool], ini: initials(top.tool) },
+        links: [fresh && { k: 'NEW', title: t(fresh), href: fresh.href, note: fresh.date }, { k: top.rating ? 'TOP-RATED REVIEW' : 'REVIEW', title: `${top.tool} review`, href: top.href, note: top.rating ? `${top.rating}/10` : 'Coming soon' }, alt && { k: 'SWITCHING', title: alt.title, href: alt.href, note: '' }, vsPage && { k: 'HEAD TO HEAD', title: vsPage.title, href: vsPage.href, note: '' }].filter(Boolean),
         on: n === sel, tabBg: n === sel ? '#121212' : 'transparent', tabFg: n === sel ? '#fff' : '#121212', tabNum: n === sel ? '#FFCD00' : '#7f806f',
         onClick: () => this.setState({ desk: n }),
       };

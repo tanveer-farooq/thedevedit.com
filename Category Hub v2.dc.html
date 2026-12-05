@@ -304,7 +304,7 @@ class Component extends DCLogic {
     const of = ty => tagged.filter(i => i.type === ty);
     const all = ty => `/${ty}/?category=${slug}`;
 
-    const ranked = of('reviews').slice().sort((a, b) => b.rating - a.rating).map((r, n) => {
+    const ranked = of('reviews').filter(r => r.rating).sort((a, b) => b.rating - a.rating).map((r, n) => {
       const best = hub.bestFor[r.tool] || homeHub(r).bestFor[r.tool] || '';
       return { ...r, rank: pad(n + 1), bestCaps: best.toUpperCase(), lg: lg(r.tool) };
     });
