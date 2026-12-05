@@ -201,7 +201,7 @@ const LIVE = {
   '/api-testing-tools/': { summary: '7 API testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/performance-testing-tools/': { summary: '7 performance testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/visual-testing-tools/': { summary: '7 visual testing tools ranked from official docs and pricing.', date: 'Dec 05' },
-  '/mobile-testing-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/mobile-testing-tools/': { summary: '7 mobile testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/regression-testing-tools/': { summary: '7 regression testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/testing-tools-for-python/': { summary: '7 Python testing tools ranked from official docs.', date: 'Dec 05' },
   '/apm-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
