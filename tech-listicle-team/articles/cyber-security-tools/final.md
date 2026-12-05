@@ -220,6 +220,7 @@ CrowdStrike Falcon is a cloud endpoint protection platform that bundles next-gen
   - **Next-Gen SIEM in Go:** the entry bundle lists Next-Gen SIEM and Identity Protection.
   - **Managed MDR option:** Complete adds ["24/7 expert-led, AI-accelerated managed detection and response (MDR)."](https://www.crowdstrike.com/en-us/pricing/)
   - **Cross-platform:** the platform ["supports Windows, MacOS, and Linux operating systems."](https://www.crowdstrike.com/en-us/pricing/)
+- **INTEGRATIONS:** Integrations include Zscaler, Abnormal AI, Rubrik, Netskope, NVIDIA, Okta, Proofpoint and ServiceNow, per [CrowdStrike Marketplace](https://marketplace.crowdstrike.com/listings/).
 - **PRICING:** As of Nov 2026, [Falcon Go is $7.99](https://www.crowdstrike.com/en-us/pricing/) per device monthly, Pro $14.99, Enterprise $19.99; Complete is by sales.
 - **PROS:**
   - Published per-device prices, with monthly billing on three bundles.
@@ -250,6 +251,7 @@ Okta is a cloud identity platform that gives employees single sign-on and MFA, w
   - **Built-in automation:** Starter includes ["5 Workflows."](https://www.okta.com/pricing/)
   - **Modular add-ons:** Adaptive MFA and Device Access are listed as add-ons for Starter and Essentials.
   - **API Access Management:** an add-on secures APIs alongside workforce logins.
+- **INTEGRATIONS:** Integrations include Box, HubSpot, Google Workspace, Zoom, Dropbox Business, Slack, Zendesk and Salesforce.com, per [Okta Integration Network](https://www.okta.com/integrations/).
 - **PRICING:** As of Nov 2026, [Starter is $6](https://www.okta.com/pricing/) and Essentials $17 per user monthly, billed annually; Professional and Enterprise are by inquiry.
 - **PROS:**
   - Free plan for up to 10 active users.

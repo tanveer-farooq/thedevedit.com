@@ -1,0 +1,34 @@
+--- final.md@HEAD
++++ final.md
+@@ -128,6 +128,7 @@
+   - **Your servers or theirs:** it ["can run via your own servers on-prem, or via a cloudbased installation."](https://www.eset.com/us/business/solutions/xdr-extended-detection-and-response/)
+   - **24/7 MDR:** ESET pairs its tools with ["24/7 MDR by ESET security experts."](https://www.eset.com/us/business/)
+   - **Public REST API:** a [Public REST API](https://www.eset.com/us/business/solutions/xdr-extended-detection-and-response/) exports detections to SIEM, SOAR and ticketing tools.
++- **INTEGRATIONS:** Integrations include Amazon Web Services, Microsoft Entra ID, Palo Alto Networks Firewall, Cisco XDR, Splunk, Wazuh, Microsoft Sentinel and Datto RMM, per [ESET's integrations page](https://www.eset.com/us/business/partner/integration/).
+ - **PRICING:** As of Nov 2026, [Premium shows $216.00](https://www.eset.com/us/business/subscription-plans/) with guided MDR onboarding; we found no Core price on the page. Free trial, no credit card.
+ - **PROS:**
+   - SE Labs gave it AAA with 100% protection.
+@@ -219,6 +220,7 @@
+   - **Ransomware Canaries:** it watches for [early signs of ransomware activity](https://www.huntress.com/platform/managed-edr) on endpoints.
+   - **Persistent Footholds:** it flags attackers [abusing legitimate applications and processes to stay hidden](https://www.huntress.com/platform/managed-edr).
+   - **Native agents:** ["Native agents and native detections for Windows, macOS, and Linux"](https://www.huntress.com/platform/managed-edr), with dedicated threat researchers for each.
++- **INTEGRATIONS:** Integrations include HaloPSA, Autotask, Kaseya VSA, Datto RMM, ServiceNow, Slack, Okta and Microsoft 365, per [Huntress integrations page](https://www.huntress.com/integrations).
+ - **PRICING:** As of Nov 2026, [Managed EDR is $8.99/endpoint/mo](https://www.huntress.com/pricing) and Managed SIEM $4.00 per source, with a 50-seat minimum for direct buyers.
+ - **PROS:**
+   - 24/7 SOC management included at no extra cost.
+@@ -249,6 +251,7 @@
+   - **Adaptive Attack Protection:** it [switches to stronger defenses when an active attacker is detected](https://www.sophos.com/en-us/products/endpoint-security).
+   - **One agent:** protects [Windows, macOS, and Linux endpoints and servers](https://www.sophos.com/en-us/products/endpoint-security) from one lightweight agent.
+   - **Sophos MDR:** ["24/7 threat detection, expert-led threat hunting, and full-scale incident response."](https://www.sophos.com/en-us/products/endpoint-security)
++- **INTEGRATIONS:** Integrations include Acronis, Armis, Auth0, Barracuda, Check Point Quantum Firewall, Cisco Duo, Cisco Umbrella and CrowdStrike Falcon, per [Sophos integration docs](https://docs.sophos.com/central/Customer/help/en-us/ManageYourProducts/ThreatAnalysisCenter/Integrations/OverviewProducts/index.html).
+ - **PRICING:** As of Nov 2026, Sophos publishes no prices; it offers ["per-user pricing"](https://www.sophos.com/en-us/products/endpoint-security/how-to-buy) by free quote across Endpoint, EDR, XDR and MDR.
+ - **PROS:**
+   - Free, no-obligation 30-day trial of Sophos Endpoint.
+@@ -279,6 +282,7 @@
+   - **Managed MDR:** Falcon Complete adds ["24/7 expert-led, AI-accelerated managed detection and response (MDR)"](https://www.crowdstrike.com/en-us/pricing/).
+   - **Firewall management:** Pro adds simple, centralized host firewall management, per the [pricing page](https://www.crowdstrike.com/en-us/pricing/).
+   - **Threat hunting:** Enterprise pairs you with CrowdStrike experts who hunt threats continuously.
++- **INTEGRATIONS:** Integrations include Zscaler, Abnormal AI, Rubrik, Netskope, NVIDIA, Okta, Proofpoint and ServiceNow, per [CrowdStrike Marketplace](https://marketplace.crowdstrike.com/listings/).
+ - **PRICING:** As of Nov 2026, [Go is $59.99, Pro $99.99 and Enterprise $184.99](https://www.crowdstrike.com/en-us/pricing/) per device a year; Complete is by sales.
+ - **PROS:**
+   - Three plans priced per device on the page.

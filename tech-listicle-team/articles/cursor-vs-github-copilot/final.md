@@ -1,5 +1,6 @@
 ---
 title: "Cursor vs GitHub Copilot 2026"
+meta_description: "Cursor vs GitHub Copilot compared from official docs: agents, editor support, team controls and pricing. Copilot Pro is $10, Cursor Premium $30. Nov 2026."
 primary_keyword: "cursor vs github copilot"
 slug: /cursor-vs-github-copilot/
 type: compare

@@ -130,6 +130,7 @@ Graylog is an open core SIEM with a free self-managed edition and published pric
   - **Guided response:** Security includes ["Guided response and automated workflows."](https://graylog.org/pricing/)
   - **AI incident reports:** ["AI-generated incident reports with remediation recommendations"](https://graylog.org/pricing/) come with Security.
   - **Two deployment paths:** run it self-managed or on Graylog Cloud, also sold in the AWS Marketplace.
+- **INTEGRATIONS:** Integrations include AWS CloudTrail, Azure Event Hubs, CrowdStrike, Google Workspace, Microsoft Defender for Endpoint, Okta, Palo Alto Networks and Sophos Central, per [Graylog's inputs docs](https://go2docs.graylog.org/current/getting_in_log_data/inputs.htm).
 - **PRICING:** As of Nov 2026, Graylog Open is free, [Enterprise starts at $15,000/year](https://graylog.org/pricing/) and Security at $18,000/year, both from 10 GB/day.
 - **PROS:**
   - Free edition has no volume restrictions.
@@ -160,6 +161,7 @@ Blumira is a cloud SIEM for small teams, priced per employee, with managed detec
   - **Automated response:** Automate can ["stop threats instantly using automated isolation and blocklisting."](https://www.blumira.com/pricing)
   - **Log retention:** every edition lists ["1-year unlimited log retention."](https://www.blumira.com/pricing)
   - **Compliance reporting:** Detect promises ["compliance-ready reporting without alert overload."](https://www.blumira.com/pricing)
+- **INTEGRATIONS:** Integrations include Cisco Umbrella, Duo Security, Google Workspace, Infoblox, Microsoft 365, Microsoft Intune, Mimecast and Okta, per [Blumira's integrations page](https://www.blumira.com/integrations).
 - **PRICING:** As of Nov 2026, [Detect is $12, Respond $16 and Automate $21](https://www.blumira.com/pricing) per employee per month; a 30-day trial covers Automate.
 - **PROS:**
   - All three editions have a published price.
@@ -191,6 +193,7 @@ Datadog Cloud SIEM is a SaaS SIEM inside the Datadog platform, with 800+ detecti
   - **SOAR workflows:** teams can ["utilize over 1000 actions to orchestrate processes."](https://www.datadoghq.com/product/cloud-siem/)
   - **AI investigations:** ["Leverage Bits AI's autonomous investigations of SIEM signals."](https://www.datadoghq.com/product/cloud-siem/)
   - **Long lookback:** investigate ["across 15+ months of historical data."](https://www.datadoghq.com/product/cloud-siem/)
+- **INTEGRATIONS:** Integrations include Okta, Auth0, Cisco Duo, OneLogin, PingFederate, Bitwarden and Keeper Security, per [Datadog's content packs](https://docs.datadoghq.com/security/cloud_siem/ingest_and_enrich/content_packs/).
 - **PRICING:** As of Nov 2026, we found no Cloud SIEM price on Datadog's [pricing page](https://www.datadoghq.com/pricing/?product=cloud-siem); a 14-day trial covers the full suite.
 - **PROS:**
   - Detections, SOAR and AI on one platform.
@@ -252,6 +255,7 @@ Wazuh is a free, open source SIEM and XDR platform you can self-install or run a
   - **Threat intelligence:** Wazuh ["integrates threat intelligence feeds"](https://wazuh.com/platform/siem/) when correlating events.
   - **Compliance mapping:** tracks [PCI DSS, NIST 800-53, GDPR, TSC SOC2, and HIPAA](https://wazuh.com/platform/siem/) requirements.
   - **Hosted option:** Wazuh Cloud is its [software as a service (SaaS) solution](https://documentation.wazuh.com/current/getting-started/index.html).
+- **INTEGRATIONS:** Integrations include OpenSearch, Splunk, Amazon Security Lake, Slack, VirusTotal, Shuffle and Maltiverse, per [Wazuh's integration docs](https://documentation.wazuh.com/current/user-manual/manager/integration-with-external-apis.html).
 - **PRICING:** As of Nov 2026, self-hosted is free; [Wazuh Cloud](https://wazuh.com/cloud/) starts at $571/month (Small), $923 (Medium), $1467 (Large), custom beyond; 14-day trial, no card.
 - **PROS:**
   - Free and open source, with no license fee.

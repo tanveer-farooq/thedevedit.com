@@ -1,0 +1,10 @@
+Topic: Integration lists on security tool review cards (devops-security-tools, cloud-security-tools, ai-governance-tools, application-security-tools). Date: 2026-12-01.
+For each claim: is each named product presented by the vendor's official documentation as an integration of the reviewed product? Flag any name that is not an integration, is wrong, outdated, or owned by GitHub, Sonar, CNCF/Linux Foundation.
+I1 (GitLab): "Integrations include Anchore, Prisma Cloud, Checkmarx, Fortify, Mend, Tenable and Veracode, per GitLab's integrations docs (docs.gitlab.com/integration/)."
+I2 (JFrog Platform): "Integrations include Docker, npm, Hugging Face, NVIDIA, Visual Studio Code, ServiceNow and Google Artifact Registry, per JFrog's integrations page (jfrog.com/integrations/)."
+I3 (Docker Scout): "Integrations include Amazon ECR, Azure Container Registry, JFrog Artifactory, Harbor and Sonatype Nexus, per Docker Scout docs (docs.docker.com/scout/integrations/)."
+I4 (Google Security Command Center): "Integrations include Cortex XSOAR, Jira, ServiceNow and Splunk, per SCC integration docs."
+I5 (CrowdStrike Falcon Cloud Security): "Integrations include AWS, Azure, GCP and Kubernetes, per CrowdStrike's product page (crowdstrike.com/en-us/platform/cloud-security/)."
+I6 (Optro AI Governance, formerly FairNow): "Integrations include Power BI, Tableau, Workday, Jira, ServiceNow, Azure DevOps, Microsoft Teams and Slack, per Optro's integrations page (optro.ai/integrations)."
+I7 (Checkmarx One): "Integrations include Jenkins, Azure DevOps, Bitbucket, GitLab, AWS CodeBuild, SonarQube, Jira and Slack, per Checkmarx's integrations page."
+Context claim I3b (same Docker Scout card, Cons): "We found no CI, pull request or IDE integration on its pages."

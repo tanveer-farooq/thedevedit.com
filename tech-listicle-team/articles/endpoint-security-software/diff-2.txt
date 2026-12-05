@@ -1,0 +1,42 @@
+--- final.md@HEAD
++++ final.md
+@@ -127,6 +127,7 @@
+   - **Host firewall from Pro:** ["centralized host firewall management, making it easy to manage and control host firewall policies."](https://www.crowdstrike.com/en-us/pricing/)
+   - **Three desktop OSes:** the platform ["supports Windows, MacOS, and Linux operating systems."](https://www.crowdstrike.com/en-us/pricing/)
+   - **Managed tier:** Falcon Complete adds 24/7 MDR on top of Enterprise features.
++- **INTEGRATIONS:** Integrations include Zscaler, Abnormal AI, Rubrik, Netskope, NVIDIA, Okta, Proofpoint and ServiceNow, per [CrowdStrike Marketplace](https://marketplace.crowdstrike.com/listings/).
+ - **PRICING:** As of Nov 2026, [Falcon Go is $7.99/device/month](https://www.crowdstrike.com/en-us/pricing/) (100-device cap), Pro $14.99, Enterprise $19.99; Complete is contact sales. 15-day trial, no card.
+ - **PROS:**
+   - Every tier except Complete shows a public price.
+@@ -157,6 +158,7 @@
+   - **Full trial:** trials are ["the same fully featured version as our paid products, including 24/7 SOC support."](https://www.huntress.com/pricing)
+   - **Active remediation:** the EDR tier promises ["fast, active remediation"](https://www.huntress.com/pricing) of confirmed threats.
+   - **macOS and Linux agents:** dedicated Managed EDR pages cover both platforms.
++- **INTEGRATIONS:** Integrations include HaloPSA, Autotask, Kaseya VSA, Datto RMM, ServiceNow, Slack, Okta and Microsoft 365, per [Huntress integrations page](https://www.huntress.com/integrations).
+ - **PRICING:** As of Nov 2026, [Managed EDR is $8.99/endpoint/month](https://www.huntress.com/pricing) MSRP, with a 50-seat minimum per product on direct and reseller purchases.
+ - **PROS:**
+   - SOC analysts come with every endpoint license.
+@@ -187,6 +189,7 @@
+   - **Device control:** it can ["monitor and block access to removable media, Bluetooth, and mobile devices"](https://www.sophos.com/en-us/products/endpoint-security).
+   - **One agent, three OSes:** it ["protects Windows, macOS, and Linux endpoints and servers, all from one lightweight agent."](https://www.sophos.com/en-us/products/endpoint-security)
+   - **Sophos MDR:** ["24/7 threat detection, expert-led threat hunting, and full-scale incident response"](https://www.sophos.com/en-us/products/endpoint-security).
++- **INTEGRATIONS:** Integrations include Acronis, Armis, Auth0, Barracuda, Check Point Quantum Firewall, Cisco Duo, Cisco Umbrella and CrowdStrike Falcon, per [Sophos integration docs](https://docs.sophos.com/central/Customer/help/en-us/ManageYourProducts/ThreatAnalysisCenter/Integrations/OverviewProducts/index.html).
+ - **PRICING:** As of Nov 2026, Sophos publishes no prices; [tiers are quote only](https://www.sophos.com/en-us/products/endpoint-security/how-to-buy), billed per user. A 30-day free trial is available.
+ - **PROS:**
+   - CryptoGuard reverts files encrypted by ransomware.
+@@ -279,6 +282,7 @@
+   - **Active response:** its [active response module](https://wazuh.com/platform/xdr/) acts on threats to cut response time.
+   - **Third-party telemetry:** it [ingests telemetry via syslog or APIs](https://wazuh.com/platform/xdr/) from apps, devices and workloads.
+   - **Hybrid coverage:** protection spans ["public clouds, private clouds, and on-premises data centers."](https://wazuh.com/)
++- **INTEGRATIONS:** Integrations include OpenSearch, Splunk, Amazon Security Lake, Slack, VirusTotal, Shuffle and Maltiverse, per [Wazuh's integration docs](https://documentation.wazuh.com/current/user-manual/manager/integration-with-external-apis.html).
+ - **PRICING:** As of Nov 2026, self-hosted is free; [Wazuh Cloud starts at $571/mo](https://wazuh.com/cloud/) for 100 agents, $923 for 250, $1467 for 500.
+ - **PROS:**
+   - Free and open source to self-host.
+@@ -308,6 +312,7 @@
+   - **Network Attack Defense:** it ["checks incoming, outgoing and lateral traffic"](https://www.bitdefender.com/en-us/business/smb-products/business-security) to block network-based attacks.
+   - **On-prem console:** management can run [on premises instead of the cloud](https://www.bitdefender.com/en-us/business/smb-products/business-security).
+   - **Free trial:** a [free GravityZone Business Security trial](https://www.bitdefender.com/en-us/business/smb-products/business-security) starts in a few clicks.
++- **INTEGRATIONS:** Integrations include Amazon AWS, Microsoft Active Directory, Splunk, Microsoft Sentinel, FortiSIEM and Veeam Backup & Replication, per [GravityZone integrations hub](https://www.bitdefender.com/business/support/en/77209-1123675-integrations-hub.html).
+ - **PRICING:** As of Nov 2026, the [product page](https://www.bitdefender.com/en-us/business/smb-products/business-security) showed a price placeholder, not a readable price. A free trial is offered.
+ - **PROS:**
+   - Cloud or on-prem management, your choice.

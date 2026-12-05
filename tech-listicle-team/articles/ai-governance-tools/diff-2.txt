@@ -1,0 +1,10 @@
+--- final.md@HEAD
++++ final.md
+@@ -316,6 +316,7 @@
+   - **Intake and approvals:** ["Streamline intake, reviews, and approvals in one place"](https://optro.ai/product/ai-governance).
+   - **Evidence evaluator:** ["Link evidence to controls, flag gaps, and cut compliance work from days to hours"](https://optro.ai/product/ai-governance).
+   - **Logged agent actions:** ["every agent run, acceptance, and dismissal is logged"](https://optro.ai/product/ai-governance) for audit review.
++- **INTEGRATIONS:** Integrations include Power BI, Tableau, Workday, Jira, ServiceNow, Azure DevOps, Microsoft Teams and Slack, per [Optro's integrations page](https://optro.ai/integrations).
+ - **PRICING:** As of Nov 2026, the [Optro pricing page](https://optro.ai/pricing) lists plans but no prices; you request a demo.
+ - **PROS:**
+   - [25+ frameworks](https://optro.ai/product/ai-governance) mapped, each linked to your controls.

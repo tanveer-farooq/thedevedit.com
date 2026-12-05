@@ -1,0 +1,10 @@
+--- final.md@HEAD
++++ final.md
+@@ -159,6 +159,7 @@
+   - **App risk:** ["Assesses security, permissions, compliance, and malware risks for enterprise and personal apps."](https://www.zimperium.com/mobile-threat-defense/)
+   - **Network threats:** ["Detect unsafe and rogue networks."](https://www.zimperium.com/mobile-threat-defense/)
+   - **ChromeOS support:** covers ["Android, iOS, and ChromeOS"](https://www.zimperium.com/mobile-threat-defense/), including Chromebooks.
++- **INTEGRATIONS:** Integrations include Splunk, CrowdStrike, Okta, Microsoft Intune, BlackBerry, Jamf, Samsung and Citrix, per [Zimperium's partners page](https://zimperium.com/partners).
+ - **PRICING:** As of Nov 2026, [Zimperium](https://www.zimperium.com/mobile-threat-defense/) publishes no price and no free trial on its MTD page; pricing comes through sales.
+ - **PROS:**
+   - Only tool here with documented on-prem and air-gapped options.

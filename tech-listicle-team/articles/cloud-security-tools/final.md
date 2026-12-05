@@ -127,6 +127,7 @@ Google Security Command Center is Google Cloud's built-in security service, with
   - **Container Threat Detection:** it ["detects runtime attacks in Container-Optimized OS node images."](https://docs.cloud.google.com/security-command-center/docs/service-tiers)
   - **CIEM:** it flags [identities granted excessive permissions](https://docs.cloud.google.com/security-command-center/docs/service-tiers).
   - **Compliance mapping:** detectors [map to NIST, HIPAA, PCI-DSS and CIS controls](https://docs.cloud.google.com/security-command-center/docs/service-tiers).
+- **INTEGRATIONS:** Integrations include Cortex XSOAR, Jira, ServiceNow and Splunk, per [SCC integration docs](https://docs.cloud.google.com/security-command-center/docs/how-to-configure-scc-splunk).
 - **PRICING:** As of Nov 2026, [Standard is free](https://docs.cloud.google.com/security-command-center/docs/service-tiers); Premium is pay as you go or a subscription, with a [$15,000 minimum annual subscription](https://cloud.google.com/security-command-center/pricing).
 - **PROS:**
   - Standard tier costs nothing extra.
@@ -250,6 +251,7 @@ CrowdStrike Falcon Cloud Security is a CNAPP with agent and agentless protection
   - **Real-time CSPM:** ["Detect every cloud misconfiguration in real-time."](https://www.crowdstrike.com/en-us/platform/cloud-security/)
   - **CIEM:** ["Protect cloud identities and entitlements with total control."](https://www.crowdstrike.com/en-us/platform/cloud-security/)
   - **IaC scanning:** ["Secure your infrastructure at the speed of DevOps."](https://www.crowdstrike.com/en-us/platform/cloud-security/)
+- **INTEGRATIONS:** Integrations include AWS, Azure, GCP and Kubernetes, per [CrowdStrike's product page](https://www.crowdstrike.com/en-us/platform/cloud-security/).
 - **PRICING:** As of Nov 2026, cloud pricing is through sales; the [pricing page](https://www.crowdstrike.com/en-us/pricing/) lists endpoint bundles only. A 15-day free trial is offered.
 - **PROS:**
   - Covers all six security areas in our rubric.

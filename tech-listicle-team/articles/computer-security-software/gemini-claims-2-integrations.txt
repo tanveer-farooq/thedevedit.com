@@ -1,0 +1,11 @@
+Topic: Computer security software (integration lines only). Today's date: 2026-12-01.
+Task: for each claim, say whether each named product is documented today on the cited vendor page as an integration of the reviewed product, and flag any name that is a different vendor product line, a customer, or a reseller.
+C-I1 (ESET PROTECT): "Integrations include Amazon Web Services, Microsoft Entra ID, Palo Alto Networks Firewall, Cisco XDR, Splunk, Wazuh, Microsoft Sentinel and Datto RMM, per ESET's integrations page (https://www.eset.com/us/business/partner/integration/)."
+C-I2 (Huntress Managed EDR): "Integrations include HaloPSA, Autotask, Kaseya VSA, Datto RMM, ServiceNow, Slack, Okta and Microsoft 365, per Huntress integrations page (https://www.huntress.com/integrations)."
+C-I3 (Sophos Endpoint/EDR/XDR/MDR): "Integrations include Acronis, Armis, Auth0, Barracuda, Check Point Quantum Firewall, Cisco Duo, Cisco Umbrella and CrowdStrike Falcon, per Sophos integration docs (https://docs.sophos.com/central/Customer/help/en-us/ManageYourProducts/ThreatAnalysisCenter/Integrations/OverviewProducts/index.html)."
+C-I4 (CrowdStrike Falcon): "Integrations include Zscaler, Abnormal AI, Rubrik, Netskope, NVIDIA, Okta, Proofpoint and ServiceNow, per CrowdStrike Marketplace (https://marketplace.crowdstrike.com/listings/)."
+C-I5 (Zscaler Private Access / Zscaler platform): "Integrations include Microsoft, CrowdStrike, AWS, Okta, Rubrik, SAP, Zoom and Box, per Zscaler's technology partners (https://www.zscaler.com/partners/technology)."
+C-I6 (Okta Workforce Identity): "Integrations include Box, HubSpot, Google Workspace, Zoom, Dropbox Business, Slack, Zendesk and Salesforce.com, per Okta Integration Network (https://www.okta.com/integrations/)."
+C-I7 (pfSense): "Integrations include BIND, FreeRADIUS, FRR, HAProxy, Avahi and apcupsd, per pfSense package list (https://docs.netgate.com/pfsense/en/latest/packages/list.html)."
+C-I8 (OPNsense): "Integrations include FRR, BIND, ZeroTier, ClamAV, nginx, Caddy, FreeRADIUS and ntopng, per OPNsense plugin docs (https://docs.opnsense.org/plugins.html)."
+C-I9 (Zimperium MTD): "Integrations include Splunk, CrowdStrike, Okta, Microsoft Intune, BlackBerry, Jamf, Samsung and Citrix, per Zimperium's partners page (https://zimperium.com/partners)."

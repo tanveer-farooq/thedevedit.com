@@ -1,0 +1,11 @@
+Topic: Integration lines on three security tools lists (siem-tools, endpoint-security-software, cspm-tools). Date: 2026-12-02.
+For each claim, say whether each named product is a documented integration/connector/data source of the reviewed product, per the vendor's own docs.
+I1 (Graylog): "Integrations include AWS CloudTrail, Azure Event Hubs, CrowdStrike, Google Workspace, Microsoft Defender for Endpoint, Okta, Palo Alto Networks and Sophos Central, per Graylog's inputs docs."
+I2 (Blumira SIEM): "Integrations include Cisco Umbrella, Duo Security, Google Workspace, Infoblox, Microsoft 365, Microsoft Intune, Mimecast and Okta, per Blumira's integrations page."
+I3 (Datadog Cloud SIEM): "Integrations include Okta, Auth0, Cisco Duo, OneLogin, PingFederate, Bitwarden and Keeper Security, per Datadog's content packs."
+I4 (Wazuh): "Integrations include OpenSearch, Splunk, Amazon Security Lake, Slack, VirusTotal, Shuffle and Maltiverse, per Wazuh's integration docs (External API integration page)."
+I5 (CrowdStrike Falcon endpoint, Go/Pro/Enterprise tiers): "Integrations include Zscaler, Abnormal AI, Rubrik, Netskope, NVIDIA, Okta, Proofpoint and ServiceNow, per CrowdStrike Marketplace."
+I6 (Huntress Managed EDR): "Integrations include HaloPSA, Autotask, Kaseya VSA, Datto RMM, ServiceNow, Slack, Okta and Microsoft 365, per Huntress integrations page."
+I7 (Sophos endpoint / Intercept X): "Integrations include Acronis, Armis, Auth0, Barracuda, Check Point Quantum Firewall, Cisco Duo, Cisco Umbrella and CrowdStrike Falcon, per Sophos integration docs."
+I8 (Bitdefender GravityZone Business Security): "Integrations include Amazon AWS, Microsoft Active Directory, Splunk, Microsoft Sentinel, FortiSIEM and Veeam Backup & Replication, per GravityZone integrations hub."
+I9 (Datadog Cloud Security / CSPM): "Integrations include AWS, Azure, Google Cloud, AWS CloudTrail and AWS Fargate, per Datadog's setup docs."

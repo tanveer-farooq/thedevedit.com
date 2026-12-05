@@ -1,0 +1,26 @@
+--- final.md@HEAD
++++ final.md
+@@ -189,6 +189,7 @@
+   - **Cloud images:** you can ["Select from AWS/Azure Marketplace"](https://www.netgate.com/pfsense-plus-software/software-types) for a cloud firewall.
+   - **Free Community Edition:** CE is listed at "No Charge".
+   - **TAC support tiers:** paid subscriptions add vendor support to pfSense Plus.
++- **INTEGRATIONS:** Integrations include BIND, FreeRADIUS, FRR, HAProxy, Avahi and apcupsd, per [pfSense package list](https://docs.netgate.com/pfsense/en/latest/packages/list.html).
+ - **PRICING:** As of Nov 2026, CE is free; pfSense Plus with [TAC Lite is $129/yr](https://www.netgate.com/pfsense-plus-software/software-types) per instance, with higher TAC tiers above.
+ - **PROS:**
+   - Runs on appliances, bare metal, VMs, AWS and Azure.
+@@ -250,6 +251,7 @@
+   - **Built-in VPN:** ["Integrated support for IPsec (including route based), OpenVPN"](https://opnsense.org/), plus WireGuard.
+   - **NetFlow reporting:** its analyzer ["shows most active users, interfaces, ports, and applications."](https://opnsense.org/)
+   - **Business extras:** OVA image, GeoIP database and the OPNcentral plugin for central upgrades.
++- **INTEGRATIONS:** Integrations include FRR, BIND, ZeroTier, ClamAV, nginx, Caddy, FreeRADIUS and ntopng, per [OPNsense plugin docs](https://docs.opnsense.org/plugins.html).
+ - **PRICING:** As of Nov 2026, OPNsense is free; [Business Edition is €149/year](https://shop.opnsense.com/product/opnsense-business-edition/) for one installation.
+ - **PROS:**
+   - Free open source edition with Suricata IPS.
+@@ -280,6 +282,7 @@
+   - **One-to-one access:** it ["brokers direct, one-to-one connections between authorized users and specific apps."](https://www.zscaler.com/products-and-solutions/zscaler-private-access)
+   - **Inline inspection:** it inspects all traffic and content [in a cloud native proxy architecture](https://www.zscaler.com/products-and-solutions/zscaler-private-access)
+   - **Segmentation:** user-to-app and app-to-app segmentation, with AI-generated segment and policy recommendations.
++- **INTEGRATIONS:** Integrations include Microsoft, CrowdStrike, AWS, Okta, Rubrik, SAP, Zoom and Box, per [Zscaler's technology partners](https://www.zscaler.com/partners/technology).
+ - **PRICING:** As of Nov 2026, the [pricing page](https://www.zscaler.com/pricing-and-plans) lists Essentials and Zscaler Platform bundles but no prices; you request a demo.
+ - **PROS:**
+   - Users never reach the corporate network directly.
