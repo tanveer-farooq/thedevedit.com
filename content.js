@@ -237,7 +237,7 @@ const LIVE = {
   '/selenium-alternatives/': { summary: '7 Selenium alternatives ranked from official docs.', date: 'Dec 05' },
   '/postman-alternatives/': { summary: '7 Postman alternatives ranked from official docs.', date: 'Dec 06' },
   '/datadog-alternatives/': { summary: '7 Datadog alternatives ranked from official docs.', date: 'Dec 06' },
-  '/pagerduty-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/pagerduty-alternatives/': { summary: '7 PagerDuty alternatives ranked from official docs.', date: 'Dec 07' },
   '/jenkins-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/fivetran-alternatives/': { summary: '7 Fivetran alternatives ranked from official docs.', date: 'Dec 06' },
   '/tableau-alternatives/': { summary: '7 Tableau alternatives ranked from official docs.', date: 'Dec 06' },
