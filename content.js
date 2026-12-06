@@ -242,7 +242,7 @@ const LIVE = {
   '/fivetran-alternatives/': { summary: '7 Fivetran alternatives ranked from official docs.', date: 'Dec 06' },
   '/tableau-alternatives/': { summary: '7 Tableau alternatives ranked from official docs.', date: 'Dec 06' },
   '/snowflake-alternatives/': { summary: '7 Snowflake alternatives ranked from official docs.', date: 'Dec 07' },
-  '/teamviewer-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/teamviewer-alternatives/': { summary: '6 TeamViewer alternatives ranked from official docs.', date: 'Dec 07' },
   '/jamf-alternatives/': { summary: '7 Jamf alternatives ranked from official docs.', date: 'Dec 06' },
   '/servicenow-alternatives/': { summary: '7 ServiceNow alternatives ranked from official docs.', date: 'Dec 06' },
   '/notion-alternatives/': { summary: '7 Notion alternatives ranked from official docs.', date: 'Dec 06' },
