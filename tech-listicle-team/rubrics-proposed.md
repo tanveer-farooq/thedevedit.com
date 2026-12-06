@@ -17,23 +17,7 @@ For: Grafana k6 vs JMeter, and a later load testing tools list.
 | Admin and compliance | 25% | From 10, minus 1 each missing: SSO, role-based access, audit logs, data retention controls, SOC 2 or ISO 27001 (floor 4). N/A rule: a project with no hosted service scores the floor and the page says why. |
 
 ## online-whiteboard-tools
-For: Miro vs Mural, and a later online whiteboard list.
-
-| Criterion | Weight | Rule |
-|---|---|---|
-| Whiteboard capability | 30% | Six named elements: template library, real-time co-editing with comments, facilitation tools (timer and voting), diagramming shapes and connectors, export to PDF or image, an app or embed for a video meeting tool. 10, minus 1 for each not documented, floor 5. |
-| Deployment options | 15% | Web app, desktop apps, and a data residency choice. 10 = all three, 8 = two, 6 = one. |
-| Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month; 8 = one holds; 6 = neither. Trials don't count. |
-| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
-| Admin and compliance | 25% | From 10, minus 1 each missing: SAML SSO, SCIM, audit logs, guest and sharing controls, SOC 2 Type 2, ISO 27001 (floor 4). |
-
----
-
-# Tools-list rubrics proposed 2026-12-05 (lead)
-
-**Approved by the user 2026-12-05 and moved to rubrics.md, together with load-testing-tools above.** Kept here only as the record of the proposal.
-
-Built from the house template for the 11 placeholder tools lists with no approved rubric. Internal on every one of these pages: they set the order and stay in research.md. Standard pricing-clarity rule everywhere: from 10, minus 1 each for a sales-only top tier, no published entry price, usage or add-on rates not published, annual-only or minimum terms on the entry plan; a tool with no paid product scores 10.
+Approved by the user on 2026-12-06 and moved to rubrics.md.
 
 ## password-managers
 For: /password-managers/. Same criteria as the live /lastpass-alternatives/ page (research.md there), so ranks and the live Bitwarden review stay consistent.
@@ -131,3 +115,36 @@ Not proposed: uses the approved `cypress-vs-playwright` rubric (browser test fra
 | Maintenance and ecosystem | 25% | From 10, minus 1 each missing: release in the last 6 months, OSI-approved licence, official docs site, documented integration with pytest or the IDE test runners in VS Code and PyCharm, changelog, 50 or more third-party plugins or a documented extension API (floor 4). |
 
 Performance testing tools uses `load-testing-tools`, proposed above.
+
+## data-integration-tools
+For: Airbyte vs Fivetran, and a later ETL or data integration list.
+
+| Criterion | Weight | Rule |
+|---|---|---|
+| Integration capability | 30% | Six named elements: 300+ prebuilt connectors, a custom connector builder or SDK, incremental sync or CDC, schema change handling, transformations (built in or dbt), reverse ETL or activation. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Managed cloud, self-hosted, and a hybrid or customer-VPC data plane. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free open-source edition plus a published paid entry price at or below $100/month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data residency choice, SOC 2 Type 2, ISO 27001 (floor 4). |
+
+## data-warehouses
+For: BigQuery vs Snowflake, and a later data warehouse list.
+
+| Criterion | Weight | Rule |
+|---|---|---|
+| Warehouse capability | 30% | Six named elements: standard SQL, separate storage and compute scaling, semi-structured data (JSON), streaming ingestion, built-in ML or AI functions, data sharing across accounts. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Runs on more than one cloud provider, a choice of regions, and a serverless or auto-suspend compute option. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = an ongoing free tier (not a trial) plus pay-as-you-go with no minimum; 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, compute or storage rates not published, credit or slot conversions not published, minimum commitments on the entry option. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, customer-managed keys, SOC 2 Type 2, ISO 27001 (floor 4). |
+
+## remote-desktop-software
+For: AnyDesk vs TeamViewer, and a later remote desktop list.
+
+| Criterion | Weight | Rule |
+|---|---|---|
+| Remote access capability | 30% | Six named elements: unattended access, file transfer, session recording, multi-monitor support, mobile device support, remote reboot and reconnect. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Cloud-brokered service, on-premises or self-hosted option, and custom-branded clients. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free personal tier plus a paid business plan at or below $30/month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, two-factor authentication enforcement, role-based permissions, audit or session logs, SOC 2 or ISO 27001 (floor 4). |

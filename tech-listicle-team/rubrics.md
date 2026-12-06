@@ -67,6 +67,7 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | ITSM and service desk | `itsm-tools` |
 | Docs, wikis and knowledge bases | `docs-and-wiki-tools` |
 | Project management and issue tracking | `project-management-tools` |
+| Online whiteboards | `online-whiteboard-tools` |
 | Code editors | `vs-code-review` |
 | Browser test frameworks | `playwright-review` (same as `cypress-vs-playwright`) |
 | Databases | `postgresql-review` |
@@ -705,3 +706,14 @@ Source page type: alternatives (house template)
 | Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month. 8 = one holds; 6 = neither. Trials don't count. |
 | Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
 | Admin and compliance | 25% | From 10, minus 1 each missing: SSO, SCIM provisioning, RBAC or project permissions, audit logs, data residency options, SOC 2 or ISO 27001 (floor 4). |
+
+## online-whiteboard-tools
+Status: approved (user, 2026-12-06; tightened for /miro-vs-mural/)
+Source page type: compare (house template, free-plan and monthly-billing rules)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Whiteboard capability | 30% | Six named elements: template library, real-time co-editing with comments, facilitation tools (timer and voting), diagramming shapes and connectors, export to PDF or image, an app or embed for a video meeting tool. Each element counts only if the free plan includes it: 10, minus 1 for each element missing from the free plan, floor 5. |
+| Deployment options | 15% | Web app, desktop apps, and a data residency choice. 10 = all three, with data residency on a self-serve (non-Enterprise) plan; 9 = all three, data residency on Enterprise only; 8 = two; 6 = one. |
+| Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month on monthly billing; 8 = one holds (a plan at or below $10 only on yearly billing counts as not holding); 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SAML SSO, SCIM, audit logs, guest and sharing controls, SOC 2 Type 2, ISO 27001 (floor 4). |

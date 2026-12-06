@@ -126,7 +126,7 @@ const LIVE = {
   '/jamf-vs-kandji/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/jira-vs-linear/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/notion-vs-obsidian/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
-  '/miro-vs-mural/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
+  '/miro-vs-mural/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/siem-tools/': { summary: '7 SIEM tools scored from official docs and pricing.', date: 'Nov 15' },
   '/endpoint-security-software/': { summary: '7 endpoint security tools scored from official docs and pricing.', date: 'Nov 15' },
   '/application-security-tools/': { summary: '7 application security tools scored from official docs and pricing.', date: 'Nov 15' },
