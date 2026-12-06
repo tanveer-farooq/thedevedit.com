@@ -48,7 +48,7 @@ const RAW = {
   ],
   data: [
     ['ETL tools', 'Data integration tools', 'Data visualization tools', 'Data governance tools', 'Database software', 'Data replication software'],
-    [['Fivetran', 'Managed connectors for 500+ sources', null], ['dbt', 'SQL transformations with tests and docs', null], ['Airbyte', 'Open-source ELT with a large connector catalog', 9.9], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', null], ['PostgreSQL', 'The default open-source relational database', 9.7], ['Tableau', 'Drag-and-drop dashboards for analysts', null]],
+    [['Fivetran', 'Managed connectors for 500+ sources', null], ['dbt', 'SQL transformations with tests and docs', null], ['Airbyte', 'Open-source ELT with a large connector catalog', 9.9], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', null], ['PostgreSQL', 'The default open-source relational database', 9.7], ['Tableau', 'Drag-and-drop dashboards for analysts', 9.9]],
     ['Fivetran', 'Tableau', 'Snowflake'],
     [['airbyte', 'fivetran'], ['bigquery', 'snowflake']],
   ],
@@ -169,7 +169,7 @@ const LIVE = {
   '/dbt-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/airbyte-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/snowflake-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
-  '/tableau-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/tableau-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/teamviewer-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/anydesk-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/ninjaone-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
