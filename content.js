@@ -235,7 +235,7 @@ const LIVE = {
   '/bluestacks-alternatives/': { summary: '6 BlueStacks alternatives ranked from official docs.', date: 'Dec 06' },
   '/cypress-alternatives/': { summary: '7 Cypress alternatives ranked from official docs.', date: 'Dec 05' },
   '/selenium-alternatives/': { summary: '7 Selenium alternatives ranked from official docs.', date: 'Dec 05' },
-  '/postman-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/postman-alternatives/': { summary: '7 Postman alternatives ranked from official docs.', date: 'Dec 06' },
   '/datadog-alternatives/': { summary: '7 Datadog alternatives ranked from official docs.', date: 'Dec 06' },
   '/pagerduty-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/jenkins-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
