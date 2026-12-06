@@ -243,7 +243,7 @@ const LIVE = {
   '/tableau-alternatives/': { summary: '7 Tableau alternatives ranked from official docs.', date: 'Dec 06' },
   '/snowflake-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/teamviewer-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
-  '/jamf-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/jamf-alternatives/': { summary: '7 Jamf alternatives ranked from official docs.', date: 'Dec 06' },
   '/servicenow-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/notion-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/jira-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
