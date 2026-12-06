@@ -114,8 +114,8 @@ const LIVE = {
   '/chroma-vs-pinecone/': { summary: 'Side by side from official docs and pricing.', date: 'Nov 15' },
   '/cypress-vs-playwright/': { summary: 'Side by side from official docs and pricing.', date: 'Nov 15' },
   // Placeholder comparisons: live pages in the Duel layout, content coming soon.
-  '/docker-vs-podman/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
-  '/jetbrains-vs-vs-code/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
+  '/docker-vs-podman/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
+  '/jetbrains-vs-vs-code/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/playwright-vs-selenium/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/grafana-k6-vs-jmeter/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/datadog-vs-new-relic/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
