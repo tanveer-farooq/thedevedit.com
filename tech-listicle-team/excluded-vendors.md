@@ -12,6 +12,8 @@ Source: TheDevEdit Sponsor Radar, https://claude.ai/artifact/AWq2BuWeT3ssp1bLofA
 
 **Runtimes and operating systems** (decided by the user 2026-12-05): open-source runtimes and operating systems such as Node.js and Linux may be named as plain technical facts (system requirements, supported platforms), even though their foundations (OpenJS Foundation, Linux Foundation) are listed below. They are never list items, reviews, comparisons or alternatives. The foundations themselves stay excluded. The same applies to package managers and programming languages such as npm, Kotlin or Java (user ruling 2026-12-05): they may be named in install steps, requirements and language lists, but never as list items and never linked to an excluded vendor's site.
 
+**Comparison-page exceptions** (decided by the user 2026-12-06, "do it"): these products may appear on their own comparison page only, as one of the two tools compared: **JetBrains** (/jetbrains-vs-vs-code/), **New Relic** (/datadog-vs-new-relic/), **GitHub Actions** (/github-actions-vs-gitlab-ci/; the rest of GitHub stays excluded), **Fivetran** (/airbyte-vs-fivetran/), **Snowflake** (/bigquery-vs-snowflake/), **TeamViewer** (/anydesk-vs-teamviewer/) and **Podman**, a Red Hat project (/docker-vs-podman/). Everywhere else they stay excluded, and lint's excluded-vendor FAIL for these names is expected on those pages only.
+
 Check every tool name against this list before it goes into research.md or draft.md. When unsure whether a product belongs to a listed company, leave it out and note it in research.md.
 
 | Vendor | Domain | Parent |

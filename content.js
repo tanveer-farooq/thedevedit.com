@@ -118,7 +118,7 @@ const LIVE = {
   '/jetbrains-vs-vs-code/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/playwright-vs-selenium/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/grafana-k6-vs-jmeter/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
-  '/datadog-vs-new-relic/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
+  '/datadog-vs-new-relic/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/github-actions-vs-gitlab-ci/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/airbyte-vs-fivetran/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/bigquery-vs-snowflake/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
