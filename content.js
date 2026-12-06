@@ -48,7 +48,7 @@ const RAW = {
   ],
   data: [
     ['ETL tools', 'Data integration tools', 'Data visualization tools', 'Data governance tools', 'Database software', 'Data replication software'],
-    [['Fivetran', 'Managed connectors for 500+ sources', null], ['dbt', 'SQL transformations with tests and docs', 9.7], ['Airbyte', 'Open-source ELT with a large connector catalog', 9.9], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', 9.6], ['PostgreSQL', 'The default open-source relational database', 9.7], ['Tableau', 'Drag-and-drop dashboards for analysts', 9.9]],
+    [['Fivetran', 'Managed connectors for 500+ sources', 9.4], ['dbt', 'SQL transformations with tests and docs', 9.7], ['Airbyte', 'Open-source ELT with a large connector catalog', 9.9], ['Snowflake', 'Cloud data warehouse that scales storage and compute apart', 9.6], ['PostgreSQL', 'The default open-source relational database', 9.7], ['Tableau', 'Drag-and-drop dashboards for analysts', 9.9]],
     ['Fivetran', 'Tableau', 'Snowflake'],
     [['airbyte', 'fivetran'], ['bigquery', 'snowflake']],
   ],
@@ -165,7 +165,7 @@ const LIVE = {
   '/new-relic-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/github-actions-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/sentry-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
-  '/fivetran-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/fivetran-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/dbt-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/airbyte-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/snowflake-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
