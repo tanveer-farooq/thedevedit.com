@@ -66,7 +66,7 @@ const RAW = {
   ],
   productivity: [
     ['Project management software', 'Wiki software', 'Note-taking apps', 'Team chat apps', 'Whiteboard tools', 'Documentation tools'],
-    [['Notion', 'Docs, wikis and databases in one workspace', null], ['Linear', 'Fast issue tracking built for software teams', null], ['Jira', 'Configurable tracking for large orgs', 9.3], ['Slack', 'Team chat with the deepest integrations', null], ['Confluence', 'Wiki that lives next to Jira', null], ['Miro', 'Infinite whiteboard for workshops', 9.1]],
+    [['Notion', 'Docs, wikis and databases in one workspace', 9.6], ['Linear', 'Fast issue tracking built for software teams', null], ['Jira', 'Configurable tracking for large orgs', 9.3], ['Slack', 'Team chat with the deepest integrations', null], ['Confluence', 'Wiki that lives next to Jira', null], ['Miro', 'Infinite whiteboard for workshops', 9.1]],
     ['Notion', 'Jira', 'Confluence'],
     [['linear', 'jira'], ['notion', 'obsidian'], ['miro', 'mural']],
   ],
@@ -175,7 +175,7 @@ const LIVE = {
   '/ninjaone-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/vmware-workstation-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/freshservice-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
-  '/notion-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/notion-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/linear-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/jira-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/slack-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
