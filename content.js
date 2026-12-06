@@ -42,7 +42,7 @@ const RAW = {
   ],
   devops: [
     ['APM tools', 'Network monitoring tools', 'Incident management software', 'CI/CD tools', 'Log management tools', 'Alert management software'],
-    [['Datadog', 'Full-stack observability, priced per host', 9.7], ['Grafana', 'Open dashboards over any data source', 9.9], ['PagerDuty', 'On-call scheduling and incident response', 9.4], ['New Relic', 'APM with a generous free tier', 9.1], ['GitHub Actions', 'CI/CD built into your repo', 10.0], ['Sentry', 'Error tracking with performance traces', null]],
+    [['Datadog', 'Full-stack observability, priced per host', 9.7], ['Grafana', 'Open dashboards over any data source', 9.9], ['PagerDuty', 'On-call scheduling and incident response', 9.4], ['New Relic', 'APM with a generous free tier', 9.1], ['GitHub Actions', 'CI/CD built into your repo', 10.0], ['Sentry', 'Error tracking with performance traces', 9.0]],
     ['Datadog', 'PagerDuty', 'Jenkins'],
     [['datadog', 'new-relic'], ['github-actions', 'gitlab-ci']],
   ],
@@ -164,7 +164,7 @@ const LIVE = {
   '/pagerduty-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/new-relic-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/github-actions-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
-  '/sentry-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/sentry-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/fivetran-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/dbt-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/airbyte-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
