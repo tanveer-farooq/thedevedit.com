@@ -67,6 +67,7 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | ITSM and service desk | `itsm-tools` |
 | Docs, wikis and knowledge bases | `docs-and-wiki-tools` |
 | Project management and issue tracking | `project-management-tools` |
+| Incident management and on-call (PagerDuty and so on) | `incident-management-tools` |
 | Online whiteboards | `online-whiteboard-tools` |
 | ETL and data integration | `data-integration-tools` |
 | Data warehouses | `data-warehouses` |
@@ -753,3 +754,14 @@ Source page type: compare (house template)
 | Free and entry access | 15% | 10 = a free personal tier plus a paid business plan at or below $30/month; 8 = one holds; 6 = neither. Trials don't count. |
 | Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
 | Admin and compliance | 25% | From 10, minus 1 each missing: SSO, two-factor authentication enforcement, role-based permissions, audit or session logs, SOC 2 or ISO 27001 (floor 4). |
+
+## incident-management-tools
+Status: approved (user, 2026-12-06; written for /pagerduty-alternatives/)
+Source page type: alternatives (house template)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Incident response features | 30% | On-call schedules with rotations and overrides, escalation policies, alerting by phone, SMS and push, alert grouping or noise reduction, incident roles and timelines, status pages, postmortems. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted, native mobile apps (iOS and Android). 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a paid plan at or below $25 per user per month. 8 = one holds; 6 = neither. Trials don't count. A tool free for commercial use with no paid plan scores 10. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on or usage rates not published, annual-only or minimum terms on the entry plan. A tool with no paid plan scores 10. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, SCIM provisioning, RBAC or team permissions, audit logs, data residency options, SOC 2 or ISO 27001 (floor 4). |

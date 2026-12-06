@@ -106,8 +106,13 @@ if (/—/.test(text)) fail('page', `${(text.match(/—/g) || []).length} em dash
   let scan = body; for (const a of ALLOW.slice(0, 1)) scan = scan.replace(a, ' ');
   const urls = [...body.matchAll(/https?:\/\/[^\s)\]>"'`|]+/g)].map(m => m[0].replace(/[.,;:]+$/, ''));
   const scanText = plain(scan.replace(/https?:\/\/[^\s)\]>"'`|]+/g, ' '));
+  // Subject exception (user, 2026-12-06: "compelte it all these now then"): these alternatives pages may name
+  // their own excluded subject and link its site; every listed alternative is still checked.
+  const SUBJECT_OK = { 'pagerduty-alternatives': 'PagerDuty', 'fivetran-alternatives': 'Fivetran', 'snowflake-alternatives': 'Snowflake', 'teamviewer-alternatives': 'TeamViewer' };
+  const subj = SUBJECT_OK[fmv('slug')];
   for (const v of ex) {
     if (/^(Cursor|LangChain)$/i.test(v.name)) continue;
+    if (subj && v.name.toLowerCase() === subj.toLowerCase()) continue;
     const vre = new RegExp('(^|[^A-Za-z0-9])' + v.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])');
     if (v.name.length > 2) for (const p of scanText.split(/(?<=[.!?])\s+/)) if (vre.test(p)) {
       if (v.name === 'GitHub' && /Copilot/.test(p)) warn('excluded vendor', `"GitHub" next to Copilot (allowed only as GitHub Copilot): "${short(p)}"`);

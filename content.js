@@ -239,7 +239,7 @@ const LIVE = {
   '/datadog-alternatives/': { summary: '7 Datadog alternatives ranked from official docs.', date: 'Dec 06' },
   '/pagerduty-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/jenkins-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
-  '/fivetran-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/fivetran-alternatives/': { summary: '7 Fivetran alternatives ranked from official docs.', date: 'Dec 06' },
   '/tableau-alternatives/': { summary: '7 Tableau alternatives ranked from official docs.', date: 'Dec 06' },
   '/snowflake-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/teamviewer-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
