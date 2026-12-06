@@ -30,7 +30,7 @@ const RAW = {
   ],
   'dev-tools': [
     ['Code editors', 'Android emulators', 'Terminal emulators', 'App development software', 'No-code app builders', 'Git clients'],
-    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', null], ['Warp', 'Modern terminal with blocks and AI commands', null], ['Docker', 'Container builds and local dev environments', 9.6], ['Podman', 'Daemonless, rootless Docker-compatible containers', null], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
+    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', 9.2], ['Warp', 'Modern terminal with blocks and AI commands', null], ['Docker', 'Container builds and local dev environments', 9.6], ['Podman', 'Daemonless, rootless Docker-compatible containers', null], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
     ['Docker', 'VS Code', 'BlueStacks'],
     [['docker', 'podman'], ['jetbrains', 'vs-code']],
   ],
@@ -149,7 +149,7 @@ const LIVE = {
   '/playwright-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 05' },
   '/automation-testing-tools/': { summary: '7 tools ranked from official docs and pricing.', date: 'Dec 05' },
   // Placeholder reviews: live pages in the Split layout, content coming soon. No score until the review is written.
-  '/android-studio-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/android-studio-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/warp-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/docker-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/podman-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
