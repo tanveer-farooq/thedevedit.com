@@ -66,7 +66,7 @@ const RAW = {
   ],
   productivity: [
     ['Project management software', 'Wiki software', 'Note-taking apps', 'Team chat apps', 'Whiteboard tools', 'Documentation tools'],
-    [['Notion', 'Docs, wikis and databases in one workspace', 9.6], ['Linear', 'Fast issue tracking built for software teams', 8.8], ['Jira', 'Configurable tracking for large orgs', 9.3], ['Slack', 'Team chat with the deepest integrations', null], ['Confluence', 'Wiki that lives next to Jira', null], ['Miro', 'Infinite whiteboard for workshops', 9.1]],
+    [['Notion', 'Docs, wikis and databases in one workspace', 9.6], ['Linear', 'Fast issue tracking built for software teams', 8.8], ['Jira', 'Configurable tracking for large orgs', 9.3], ['Slack', 'Team chat with the deepest integrations', null], ['Confluence', 'Wiki that lives next to Jira', 9.6], ['Miro', 'Infinite whiteboard for workshops', 9.1]],
     ['Notion', 'Jira', 'Confluence'],
     [['linear', 'jira'], ['notion', 'obsidian'], ['miro', 'mural']],
   ],
@@ -179,7 +179,7 @@ const LIVE = {
   '/linear-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/jira-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/slack-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
-  '/confluence-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/confluence-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/miro-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/crowdstrike-vs-sentinelone/': { summary: 'Side by side from official docs and pricing.', date: 'Nov 15' },
   '/microsoft-sentinel-vs-splunk/': { summary: 'Side by side from official docs and pricing.', date: 'Nov 15' },
