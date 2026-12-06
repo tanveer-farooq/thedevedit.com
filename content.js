@@ -36,7 +36,7 @@ const RAW = {
   ],
   testing: [
     ['Automation testing tools', 'API testing tools', 'Performance testing tools', 'Visual testing tools', 'Mobile testing tools', 'Regression testing tools', 'Testing tools for Python'],
-    [['Playwright', 'Open-source browser automation from Microsoft', 9.7], ['Cypress', 'Developer-friendly front-end testing', 7.6], ['Selenium', 'The original WebDriver standard', 9.0], ['Postman', 'API design, testing and mocking', 9.6], ['Grafana k6', 'Scriptable load testing in JavaScript', 9.9], ['Katalon', 'Low-code test automation suite', null]],
+    [['Playwright', 'Open-source browser automation from Microsoft', 9.7], ['Cypress', 'Developer-friendly front-end testing', 7.6], ['Selenium', 'The original WebDriver standard', 9.0], ['Postman', 'API design, testing and mocking', 9.6], ['Grafana k6', 'Scriptable load testing in JavaScript', 9.9], ['Katalon', 'Low-code test automation suite', 9.3]],
     ['BrowserStack', 'Cypress', 'Selenium', 'Postman'],
     [['cypress', 'playwright'], ['playwright', 'selenium'], ['jmeter', 'grafana-k6']],
   ],
@@ -158,7 +158,7 @@ const LIVE = {
   '/selenium-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/postman-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/grafana-k6-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
-  '/katalon-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/katalon-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/datadog-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/grafana-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/pagerduty-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
