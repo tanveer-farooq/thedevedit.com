@@ -246,7 +246,7 @@ const LIVE = {
   '/jamf-alternatives/': { summary: '7 Jamf alternatives ranked from official docs.', date: 'Dec 06' },
   '/servicenow-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/notion-alternatives/': { summary: '7 Notion alternatives ranked from official docs.', date: 'Dec 06' },
-  '/jira-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/jira-alternatives/': { summary: '7 Jira alternatives ranked from official docs.', date: 'Dec 06' },
   '/confluence-alternatives/': { summary: '7 Confluence alternatives ranked from official docs.', date: 'Dec 06' },
 };
 ITEMS.forEach(i => { i.href = LIVE[i.url] ? i.url : (SAMPLE[i.type] || '#'); if (LIVE[i.url]) Object.assign(i, LIVE[i.url], { live: true, pub: Object.keys(LIVE).indexOf(i.url) }); if (ALSO[i.url]) i.also = ALSO[i.url]; });
