@@ -42,7 +42,7 @@ const RAW = {
   ],
   devops: [
     ['APM tools', 'Network monitoring tools', 'Incident management software', 'CI/CD tools', 'Log management tools', 'Alert management software'],
-    [['Datadog', 'Full-stack observability, priced per host', 9.7], ['Grafana', 'Open dashboards over any data source', 9.9], ['PagerDuty', 'On-call scheduling and incident response', null], ['New Relic', 'APM with a generous free tier', null], ['GitHub Actions', 'CI/CD built into your repo', null], ['Sentry', 'Error tracking with performance traces', null]],
+    [['Datadog', 'Full-stack observability, priced per host', 9.7], ['Grafana', 'Open dashboards over any data source', 9.9], ['PagerDuty', 'On-call scheduling and incident response', 9.4], ['New Relic', 'APM with a generous free tier', null], ['GitHub Actions', 'CI/CD built into your repo', null], ['Sentry', 'Error tracking with performance traces', null]],
     ['Datadog', 'PagerDuty', 'Jenkins'],
     [['datadog', 'new-relic'], ['github-actions', 'gitlab-ci']],
   ],
@@ -161,7 +161,7 @@ const LIVE = {
   '/katalon-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/datadog-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/grafana-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
-  '/pagerduty-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/pagerduty-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/new-relic-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/github-actions-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/sentry-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
