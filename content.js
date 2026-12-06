@@ -245,7 +245,7 @@ const LIVE = {
   '/teamviewer-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/jamf-alternatives/': { summary: '7 Jamf alternatives ranked from official docs.', date: 'Dec 06' },
   '/servicenow-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
-  '/notion-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/notion-alternatives/': { summary: '7 Notion alternatives ranked from official docs.', date: 'Dec 06' },
   '/jira-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/confluence-alternatives/': { summary: '7 Confluence alternatives ranked from official docs.', date: 'Dec 06' },
 };
