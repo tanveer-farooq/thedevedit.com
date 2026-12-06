@@ -122,7 +122,7 @@ const LIVE = {
   '/github-actions-vs-gitlab-ci/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/airbyte-vs-fivetran/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/bigquery-vs-snowflake/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
-  '/anydesk-vs-teamviewer/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
+  '/anydesk-vs-teamviewer/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/jamf-vs-kandji/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/jira-vs-linear/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/notion-vs-obsidian/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
