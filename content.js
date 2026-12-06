@@ -123,7 +123,7 @@ const LIVE = {
   '/airbyte-vs-fivetran/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/bigquery-vs-snowflake/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
   '/anydesk-vs-teamviewer/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
-  '/jamf-vs-kandji/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
+  '/jamf-vs-kandji/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/jira-vs-linear/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/notion-vs-obsidian/': { summary: 'Side by side from official docs and pricing.', date: 'Dec 05' },
   '/miro-vs-mural/': { summary: 'Full comparison coming soon.', date: 'Dec 05' },
