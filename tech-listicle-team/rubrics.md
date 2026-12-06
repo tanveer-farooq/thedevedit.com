@@ -68,6 +68,9 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | Docs, wikis and knowledge bases | `docs-and-wiki-tools` |
 | Project management and issue tracking | `project-management-tools` |
 | Online whiteboards | `online-whiteboard-tools` |
+| ETL and data integration | `data-integration-tools` |
+| Data warehouses | `data-warehouses` |
+| Remote desktop | `remote-desktop-software` |
 | Code editors | `vs-code-review` |
 | Browser test frameworks | `playwright-review` (same as `cypress-vs-playwright`) |
 | Databases | `postgresql-review` |
@@ -717,3 +720,36 @@ Source page type: compare (house template, free-plan and monthly-billing rules)
 | Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month on monthly billing; 8 = one holds (a plan at or below $10 only on yearly billing counts as not holding); 6 = neither. Trials don't count. |
 | Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
 | Admin and compliance | 25% | From 10, minus 1 each missing: SAML SSO, SCIM, audit logs, guest and sharing controls, SOC 2 Type 2, ISO 27001 (floor 4). |
+
+## data-integration-tools
+Status: approved (user, 2026-12-06; written for C:/Program Files/Git/airbyte-vs-fivetran/)
+Source page type: compare (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Integration capability | 30% | Six named elements: 300+ prebuilt connectors, a custom connector builder or SDK, incremental sync or CDC, schema change handling, transformations (built in or dbt), reverse ETL or activation. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Managed cloud, self-hosted, and a hybrid or customer-VPC data plane. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free open-source edition plus a published paid entry price at or below $100/month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data residency choice, SOC 2 Type 2, ISO 27001 (floor 4). |
+
+## data-warehouses
+Status: approved (user, 2026-12-06; written for C:/Program Files/Git/bigquery-vs-snowflake/)
+Source page type: compare (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Warehouse capability | 30% | Six named elements: standard SQL, separate storage and compute scaling, semi-structured data (JSON), streaming ingestion, built-in ML or AI functions, data sharing across accounts. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Runs on more than one cloud provider, a choice of regions, and a serverless or auto-suspend compute option. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = an ongoing free tier (not a trial) plus pay-as-you-go with no minimum; 8 = one holds; 6 = neither. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, compute or storage rates not published, credit or slot conversions not published, minimum commitments on the entry option. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, customer-managed keys, SOC 2 Type 2, ISO 27001 (floor 4). |
+
+## remote-desktop-software
+Status: approved (user, 2026-12-06; written for C:/Program Files/Git/anydesk-vs-teamviewer/)
+Source page type: compare (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Remote access capability | 30% | Six named elements: unattended access, file transfer, session recording, multi-monitor support, mobile device support, remote reboot and reconnect. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Cloud-brokered service, on-premises or self-hosted option, and custom-branded clients. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free personal tier plus a paid business plan at or below $30/month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, two-factor authentication enforcement, role-based permissions, audit or session logs, SOC 2 or ISO 27001 (floor 4). |
