@@ -232,7 +232,7 @@ const LIVE = {
   // Placeholder alternatives: live pages in the Switch layout, content coming soon.
   '/docker-alternatives/': { summary: '4 Docker alternatives ranked from official docs.', date: 'Dec 06' },
   '/vs-code-alternatives/': { summary: '7 VS Code alternatives ranked from official docs.', date: 'Dec 05' },
-  '/bluestacks-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/bluestacks-alternatives/': { summary: '6 BlueStacks alternatives ranked from official docs.', date: 'Dec 06' },
   '/cypress-alternatives/': { summary: '7 Cypress alternatives ranked from official docs.', date: 'Dec 05' },
   '/selenium-alternatives/': { summary: '7 Selenium alternatives ranked from official docs.', date: 'Dec 05' },
   '/postman-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
