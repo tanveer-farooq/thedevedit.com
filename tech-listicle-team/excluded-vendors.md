@@ -14,6 +14,8 @@ Source: TheDevEdit Sponsor Radar, https://claude.ai/artifact/AWq2BuWeT3ssp1bLofA
 
 **Comparison-page exceptions** (decided by the user 2026-12-06, "do it"): these products may appear on their own comparison page only, as one of the two tools compared: **JetBrains** (/jetbrains-vs-vs-code/), **New Relic** (/datadog-vs-new-relic/), **GitHub Actions** (/github-actions-vs-gitlab-ci/; the rest of GitHub stays excluded), **Fivetran** (/airbyte-vs-fivetran/), **Snowflake** (/bigquery-vs-snowflake/), **TeamViewer** (/anydesk-vs-teamviewer/) and **Podman**, a Red Hat project (/docker-vs-podman/). Everywhere else they stay excluded, and lint's excluded-vendor FAIL for these names is expected on those pages only.
 
+**Review-page exceptions** (decided by the user 2026-12-06, "Write all 12 reviews"): these products may appear on their own review page only: **GitHub** (/github-review/), **GitHub Actions** (/github-actions-review/), **PagerDuty** (/pagerduty-review/), **New Relic** (/new-relic-review/), **Sentry** (/sentry-review/), **Fivetran** (/fivetran-review/), **Snowflake** (/snowflake-review/), **TeamViewer** (/teamviewer-review/), **NinjaOne** (/ninjaone-review/), **VMware Workstation** (Broadcom, /vmware-workstation-review/), **Freshservice** (Freshworks, /freshservice-review/) and **Podman** (/podman-review/). Everywhere else they stay excluded, and lint's excluded-vendor FAIL for these names is expected on those pages only.
+
 Check every tool name against this list before it goes into research.md or draft.md. When unsure whether a product belongs to a listed company, leave it out and note it in research.md.
 
 | Vendor | Domain | Parent |

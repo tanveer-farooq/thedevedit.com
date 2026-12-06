@@ -124,3 +124,12 @@ Approved by the user on 2026-12-06 and moved to rubrics.md.
 
 ## remote-desktop-software
 Approved by the user on 2026-12-06 and moved to rubrics.md.
+
+## test-automation-platforms
+Approved by the user on 2026-12-06 and moved to rubrics.md.
+
+## data-transformation-tools
+Approved by the user on 2026-12-06 and moved to rubrics.md.
+
+## team-chat-tools
+Approved by the user on 2026-12-06 and moved to rubrics.md.

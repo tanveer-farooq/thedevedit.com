@@ -67,11 +67,14 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | ITSM and service desk | `itsm-tools` |
 | Docs, wikis and knowledge bases | `docs-and-wiki-tools` |
 | Project management and issue tracking | `project-management-tools` |
-| Incident management and on-call (PagerDuty and so on) | `incident-management-tools` |
 | Online whiteboards | `online-whiteboard-tools` |
+| Incident management and on-call (PagerDuty and so on) | `incident-management-tools` |
 | ETL and data integration | `data-integration-tools` |
 | Data warehouses | `data-warehouses` |
 | Remote desktop | `remote-desktop-software` |
+| Test automation platforms (Katalon and so on) | `test-automation-platforms` |
+| Data transformation (dbt and so on) | `data-transformation-tools` |
+| Team chat | `team-chat-tools` |
 | Code editors | `vs-code-review` |
 | Browser test frameworks | `playwright-review` (same as `cypress-vs-playwright`) |
 | Databases | `postgresql-review` |
@@ -765,3 +768,36 @@ Source page type: alternatives (house template)
 | Free and entry access | 15% | 10 = a free tier or free edition plus a paid plan at or below $25 per user per month. 8 = one holds; 6 = neither. Trials don't count. A tool free for commercial use with no paid plan scores 10. |
 | Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on or usage rates not published, annual-only or minimum terms on the entry plan. A tool with no paid plan scores 10. |
 | Admin and compliance | 25% | From 10, minus 1 each missing: SSO, SCIM provisioning, RBAC or team permissions, audit logs, data residency options, SOC 2 or ISO 27001 (floor 4). |
+
+## test-automation-platforms
+Status: approved (user, 2026-12-06; written for C:/Program Files/Git/katalon-review/)
+Source page type: compare (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Test automation coverage | 30% | Six named elements: web UI tests, API tests, mobile app tests, desktop app tests, a recorder or low-code authoring, AI-assisted test creation or self-healing locators. 10, minus 1 for each not documented, floor 5. |
+| Deployment and execution | 15% | Local execution, a managed cloud run grid or platform, and documented CI/CD integration. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free edition plus a published paid plan at or below $100 per user per month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on or usage rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data residency or on-premises option, SOC 2 Type 2, ISO 27001 (floor 4). |
+
+## data-transformation-tools
+Status: approved (user, 2026-12-06; written for C:/Program Files/Git/dbt-review/)
+Source page type: compare (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Transformation capability | 30% | Six named elements: SQL-based models, version control integration, automated tests on data, generated documentation and lineage, incremental models, a semantic or metrics layer. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Free open-source core you run yourself, a managed cloud service, and support for more than one warehouse or data platform. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or open-source edition plus a published paid plan at or below $100 per user per month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage or run rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data residency choice, SOC 2 Type 2, ISO 27001 (floor 4). |
+
+## team-chat-tools
+Status: approved (user, 2026-12-06; written for C:/Program Files/Git/slack-review/)
+Source page type: compare (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Messaging capability | 30% | Six named elements: channels, threads, huddles or voice/video calls, message search across history, workflow automation, external or shared channels with other organizations. 10, minus 1 for each not documented, floor 5. |
+| Deployment and apps | 15% | Web app, desktop apps, and mobile apps. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month on monthly billing; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SAML SSO, SCIM, audit logs, data retention controls, enterprise key management or data residency, SOC 2 Type 2 or ISO 27001 (floor 4). |
