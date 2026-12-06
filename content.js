@@ -230,7 +230,7 @@ const LIVE = {
   '/whiteboard-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/documentation-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   // Placeholder alternatives: live pages in the Switch layout, content coming soon.
-  '/docker-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
+  '/docker-alternatives/': { summary: '4 Docker alternatives ranked from official docs.', date: 'Dec 06' },
   '/vs-code-alternatives/': { summary: '7 VS Code alternatives ranked from official docs.', date: 'Dec 05' },
   '/bluestacks-alternatives/': { summary: '7 replacements, with migration notes.', date: 'Dec 05' },
   '/cypress-alternatives/': { summary: '7 Cypress alternatives ranked from official docs.', date: 'Dec 05' },
