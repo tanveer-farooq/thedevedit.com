@@ -30,7 +30,7 @@ const RAW = {
   ],
   'dev-tools': [
     ['Code editors', 'Android emulators', 'Terminal emulators', 'App development software', 'No-code app builders', 'Git clients'],
-    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', null], ['Warp', 'Modern terminal with blocks and AI commands', null], ['Docker', 'Container builds and local dev environments', null], ['Podman', 'Daemonless, rootless Docker-compatible containers', null], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
+    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', null], ['Warp', 'Modern terminal with blocks and AI commands', null], ['Docker', 'Container builds and local dev environments', 9.6], ['Podman', 'Daemonless, rootless Docker-compatible containers', null], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
     ['Docker', 'VS Code', 'BlueStacks'],
     [['docker', 'podman'], ['jetbrains', 'vs-code']],
   ],
@@ -66,7 +66,7 @@ const RAW = {
   ],
   productivity: [
     ['Project management software', 'Wiki software', 'Note-taking apps', 'Team chat apps', 'Whiteboard tools', 'Documentation tools'],
-    [['Notion', 'Docs, wikis and databases in one workspace', null], ['Linear', 'Fast issue tracking built for software teams', null], ['Jira', 'Configurable tracking for large orgs', null], ['Slack', 'Team chat with the deepest integrations', null], ['Confluence', 'Wiki that lives next to Jira', null], ['Miro', 'Infinite whiteboard for workshops', 9.1]],
+    [['Notion', 'Docs, wikis and databases in one workspace', null], ['Linear', 'Fast issue tracking built for software teams', null], ['Jira', 'Configurable tracking for large orgs', 9.3], ['Slack', 'Team chat with the deepest integrations', null], ['Confluence', 'Wiki that lives next to Jira', null], ['Miro', 'Infinite whiteboard for workshops', 9.1]],
     ['Notion', 'Jira', 'Confluence'],
     [['linear', 'jira'], ['notion', 'obsidian'], ['miro', 'mural']],
   ],
@@ -151,7 +151,7 @@ const LIVE = {
   // Placeholder reviews: live pages in the Split layout, content coming soon. No score until the review is written.
   '/android-studio-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/warp-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
-  '/docker-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/docker-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/podman-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/github-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/cypress-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
@@ -177,7 +177,7 @@ const LIVE = {
   '/freshservice-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/notion-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/linear-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
-  '/jira-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/jira-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/slack-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/confluence-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/miro-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
