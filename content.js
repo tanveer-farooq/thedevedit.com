@@ -30,7 +30,7 @@ const RAW = {
   ],
   'dev-tools': [
     ['Code editors', 'Android emulators', 'Terminal emulators', 'App development software', 'No-code app builders', 'Git clients'],
-    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', 9.2], ['Warp', 'Modern terminal with blocks and AI commands', null], ['Docker', 'Container builds and local dev environments', 9.6], ['Podman', 'Daemonless, rootless Docker-compatible containers', null], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
+    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', 9.2], ['Warp', 'Modern terminal with blocks and AI commands', 9.2], ['Docker', 'Container builds and local dev environments', 9.6], ['Podman', 'Daemonless, rootless Docker-compatible containers', null], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
     ['Docker', 'VS Code', 'BlueStacks'],
     [['docker', 'podman'], ['jetbrains', 'vs-code']],
   ],
@@ -42,7 +42,7 @@ const RAW = {
   ],
   devops: [
     ['APM tools', 'Network monitoring tools', 'Incident management software', 'CI/CD tools', 'Log management tools', 'Alert management software'],
-    [['Datadog', 'Full-stack observability, priced per host', 9.7], ['Grafana', 'Open dashboards over any data source', null], ['PagerDuty', 'On-call scheduling and incident response', null], ['New Relic', 'APM with a generous free tier', null], ['GitHub Actions', 'CI/CD built into your repo', null], ['Sentry', 'Error tracking with performance traces', null]],
+    [['Datadog', 'Full-stack observability, priced per host', 9.7], ['Grafana', 'Open dashboards over any data source', 9.9], ['PagerDuty', 'On-call scheduling and incident response', null], ['New Relic', 'APM with a generous free tier', null], ['GitHub Actions', 'CI/CD built into your repo', null], ['Sentry', 'Error tracking with performance traces', null]],
     ['Datadog', 'PagerDuty', 'Jenkins'],
     [['datadog', 'new-relic'], ['github-actions', 'gitlab-ci']],
   ],
@@ -150,7 +150,7 @@ const LIVE = {
   '/automation-testing-tools/': { summary: '7 tools ranked from official docs and pricing.', date: 'Dec 05' },
   // Placeholder reviews: live pages in the Split layout, content coming soon. No score until the review is written.
   '/android-studio-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
-  '/warp-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/warp-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/docker-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/podman-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/github-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
@@ -160,7 +160,7 @@ const LIVE = {
   '/grafana-k6-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/katalon-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/datadog-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
-  '/grafana-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/grafana-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/pagerduty-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/new-relic-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
   '/github-actions-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },

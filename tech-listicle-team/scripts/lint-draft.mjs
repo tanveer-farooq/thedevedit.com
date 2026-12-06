@@ -102,13 +102,19 @@ if (/—/.test(text)) fail('page', `${(text.match(/—/g) || []).length} em dash
 {
   const ex = fs.readFileSync(path.join(TEAM, 'excluded-vendors.md'), 'utf8').split('\n').filter(l => /^\| [^-|]/.test(l) && !/^\| Vendor/.test(l))
     .map(l => l.split('|').map(c => c.trim())).map(c => ({ name: c[1].replace(/\s*\(.*\)$/, ''), domain: c[2] }));
+  // Projects of excluded hosts (excluded-vendors.md, Appium paragraph): not table rows, so list them here.
+  for (const n of ['Jenkins', 'WebdriverIO', 'Jest', 'Mocha', 'Electron', 'Kubernetes', 'OpenTelemetry', 'Prometheus']) ex.push({ name: n, domain: '' });
   const ALLOW = [/GitHub Copilot/g, /Copilot/g, /\bCursor\b/g, /\bLangChain\b/g];
   let scan = body; for (const a of ALLOW.slice(0, 1)) scan = scan.replace(a, ' ');
   const urls = [...body.matchAll(/https?:\/\/[^\s)\]>"'`|]+/g)].map(m => m[0].replace(/[.,;:]+$/, ''));
   const scanText = plain(scan.replace(/https?:\/\/[^\s)\]>"'`|]+/g, ' '));
   // Subject exception (user, 2026-12-06: "compelte it all these now then"): these alternatives pages may name
   // their own excluded subject and link its site; every listed alternative is still checked.
-  const SUBJECT_OK = { 'pagerduty-alternatives': 'PagerDuty', 'fivetran-alternatives': 'Fivetran', 'snowflake-alternatives': 'Snowflake', 'teamviewer-alternatives': 'TeamViewer' };
+  const SUBJECT_OK = { 'pagerduty-alternatives': 'PagerDuty', 'fivetran-alternatives': 'Fivetran', 'snowflake-alternatives': 'Snowflake', 'teamviewer-alternatives': 'TeamViewer',
+    // Review-page exceptions (user, 2026-12-06: "Write all 12 reviews"): each only on its own review page.
+    'github-review': 'GitHub', 'github-actions-review': 'GitHub Actions', 'pagerduty-review': 'PagerDuty', 'new-relic-review': 'New Relic',
+    'sentry-review': 'Sentry', 'fivetran-review': 'Fivetran', 'snowflake-review': 'Snowflake', 'teamviewer-review': 'TeamViewer',
+    'ninjaone-review': 'NinjaOne', 'vmware-workstation-review': 'VMware', 'freshservice-review': 'Freshservice', 'podman-review': 'Podman' };
   const subj = SUBJECT_OK[fmv('slug')];
   for (const v of ex) {
     if (/^(Cursor|LangChain)$/i.test(v.name)) continue;
