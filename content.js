@@ -207,7 +207,7 @@ const LIVE = {
   '/apm-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/network-monitoring-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/incident-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/ci-cd-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/ci-cd-tools/': { summary: '7 CI/CD tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/log-management-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/alert-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/etl-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
