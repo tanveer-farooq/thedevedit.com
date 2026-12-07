@@ -220,7 +220,7 @@ const LIVE = {
   '/remote-desktop-software/': { summary: '7 remote desktop tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/mdm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/rmm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/virtualization-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/virtualization-software/': { summary: '7 virtualization tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/it-asset-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/help-desk-software/': { summary: '7 help desk tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/project-management-software/': { summary: '7 project management tools ranked from official docs and pricing.', date: 'Dec 08' },
