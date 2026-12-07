@@ -222,7 +222,7 @@ const LIVE = {
   '/rmm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/virtualization-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/it-asset-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/help-desk-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/help-desk-software/': { summary: '7 help desk tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/project-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/wiki-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/note-taking-apps/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
