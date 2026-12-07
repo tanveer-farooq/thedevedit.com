@@ -72,7 +72,7 @@ The [OIDC docs](https://docs.github.com/en/actions/concepts/security/openid-conn
 | Free | $0 | "2,000 CI/CD minutes/month", $12 included compute |
 | Team | $4/user/mo | 3,000 CI/CD minutes/month, $18 included compute |
 | Enterprise | $21/user/mo | 50,000 CI/CD minutes/month, $300 included compute, SAML SSO |
-| Overage | From $0.006/min | Linux 2-core; Windows 2-core $0.010, macOS $0.062 |
+| Overage | $0.006/min on Linux 2-core | Linux 1-core $0.002; Windows 2-core $0.010, macOS $0.062 |
 | Self-hosted runners | $0 | You pay for your own runner machines |
 
 Prices as of December 2026; the [billing docs](https://docs.github.com/en/billing/concepts/product-billing/github-actions) say "The included compute usage is expressed as a monetary amount, not a fixed number of minutes or other usage units."
@@ -120,7 +120,7 @@ Prices as of December 2026; the [billing docs](https://docs.github.com/en/billin
 Yes, with limits. The Free plan includes "2,000 CI/CD minutes/month" on the [pricing page](https://github.com/pricing), and standard hosted runners are free in public repositories.
 
 **How much does GitHub Actions cost?**
-Team costs $4 and Enterprise $21 per user per month as of December 2026. Usage past the included compute bills per minute, from $0.006 on a Linux 2-core runner.
+Team costs $4 and Enterprise $21 per user per month as of December 2026. Usage past the included compute bills per minute, such as $0.006 on a Linux 2-core runner.
 
 **Who is GitHub Actions for?**
 Teams whose repositories already live on GitHub. Teams on another code host usually get more from the CI/CD service built into that host.
