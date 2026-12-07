@@ -219,7 +219,7 @@ const LIVE = {
   '/password-managers/': { summary: '7 password managers ranked from official docs and pricing.', date: 'Dec 05' },
   '/remote-desktop-software/': { summary: '7 remote desktop tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/mdm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/rmm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/rmm-software/': { summary: '7 RMM tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/virtualization-software/': { summary: '7 virtualization tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/it-asset-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/help-desk-software/': { summary: '7 help desk tools ranked from official docs and pricing.', date: 'Dec 08' },
