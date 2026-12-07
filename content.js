@@ -215,7 +215,7 @@ const LIVE = {
   '/data-visualization-tools/': { summary: '7 data visualization tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/data-governance-tools/': { summary: '7 data governance tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/database-software/': { summary: '7 database engines ranked from official docs and pricing.', date: 'Dec 08' },
-  '/data-replication-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/data-replication-software/': { summary: '7 data replication tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/password-managers/': { summary: '7 password managers ranked from official docs and pricing.', date: 'Dec 05' },
   '/remote-desktop-software/': { summary: '7 remote desktop tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/mdm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },

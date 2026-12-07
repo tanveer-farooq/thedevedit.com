@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best data replication software | TheDevEdit</title>
-<meta name="description" content="The best data replication software for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best data replication software tools for 2026, ranked from official docs on CDC, deployment, pricing and compliance. Prices checked Dec 8, 2026.">
 <link rel="canonical" href="https://thedevedit.com/data-replication-software/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best data replication software for 2026",
-   "description": "The best data replication software for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
-   "datePublished": "2026-12-05",
+   "@id": "https://thedevedit.com/data-replication-software/#article",
+   "headline": "The 7 best data replication software tools for 2026",
+   "description": "The 7 best data replication software tools for 2026, ranked from official docs on CDC, deployment, pricing and compliance. Prices checked Dec 8, 2026.",
+   "datePublished": "2026-12-08",
+   "dateModified": "2026-12-08",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/data-replication-software/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/data-replication-software/#list",
+   "name": "The 7 best data replication software tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Streamkap",
+     "url": "https://thedevedit.com/data-replication-software/#tool-streamkap"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artie",
+     "url": "https://thedevedit.com/data-replication-software/#tool-artie"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Estuary",
+     "url": "https://thedevedit.com/data-replication-software/#tool-estuary"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Airbyte",
+     "url": "https://thedevedit.com/data-replication-software/#tool-airbyte"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Striim",
+     "url": "https://thedevedit.com/data-replication-software/#tool-striim"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "AWS Database Migration Service",
+     "url": "https://thedevedit.com/data-replication-software/#tool-aws-database-migration-service"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Datastream",
+     "url": "https://thedevedit.com/data-replication-software/#tool-datastream"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/data-replication-software/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the difference between data replication and ETL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Replication copies database changes as they happen, usually by reading the transaction log, so the target mirrors the source. ETL tools move data in batches and reshape it on the way; see our ETL tools list for those."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there free data replication software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Airbyte Core is free to self-host. Streamkap, Estuary, Striim, Artie and Datastream also have free tiers, each capped by data volume, rows, events or source type."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is log-based change data capture?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It reads committed inserts, updates and deletes from the database's transaction log instead of querying tables. Streamkap's CDC primer contrasts this continuous flow with scheduled batch reloads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use my cloud provider's replication service?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use it if your sources and targets live in that cloud. AWS DMS and Datastream bill by usage and inherit the provider's identity and compliance, but they run only as managed services, and Datastream writes only to BigQuery (including Iceberg tables) and Cloud Storage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which tools can replicate into another database, not just a warehouse?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Streamkap, Estuary, Airbyte, Striim, Artie and AWS DMS document PostgreSQL, MySQL or SQL Server targets. For broader app-to-warehouse pipelines, see our data integration tools list."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from data-replication-software/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,224 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="data" title="Best data replication software" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · DATA &AMP; DATABASES</span>
-      <h1>The best data replication software <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank data replication software against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best data replication software tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 data replication tools copy database changes into warehouses, lakes and other databases using change data capture. We ranked them on one rubric from vendor docs, pricing and trust pages; general ETL tools are left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 8, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>14 min</dd><dt>Prices checked</dt><dd>Dec 8, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best data replication software compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best data replication software compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-streamkap"><span class="mono">01</span>Streamkap</a><a class="toc-t" href="#tool-artie"><span class="mono">02</span>Artie</a><a class="toc-t" href="#tool-estuary"><span class="mono">03</span>Estuary</a><a class="toc-t" href="#tool-airbyte"><span class="mono">04</span>Airbyte</a><a class="toc-t" href="#tool-striim"><span class="mono">05</span>Striim</a><a class="toc-t" href="#tool-aws-database-migration-service"><span class="mono">06</span>AWS Database Migration Service</a><a class="toc-t" href="#tool-datastream"><span class="mono">07</span>Datastream</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Streamkap is the best data replication software for most teams. It streams log-based changes continuously, has a free plan and a $250 monthly Starter plan, and offers a data plane in your own cloud. Pick AWS DMS if your databases already run on AWS, or Airbyte for a free self-hosted option.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Sk</span></span><span class="pick-n">Streamkap</span></div><span class="pick-l">Streaming CDC with a free plan and $250 Starter.</span>
+            <div class="pick-a"><a class="btn" href="https://streamkap.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-streamkap">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST ON AWS</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Dm</span></span><span class="pick-n">AWS Database Migration Service</span></div><span class="pick-l">Hourly billing, no minimum fee, many sources.</span>
+            <div class="pick-a"><a class="btn" href="https://aws.amazon.com/dms/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-aws-database-migration-service">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST SELF-HOSTED</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><img src="/logos/airbyte.svg" alt="" width="60" height="60"></span><span class="pick-n">Airbyte</span></div><span class="pick-l">Free self-hosted Core with CDC for six databases.</span>
+            <div class="pick-a"><a class="btn" href="https://airbyte.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-airbyte">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best data replication software compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best data replication software compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Streamkap"></span>
+                <a class="tdt-tool" href="#tool-streamkap"><span class="n">01</span><span class="lg"><span class="lg-ini">Sk</span></span><span class="tdt-name"><b>Streamkap</b><small>Streaming CDC</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Starter $250/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, BYOC</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://streamkap.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Artie"></span>
+                <a class="tdt-tool" href="#tool-artie"><span class="n">02</span><span class="lg"><span class="lg-ini">Ar</span></span><span class="tdt-name"><b>Artie</b><small>Managed CDC to warehouses</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Growth $600/mo monthly</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, BYOC</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.artie.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Estuary"></span>
+                <a class="tdt-tool" href="#tool-estuary"><span class="n">03</span><span class="lg"><span class="lg-ini">Es</span></span><span class="tdt-name"><b>Estuary</b><small>Pay-as-you-go CDC</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.50/GB + $100/connector/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, private, BYOC</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://estuary.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare Airbyte"></span>
+                <a class="tdt-tool" href="#tool-airbyte"><span class="n">04</span><span class="lg"><img src="/logos/airbyte.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Airbyte</b><small>Open-source ELT with CDC</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free Core; Standard from $20/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, self-hosted, hybrid</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://airbyte.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare Striim"></span>
+                <a class="tdt-tool" href="#tool-striim"><span class="n">05</span><span class="lg"><span class="lg-ini">St</span></span><span class="tdt-name"><b>Striim</b><small>Enterprise streaming</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free Developer; paid plans via sales</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, self-hosted, agent</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.striim.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare AWS Database Migration Service"></span>
+                <a class="tdt-tool" href="#tool-aws-database-migration-service"><span class="n">06</span><span class="lg"><span class="lg-ini">Dm</span></span><span class="tdt-name"><b>AWS Database Migration Service</b><small>AWS-based teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.0186/hour (t3.micro)</b><span class="nofree">No (credits only)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (AWS)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://aws.amazon.com/dms/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Datastream"></span>
+                <a class="tdt-tool" href="#tool-datastream"><span class="n">07</span><span class="lg"><span class="lg-ini">Ds</span></span><span class="tdt-name"><b>Datastream</b><small>CDC into BigQuery</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$2.00/GiB CDC, tiered</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (Google Cloud)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://cloud.google.com/datastream" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 8, 2026 from each vendor's pricing page, in USD. The AWS DMS rate is US East (N. Virginia), Single-AZ, from the AWS price list; Datastream shows its US region rates, and other regions differ.</span><span>Streamkap, Estuary, Airbyte and Artie bill monthly, with annual options. Striim, and the top tiers of the others, price by contract.</span><span><strong>How we rank:</strong> we compare replication features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best data replication software, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best data replication software tools, reviewed</h2><div>
+        <article id="tool-streamkap" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Sk</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Streamkap</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Streamkap is a managed streaming CDC platform that moves database changes sub-second, with a free plan and a bring-your-own-cloud option.</p><a class="btn" href="https://streamkap.com/" target="_blank" rel="sponsored noopener">Visit Streamkap <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric. It covers every replication feature we check and every admin control, and pairs a free plan with published monthly prices. Its only gaps on our criteria are no self-hosted edition and a sales-priced Enterprise tier.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want continuous CDC from production databases without running Kafka or Flink themselves.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Log-based CDC:</strong> &quot;Log-based CDC leverages this feature to read changes from the log&quot; (<a href="https://docs.streamkap.com/what-is-cdc" target="_blank" rel="noopener">CDC docs</a>).</li><li><strong>Latency alerts:</strong> an alert fires when &quot;Pipeline processing latency exceeds threshold&quot; (alert docs<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup>).</li><li><strong>Snapshots:</strong> &quot;Streamkap Sources use snapshots to backfill historical data from your source tables&quot; (snapshot docs<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup>).</li><li><strong>BYOC:</strong> Streamkap hosts the control plane &quot;while the data plane is deployed within your virtual private cloud (VPC)&quot; (BYOC docs<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include PostgreSQL, MySQL, SQL Server, MariaDB, Amazon DynamoDB, BigQuery, Amazon Redshift and Apache Iceberg, per Streamkap's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Streamkap pricing<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup> says &quot;Starter is $250/mo whether billed monthly or annually&quot;; Free includes 500 MB a month.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Audit logs<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup> keep &quot;a complete audit trail of all activity&quot;.</li><li>Destinations include other databases, not only warehouses.</li><li>Free plan pauses pipelines at its cap instead of billing.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SSO, PrivateLink and SOC 2 Type 2 start on Scale ($2,100/mo).</li><li>Extra data costs $1.50/GB on Starter and Scale.</li><li>No self-hosted edition.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-artie" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ar</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best managed CDC to warehouses</span></span><h3>Artie</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Artie is a managed CDC service that streams production database changes into warehouses and databases, priced on rows synced with free backfills.</p><a class="btn" href="https://www.artie.com/" target="_blank" rel="sponsored noopener">Visit Artie <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric, tied with Estuary and listed first alphabetically. It covers every replication feature we check, keeps a free plan with no end date, and publishes its Growth price. It loses ground on audit logs, which we found no record of in its docs.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Product and data teams copying Postgres or MySQL changes into a warehouse with sub-minute latency.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Log-based CDC:</strong> &quot;Artie connects to your source database and reads its transaction log to capture changes&quot; (<a href="https://www.artie.com/docs/concepts/architecture" target="_blank" rel="noopener">architecture docs</a>).</li><li><strong>Lag monitors:</strong> get alerted when a pipeline &quot;falls behind on ingestion&quot; (monitor docs<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup>).</li><li><strong>Free backfills:</strong> initial snapshots don't count toward billable rows.</li><li><strong>BYOC:</strong> the data plane runs in your cloud account or private network on Enterprise.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include PostgreSQL, MySQL, MariaDB, SQL Server, Amazon DynamoDB, CockroachDB, BigQuery and Amazon Redshift, per Artie's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Artie pricing<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup> lists Free at $0 and Growth &quot;From $500/month annually, $600/month month-to-month&quot;.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>&quot;Backfills are free.&quot;</li><li>SOC 2 Type II on every plan, including Free.</li><li>Writes to PostgreSQL, MySQL and SQL Server destinations, too.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SSO and role-based access start on Growth.</li><li>PrivateLink on Growth costs $500 a month per connection.</li><li>Enterprise, with BYOC, is priced by contract.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-estuary" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Es</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best pay-as-you-go CDC</span></span><h3>Estuary</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Estuary is a managed pipeline service built around real-time, log-based CDC, billed per GB moved plus a monthly fee per connector.</p><a class="btn" href="https://estuary.dev/" target="_blank" rel="sponsored noopener">Visit Estuary <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric, tied with Artie and listed second alphabetically. It covers every replication feature we check, has a free Developer tier, and bills monthly with no contract. It loses ground on admin controls: we found no customer audit log in Estuary's docs.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want sub-second database changes in a warehouse or database and prefer usage billing to a fixed plan.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>SQL CDC connectors:</strong> shared features &quot;from real-time CDC ingestion to extra backfill options&quot; (<a href="https://docs.estuary.dev/reference/Connectors/capture-connectors/" target="_blank" rel="noopener">capture docs</a>).</li><li><strong>Schema inference:</strong> &quot;Estuary's continuous schema inference feature automatically picks up new fields and widens data types&quot; (evolution docs<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup>).</li><li><strong>Stall alerts:</strong> a &quot;Data Movement Stalled&quot; email fires when a task moves no data in your chosen interval (alert docs<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup>).</li><li><strong>BYOC:</strong> &quot;The data plane runs in a cloud account you own&quot; on Enterprise (security page<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include PostgreSQL, MySQL, SQL Server, MariaDB, AlloyDB, Amazon DynamoDB, Azure Cosmos DB and BigQuery, per Estuary's connector docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Estuary pricing<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup> lists a free tier &quot;Up to 10GB/month and 2 connectors&quot; and Cloud at $0.50/GB plus $100 per connector monthly.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Cloud plan is &quot;Pay monthly, stop anytime.&quot;</li><li>Role-based access control on every plan, including free.</li><li>SOC 2 Type II report, available under NDA.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SSO and private networking are Enterprise-only.</li><li>Data is billed when captured and again when delivered.</li><li>A two-connector Cloud pipeline costs at least $200 monthly.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-airbyte" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/airbyte.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best self-hosted</span></span><h3>Airbyte</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Airbyte is an open-source data movement platform whose database connectors support CDC, sold as free self-hosted software and as a cloud.</p><a class="btn" href="https://airbyte.com/" target="_blank" rel="sponsored noopener">Visit Airbyte <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">The <a href="https://airbyte.com/pricing" target="_blank" rel="noopener">pricing FAQ</a> says &quot;Airbyte Core is free to self-host.&quot; Our full <a href="/airbyte-review/">Airbyte review</a> covers its connectors beyond databases.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric, tied with Striim and listed first alphabetically. It is one of two tools here that deploy three ways, and the only one that pairs a free self-hosted edition with a $20 monthly plan. It loses ground on replication: syncs run on a schedule, not as a continuous stream.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want to run replication on their own servers, or that also need SaaS connectors in the same tool.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Log-based CDC:</strong> &quot;Many common databases support writing all record changes to log files for the purpose of replication&quot; (CDC docs<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>).</li><li><strong>Initial snapshot:</strong> the first CDC sync takes a snapshot, then reads the logs.</li><li><strong>Schema changes:</strong> connections detect source schema changes and can propagate them (<a href="https://docs.airbyte.com/platform/using-airbyte/schema-change-management" target="_blank" rel="noopener">schema docs</a>).</li><li><strong>Enterprise Flex:</strong> a hybrid plan that runs in &quot;Your VPC, on-prem, or multi-region.&quot;</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include PostgreSQL, MySQL, SQL Server, CockroachDB, Teradata, Amazon Redshift, BigQuery and Amazon DynamoDB, per Airbyte's source docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Core is free to self-host; Cloud Standard starts at $20 a month with &quot;5 credits included, about 1 GB of syncs.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Data residency<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup> is set &quot;by assigning a region to a workspace.&quot;</li><li>SOC 2 Type II and ISO/IEC 27001:2022, per its security page<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup>.</li><li>The same tool also covers SaaS sources.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Standard syncs run at most hourly; 5-minute syncs need Pro.</li><li>CDC needs primary keys for most sources.</li><li>Notifications cover failed syncs, not replication lag.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-striim" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">St</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best for enterprise streaming</span></span><h3>Striim</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Striim is a streaming integration platform for real-time CDC, sold as a managed cloud, as self-hosted software and as a free Developer tier.</p><a class="btn" href="https://www.striim.com/" target="_blank" rel="sponsored noopener">Visit Striim <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric, tied with Airbyte. It covers every replication feature and every admin control we check, and deploys three ways. It loses ground on pricing: Cloud and Platform are &quot;Contact us for pricing&quot; on its <a href="https://www.striim.com/pricing/" target="_blank" rel="noopener">pricing page</a>, and Cloud credits carry a monthly minimum.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Large organizations replicating many databases, including HP NonStop and other legacy systems, with strict network and compliance needs.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Lag alerts:</strong> a smart alert flags &quot;an end-to-end lag greater than 10 minutes&quot; (alert docs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup>).</li><li><strong>Schema evolution:</strong> &quot;Striim can capture Supported DDL operations and propagate those changes to Targets&quot; (DDL docs<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup>).</li><li><strong>Forwarding Agent:</strong> &quot;a reduced-footprint version of the Striim server&quot; that runs sources on your own host (agent docs<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>).</li><li><strong>Private links:</strong> &quot;Striim Cloud offers Private Link connection options for Azure, Google, and AWS.&quot;</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Azure Cosmos DB, BigQuery, HP NonStop, Amazon S3, Azure Data Lake Storage, Google Cloud Storage and Microsoft Fabric, per Striim's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Striim Developer is free for &quot;Up to 25 million events / month&quot;; Cloud and Platform are priced by quote.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Striim Platform is &quot;For self-hosted deployments on your infrastructure.&quot;</li><li>SOC 2 Type 2, per its <a href="https://www.striim.com/striim-cloud-security/" target="_blank" rel="noopener">security page</a>.</li><li>Audit logs<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup> &quot;capture all user actions performed through the Striim Cloud UI.&quot;</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Paid plans show &quot;Contact us for pricing.&quot;</li><li>Cloud usage is metered in credits, with a monthly minimum.</li><li>Developer tier is serverless only, for learning and small use.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-aws-database-migration-service" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Dm</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best on AWS</span></span><h3>AWS Database Migration Service</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">AWS Database Migration Service is Amazon's managed service for one-time migration and ongoing replication between databases, billed by the hour.</p><a class="btn" href="https://aws.amazon.com/dms/" target="_blank" rel="sponsored noopener">Visit AWS Database Migration Service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric. It covers every replication feature we check, has the clearest pricing here, and inherits AWS identity, logging and compliance. It loses ground on deployment, since it runs only as an AWS-managed service.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams replicating databases into or within AWS, such as on-premises SQL Server to Amazon RDS or Amazon Redshift.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Ongoing replication:</strong> &quot;AWS DMS uses engine-specific API actions to read changes from the source engine's transaction logs&quot; (<a href="https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Task.CDC.html" target="_blank" rel="noopener">CDC docs</a>).</li><li><strong>DDL handling:</strong> task settings can drop, truncate or alter target tables when the source changes (DDL docs<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>).</li><li><strong>Latency metrics:</strong> CloudWatch alarms can watch CDCLatencySource and CDCLatencyTarget (monitoring docs<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>).</li><li><strong>DMS Serverless:</strong> capacity scales with transaction volume, up to a maximum you set.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include SQL Server, MySQL, MariaDB, PostgreSQL, SAP ASE, Azure SQL Database, Amazon Redshift and Amazon Kinesis Data Streams, per the DMS endpoint docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the AWS price list<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup> shows &quot;$0.0186 per On Demand DMS t3.micro Instance Hour&quot; in US East.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>DMS pricing<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup> has &quot;no minimum fees and no upfront commitments.&quot;</li><li>In scope for SOC, ISO, PCI and FedRAMP programs.</li><li>AWS IAM controls who manages replication tasks.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>New accounts get credits, not a lasting free tier.</li><li>Replication instances bill by the hour, not by data moved.</li><li>No self-hosted or in-your-network edition.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-datastream" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ds</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best for BigQuery</span></span><h3>Datastream</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Datastream is Google Cloud's serverless CDC service, streaming database changes into BigQuery and Cloud Storage, billed per GiB.</p><a class="btn" href="https://cloud.google.com/datastream" target="_blank" rel="sponsored noopener">Visit Datastream <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric. It has a lasting free tier, published per-GiB rates and Google Cloud's identity and compliance. It loses ground on replication: it lists six source databases and writes only to BigQuery (including Iceberg tables) and Cloud Storage.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Google Cloud teams that want production database changes in BigQuery with nothing to provision.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Serverless:</strong> &quot;Datastream is a serverless change data capture (CDC) and replication service&quot; (<a href="https://docs.cloud.google.com/datastream/docs/overview" target="_blank" rel="noopener">overview</a>).</li><li><strong>New columns:</strong> &quot;Datastream detects new columns automatically&quot; and adds them for new rows (FAQ<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup>).</li><li><strong>Freshness metric:</strong> the gap between a source write and Datastream reading it, with Cloud Monitoring alerts (monitoring docs<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup>).</li><li><strong>Private connectivity:</strong> connect through &quot;an encrypted forward SSH tunnel , or private connectivity&quot; (network docs<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include MySQL, PostgreSQL, SQL Server, AlloyDB for PostgreSQL, Spanner, Salesforce, BigQuery and Cloud Storage, per Google's source and destination docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Datastream pricing<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup> lists CDC at &quot;$2.00 / 1 gibibyte, per 1 month / account&quot; for the first 2,500 GiB, falling with volume.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>&quot;100 GiB free every month&quot; of CDC from AlloyDB and Spanner.</li><li>Backfill: &quot;the first 500 GB each month is free.&quot;</li><li>Idle streams cost nothing.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Processed bytes can be &quot;2-5 times larger than the actual data.&quot;</li><li>No database destination without extra Google services.</li><li>Pricing beyond 10 TB of CDC is through sales.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about data replication software</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best data replication software?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What is the difference between data replication and ETL?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Replication copies database changes as they happen, usually by reading the transaction log, so the target mirrors the source. ETL tools move data in batches and reshape it on the way; see our <a href="/etl-tools/">ETL tools</a> list for those.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free data replication software?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there free data replication software?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. Airbyte Core is free to self-host. Streamkap, Estuary, Striim, Artie and Datastream also have free tiers, each capped by data volume, rows, events or source type.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank data replication software?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What is log-based change data capture?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">It reads committed inserts, updates and deletes from the database's transaction log instead of querying tables. Streamkap's CDC primer<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup> contrasts this continuous flow with scheduled batch reloads.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Should I use my cloud provider's replication service?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Use it if your sources and targets live in that cloud. AWS DMS and Datastream bill by usage and inherit the provider's identity and compliance, but they run only as managed services, and Datastream writes only to BigQuery (including Iceberg tables) and Cloud Storage.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Which tools can replicate into another database, not just a warehouse?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Streamkap, Estuary, Airbyte, Striim, Artie and AWS DMS document PostgreSQL, MySQL or SQL Server targets. For broader app-to-warehouse pipelines, see our <a href="/data-integration-tools/">data integration tools</a> list.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://docs.streamkap.com/alerts" target="_blank" rel="noopener">docs.streamkap.com/alerts</a></li>
+          <li id="src-2"><a href="https://docs.streamkap.com/snapshots" target="_blank" rel="noopener">docs.streamkap.com/snapshots</a></li>
+          <li id="src-3"><a href="https://docs.streamkap.com/bring-your-own-cloud-byoc" target="_blank" rel="noopener">docs.streamkap.com/bring-your-own-cloud-byoc</a></li>
+          <li id="src-4"><a href="https://streamkap.com/pricing" target="_blank" rel="noopener">streamkap.com/pricing</a></li>
+          <li id="src-5"><a href="https://docs.streamkap.com/view-audit-logs" target="_blank" rel="noopener">docs.streamkap.com/view-audit-logs</a></li>
+          <li id="src-6"><a href="https://www.artie.com/docs/monitoring/custom-monitors" target="_blank" rel="noopener">artie.com/docs/monitoring/custom-monitors</a></li>
+          <li id="src-7"><a href="https://www.artie.com/pricing" target="_blank" rel="noopener">artie.com/pricing</a></li>
+          <li id="src-8"><a href="https://docs.estuary.dev/concepts/advanced/evolutions/" target="_blank" rel="noopener">docs.estuary.dev/concepts/advanced/evolutions</a></li>
+          <li id="src-9"><a href="https://docs.estuary.dev/reference/notifications/" target="_blank" rel="noopener">docs.estuary.dev/reference/notifications</a></li>
+          <li id="src-10"><a href="https://estuary.dev/security/" target="_blank" rel="noopener">estuary.dev/security</a></li>
+          <li id="src-11"><a href="https://estuary.dev/pricing/" target="_blank" rel="noopener">estuary.dev/pricing</a></li>
+          <li id="src-12"><a href="https://docs.airbyte.com/platform/understanding-airbyte/cdc" target="_blank" rel="noopener">docs.airbyte.com/platform/understanding-airbyte/cdc</a></li>
+          <li id="src-13"><a href="https://docs.airbyte.com/platform/cloud/managing-airbyte-cloud/manage-data-residency" target="_blank" rel="noopener">docs.airbyte.com/platform/cloud/managing-airbyte-cloud/manage-data-re…</a></li>
+          <li id="src-14"><a href="https://airbyte.com/security" target="_blank" rel="noopener">airbyte.com/security</a></li>
+          <li id="src-15"><a href="https://www.striim.com/docs/en/managing-smart-alerts.html" target="_blank" rel="noopener">striim.com/docs/en/managing-smart-alerts.html</a></li>
+          <li id="src-16"><a href="https://www.striim.com/docs/en/handling-schema-evolution.html" target="_blank" rel="noopener">striim.com/docs/en/handling-schema-evolution.html</a></li>
+          <li id="src-17"><a href="https://www.striim.com/docs/en/striim-forwarding-agent-installation-and-configuration.html" target="_blank" rel="noopener">striim.com/docs/en/striim-forwarding-agent-installation-and-configura…</a></li>
+          <li id="src-18"><a href="https://www.striim.com/docs/en/managing-activity-logs.html" target="_blank" rel="noopener">striim.com/docs/en/managing-activity-logs.html</a></li>
+          <li id="src-19"><a href="https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Tasks.CustomizingTasks.TaskSettings.DDLHandling.html" target="_blank" rel="noopener">docs.aws.amazon.com/dms/latest/userguide/CHAP_Tasks.CustomizingTasks.…</a></li>
+          <li id="src-20"><a href="https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Monitoring.html" target="_blank" rel="noopener">docs.aws.amazon.com/dms/latest/userguide/CHAP_Monitoring.html</a></li>
+          <li id="src-21"><a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDatabaseMigrationSvc/current/us-east-1/index.json" target="_blank" rel="noopener">pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDatabaseMigrationS…</a></li>
+          <li id="src-22"><a href="https://aws.amazon.com/dms/pricing/" target="_blank" rel="noopener">aws.amazon.com/dms/pricing</a></li>
+          <li id="src-23"><a href="https://docs.cloud.google.com/datastream/docs/faq" target="_blank" rel="noopener">docs.cloud.google.com/datastream/docs/faq</a></li>
+          <li id="src-24"><a href="https://docs.cloud.google.com/datastream/docs/monitor-a-stream" target="_blank" rel="noopener">docs.cloud.google.com/datastream/docs/monitor-a-stream</a></li>
+          <li id="src-25"><a href="https://docs.cloud.google.com/datastream/docs/network-connectivity-options" target="_blank" rel="noopener">docs.cloud.google.com/datastream/docs/network-connectivity-options</a></li>
+          <li id="src-26"><a href="https://cloud.google.com/datastream/pricing" target="_blank" rel="noopener">cloud.google.com/datastream/pricing</a></li>
+          <li id="src-27"><a href="https://docs.streamkap.com/batch-vs-streaming-data" target="_blank" rel="noopener">docs.streamkap.com/batch-vs-streaming-data</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a data tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built a data replication tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="/submit-a-tool/">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +607,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Streamkap","bestFor":"Streaming CDC","price":"Free; Starter $250/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, BYOC","sso":true,"priceSort":0,"site":"https://streamkap.com/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Artie","bestFor":"Managed CDC to warehouses","price":"Free; Growth $600/mo monthly","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, BYOC","sso":true,"priceSort":0,"site":"https://www.artie.com/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Estuary","bestFor":"Pay-as-you-go CDC","price":"$0.50/GB + $100/connector/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, private, BYOC","sso":true,"priceSort":0.5,"site":"https://estuary.dev/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"Airbyte","bestFor":"Open-source ELT with CDC","price":"Free Core; Standard from $20/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, self-hosted, hybrid","sso":true,"priceSort":0,"site":"https://airbyte.com/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"Striim","bestFor":"Enterprise streaming","price":"Free Developer; paid plans via sales","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, self-hosted, agent","sso":true,"priceSort":0,"site":"https://www.striim.com/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"AWS Database Migration Service","bestFor":"AWS-based teams","price":"$0.0186/hour (t3.micro)","freeTier":false,"freeLabel":"No (credits only)","deployment":"Cloud (AWS)","sso":true,"priceSort":0.0186,"site":"https://aws.amazon.com/dms/"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Datastream","bestFor":"CDC into BigQuery","price":"$2.00/GiB CDC, tiered","freeTier":true,"freeLabel":"Yes","deployment":"Cloud (Google Cloud)","sso":true,"priceSort":2,"site":"https://cloud.google.com/datastream"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>
