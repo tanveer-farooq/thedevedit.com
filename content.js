@@ -217,7 +217,7 @@ const LIVE = {
   '/database-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/data-replication-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/password-managers/': { summary: '7 password managers ranked from official docs and pricing.', date: 'Dec 05' },
-  '/remote-desktop-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/remote-desktop-software/': { summary: '7 remote desktop tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/mdm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/rmm-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/virtualization-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
