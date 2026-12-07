@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best APM tools | TheDevEdit</title>
-<meta name="description" content="The best APM tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best APM tools for 2026, ranked from official docs on coverage, deployment, free access, pricing and admin controls. Prices checked Dec 7, 2026.">
 <link rel="canonical" href="https://thedevedit.com/apm-tools/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best APM tools for 2026",
-   "description": "The best APM tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
-   "datePublished": "2026-12-05",
+   "@id": "https://thedevedit.com/apm-tools/#article",
+   "headline": "The 7 best APM tools for 2026",
+   "description": "The 7 best APM tools for 2026, ranked from official docs on coverage, deployment, free access, pricing and admin controls. Prices checked Dec 7, 2026.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/apm-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/apm-tools/#list",
+   "name": "The 7 best APM tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Grafana Cloud",
+     "url": "https://thedevedit.com/apm-tools/#tool-grafana-cloud"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SigNoz",
+     "url": "https://thedevedit.com/apm-tools/#tool-signoz"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Amazon CloudWatch",
+     "url": "https://thedevedit.com/apm-tools/#tool-amazon-cloudwatch"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Azure Monitor",
+     "url": "https://thedevedit.com/apm-tools/#tool-azure-monitor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Datadog",
+     "url": "https://thedevedit.com/apm-tools/#tool-datadog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Honeycomb",
+     "url": "https://thedevedit.com/apm-tools/#tool-honeycomb"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Splunk Observability Cloud",
+     "url": "https://thedevedit.com/apm-tools/#tool-splunk-observability-cloud"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/apm-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the difference between APM and observability?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "APM tracks how an application performs, mainly through traces, latency and errors. Observability platforms add logs, infrastructure metrics, real user monitoring and synthetic checks. Microsoft, for example, calls Application Insights an APM \"feature of Azure Monitor\" in its overview."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a free APM tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. SigNoz Community Edition is free to self-host, and Grafana Cloud, Honeycomb and Splunk Observability Cloud have free plans with usage or host limits. Amazon CloudWatch and Azure Monitor include free monthly allowances, while Datadog APM offers a trial."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do these APM tools accept OTLP data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, all seven take data in the open OTLP format. Grafana Cloud, Amazon CloudWatch, Azure Monitor and Datadog document OTLP endpoints, and SigNoz builds its whole product on that standard. For load tests that feed APM data, see our performance testing tools list."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which APM tools run in my own cloud account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SigNoz Enterprise and Grafana Cloud Enterprise offer BYOC, and Honeycomb Private Cloud runs inside your AWS account. Datadog's BYOC option covers logs only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Datadog or Grafana Cloud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Grafana Cloud has a free tier and self-managed and BYOC options; Datadog prices APM per host with no free tier. Both cover all six signals we check. For more options, see our Datadog alternatives and Splunk alternatives."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from apm-tools/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,229 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="devops" title="Best APM tools" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · DEVOPS &AMP; OBSERVABILITY</span>
-      <h1>The best APM tools <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank APM tools against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best APM tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 APM tools cover open-source, cloud-provider and SaaS options for tracing production apps. We ranked them on one rubric from vendor docs, pricing and trust pages, with no hands-on testing.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 7, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>14 min</dd><dt>Prices checked</dt><dd>Dec 7, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best APM tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best APM tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-grafana-cloud"><span class="mono">01</span>Grafana Cloud</a><a class="toc-t" href="#tool-signoz"><span class="mono">02</span>SigNoz</a><a class="toc-t" href="#tool-amazon-cloudwatch"><span class="mono">03</span>Amazon CloudWatch</a><a class="toc-t" href="#tool-azure-monitor"><span class="mono">04</span>Azure Monitor</a><a class="toc-t" href="#tool-datadog"><span class="mono">05</span>Datadog</a><a class="toc-t" href="#tool-honeycomb"><span class="mono">06</span>Honeycomb</a><a class="toc-t" href="#tool-splunk-observability-cloud"><span class="mono">07</span>Splunk Observability Cloud</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Grafana Cloud is the best APM tool for most teams. It covers every signal we check, runs as SaaS, self-managed or in your own cloud, and starts free. Pick SigNoz for open-source APM you can self-host, or Amazon CloudWatch if your apps already run on AWS.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Gc</span></span><span class="pick-n">Grafana Cloud</span></div><span class="pick-l">Free tier, plus self-managed and BYOC deployment.</span>
+            <div class="pick-a"><a class="btn" href="https://grafana.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-grafana-cloud">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OPEN SOURCE</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Sz</span></span><span class="pick-n">SigNoz</span></div><span class="pick-l">Self-host for free, or use SigNoz Cloud from $49.</span>
+            <div class="pick-a"><a class="btn" href="https://signoz.io/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-signoz">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FOR AWS</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Cw</span></span><span class="pick-n">Amazon CloudWatch</span></div><span class="pick-l">APM, RUM and canaries billed in your AWS account.</span>
+            <div class="pick-a"><a class="btn" href="https://aws.amazon.com/cloudwatch/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-amazon-cloudwatch">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best APM tools compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best APM tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Grafana Cloud"></span>
+                <a class="tdt-tool" href="#tool-grafana-cloud"><span class="n">01</span><span class="lg"><span class="lg-ini">Gc</span></span><span class="tdt-name"><b>Grafana Cloud</b><small>One stack, any deployment</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Pro from $19/mo + usage</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, self-managed, BYOC (Enterprise)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://grafana.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare SigNoz"></span>
+                <a class="tdt-tool" href="#tool-signoz"><span class="n">02</span><span class="lg"><span class="lg-ini">Sz</span></span><span class="tdt-name"><b>SigNoz</b><small>Open-source APM</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free self-hosted; Teams $49/mo incl. $49 usage</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, self-hosted, BYOC (Enterprise)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://signoz.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Amazon CloudWatch"></span>
+                <a class="tdt-tool" href="#tool-amazon-cloudwatch"><span class="n">03</span><span class="lg"><span class="lg-ini">Cw</span></span><span class="tdt-name"><b>Amazon CloudWatch</b><small>Apps on AWS</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Application Signals $0.35/GB or $1.50/1M signals (US East)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (AWS)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://aws.amazon.com/cloudwatch/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare Azure Monitor"></span>
+                <a class="tdt-tool" href="#tool-azure-monitor"><span class="n">04</span><span class="lg"><span class="lg-ini">Am</span></span><span class="tdt-name"><b>Azure Monitor</b><small>Apps on Azure</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Analytics Logs $2.30/GB ingested (East US)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (Azure)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://azure.microsoft.com/en-us/products/monitor" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare Datadog"></span>
+                <a class="tdt-tool" href="#tool-datadog"><span class="n">05</span><span class="lg"><img src="/logos/datadog.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Datadog</b><small>All-in-one SaaS</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>APM $31/host/mo, billed yearly</b><span class="nofree">No (free trial)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud; BYOC for logs</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.datadoghq.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Honeycomb"></span>
+                <a class="tdt-tool" href="#tool-honeycomb"><span class="n">06</span><span class="lg"><span class="lg-ini">Hc</span></span><span class="tdt-name"><b>Honeycomb</b><small>High-cardinality debugging</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Pro from $150/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud; Private Cloud on AWS (Enterprise)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.honeycomb.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Splunk Observability Cloud"></span>
+                <a class="tdt-tool" href="#tool-splunk-observability-cloud"><span class="n">07</span><span class="lg"><span class="lg-ini">So</span></span><span class="tdt-name"><b>Splunk Observability Cloud</b><small>Host-based suites</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>APM $40/host/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.splunk.com/en_us/products/observability-cloud.html" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 7, 2026 from each vendor's pricing page or official price API, in USD. Usage rates are per region where the vendor sets them; AWS and Azure figures are US East list rates.</span><span>Azure and AWS fill their per-GB rates by script, so those two figures come from the Azure Retail Prices API and the AWS Price List API. Datadog's $31 needs a yearly commitment; on demand, APM is $36 per host.</span><span><strong>How we rank:</strong> we compare observability coverage, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best APM tools, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best APM tools, reviewed</h2><div>
+        <article id="tool-grafana-cloud" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Gc</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Grafana Cloud</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Grafana Cloud is Grafana Labs' hosted observability platform, with Application Observability for APM plus logs, browser and synthetic checks.</p><a class="btn" href="https://grafana.com/" target="_blank" rel="sponsored noopener">Visit Grafana Cloud <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Organizations onboarded after September 7, 2026 get a knowledge-graph version, per the <a href="https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/application-observability/" target="_blank" rel="noopener">Application Observability docs</a>, which call it &quot;an application performance monitoring (APM) solution.&quot;</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric. It covers all six signals we check and offers managed cloud, self-managed Grafana Enterprise and Bring Your Own Cloud. Its one gap on our criteria is an Enterprise tier sold through sales.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want APM, logs, browser monitoring and synthetic checks from one vendor, with a path to self-managed or their own cloud.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Frontend Observability:</strong> real user monitoring &quot;By collecting telemetry directly from the browser&quot; (frontend docs<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup>).</li><li><strong>Synthetic Monitoring:</strong> checks run against your endpoints &quot;from probe locations around the world&quot; (synthetics docs<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup>).</li><li><strong>OTLP endpoint:</strong> accepts OTLP data from Grafana Alloy or straight from an application.</li><li><strong>Audit logs:</strong> &quot;Available in Grafana Enterprise and Grafana Cloud&quot; (<a href="https://grafana.com/docs/grafana/latest/setup-grafana/configure-security/audit-grafana/" target="_blank" rel="noopener">audit docs</a>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include OTLP, Grafana Alloy, Grafana k6, and Enterprise data source plugins for Splunk, ServiceNow and Datadog, per Grafana's Enterprise page<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Grafana pricing<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup> lists a free tier and Pro &quot;From $19 / month + usage&quot;; Enterprise &quot;Starts at $25,000 / year spend commit.&quot;</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Pro keeps metrics 13 months, and logs and traces 30 days.</li><li>Stack sign-in supports SAML, OIDC, LDAP and SCIM provisioning.</li><li>ISO 27001 and SOC 2 Type 2, per its security page<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup>.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Enterprise and BYOC need a $25,000 yearly spend commit.</li><li>SAML for the Cloud Portal itself is in private preview.</li><li>Alloy's secret filter leaves personal data out of scope.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-signoz" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Sz</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best open source</span></span><h3>SigNoz</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">SigNoz is an open-source APM and observability tool for OTLP data that you can self-host for free or run as SigNoz Cloud.</p><a class="btn" href="https://signoz.io/" target="_blank" rel="sponsored noopener">Visit SigNoz <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric. It matches Grafana Cloud on deployment and admin controls, with self-hosted, cloud and BYOC options. It trails on coverage, because uptime checks run through a collector you operate, and on a sales-only Enterprise tier.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want open-source APM they can run themselves, with a managed cloud or BYOC path later.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Frontend monitoring:</strong> tracks web performance, errors and user experience in the browser (<a href="https://signoz.io/docs/frontend-monitoring/" target="_blank" rel="noopener">frontend docs</a>).</li><li><strong>Retention-based rates:</strong> logs and traces cost $0.30 per GB at 15 days, up to $1.40 for 1 year.</li><li><strong>PII scrubbing:</strong> a scrubbing guide<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup> strips personal data in your collector pipeline before ingest.</li><li><strong>BYOC:</strong> Enterprise can run SigNoz Cloud in your cloud account, managed by SigNoz.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Java, Python, Go, .NET, AWS, Azure, Google Cloud and PostgreSQL, per SigNoz's pricing page.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, SigNoz pricing<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup> lists the free self-hosted Community Edition and Teams at &quot;$49/month, including $49 of usage&quot;; Enterprise starts at $4,000 a month.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>No per-user or per-host fees on SigNoz Cloud.</li><li>SSO through SAML or OIDC on Cloud and Enterprise.</li><li>SOC 2 Type II and HIPAA on SigNoz Cloud.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Audit logs come only with Enterprise, through sales.</li><li>Uptime checks need your own <a href="https://signoz.io/docs/monitor-http-endpoints" target="_blank" rel="noopener">Collector setup</a>.</li><li>Community Edition lacks fine-grained RBAC and SOC 2.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-amazon-cloudwatch" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Cw</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for AWS</span></span><h3>Amazon CloudWatch</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Amazon CloudWatch is the AWS monitoring service, and its Application Signals feature adds APM to metrics, logs, RUM and canaries.</p><a class="btn" href="https://aws.amazon.com/cloudwatch/" target="_blank" rel="sponsored noopener">Visit Amazon CloudWatch <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric, tied with Azure Monitor and Datadog and placed first alphabetically. It covers all six signals, publishes every rate, and meets every admin check through IAM, CloudTrail and log masking. It loses ground only on deployment, as a managed AWS service.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams running on Amazon EC2, Amazon ECS, Amazon EKS or AWS Lambda that want APM on the same AWS bill.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Application Signals:</strong> &quot;automatically collects data from your applications&quot; on Amazon EC2, Amazon ECS and AWS Lambda (<a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html" target="_blank" rel="noopener">Application Signals</a>).</li><li><strong>CloudWatch RUM:</strong> client-side data &quot;from actual user sessions in near real time&quot; (RUM docs<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup>).</li><li><strong>Synthetics canaries:</strong> &quot;configurable scripts that run on a schedule&quot; (canary docs<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup>).</li><li><strong>Log masking:</strong> policies &quot;audit and mask sensitive data that appears in log events&quot; (masking docs<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Amazon EC2, Amazon ECS, Amazon EKS, AWS Lambda, Amazon EC2 Auto Scaling and AWS Service Catalog AppRegistry, per AWS docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Application Signals with transaction search is $0.35 per GB (first 10 TB, US East); without span visibility, $1.50 per million signals, per the AWS price list<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup>.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>&quot;The first 100,000 traces recorded each month are free&quot; (CloudWatch pricing<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>).</li><li>CloudTrail logs CloudWatch API and console operations.</li><li>Application Signals gets 3 months of free usage.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Application Signals supports Java, Python, Node.js and .NET only.</li><li>Synthetics and RUM bill as separate application events.</li><li>CloudWatch <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTLPEndpoint.html" target="_blank" rel="noopener">OTLP endpoints</a> are HTTP 1.1 only.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-azure-monitor" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Am</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best for Azure</span></span><h3>Azure Monitor</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Azure Monitor is Microsoft's monitoring service, and its Application Insights feature adds APM, browser monitoring and availability tests.</p><a class="btn" href="https://azure.microsoft.com/en-us/products/monitor" target="_blank" rel="sponsored noopener">Visit Azure Monitor <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Microsoft points new .NET, Node.js and Python apps to its own open-standard instrumentation distro, per its setup guide<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric, tied with Amazon CloudWatch and Datadog and placed by alphabetical order. It covers all six signals, includes 5 GB of free ingestion a month, and documents every admin control we check. Like CloudWatch, it runs only as a managed service.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams with apps on Azure, or .NET shops, that want APM data in the same Log Analytics workspace as their logs.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Availability tests:</strong> recurring web tests check your site &quot;from various points around the world&quot; (<a href="https://learn.microsoft.com/en-us/azure/azure-monitor/app/availability" target="_blank" rel="noopener">availability docs</a>).</li><li><strong>Real User Monitoring:</strong> the Application Insights JavaScript SDK<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup> collects browser usage data.</li><li><strong>Native OTLP:</strong> Azure Monitor now ingests OTLP signals directly, including from a collector (OTLP docs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup>).</li><li><strong>Long retention:</strong> Analytics Logs retention can be extended up to 12 years.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include .NET, Node.js, Python, Java, Microsoft Entra ID, Azure Event Hubs and Azure Storage, per Microsoft Learn.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the first 5 GB a month per billing account is free; Analytics Logs ingestion then costs $2.30 per GB in East US, per Azure's retail prices<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup>.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Entra authentication<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup> limits ingestion to authenticated telemetry.</li><li>The activity log records management operations on Azure resources.</li><li>Covered by Microsoft's SOC 2 Type 2<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup> audits.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>PII redaction in transformations is a signup-based preview.</li><li>The OTLP Collector path needs Collector 0.132.0 or later.</li><li>Sentinel-enabled workspaces bill some ingestion on Sentinel meters.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-datadog" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/datadog.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best all-in-one SaaS</span></span><h3>Datadog</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Datadog is a SaaS monitoring platform whose APM traces requests from browser and mobile apps to backend services and databases.</p><a class="btn" href="https://www.datadoghq.com/" target="_blank" rel="sponsored noopener">Visit Datadog <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Datadog's <a href="https://www.datadoghq.com/product/byoc-logs/" target="_blank" rel="noopener">BYOC Log Management</a> lets you &quot;Store and search logs at scale in your own infrastructure&quot;; APM itself stays SaaS.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric, tied with Amazon CloudWatch and Azure Monitor and placed by alphabetical order. It covers all six signals and every admin check, and prices each APM tier publicly. It drops on deployment, since BYOC covers logs only, and on entry access, since APM has a trial but no free tier.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want APM, RUM, synthetics, logs and security tools from one SaaS vendor, priced per host.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Synthetic tests:</strong> simulated requests and actions &quot;from around the globe&quot; (Synthetics docs<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>).</li><li><strong>RUM:</strong> &quot;end-to-end visibility into the real-time activity and experience of individual users&quot; (<a href="https://docs.datadoghq.com/real_user_monitoring/" target="_blank" rel="noopener">RUM docs</a>).</li><li><strong>Sensitive Data Scanner:</strong> discovers and classifies sensitive data, with optional redaction (scanner docs<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>).</li><li><strong>OTLP intake:</strong> upstream open-source SDKs and collectors can &quot;send OTLP to the Datadog OTLP intake&quot; (OTLP docs<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include OTLP, AWS Lambda, AWS Step Functions, AWS Fargate, Azure App Service and Azure Container Apps, per Datadog's docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, APM billing docs<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup> list $31 per host per month, with 150 GB of ingested spans per host included.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>APM Pro ($35) and Enterprise ($40) prices are public.</li><li>Log indexes<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup> set different retention per data group.</li><li>Its DPA<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup> cites ISO 27001 and SOC 2 Type 2 reports.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>APM has no free tier, only a free trial.</li><li>BYOC Log Management covers logs, not traces.</li><li>Extra ingested spans bill at $0.10 per GB.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-honeycomb" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Hc</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best for debugging</span></span><h3>Honeycomb</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Honeycomb is an observability platform built around distributed tracing and event queries, with a free plan and unlimited seats.</p><a class="btn" href="https://www.honeycomb.io/" target="_blank" rel="sponsored noopener">Visit Honeycomb <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric. It offers SaaS plus a Private Cloud you can run in your own AWS account, and a free plan. It loses ground on fixed retention and on synthetics, which Honeycomb's <a href="https://www.honeycomb.io/blog/how-to-replace-synthetics-httpcheck-receiver" target="_blank" rel="noopener">own blog</a> handles with an httpcheck receiver in a collector you run.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Engineering teams that debug distributed systems by querying high-cardinality trace data across many services.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>BubbleUp:</strong> &quot;Identify what is driving unusual behavior&quot; in a query result, per Honeycomb's pricing page.</li><li><strong>Frontend Observability:</strong> &quot;Trace frontend-to-backend, without blind spots&quot; (frontend page<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup>).</li><li><strong>Private Cloud:</strong> &quot;Choose a Honeycomb-managed or self-managed deployment inside your AWS account&quot; (Private Cloud<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup>).</li><li><strong>Attribute redaction:</strong> a Collector guide<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup> covers redacting or hashing attribute values.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include OTLP, Amazon Web Services, Microsoft Azure, Google Cloud and Honeycomb MCP, per Honeycomb's site.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Honeycomb pricing<sup class="cite"><a href="#src-28" aria-label="Source 28">[28]</a></sup> lists Free up to 20M events a month and Pro &quot;Starting at $150 per month&quot;, billed monthly or annually.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Unlimited seats and querying on every plan.</li><li>SSO is included from the Pro plan.</li><li>Annual SOC 2 Type II audit, per its <a href="https://docs.honeycomb.io/security-compliance/compliance-data-privacy" target="_blank" rel="noopener">compliance docs</a>.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Events and logs have a fixed 60-day retention<sup class="cite"><a href="#src-29" aria-label="Source 29">[29]</a></sup>.</li><li>The Activity Log needs the Enterprise plan.</li><li>Private Cloud runs on AWS only.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-splunk-observability-cloud" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">So</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best host-based suite</span></span><h3>Splunk Observability Cloud</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Splunk Observability Cloud is Splunk's SaaS suite for APM, infrastructure, logs, RUM and synthetics, with a free edition for 15 hosts.</p><a class="btn" href="https://www.splunk.com/en_us/products/observability-cloud.html" target="_blank" rel="sponsored noopener">Visit Splunk Observability Cloud <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric. It covers all six signals and has a free edition with no time limit, but it runs only as SaaS and editions are sold by quote. Admins can pull an audit trail through its Audit Events API<sup class="cite"><a href="#src-30" aria-label="Source 30">[30]</a></sup>, but retention varies by product and contract.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams already on the Splunk platform, or those wanting host-based APM pricing with RUM and synthetics in one edition.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Free Edition:</strong> the full platform for up to 15 hosts, with no time limit.</li><li><strong>Visibility filters:</strong> admins can &quot;block specific span tags in Splunk APM&quot; (<a href="https://help.splunk.com/en/splunk-observability-cloud/manage-data/manage-sensitive-data/use-controls-for-sensitive-data-in-splunk-apm" target="_blank" rel="noopener">sensitive data docs</a>).</li><li><strong>Premier Edition:</strong> adds RUM, Synthetic Monitoring, Digital Experience Analytics and Database Monitoring.</li><li><strong>AI SRE:</strong> included with every Observability Cloud price on the pricing page.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Splunk's own collector distribution, AWS, Azure and Google Cloud Platform, per Splunk's service description<sup class="cite"><a href="#src-31" aria-label="Source 31">[31]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Splunk pricing<sup class="cite"><a href="#src-32" aria-label="Source 32">[32]</a></sup> lists APM at $40 per host per month; Essentials is $95 and Premier $150 per host.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>APM captures no sensitive data by default.</li><li>SAML single sign-on, with roles assigned per user.</li><li>Annual SOC 2 Type II audit report.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Editions and Enterprise rates go through sales.</li><li>RUM and synthetics need Premier or a $30 add-on.</li><li>SaaS only; AppDynamics is Splunk's self-hosted line.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about APM tools</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best APM tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What is the difference between APM and observability?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">APM tracks how an application performs, mainly through traces, latency and errors. Observability platforms add logs, infrastructure metrics, real user monitoring and synthetic checks. Microsoft, for example, calls Application Insights an APM &quot;feature of Azure Monitor&quot; in its <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview" target="_blank" rel="noopener">overview</a>.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free APM tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there a free APM tool?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. SigNoz Community Edition is free to self-host, and Grafana Cloud, Honeycomb and Splunk Observability Cloud have free plans with usage or host limits. Amazon CloudWatch and Azure Monitor include free monthly allowances, while Datadog APM offers a trial.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank APM tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Do these APM tools accept OTLP data?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes, all seven take data in the open OTLP format. Grafana Cloud, Amazon CloudWatch, Azure Monitor and Datadog document OTLP endpoints, and SigNoz builds its whole product on that standard. For load tests that feed APM data, see our <a href="/performance-testing-tools/">performance testing tools</a> list.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Which APM tools run in my own cloud account?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">SigNoz Enterprise and Grafana Cloud Enterprise offer BYOC, and Honeycomb Private Cloud runs inside your AWS account. Datadog's BYOC option covers logs only.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Datadog or Grafana Cloud?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Grafana Cloud has a free tier and self-managed and BYOC options; Datadog prices APM per host with no free tier. Both cover all six signals we check. For more options, see our <a href="/datadog-alternatives/">Datadog alternatives</a> and <a href="/splunk-alternatives/">Splunk alternatives</a>.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/" target="_blank" rel="noopener">grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/f…</a></li>
+          <li id="src-2"><a href="https://grafana.com/docs/grafana-cloud/observe-and-act/testing/synthetic-monitoring/" target="_blank" rel="noopener">grafana.com/docs/grafana-cloud/observe-and-act/testing/synthetic-moni…</a></li>
+          <li id="src-3"><a href="https://grafana.com/products/grafana-enterprise/" target="_blank" rel="noopener">grafana.com/products/grafana-enterprise</a></li>
+          <li id="src-4"><a href="https://grafana.com/pricing/" target="_blank" rel="noopener">grafana.com/pricing</a></li>
+          <li id="src-5"><a href="https://grafana.com/security/" target="_blank" rel="noopener">grafana.com/security</a></li>
+          <li id="src-6"><a href="https://signoz.io/docs/logs-management/guides/pii-scrubbing/" target="_blank" rel="noopener">signoz.io/docs/logs-management/guides/pii-scrubbing</a></li>
+          <li id="src-7"><a href="https://signoz.io/pricing/" target="_blank" rel="noopener">signoz.io/pricing</a></li>
+          <li id="src-8"><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-RUM.html" target="_blank" rel="noopener">docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-RUM…</a></li>
+          <li id="src-9"><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries.html" target="_blank" rel="noopener">docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Syn…</a></li>
+          <li id="src-10"><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/mask-sensitive-log-data.html" target="_blank" rel="noopener">docs.aws.amazon.com/AmazonCloudWatch/latest/logs/mask-sensitive-log-d…</a></li>
+          <li id="src-11"><a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/current/us-east-1/index.json" target="_blank" rel="noopener">pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonCloudWatch/curr…</a></li>
+          <li id="src-12"><a href="https://aws.amazon.com/cloudwatch/pricing/" target="_blank" rel="noopener">aws.amazon.com/cloudwatch/pricing</a></li>
+          <li id="src-13"><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable</a></li>
+          <li id="src-14"><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/app/javascript-sdk" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/azure-monitor/app/javascript-sdk</a></li>
+          <li id="src-15"><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/containers/opentelemetry-protocol-ingestion" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/azure-monitor/containers/opentelemetr…</a></li>
+          <li id="src-16"><a href="https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Log%20Analytics%27%20and%20armRegionName%20eq%20%27eastus%27" target="_blank" rel="noopener">prices.azure.com/api/retail/prices</a></li>
+          <li id="src-17"><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/app/azure-ad-authentication" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/azure-monitor/app/azure-ad-authentica…</a></li>
+          <li id="src-18"><a href="https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2</a></li>
+          <li id="src-19"><a href="https://docs.datadoghq.com/synthetics/" target="_blank" rel="noopener">docs.datadoghq.com/synthetics</a></li>
+          <li id="src-20"><a href="https://docs.datadoghq.com/security/sensitive_data_scanner/" target="_blank" rel="noopener">docs.datadoghq.com/security/sensitive_data_scanner</a></li>
+          <li id="src-21"><a href="https://docs.datadoghq.com/opentelemetry/" target="_blank" rel="noopener">docs.datadoghq.com/opentelemetry</a></li>
+          <li id="src-22"><a href="https://docs.datadoghq.com/account_management/billing/apm_tracing_profiler/" target="_blank" rel="noopener">docs.datadoghq.com/account_management/billing/apm_tracing_profiler</a></li>
+          <li id="src-23"><a href="https://docs.datadoghq.com/logs/log_configuration/indexes/" target="_blank" rel="noopener">docs.datadoghq.com/logs/log_configuration/indexes</a></li>
+          <li id="src-24"><a href="https://www.datadoghq.com/legal/data-processing-addendum/" target="_blank" rel="noopener">datadoghq.com/legal/data-processing-addendum</a></li>
+          <li id="src-25"><a href="https://www.honeycomb.io/platform/frontend-observability" target="_blank" rel="noopener">honeycomb.io/platform/frontend-observability</a></li>
+          <li id="src-26"><a href="https://www.honeycomb.io/platform/private-cloud" target="_blank" rel="noopener">honeycomb.io/platform/private-cloud</a></li>
+          <li id="src-27"><a href="https://docs.honeycomb.io/send-data/opentelemetry/collector/handle-sensitive-information" target="_blank" rel="noopener">docs.honeycomb.io/send-data/opentelemetry/collector/handle-sensitive-…</a></li>
+          <li id="src-28"><a href="https://www.honeycomb.io/pricing" target="_blank" rel="noopener">honeycomb.io/pricing</a></li>
+          <li id="src-29"><a href="https://docs.honeycomb.io/get-started/manage-costs/how-honeycomb-calculates-usage" target="_blank" rel="noopener">docs.honeycomb.io/get-started/manage-costs/how-honeycomb-calculates-u…</a></li>
+          <li id="src-30"><a href="https://dev.splunk.com/observability/reference/api/audit_events/latest" target="_blank" rel="noopener">dev.splunk.com/observability/reference/api/audit_events/latest</a></li>
+          <li id="src-31"><a href="https://help.splunk.com/en/splunk-observability-cloud/get-started/service-description/splunk-observability-cloud-service-description" target="_blank" rel="noopener">help.splunk.com/en/splunk-observability-cloud/get-started/service-des…</a></li>
+          <li id="src-32"><a href="https://www.splunk.com/en_us/products/pricing.html" target="_blank" rel="noopener">splunk.com/en_us/products/pricing.html</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a DevOps tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built an APM tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="/submit-a-tool/">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +612,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Grafana Cloud","bestFor":"One stack, any deployment","price":"Free; Pro from $19/mo + usage","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, self-managed, BYOC (Enterprise)","sso":true,"priceSort":0,"site":"https://grafana.com/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"SigNoz","bestFor":"Open-source APM","price":"Free self-hosted; Teams $49/mo incl. $49 usage","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, self-hosted, BYOC (Enterprise)","sso":true,"priceSort":0,"site":"https://signoz.io/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Amazon CloudWatch","bestFor":"Apps on AWS","price":"Application Signals $0.35/GB or $1.50/1M signals (US East)","freeTier":true,"freeLabel":"Yes","deployment":"Cloud (AWS)","sso":true,"priceSort":0.35,"site":"https://aws.amazon.com/cloudwatch/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"Azure Monitor","bestFor":"Apps on Azure","price":"Analytics Logs $2.30/GB ingested (East US)","freeTier":true,"freeLabel":"Yes","deployment":"Cloud (Azure)","sso":true,"priceSort":2.3,"site":"https://azure.microsoft.com/en-us/products/monitor"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"Datadog","bestFor":"All-in-one SaaS","price":"APM $31/host/mo, billed yearly","freeTier":false,"freeLabel":"No (free trial)","deployment":"Cloud; BYOC for logs","sso":true,"priceSort":31,"site":"https://www.datadoghq.com/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Honeycomb","bestFor":"High-cardinality debugging","price":"Free; Pro from $150/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud; Private Cloud on AWS (Enterprise)","sso":true,"priceSort":0,"site":"https://www.honeycomb.io/"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Splunk Observability Cloud","bestFor":"Host-based suites","price":"APM $40/host/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud","sso":true,"priceSort":40,"site":"https://www.splunk.com/en_us/products/observability-cloud.html"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>

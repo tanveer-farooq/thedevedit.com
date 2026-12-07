@@ -204,7 +204,7 @@ const LIVE = {
   '/mobile-testing-tools/': { summary: '7 mobile testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/regression-testing-tools/': { summary: '7 regression testing tools ranked from official docs and pricing.', date: 'Dec 05' },
   '/testing-tools-for-python/': { summary: '7 Python testing tools ranked from official docs.', date: 'Dec 05' },
-  '/apm-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/apm-tools/': { summary: '7 APM tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/network-monitoring-tools/': { summary: '7 network monitoring tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/incident-management-software/': { summary: '7 incident management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/ci-cd-tools/': { summary: '7 CI/CD tools ranked from official docs and pricing.', date: 'Dec 07' },
