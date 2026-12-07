@@ -30,7 +30,7 @@ const RAW = {
   ],
   'dev-tools': [
     ['Code editors', 'Android emulators', 'Terminal emulators', 'App development software', 'No-code app builders', 'Git clients'],
-    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', 9.2], ['Warp', 'Modern terminal with blocks and AI commands', 9.2], ['Docker', 'Container builds and local dev environments', 9.6], ['Podman', 'Daemonless, rootless Docker-compatible containers', 9.5], ['GitHub', 'Code hosting, reviews and Actions in one place', null]],
+    [['VS Code', 'Free, extensible editor most teams default to', 9.1], ['Android Studio', 'Official IDE with the fastest emulator', 9.2], ['Warp', 'Modern terminal with blocks and AI commands', 9.2], ['Docker', 'Container builds and local dev environments', 9.6], ['Podman', 'Daemonless, rootless Docker-compatible containers', 9.5], ['GitHub', 'Code hosting, reviews and Actions in one place', 10.0]],
     ['Docker', 'VS Code', 'BlueStacks'],
     [['docker', 'podman'], ['jetbrains', 'vs-code']],
   ],
@@ -153,7 +153,7 @@ const LIVE = {
   '/warp-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/docker-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/podman-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
-  '/github-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/github-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/cypress-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/selenium-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/postman-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
