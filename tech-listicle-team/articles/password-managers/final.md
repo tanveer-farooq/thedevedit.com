@@ -258,7 +258,7 @@ Weighing a move? Our [LastPass alternatives](/lastpass-alternatives/) page compa
   - Reporting builds shareable audit trails for admins.
 - **CONS:**
   - [2022 breach](https://blog.lastpass.com/posts/notice-of-recent-security-incident): vault backups copied; URLs unencrypted, passwords encrypted.
-  - UK ICO [fined LastPass £1.2 million](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/password-manager-provider-fined) (December 2025) over the 2022 breach.
+  - UK ICO [fined LastPass](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/password-manager-provider-fined) (December 2025) over the 2022 breach.
   - Teams caps out at 50 users and includes no SSO.
 - **SCORE BREAKDOWN:** Security evidence 8 · Admin and identity 10 · Deployment and data control 6 · Free and entry access 10 · Pricing clarity 8
 

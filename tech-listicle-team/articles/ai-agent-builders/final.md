@@ -93,13 +93,13 @@ Filters: Free tier · Self-hosted option. Sort: Our ranking · Price, low to hig
 |---|---|---|---|---|---|---|---|
 | #1 `Sk` StackAI | Regulated teams | Free; Enterprise custom | Yes (500 runs/mo) | Cloud; on-prem on Enterprise | Yes (Enterprise) | 9.0 | [Visit ↗](https://www.stackai.com/) |
 | #2 `Dy` Dify | Visual agent apps | Professional $590/workspace/yr | Yes (Sandbox plan) | Cloud + self-hosted | Yes (Enterprise) | 8.9 | [Visit ↗](https://dify.ai/) |
-| #3 `n8` n8n | Agents in automations | Starter €20/mo (annual) | Self-hosted Community edition; Cloud trial | Cloud + self-hosted | Yes (Business self-hosted; Enterprise) | 8.7 | [Visit ↗](https://n8n.io/) |
+| #3 `n8` n8n | Agents in automations | Paid plans priced in euros | Self-hosted Community edition; Cloud trial | Cloud + self-hosted | Yes (Business self-hosted; Enterprise) | 8.7 | [Visit ↗](https://n8n.io/) |
 | #4 `CS` Microsoft Copilot Studio | Microsoft 365 orgs | $200/mo per 25,000 Copilot Credits | Free trial | Cloud | Yes (Microsoft Entra ID) | 8.7 | [Visit ↗](https://www.microsoft.com/en-us/copilot/pricing/copilot-studio) |
 | #5 `Gl` Gumloop | Business teams | Pro $37/mo | 14-day trial | Cloud; your own cloud (VPC) on Enterprise | Yes (Enterprise) | 8.6 | [Visit ↗](https://www.gumloop.com/) |
 | #6 `Vf` Voiceflow | Chat and voice agents | Plan prices shown in the app | Yes (one-time credits) | Cloud; private or your own cloud | Yes (Enterprise) | 8.5 | [Visit ↗](https://www.voiceflow.com/) |
 | #7 `Bp` Botpress | Support chatbots | Plus $150/mo (annual) | Yes (100 conversations) | Cloud | Not on pricing page | 8.5 | [Visit ↗](https://botpress.com/) |
 
-Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or billing docs, in USD except n8n (EUR). Dify, n8n and Botpress prices shown are annual billing; model usage, credits or overages can bill on top.
+Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or billing docs, in USD. n8n's pricing page lists paid plans in euros, so we show no n8n figure. Dify and Botpress prices shown are annual billing; model usage, credits or overages can bill on top.
 
 **How we rank:** we compare building blocks, openness, governance, free start and pricing transparency from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
 
@@ -199,7 +199,7 @@ The [agents guide](https://docs.n8n.io/build/build-and-manage-agents.md) says "A
   - **MCP registry:** "Connect an AI agent to an MCP registry server in one click" ([MCP docs](https://docs.n8n.io/build/integrate-ai/mcp-servers.md)).
   - **Evaluations:** "compare output against known test cases" ([evaluation docs](https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows.md)).
 - **INTEGRATIONS:** Integrations include Slack, Telegram, Linear, Microsoft Teams and Notion, per n8n's agent and [MCP docs](https://docs.n8n.io/build/integrate-ai/mcp-servers.md).
-- **PRICING:** As of Dec 2026, the self-hosted Community edition is free, and n8n Cloud Starter is "20€ /mo, billed annually" ([pricing](https://n8n.io/pricing/)); Enterprise is through sales.
+- **PRICING:** As of Dec 2026, the self-hosted Community edition is free, and n8n's Starter, Pro and Business plans are priced in euros on its [pricing page](https://n8n.io/pricing/); Enterprise is through sales.
 - **PROS:**
   - Community edition: "Free with almost the complete feature set" ([plans guide](https://docs.n8n.io/choose-how-to-use-n8n.md)).
   - SOC 2 report "available to enterprise customers" ([security page](https://n8n.io/legal/security/)).

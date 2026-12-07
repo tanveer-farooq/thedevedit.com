@@ -20,7 +20,7 @@ search_intent: commercial investigation (proposed)
 target_audience: IT support and helpdesk teams paying for TeamViewer (proposed)
 last_updated: 2026-12-06
 item_count: 6
-word_count: 2954
+word_count: 2956
 read_time: "12 min"
 revision: 1
 author: Zaid Bin Ashraf
@@ -43,15 +43,15 @@ Zaid Bin Ashraf · 12 min read · 6 alternatives reviewed · prices checked Dec 
 
 | TOOL | BEST FOR | PRICING (as of Dec 2026) | FREE TIER | |
 |---|---|---|---|---|
-| `Tv` TeamViewer (reference) | Remote support at scale | Remote Access INR 719/mo billed yearly, excl. tax (TeamViewer showed INR to our location; no USD price was shown) | Yes (personal use) | [Visit ↗](https://www.teamviewer.com/en-us/pricing/overview/) |
+| `Tv` TeamViewer (reference) | Remote support at scale | Remote Access listed on the pricing page, billed yearly | Yes (personal use) | [Visit ↗](https://www.teamviewer.com/en-us/pricing/overview/) |
 | #1 `St` Splashtop | Low entry price | Solo $6/mo billed annually | Yes (Personal, home network only) | [Visit ↗](https://www.splashtop.com/pricing) |
 | #2 `Ad` AnyDesk | Cloud or on-premises support | Solo to Ultimate licenses, billed annually; Ultimate by quote | Yes (personal use) | [Visit ↗](https://support.anydesk.com/docs/anydesk-licenses) |
 | #3 `Rd` RustDesk | Open-source self-hosting | Individual $11.88/mo billed annually | Yes (free self-hosting plan) | [Visit ↗](https://rustdesk.com/pricing/) |
 | #4 `Jd` Jump Desktop | Remote work with SSO | Teams Pro $7.99/user/mo | Yes (Windows, Android and web apps) | [Visit ↗](https://jumpdesktop.com/pricing-plans.html) |
-| #5 `Su` Supremo | Remote support plus RMM | Solo €7.37 to €11.00/mo by term | Yes (non-professional use) | [Visit ↗](https://www.supremocontrol.com/pricing/) |
+| #5 `Su` Supremo | Remote support plus RMM | Solo priced in euros, by term length | Yes (non-professional use) | [Visit ↗](https://www.supremocontrol.com/pricing/) |
 | #6 `Hw` HelpWire | Free plan for paid work | Solo $10/mo | Yes (1 operator, 5 devices) | [Visit ↗](https://www.helpwire.app/pricing/) |
 
-Prices checked by hand on Dec 6, 2026 from vendor pricing pages, in the currency each page showed us; entry paid plan.
+Prices checked by hand on Dec 6, 2026 from vendor pricing pages, in US dollars only; Supremo lists euros only, so no figure is shown. Entry paid plan.
 
 How we rank: we compare remote access capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
@@ -211,7 +211,7 @@ As of December 2026, it is free on Windows, Android and the web, and Teams Pro l
 
 Supremo is remote desktop and remote support software from Nanosystems, with a Professional plan that adds monitoring, inventory and patch management for small IT teams. It ranks #5 of 6 TeamViewer alternatives on our rubric.
 
-As of December 2026, Solo is listed from €7.37 to €11.00 a month, depending on term. Its [security page](https://www.supremocontrol.com/security/) cites the SOC, GDPR, HIPAA and ISO frameworks of AWS, one of its two cloud hosts.
+As of December 2026, Solo is priced in euros on the pricing page, with a monthly rate that depends on term. Its [security page](https://www.supremocontrol.com/security/) cites the SOC, GDPR, HIPAA and ISO frameworks of AWS, one of its two cloud hosts.
 
 <!-- END OF CARD -->
 
@@ -223,7 +223,7 @@ As of December 2026, Solo is listed from €7.37 to €11.00 a month, depending 
   - **Advanced Reports:** monitor incoming and outgoing connections on Supremo Professional.
   - **Support Queue:** routes customer support requests to your operators, in the Professional plan.
 - **INTEGRATIONS:** Integrations include an API for console data, with apps for Windows, macOS, Android and iOS, per the [features page](https://www.supremocontrol.com/features/).
-- **PRICING:** As of December 2026, Solo runs €7.37 to €11.00 a month by term, Business from €13.37 and Professional from €28.28; extra connections cost €39 a year.
+- **PRICING:** As of December 2026, Solo, Business and Professional are priced in euros per month, excluding VAT, with rates set by term; extra connections are billed yearly.
 - **PROS:**
   - [Remote printing](https://www.supremocontrol.com/features/) sends remote documents to your local printer.
   - License Sharing lets staff use your plan without the activation code.

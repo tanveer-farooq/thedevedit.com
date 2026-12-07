@@ -87,14 +87,14 @@ Filters: Free tier · Self-hosted option. Sort: Our ranking · Price, low to hig
 | TOOL | BEST FOR | PRICING (as of Dec 2026) | FREE TIER | DEPLOYMENT | BUSINESS PLAN WITH SSO | SCORE (INTERNAL) | |
 |---|---|---|---|---|---|---|---|
 | #1 `K6` Grafana k6 | Most teams | Free 500 VUh/mo; Pro $19/mo + $0.15/VUh | Yes (open source + cloud free tier) | Self-hosted + Cloud | Yes, SAML on all Grafana Cloud plans | 9.9 | [Visit ↗](https://grafana.com/oss/k6/) |
-| #2 `Op` OctoPerf | JMeter scripts | Free; €69 per 1,000-VU test; Unlimited from €649/mo | Yes (50 concurrent users) | Cloud + Self-hosted | Enterprise Edition (OpenID Connect) | 9.5 | [Visit ↗](https://octoperf.com/) |
-| #3 `Ga` Gatling | Java teams | Basic €89/mo annual or €99 monthly | Yes (Community Edition) | Self-hosted + Cloud | Enterprise plan (custom SSO) | 9.4 | [Visit ↗](https://gatling.io/) |
+| #2 `Op` OctoPerf | JMeter scripts | Free; $99 per 1,000-VU test; Unlimited from $999/mo | Yes (50 concurrent users) | Cloud + Self-hosted | Enterprise Edition (OpenID Connect) | 9.5 | [Visit ↗](https://octoperf.com/) |
+| #3 `Ga` Gatling | Java teams | Basic priced in euros, monthly or annual billing | Yes (Community Edition) | Self-hosted + Cloud | Enterprise plan (custom SSO) | 9.4 | [Visit ↗](https://gatling.io/) |
 | #4 `Ar` Artillery | Playwright load | Free; Team $199/mo; Business $499/mo | Yes (free plan) | Self-hosted (your AWS or Azure) | Enterprise add-on from $1,199/mo | 8.8 | [Visit ↗](https://www.artillery.io/) |
 | #5 `Az` Azure Load Testing | Azure shops | $0.15/VUH to 10,000 VUH, then $0.06 | Azure trial credit only | Cloud (managed) | Microsoft Entra ID | 8.6 | [Visit ↗](https://azure.microsoft.com/en-us/products/app-testing/) |
 | #6 `Lo` Locust | Python teams | Free (MIT license) | Yes (open source) | Self-hosted; hosted via Azure | No hosted service of its own | 7.9 | [Visit ↗](https://locust.io/) |
 | #7 `Nb` NBomber | .NET teams | Business $1,500/yr; Enterprise $2,500/yr | Personal use only | Self-hosted | No hosted service yet | 7.8 | [Visit ↗](https://nbomber.com/) |
 
-Prices checked by hand on Dec 5, 2026 from each vendor's pricing page. Gatling and OctoPerf price in euros; the others in USD. Gatling and Artillery offer monthly or annual billing, NBomber sells 1-year subscriptions, and usage beyond a plan's allowance bills on top for Grafana Cloud k6.
+Prices checked by hand on Dec 5, 2026 from each vendor's pricing page. Gatling lists prices in euros only; the others are in USD, with OctoPerf's USD prices checked Dec 7, 2026. Gatling and Artillery offer monthly or annual billing, NBomber sells 1-year subscriptions, and usage beyond a plan's allowance bills on top for Grafana Cloud k6.
 
 **How we rank:** we compare load testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Exact ties break alphabetically. Vendors can't pay for a ranking. Some links earn us a commission.
 
@@ -163,14 +163,14 @@ Version 18.0.1 shipped on November 19, 2026, per the [release notes](https://api
   - **Real browsers:** Playwright virtual users run at 5 per load generator, against 1,000 for JMeter users.
   - **Report export:** a PDF for sharing, or Markdown with every value as text ([export docs](https://api.octoperf.com/doc/analysis/export-bench-report/)).
 - **INTEGRATIONS:** Integrations include GitLab CI, Azure DevOps, a Maven plugin, InfluxDB, Graphite, Datadog and Jira, per OctoPerf's [documentation](https://api.octoperf.com/doc/design/).
-- **PRICING:** As of Dec 2026, [OctoPerf pricing](https://octoperf.com/pricing/) lists a free tier for 50 concurrent users, a single 1,000-VU test from €69, and Unlimited from €649 a month.
+- **PRICING:** As of Dec 2026, [OctoPerf pricing](https://octoperf.com/pricing/) lists a free tier for 50 concurrent users, a single 1,000-VU test from $99, and Unlimited from $999 a month.
 - **PROS:**
   - Free tier needs no credit card or contract.
   - Enterprise Edition supports OpenID Connect SSO.
   - Workspace roles separate Admins, Testers, Test Executors and Viewers.
 - **CONS:**
   - Free-tier tests stop after 20 minutes.
-  - Above 1,000 virtual users, or Unlimited past €649, needs a quote.
+  - Above 1,000 virtual users, or Unlimited past $999, needs a quote.
   - Its [security page](https://api.octoperf.com/doc/security/) lists only its infrastructure provider's certifications, not OctoPerf's own.
 - **SCORE BREAKDOWN:** Load testing capability 10 · Deployment options 10 · Free and entry access 10 · Pricing clarity 8 · Admin and compliance 9
 
@@ -196,7 +196,7 @@ Gatling Community Edition 3.16.1 is the newest release in the [release notes](ht
   - **Test credits:** on paid plans, one credit is one load generator running for one minute.
   - **Gatling Studio:** turns recorded browser journeys into Gatling tests.
 - **INTEGRATIONS:** Integrations include GitLab CI, Bamboo, Maven, Gradle, sbt, Datadog, InfluxDB and Jira, per Gatling's [edition comparison](https://gatling.io/community-vs-enterprise).
-- **PRICING:** As of Dec 2026, [Gatling pricing](https://gatling.io/pricing) lists Basic at €89 a month billed annually (€1,068 a year) or €99 monthly, and Team at €356 a month annually.
+- **PRICING:** As of Dec 2026, [Gatling pricing](https://gatling.io/pricing) lists Basic and Team in euros, billed monthly or annually.
 - **PROS:**
   - Community Edition is free and open source.
   - Basic and Team plans can be billed monthly.

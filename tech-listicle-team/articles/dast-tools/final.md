@@ -89,12 +89,12 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 | #1 `Bu` Burp Suite | Pentesters and enterprise DAST | Professional $499; DAST by quote | Yes (Community) | Cloud + self-hosted | Yes (DAST) | 9.2 | [Visit ↗](https://portswigger.net/burp) |
 | #2 `Pt` Pentest-Tools.com | Small teams on a budget | AppScan from $140/mo; custom plans | Yes (Free Edition, light scans) | Cloud + VPN Agent | Not documented | 9.1 | [Visit ↗](https://pentest-tools.com/pricing) |
 | #3 `Be` Beagle Security | Scheduled app and API tests | Essential $99/mo; Advanced $299/mo | Yes (1 lite test/month) | Cloud | Yes (Enterprise) | 7.7 | [Visit ↗](https://beaglesecurity.com/pricing) |
-| #4 `De` Detectify | Attack surface monitoring | Standard €2,500/yr; Professional €5,000/yr | Yes (Starter) | Cloud + network agents | Yes (Standard) | 7.7 | [Visit ↗](https://detectify.com/pricing) |
+| #4 `De` Detectify | Attack surface monitoring | Paid plans priced in euros | Yes (Starter) | Cloud + network agents | Yes (Standard) | 7.7 | [Visit ↗](https://detectify.com/pricing) |
 | #5 `ZA` ZAP | Free open source scanning | Free | Yes (open source) | Self-hosted | Not documented | 7.3 | [Visit ↗](https://www.zaproxy.org/) |
 | #6 `R7` Rapid7 InsightAppSec | Per-app pricing | From $175/mo per app, billed annually | No | Cloud + on-prem engine | Not documented | 6.8 | [Visit ↗](https://www.rapid7.com/products/insightappsec/pricing/) |
 | #7 `Te` Tenable Web App Scanning | Tenable One users | 5 FQDNs per year (recheck: $3,578 or $6,790 shown) | No (trial) | Cloud + on-prem | Not documented | 6.8 | [Visit ↗](https://www.tenable.com/products/web-app-scanning) |
 
-Prices checked by hand on Nov 15, 2026 from vendor pricing pages, for the entry paid plans; Detectify prices are in euros and the rest in USD.
+Prices checked by hand on Nov 15, 2026 from vendor pricing pages, for the entry paid plans, in USD. Detectify's pricing page lists its plans in euros, so we show no Detectify figure.
 
 How we score: scan coverage 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and compliance 25%. Editorial scores from official docs and pricing, not hands-on tests.
 
@@ -220,7 +220,7 @@ Detectify is a cloud DAST and attack surface platform that scans REST and GraphQ
   - **Team structure:** Professional allows unlimited users across two teams; Enterprise removes team limits.
   - **SSO:** [single sign-on via Okta, Ping Identity, OneLogin and SAML 2.0](https://detectify.com/pricing) starts on Standard.
 - **INTEGRATIONS:** Integrations include Jira, Slack, Microsoft Teams, Splunk and Opsgenie, plus SSO through Okta, Ping Identity and OneLogin, per Detectify's [integrations](https://detectify.com/product/integrations) and [pricing](https://detectify.com/pricing) pages.
-- **PRICING:** As of Nov 2026, Starter is €0, [Standard is from €2,500](https://detectify.com/pricing) a year, Professional €5,000 and Enterprise €15,000, all annual platform fees.
+- **PRICING:** As of Dec 2026, Starter's annual platform fee starts at zero; Standard, Professional and Enterprise fees are priced in euros on Detectify's [pricing page](https://detectify.com/pricing).
 - **PROS:**
   - Free Starter plan for up to 5 users.
   - Prices are public for every tier.
@@ -228,7 +228,7 @@ Detectify is a cloud DAST and attack surface platform that scans REST and GraphQ
 - **CONS:**
   - We found no RBAC details in its docs.
   - Starter caps you at 5 users and 1 team.
-  - Paid plans start at €2,500 a year.
+  - Paid plans are billed as annual platform fees, priced in euros.
 - **SCORE BREAKDOWN:** Scan coverage 8 · Deployment options 8 · Free and entry 8 · Pricing clarity 9 · Admin and compliance 6
 
 `#5` `ZA`

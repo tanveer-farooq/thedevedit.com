@@ -297,7 +297,7 @@ As of Dec 2026, BookStack says ["There is no cost to downloading and installing 
 - **CONS:**
   - Self-hosted, so your team handles installs, upgrades and backups.
   - Structure is fixed at books, chapters and pages.
-  - Priority support is paid, from £450 a year, per [BookStack support](https://www.bookstackapp.com/support/).
+  - Priority support is paid yearly, priced in pounds, per [BookStack support](https://www.bookstackapp.com/support/).
 - **SWITCH IF:** You have a server, no license budget, and want a structured wiki with SAML2 sign-in.
 - **STAY WITH CONFLUENCE IF:** You want a vendor-hosted cloud wiki with support from Atlassian.
 - **SCORE BREAKDOWN:** Docs and knowledge features 7 · Deployment options 6 · Free and entry access 10 · Pricing clarity 10 · Admin and compliance 8

@@ -47,10 +47,10 @@ Sameer Misger · 16 min read · 7 alternatives reviewed · prices checked Dec 5,
 | #3 `Cu` ClickUp | Engineering and business teams in one workspace | Core $9/user/mo, billed yearly | Yes (Free Forever) | [Visit ↗](https://clickup.com/pricing) |
 | #4 `Gl` GitLab | Planning next to code and CI/CD | Premium $29/user/mo, billed annually | Yes (5 users per top-level group) | [Visit ↗](https://about.gitlab.com/pricing/) |
 | #5 `Li` Linear | Product engineering teams | Basic $10/user/mo, billed yearly | Yes (250 issues) | [Visit ↗](https://linear.app/pricing) |
-| #6 `Op` OpenProject | Self-hosted Scrum plus Gantt | Basic €5.95/user/mo, 25-user minimum | Yes (Community edition) | [Visit ↗](https://www.openproject.org/pricing/) |
+| #6 `Op` OpenProject | Self-hosted Scrum plus Gantt | Basic $7.25/user/mo, 25-user minimum | Yes (Community edition) | [Visit ↗](https://www.openproject.org/pricing/) |
 | #7 `Sc` Shortcut | Small engineering teams | Team $8.50/user/mo, billed yearly | Yes (up to 10 users) | [Visit ↗](https://www.shortcut.com/pricing) |
 
-Prices checked Dec 5, 2026 on each vendor's pricing page, per user per month for the entry paid plan, in USD except OpenProject (EUR).
+Prices checked Dec 5, 2026 on each vendor's pricing page, per user per month for the entry paid plan, in USD; OpenProject's USD view was read Dec 7, 2026.
 
 How we rank: we compare work tracking, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
@@ -241,7 +241,7 @@ As of Dec 2026, Basic costs $10 per user per month billed yearly, and Free caps 
 
 OpenProject is open-source project management software under GPLv3, and a Jira alternative for teams that pair Scrum backlogs with Gantt planning on their own servers or in its cloud. It ranks #6 of 7 Jira alternatives on our rubric.
 
-As of Dec 2026, its Basic plan costs €5.95 per user per month with a 25-user minimum. Monthly billing is offered only on Cloud Basic, at €1.00 more per user; every other plan runs for a year or more.
+As of Dec 2026, its Basic plan costs $7.25 per user per month with a 25-user minimum, per its [USD pricing](https://www.openproject.org/pricing/?users=25&currency=usd&mode=onpremises&period=12&support=basic&edition=classic). Monthly billing is offered only on Cloud Basic, at $1.25 more per user; every other plan runs for a year or more.
 
 <!-- END OF CARD -->
 
@@ -253,7 +253,7 @@ As of Dec 2026, its Basic plan costs €5.95 per user per month with a 25-user m
   - **Gantt charts:** project plans and timelines sit beside backlogs and agile boards.
   - **EU hosting:** "your data is stored on secure servers within the EU," per its [security page](https://www.openproject.org/security-and-privacy/).
 - **INTEGRATIONS:** Integrations include GitLab, Nextcloud, XWiki, OneDrive/SharePoint and openDesk, per OpenProject's pricing page.
-- **PRICING:** As of December 2026, Community is free, Basic is "€5.95 per user per month," Professional is €10.95, Premium is €15.95 (100-user minimum), and Corporate is on request.
+- **PRICING:** As of December 2026, Community is free, Basic is "$7.25 per user per month," Professional $13.50, Premium $19.50 (100-user minimum), and Corporate on request, per its [USD pricing](https://www.openproject.org/pricing/?users=25&currency=usd&mode=onpremises&period=12&support=basic&edition=classic).
 - **PROS:**
   - A [Jira Migrator](https://www.openproject.org/docs/installation-and-operations/jira-migration/) imports worklogs and "A subset of custom fields."
   - [SCIM provisioning](https://www.openproject.org/docs/system-admin-guide/authentication/scim/) on the Corporate plan.

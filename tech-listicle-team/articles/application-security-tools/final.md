@@ -93,9 +93,9 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 | #4 `GG` GitGuardian | Secrets detection | Growth and Enterprise by quote | Yes (up to 25 devs) | Cloud + self-hosted | Yes (Growth) | 7.3 | [Visit ↗](https://www.gitguardian.com/pricing) |
 | #5 `Me` Mend.io | Per-developer SAST and SCA | AppSec up to $1,000 per dev/yr | No | Cloud | Not documented | 7.3 | [Visit ↗](https://www.mend.io/pricing/) |
 | #6 `SH` StackHawk | Testing inside coding agents | Wingman $10/user/mo; Scale by quote | No (14-day trial) | Cloud | Yes (Scale) | 7.2 | [Visit ↗](https://www.stackhawk.com/pricing/) |
-| #7 `De` Detectify | External web and API scanning | Standard from €2,500/yr; Professional from €5,000/yr | Yes (Starter) | Cloud | Yes (Standard) | 7.1 | [Visit ↗](https://detectify.com/pricing) |
+| #7 `De` Detectify | External web and API scanning | Paid plans priced in euros | Yes (Starter) | Cloud | Yes (Standard) | 7.1 | [Visit ↗](https://detectify.com/pricing) |
 
-Prices checked by hand on Nov 15, 2026 from vendor pricing pages, for the entry paid plans; Detectify prices are in EUR.
+Prices checked by hand on Nov 15, 2026 from vendor pricing pages, for the entry paid plans, in USD. Detectify's pricing page lists its plans in euros, so we show no Detectify figure.
 
 How we score: scan coverage 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and compliance 15% · remediation workflow 10%. Editorial scores from official docs and pricing, not hands-on tests.
 
@@ -303,15 +303,15 @@ Detectify is a cloud-based scanner that tests your public web apps and REST or G
 
 [NEEDS HUMAN INPUT: Detectify homepage screenshot, caption "Detectify homepage, captured <date>", domain detectify.com shown]
 
-- **WHY WE PICKED IT:** Detectify takes full marks on free and entry access. Starter is [from €0](https://detectify.com/pricing), Standard is from €2,500 a year, and Standard adds SSO through Okta, Ping Identity, OneLogin or SAML 2.0.
+- **WHY WE PICKED IT:** Detectify takes full marks on free and entry access. Starter's [annual platform fee](https://detectify.com/pricing) starts at zero, paid plans are priced in euros, and Standard adds SSO through Okta, Ping Identity, OneLogin or SAML 2.0.
 - **WHO IT'S FOR:** Security teams that want ongoing outside-in testing of web apps and APIs without running scanners themselves.
 - **STANDOUT FEATURES:**
   - **API scanning:** ["REST & GraphQL capabilities included"](https://detectify.com/pricing), starting on the Starter plan.
   - **Local network agents:** agents scan behind a firewall or test internal CI/CD pipelines; Professional includes one.
   - **Teams per plan:** Professional gives unlimited users across two teams; Enterprise gives unlimited teams.
-  - **PCI ASV add-on:** PCI ASV scanning is an ["Additional fee €500 per year"](https://detectify.com/pricing).
+  - **PCI ASV add-on:** PCI ASV scanning is an ["Additional fee"](https://detectify.com/pricing) a year, priced in euros.
 - **INTEGRATIONS:** Integrations include Jira, Slack, Microsoft Teams, Splunk and Opsgenie, plus SSO through Okta, Ping Identity and OneLogin, per Detectify's [integrations](https://detectify.com/product/integrations) and [pricing](https://detectify.com/pricing) pages.
-- **PRICING:** As of Nov 2026, annual platform fees run Starter from €0, [Standard from €2,500](https://detectify.com/pricing), Professional from €5,000 and Enterprise from €15,000.
+- **PRICING:** As of Dec 2026, Starter's annual platform fee starts at zero, and Standard, Professional and Enterprise fees are priced in euros on Detectify's [pricing page](https://detectify.com/pricing).
 - **PROS:**
   - The free Starter plan lists REST and GraphQL API scanning.
   - SSO arrives on the Standard plan.

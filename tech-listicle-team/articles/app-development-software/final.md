@@ -89,14 +89,14 @@ Filters: Free tier. Sort: Our ranking · Price, low to high. Tick up to 3 tools 
 | TOOL | BEST FOR | PRICING (as of Dec 2026) | FREE TIER | DEPLOYMENT | BUSINESS PLAN WITH SSO | SCORE (INTERNAL) | |
 |---|---|---|---|---|---|---|---|
 | #1 `Ma` .NET MAUI | C# and .NET teams | Free framework; Visual Studio Professional $45/user/mo | Yes (open source) | Android, iOS, macOS, Windows | No MAUI plan | 10.0 | [Visit ↗](https://dotnet.microsoft.com/en-us/apps/maui) |
-| #2 `Av` Avalonia UI | WPF and .NET teams | Free (MIT); Plus €299/seat/yr | Yes (open source) | Windows, macOS, Linux, iOS, Android, WebAssembly | No SSO listed | 9.8 | [Visit ↗](https://avaloniaui.net/) |
+| #2 `Av` Avalonia UI | WPF and .NET teams | Free (MIT); Plus $345/seat/yr | Yes (open source) | Windows, macOS, Linux, iOS, Android, WebAssembly | No SSO listed | 9.8 | [Visit ↗](https://avaloniaui.net/) |
 | #3 `Fl` Flutter | Dart teams | Free (BSD 3-Clause) | Yes (open source) | Android, iOS, web, Windows, macOS, Linux | No paid plan | 9.8 | [Visit ↗](https://flutter.dev/) |
 | #4 `As` Android Studio | Android-only apps | Free IDE; Gemini business tier optional | Yes (free IDE) | Android | No IDE plan | 9.2 | [Visit ↗](https://developer.android.com/studio?auto_signin=false) |
 | #5 `Io` Ionic | Web developers | Free (MIT) | Yes (open source) | iOS, Android, web | Paid sales ended 2025 | 8.9 | [Visit ↗](https://ionicframework.com/) |
 | #6 `Ta` Tauri | Small desktop apps | Free (MIT or MIT/Apache 2.0) | Yes (open source) | Windows, macOS, Linux, Android, iOS | No paid plan | 8.7 | [Visit ↗](https://v2.tauri.app/) |
 | #7 `Xc` Xcode | Apple platforms | Free; App Store needs $99/yr program | Yes (free Apple Account) | iOS, iPadOS, macOS, watchOS, tvOS, visionOS | No IDE plan | 8.3 | [Visit ↗](https://developer.apple.com/xcode/) |
 
-Prices checked by hand on Dec 5, 2026 from vendor license, pricing and store pages, in USD unless shown in euros. Visual Studio Professional is $45 per user monthly or $99.99 a month paid yearly; Avalonia seats are priced per year before VAT.
+Prices checked by hand on Dec 5, 2026 from vendor license, pricing and store pages, in USD. Visual Studio Professional is $45 per user monthly or $99.99 a month paid yearly; Avalonia seats are priced per year before VAT.
 
 **How we rank:** we compare build capability, developer platforms, free and entry access, pricing clarity, and maintenance and support from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Avalonia UI and Flutter tie on our rubric, so they are listed alphabetically. Vendors can't pay for a ranking. Some links earn us a commission.
 
@@ -165,7 +165,7 @@ Avalonia 12.2.1 is the latest release, published on [NuGet](https://www.nuget.or
   - **Android emulator:** `dotnet run` deploys to the default emulator and starts one if none is running ([Android deployment](https://docs.avaloniaui.net/docs/deployment/android)).
   - **Linux debugging:** VS Code on Linux can build, deploy and debug Avalonia Android projects ([Linux debugging](https://docs.avaloniaui.net/tools/visual-studio-code/configure-vscode-debug-linux)).
 - **INTEGRATIONS:** Integrations include Visual Studio, VS Code, the .NET SDK, NuGet, Android emulators and Xcode, per Avalonia's docs.
-- **PRICING:** As of Dec 2026, the framework is "Free for everyone, MIT" ([Avalonia pricing](https://avaloniaui.net/pricing)). Plus costs €299 per seat a year and Pro €899, before VAT.
+- **PRICING:** As of Dec 2026, the framework is "Free for everyone, MIT" ([Avalonia pricing](https://avaloniaui.net/pricing)). For organizations, Plus is $345 a year per seat and Pro $1,050, before VAT ([USD pricing](https://avaloniaui.net/pricing?currency=USD)).
 - **PROS:**
   - Its API "is intentionally close to WPF," per the [getting-started guide](https://docs.avaloniaui.net/docs/get-started).
   - Enterprise adds "five years of security updates" on 12.0 LTS ([Enterprise page](https://avaloniaui.net/enterprise)).
@@ -173,7 +173,7 @@ Avalonia 12.2.1 is the latest release, published on [NuGet](https://www.nuget.or
 - **CONS:**
   - Hot Reload needs paid Plus; so does DevTools for commercial work.
   - The previewer needs an executable that targets desktop platforms.
-  - Enterprise starts at €21,000 a year with three seats.
+  - Enterprise starts at $24,000 a year with three seats.
 - **SCORE BREAKDOWN:** Build capability 10 · Developer platforms 10 · Free and entry access 10 · Pricing clarity 10 · Maintenance and support 9
 
 `#3` `Fl`

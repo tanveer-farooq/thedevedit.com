@@ -99,13 +99,13 @@ Filters: Self-hosted option. Sort: Our ranking · Rating · Price low to high. T
 |---|---|---|---|---|---|---|---|
 | #1 `Za` Zapier | Broadest app catalogue | Professional $19.99/mo (annual); Team $69/mo (annual) | Yes | Cloud | Yes (Team) | 9.7 | [Visit ↗](https://zapier.com/pricing) |
 | #2 `Ui` UiPath | Enterprise automation | Basic from $25/mo; Standard and Enterprise via sales | Yes (Community) | Both | Yes (Standard) | 9.7 | [Visit ↗](https://www.uipath.com/pricing) |
-| #3 `n8` n8n | Self-hosted workflows | Free Community edition; Cloud Starter €20/mo (annual) | Yes (self-hosted edition) | Both | Yes (Business, Enterprise) | 9.6 | [Visit ↗](https://n8n.io/pricing/) |
+| #3 `n8` n8n | Self-hosted workflows | Free Community edition; paid plans priced in euros | Yes (self-hosted edition) | Both | Yes (Business, Enterprise) | 9.6 | [Visit ↗](https://n8n.io/pricing/) |
 | #4 `Ap` Activepieces | Open source, flat price | Plus $20/mo; Team $200/mo | Yes | Both | Yes (Team) | 9.6 | [Visit ↗](https://www.activepieces.com/pricing) |
 | #5 `PA` Microsoft Power Automate | Microsoft 365 teams | Premium $15/user/mo (annual) | Yes (work or school account) | Cloud | Yes (Entra ID sign-in) | 9.4 | [Visit ↗](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing) |
 | #6 `Mk` Make | Visual multi-app scenarios | Core $9/mo (annual) | Yes | Cloud | Enterprise only | 9.3 | [Visit ↗](https://www.make.com/pricing) |
 | #7 `AA` Automation Anywhere | RPA teams adding agents | Paid plans via sales | Yes (Community Edition, small businesses) | Both | Yes (SAML) | 9.3 | [Visit ↗](https://www.automationanywhere.com/products/enterprise/community-edition) |
 
-Prices checked by hand on Nov 14, 2026 from each vendor's pricing page or help center, in USD except n8n (EUR). Entry paid plan shown, at annual billing where the vendor shows it.
+Prices checked by hand on Nov 14, 2026 from each vendor's pricing page or help center, in USD. n8n's pricing page lists paid plans in euros, so we show no n8n figure. Entry paid plan shown, at annual billing where the vendor shows it.
 
 We found no published prices for Automation Anywhere's paid plans. Scores are editorial scores from documentation review (rubric above).
 
@@ -207,7 +207,7 @@ Its Cloud plans are priced by workflow executions ["regardless of complexity"](h
   - **MCP Client Tool:** [connects an agent](https://docs.n8n.io/build/integrate-ai/mcp-servers) "to any MCP server manually with its connection URL and credentials."
   - **Error workflows:** a failed run can trigger a [separate workflow](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully) that starts with the Error Trigger node.
 - **INTEGRATIONS:** Integrations include Google Sheets, Gmail, Slack, Notion, Airtable and HubSpot ([n8n integrations](https://n8n.io/integrations/)).
-- **PRICING:** Free self-hosted Community edition; Starter €20, Pro €50 and Business €667 (self-hosted only) a month, billed annually; Enterprise via sales ([pricing](https://n8n.io/pricing/), as of November 2026).
+- **PRICING:** Free self-hosted Community edition; Starter, Pro and Business (self-hosted only) are priced in euros; Enterprise via sales ([pricing](https://n8n.io/pricing/), as of December 2026).
 - **PROS:**
   - Downloadable SOC 3 report; SOC 2 report ["available to enterprise customers"](https://n8n.io/legal/security/).
   - [Project roles](https://docs.n8n.io/administer/manage-users-and-access/set-permissions-and-roles-rbac) on every n8n Cloud plan.

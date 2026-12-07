@@ -48,11 +48,11 @@ Zaid Bin Ashraf · 12 min read · 7 tools reviewed · prices checked Nov 15, 202
 
 `// THE SHORT ANSWER`
 
-NetBird is the best network security tool on our rubric (9.0/10). It is [open source under BSD-3](https://netbird.io/), can be self-hosted, and its €6 Team plan adds SSO and SCIM provisioning.
+NetBird is the best network security tool on our rubric (9.0/10). It is [open source under BSD-3](https://netbird.io/), can be self-hosted, and its Team plan (priced in euros) adds SSO and SCIM provisioning.
 
 Pick Tailscale for a managed mesh, pfSense for a firewall on any hardware or Twingate for a cheap VPN replacement.
 
-- **BEST OVERALL** · `Nb` **NetBird** · BSD-3 open source, with SSO and SCIM on €6 Team. · [Visit site ↗](https://netbird.io/pricing) · Read review (below)
+- **BEST OVERALL** · `Nb` **NetBird** · BSD-3 open source, with SSO and SCIM on the Team plan. · [Visit site ↗](https://netbird.io/pricing) · Read review (below)
 - **BEST FIREWALL** · `pf` **pfSense** · Runs on appliances, bare metal, VMs, AWS and Azure. · [Visit site ↗](https://www.netgate.com/pfsense-plus-software/software-types) · Read review (below)
 - **BEST FOR SMALL TEAMS** · `Tw` **Twingate** · Free for 5 users, posture checks from $5 a user. · [Visit site ↗](https://www.twingate.com/pricing) · Read review (below)
 
@@ -86,15 +86,15 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 
 | TOOL | BEST FOR | PRICING (as of Nov 2026) | FREE TIER | DEPLOYMENT | BUSINESS PLAN WITH SSO | SCORE | |
 |---|---|---|---|---|---|---|---|
-| #1 `Nb` NetBird | Open source zero trust | Team €6/user/mo; Business €12/user/mo | Yes (5 users) | Cloud + self-hosted | Yes (Team) | 9.0 | [Visit ↗](https://netbird.io/pricing) |
+| #1 `Nb` NetBird | Open source zero trust | Team and Business per user/mo, priced in euros | Yes (5 users) | Cloud + self-hosted | Yes (Team) | 9.0 | [Visit ↗](https://netbird.io/pricing) |
 | #2 `Ts` Tailscale | Managed WireGuard mesh | Standard $8/user/mo; Premium $18/user/mo | Yes (Personal, non-commercial) | Cloud | Not documented per plan | 8.7 | [Visit ↗](https://tailscale.com/pricing) |
 | #3 `pf` pfSense | Firewall, any deployment | CE free; pfSense+ from $129/yr per instance | Yes (CE) | Appliance + bare metal/VM + AWS/Azure | Not documented | 8.2 | [Visit ↗](https://www.netgate.com/pfsense-plus-software/software-types) |
 | #4 `Tw` Twingate | VPN replacement, small teams | Teams $5/user/mo; Business $10/user/mo | Yes (5 users) | Cloud | Yes (Teams) | 8.0 | [Visit ↗](https://www.twingate.com/pricing) |
-| #5 `OP` OPNsense | Open source firewall + IPS | Free; Business Edition €149/yr | Yes (open source) | Self-hosted | Not documented | 7.6 | [Visit ↗](https://opnsense.org/) |
+| #5 `OP` OPNsense | Open source firewall + IPS | Free; Business Edition $169.77/yr | Yes (open source) | Self-hosted | Not documented | 7.6 | [Visit ↗](https://opnsense.org/) |
 | #6 `Zs` Zscaler | Enterprise security edge | Not published (demo request) | No | Cloud | Not documented | 6.8 | [Visit ↗](https://www.zscaler.com/pricing-and-plans) |
 | #7 `Ne` Tenable Nessus | Vulnerability scanning | Professional $4,790/yr; Expert $6,790/yr | No (trial only) | Self-hosted | Not documented | 6.2 | [Visit ↗](https://www.tenable.com/buy) |
 
-Prices checked by hand on Nov 15, 2026 from vendor pricing pages, for the entry paid plans; NetBird and OPNsense list prices in EUR.
+Prices checked by hand on Nov 15, 2026 from vendor pricing pages, for the entry paid plans; NetBird lists prices in euros only, and OPNsense's USD price was checked Dec 7, 2026.
 
 How we score: network protection coverage 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and compliance 25%. Editorial scores from official docs and pricing, not hands-on tests.
 
@@ -128,10 +128,10 @@ NetBird is an open-source zero trust network built on WireGuard that you can run
   - **Traffic event logging:** Business logs connection traffic events, and events stream to SIEM platforms.
   - **Self-hosting:** the BSD-3 licensed platform runs on your own servers.
 - **INTEGRATIONS:** Identity providers include Okta, Microsoft Entra ID, Google Workspace, Keycloak, Authentik and Zitadel, per [NetBird's identity provider docs](https://docs.netbird.io/selfhosted/identity-providers).
-- **PRICING:** As of Nov 2026, Free is €0 for up to 5 users, [Team €6/user/month](https://netbird.io/pricing), Business €12/user/month; Enterprise is "Contact us".
+- **PRICING:** As of Nov 2026, Free covers up to 5 users; Team and Business are priced per user per month [in euros](https://netbird.io/pricing); Enterprise is "Contact us".
 - **PROS:**
   - Free plan covers 5 users and 100 machines.
-  - SSO and SCIM start on the €6 Team plan.
+  - SSO and SCIM start on the Team plan.
   - Self-hosting is available under a BSD-3 license.
 - **CONS:**
   - We found no threat detection or IPS in its docs.
@@ -238,13 +238,13 @@ Twingate is a cloud zero trust access service that replaces a legacy VPN, with d
 
 **Best open source firewall with IPS** · **7.6 /10** (editorial score) · [Visit OPNsense ↗](https://opnsense.org/)
 
-OPNsense is an open source firewall and routing platform with Suricata inline intrusion prevention, built-in VPNs and a €149 Business Edition.
+OPNsense is an open source firewall and routing platform with Suricata inline intrusion prevention, built-in VPNs and a $169.77 Business Edition.
 
 <!-- END OF CARD -->
 
 [NEEDS HUMAN INPUT: OPNsense homepage screenshot, caption "OPNsense homepage, captured <date>", domain opnsense.org shown]
 
-- **WHY WE PICKED IT:** OPNsense is free, self-installed and ships inline IPS. The [Business Edition](https://shop.opnsense.com/product/opnsense-business-edition/) costs €149 a year per installation and adds an OVA image.
+- **WHY WE PICKED IT:** OPNsense is free, self-installed and ships inline IPS. The [Business Edition](https://shop.opnsense.com/product/opnsense-business-edition/) costs $169.77 a year per installation and adds an OVA image.
 - **WHO IT'S FOR:** Teams that want a free, self-hosted firewall with intrusion prevention and are happy to run it themselves.
 - **STANDOUT FEATURES:**
   - **Inline IPS:** ["advanced inline intrusion prevention using Suricata"](https://opnsense.org/) blocks trojans and CNC bots.
@@ -252,10 +252,10 @@ OPNsense is an open source firewall and routing platform with Suricata inline in
   - **NetFlow reporting:** its analyzer ["shows most active users, interfaces, ports, and applications."](https://opnsense.org/)
   - **Business extras:** OVA image, GeoIP database and the OPNcentral plugin for central upgrades.
 - **INTEGRATIONS:** Integrations include FRR, BIND, ZeroTier, ClamAV, nginx, Caddy, FreeRADIUS and ntopng, per [OPNsense plugin docs](https://docs.opnsense.org/plugins.html).
-- **PRICING:** As of Nov 2026, OPNsense is free; [Business Edition is €149/year](https://shop.opnsense.com/product/opnsense-business-edition/) for one installation.
+- **PRICING:** As of Dec 2026, OPNsense is free; Business Edition is [$169.77/year](https://shop.opnsense.com/product/opnsense-business-edition/) for one installation.
 - **PROS:**
   - Free open source edition with Suricata IPS.
-  - Business Edition is €149 a year, published openly.
+  - Business Edition is $169.77 a year, published openly.
   - NetFlow reporting is built in.
 - **CONS:**
   - Each Business license covers only one installation.
@@ -335,7 +335,7 @@ They are tools that control and inspect traffic on your network. This list cover
 NetBird, Tailscale, pfSense, Twingate and OPNsense all have a free option. NetBird and Twingate are free for up to 5 users, Tailscale Personal is free for non-commercial use, and pfSense CE and OPNsense are free open source firewalls.
 
 **What is the best open source firewall?**
-pfSense scored highest (8.2/10) for running on appliances, bare metal, VMs, AWS and Azure. OPNsense (7.6/10) is the pick if you want built-in Suricata inline intrusion prevention, with a €149 a year Business Edition.
+pfSense scored highest (8.2/10) for running on appliances, bare metal, VMs, AWS and Azure. OPNsense (7.6/10) is the pick if you want built-in Suricata inline intrusion prevention, with a $169.77 a year Business Edition.
 
 **Can zero trust access replace a VPN?**
 Yes. NetBird, Tailscale, Twingate and Zscaler all position themselves as VPN replacements. Zscaler says ZPA "can replace legacy tools like VPNs and VDI in just hours", while Twingate starts at $5 a user a month.

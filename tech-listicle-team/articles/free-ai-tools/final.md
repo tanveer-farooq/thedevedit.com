@@ -99,14 +99,14 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 | TOOL | BEST FOR | FREE PLAN / PRICING (as of Nov 2026) | FREE TIER | DEPLOYMENT | BUSINESS PLAN WITH SSO | SCORE | |
 |---|---|---|---|---|---|---|---|
 | #1 `CG` ChatGPT | Everyday AI work | Free; Go $8/mo | Yes (free plan) | Cloud | Yes (Business) | 9.5 | [Visit ↗](https://chatgpt.com/) |
-| #2 `n8` n8n | Self-hosted automation | Free Community edition; Cloud Starter €20/mo (annual) | Yes (free self-hosted edition) | Both | Yes (Business, Enterprise) | 9.3 | [Visit ↗](https://n8n.io/pricing/) |
+| #2 `n8` n8n | Self-hosted automation | Free Community edition; paid plans priced in euros | Yes (free self-hosted edition) | Both | Yes (Business, Enterprise) | 9.3 | [Visit ↗](https://n8n.io/pricing/) |
 | #3 `Ol` Ollama | Local open models | Free local use; Pro $20/mo | Yes (free local use) | Both (local free; cloud models paid) | Not found | 8.9 | [Visit ↗](https://ollama.com/pricing) |
 | #4 `GC` GitHub Copilot | Coding in your editor | Copilot Free; Pro $10/mo | Yes (Copilot Free) | Cloud | Yes (Business) | 8.7 | [Visit ↗](https://github.com/features/copilot/plans) |
 | #5 `Ge` Gemini | Google account users | Free; Google AI Plus $4.99/mo | Yes (free plan) | Cloud | Yes (Gemini Enterprise) | 8.5 | [Visit ↗](https://gemini.google/us/subscriptions/?hl=en) |
 | #6 `Cu` Cursor | AI code editor | Free; Plus $8/mo | Yes (free plan) | Cloud | Yes (Teams) | 8.5 | [Visit ↗](https://cursor.com/pricing) |
 | #7 `Px` Perplexity | Cited research | Free; Pro $17/mo (annual) or $20/mo | Yes (free plan) | Cloud | Yes (Enterprise Pro) | 8.3 | [Visit ↗](https://www.perplexity.ai/hub/pricing) |
 
-Prices checked by hand on Nov 14, 2026 from each vendor's pricing page or help center, in USD except n8n (EUR). Entry paid plan for one person shown, at the monthly price unless marked (annual).
+Prices checked by hand on Nov 14, 2026 from each vendor's pricing page or help center, in USD. n8n's pricing page lists paid plans in euros, so we show no n8n figure. Entry paid plan for one person shown, at the monthly price unless marked (annual).
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 
@@ -172,7 +172,7 @@ n8n is a workflow automation tool whose free Community edition runs on your own 
   - **Included:** ["almost the complete feature set of n8n"](https://docs.n8n.io/deploy/host-n8n/community-edition-features), with no execution or workflow cap listed.
   - **Not included:** SSO, projects, environments, external secrets and log streaming.
   - **Free registration:** your email adds folders, editor debugging and custom execution data.
-- **PRICING:** As of Nov 2026, the Community edition is free; [paid plans are billed annually in euros](https://n8n.io/pricing/): Starter €20/mo (Cloud), Pro €50/mo, Business €667/mo and Enterprise (contact sales).
+- **PRICING:** As of Dec 2026, the Community edition is free; Starter (Cloud), Pro and Business are priced in euros on n8n's [pricing page](https://n8n.io/pricing/), and Enterprise is through sales.
 - **PROS:**
   - n8n [prunes execution data after 14 days](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/manage-execution-data) by default.
   - A public [SOC 3 report](https://n8n.io/legal/security/); its security program "aligns" to SOC 2.
@@ -376,7 +376,7 @@ Perplexity is an AI search tool whose free plan includes ["Citations in every an
 1. **Which job comes first?** For everyday writing and questions, start with ChatGPT or Gemini; for answers with sources, Perplexity. For code, take GitHub Copilot Free in the editor you already use, or Cursor if you'll work in Cursor's own editor; for workflows, n8n; for open models, Ollama on your machine.
 2. **Will work data go in?** ChatGPT, Gemini, Perplexity, GitHub Copilot and Cursor each have a setting that decides whether free-plan content can be used for training, so turn it off first, or ask for a business plan with SSO (see the table). With n8n and Ollama on your own hardware, the data stays with you unless you send it to a cloud model.
 3. **Can you run software yourself?** If yes, Ollama says local use "is always unlimited," and n8n lists no execution cap for its Community edition, but you maintain the machine. If no, ChatGPT, Gemini and Perplexity work in the browser with nothing to install.
-4. **What does the first paid step cost?** As of November 2026: Gemini's Google AI Plus $4.99/mo, ChatGPT Go $8, Cursor Plus $8, GitHub Copilot Pro $10, Perplexity Pro $17 (annual) or $20, n8n Starter €20 (annual, Cloud) and Ollama Pro $20. Only ChatGPT's pricing page says its entry plan "may include ads."
+4. **What does the first paid step cost?** As of November 2026: Gemini's Google AI Plus $4.99/mo, ChatGPT Go $8, Cursor Plus $8, GitHub Copilot Pro $10, Perplexity Pro $17 (annual) or $20 and Ollama Pro $20; n8n's Cloud Starter is priced in euros. Only ChatGPT's pricing page says its entry plan "may include ads."
 
 <!-- 1.9 -->
 

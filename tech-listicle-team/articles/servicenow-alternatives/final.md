@@ -21,7 +21,7 @@ target_audience: IT service desk leads, ITSM process owners and IT directors pri
 last_updated: 2026-12-05
 item_count: 7
 read_time: "16 min"
-word_count: 3594
+word_count: 3604
 revision: 0
 research: research.md
 ---
@@ -42,14 +42,14 @@ Zaid Bin Ashraf · 16 min read · 7 alternatives reviewed · prices checked Dec 
 |---|---|---|---|---|
 | `Sn` ServiceNow (reference) | Enterprise-wide IT workflows | Custom quote for ITSM Foundation, Advanced or Prime | No free plan | [Visit ↗](https://www.servicenow.com/products/itsm/pricing.html) |
 | #1 `Js` Jira Service Management | Teams already on Jira | Standard $21.50/agent/mo, billed monthly; Enterprise by sales | Yes (Free, 3 agents) | [Visit ↗](https://www.atlassian.com/collections/service/pricing?bundle=jira-service-management) |
-| #2 `Gl` GLPI | Open-source ITSM | Public Cloud €19/user/mo excl. tax | Yes (open-source edition, self-hosted) | [Visit ↗](https://www.glpi-project.org/en/pricing/) |
+| #2 `Gl` GLPI | Open-source ITSM | Public Cloud per user/mo, priced in euros | Yes (open-source edition, self-hosted) | [Visit ↗](https://www.glpi-project.org/en/pricing/) |
 | #3 `Sa` SysAid | AI agents with a sandbox | Professional $59/agent/mo at 70 agents, billed annually | No free plan (free trial) | [Visit ↗](https://www.sysaid.com/pricing) |
-| #4 `Td` TOPdesk | Choosing your hosting region | Essential £51/agent/mo; Excellent £101 | No free plan | [Visit ↗](https://www.topdesk.com/en/pricing/) |
-| #5 `Ha` HaloITSM | One price for every module | £66/agent/mo at 70 UK agents, billed annually | No free plan (30-day trial) | [Visit ↗](https://www.usehalo.com/pricing) |
+| #4 `Td` TOPdesk | Choosing your hosting region | Essential $64/agent/mo at 30 agents; Excellent $128 | No free plan | [Visit ↗](https://www.topdesk.com/en/pricing/) |
+| #5 `Ha` HaloITSM | One price for every module | $99/agent/mo at 10 US agents, billed annually | No free plan (30-day trial) | [Visit ↗](https://www.usehalo.com/pricing) |
 | #6 `Iv` Ivanti ITSM | Cloud, on-prem or hybrid | Custom quote via sales | No free plan | [Visit ↗](https://www.ivanti.com/products/itsm) |
 | #7 `Bh` BMC Helix ITSM | SaaS or on-prem installs | Custom quote via sales | No free plan | [Visit ↗](https://www.helixops.ai/products/bmc-helix-itsm.html) |
 
-Prices checked Dec 5, 2026 on each vendor's pricing page, in the currency it shows by default (USD, EUR or GBP), entry paid plan per agent.
+Prices checked Dec 5, 2026 on each vendor's pricing page (TOPdesk and HaloITSM on Dec 7), in US dollars only, entry paid plan per agent.
 
 How we rank: we compare service management, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
@@ -62,7 +62,7 @@ Jira Service Management is the best ServiceNow alternative for most IT teams. It
 Pick GLPI for open-source self-hosting, or TOPdesk to choose your hosting region.
 
 - **BEST OVERALL** · `Js` **Jira Service Management** · Free for 3 agents, with assets and audit logs on Standard. · [Visit site ↗](https://www.atlassian.com/collections/service/pricing?bundle=jira-service-management)
-- **BEST OPEN SOURCE** · `Gl` **GLPI** · Free to self-host, or a managed cloud from €19 a user. · [Visit site ↗](https://www.glpi-project.org/en/pricing/)
+- **BEST OPEN SOURCE** · `Gl` **GLPI** · Free to self-host, or a managed cloud priced per user. · [Visit site ↗](https://www.glpi-project.org/en/pricing/)
 - **BEST HOSTING CHOICE** · `Td` **TOPdesk** · Seven SaaS hosting regions, or run it on your own servers. · [Visit site ↗](https://www.topdesk.com/en/pricing/)
 
 `// THE REVIEWS`
@@ -110,7 +110,7 @@ As of Dec 2026, it is free for 3 agents and Standard costs $21.50 per agent per 
 
 GLPI is open-source service desk and asset management software, and a ServiceNow alternative for IT teams that want to self-host or buy a managed cloud from Teclib'. It ranks #2 of 7 ServiceNow alternatives on our rubric.
 
-As of Dec 2026, GLPI Network Public Cloud costs €19 per user per month, excluding tax, starting from one user. Teclib' says it has only started preparing for ISO/IEC 27001:2022 certification of its own operations.
+As of Dec 2026, GLPI Network Public Cloud is priced in euros per user per month, excluding tax, from one user. Teclib' says it has only started preparing for ISO/IEC 27001:2022 certification of its own operations.
 
 <!-- END OF CARD -->
 
@@ -122,7 +122,7 @@ As of Dec 2026, GLPI Network Public Cloud costs €19 per user per month, exclud
   - **SLAs and OLAs:** they "set the processing times for requests and incidents," per the [helpdesk page](https://www.glpi-project.org/en/helpdesk-software/).
   - **Test instance:** self-hosted GLPI Network Basic includes "One production instance and one test instance," per the [pricing page](https://www.glpi-project.org/en/pricing/).
 - **INTEGRATIONS:** Integrations include OAuth SSO, CAS, SCIM, OAuth IMAP and Data Injection, per the [GLPI pricing page](https://www.glpi-project.org/en/pricing/).
-- **PRICING:** As of December 2026, Public Cloud is "19 € Excl. tax / month / user" on the [pricing page](https://www.glpi-project.org/en/pricing/), and Private Cloud is €21, billed for 25 users minimum.
+- **PRICING:** As of December 2026, Public Cloud is priced in euros, "Excl. tax / month / user" on the [pricing page](https://www.glpi-project.org/en/pricing/), and Private Cloud is billed for 25 users minimum.
 - **PROS:**
   - Free open-source edition you can self-host.
   - Public, private or custom-built managed cloud.
@@ -176,7 +176,7 @@ As of Dec 2026, Professional is $59 per agent per month in the pricing page's 70
 
 TOPdesk is a European service management platform, and a ServiceNow alternative for IT teams that must keep data in a chosen country or on their own servers. It ranks #4 of 7 ServiceNow alternatives on our rubric.
 
-As of Dec 2026, Essential costs £51 per agent per month on TOPdesk's pricing page, with unlimited assets and end users. Problem, change and SLA management start on the Engaged plan, at £72 per agent per month.
+As of Dec 2026, Essential costs $64 per agent per month for 30 agents on TOPdesk's USD pricing page, with unlimited assets and end users. Problem, change and SLA management start on the Engaged plan, at $91 per agent per month.
 
 <!-- END OF CARD -->
 
@@ -188,14 +188,14 @@ As of Dec 2026, Essential costs £51 per agent per month on TOPdesk's pricing pa
   - **Test instances:** TOPdesk automates "deployment of new production and testing instances for customers," per its [SaaS page](https://page.topdesk.com/saas-information).
   - **SSO:** link your identity provider and "log in using Single sign-on (SSO)," per the [SaaS page](https://page.topdesk.com/saas-information).
 - **INTEGRATIONS:** Integrations include identity providers for SSO, Ebbot Live Chat, Ebbot AI chat and Microsoft Azure hosting, per the [SaaS information page](https://page.topdesk.com/saas-information).
-- **PRICING:** As of December 2026, Essential is "£51 Per agent/month" on the [pricing page](https://www.topdesk.com/en/pricing/), Engaged is £72 and Excellent is £101 per agent per month.
+- **PRICING:** As of December 2026, Essential is "$64 Per agent/month" on the [pricing page](https://www.topdesk.com/en/pricing/) in USD for 30 agents, Engaged $91 and Excellent $128.
 - **PROS:**
   - Seven hosting regions, chosen per customer.
   - ISO/IEC 27001:2022 certified, with annual SOC 2 audits.
   - Unlimited assets, tickets and end users on every plan.
 - **CONS:**
   - SLAs and problem management need the Engaged plan.
-  - No free plan; Essential starts at £51 per agent.
+  - No free plan; Essential is $64 per agent at 30 agents.
   - Virtual Appliance updates ship quarterly; you apply them.
 - **SWITCH IF:** Regulators require a fixed hosting country or an air-gapped install, and you want per-agent prices on the pricing page.
 - **STAY WITH SERVICENOW IF:** You want major incident and on-call management in one package, as ServiceNow's [ITSM Advanced](https://www.servicenow.com/products/itsm/pricing.html) lists.
@@ -209,7 +209,7 @@ As of Dec 2026, Essential costs £51 per agent per month on TOPdesk's pricing pa
 
 HaloITSM is the IT service management product from Halo, and a ServiceNow alternative for teams that want every module, CMDB included, at one per-agent price. It ranks #5 of 7 ServiceNow alternatives on our rubric.
 
-As of Dec 2026, the pricing page shows £66 per agent per month, billed annually, for 70 UK agents, and end users are always free. Halo also requires an onboarding package, priced separately by scope.
+As of Dec 2026, the pricing page shows $99 per agent per month, billed annually, for 10 US agents, and end users are always free. Halo also requires an onboarding package, priced separately by scope.
 
 <!-- END OF CARD -->
 
@@ -221,7 +221,7 @@ As of Dec 2026, the pricing page shows £66 per agent per month, billed annually
   - **On-premises builds:** Halo ships on-premises patches, such as "On-premise 2.208.71 bundled patch released," per its [security page](https://www.usehalo.com/security).
   - **SAML SSO:** Halo's [SAML 2.0 guide](https://www.usehalo.com/guides/2285) covers sign-in through your identity provider.
 - **INTEGRATIONS:** Integrations include Azure AD, ADFS, Azure Monitor, Datadog, Dynamics Business Central and Exact Online, per [Halo's integrations page](https://www.usehalo.com/integrations).
-- **PRICING:** As of December 2026, the [pricing page](https://www.usehalo.com/pricing) shows "£66 per agent, per month (billed annually)" for 70 UK agents; monthly billing is also offered.
+- **PRICING:** As of December 2026, the [pricing page](https://www.usehalo.com/pricing) shows "$99 per agent, per month (billed annually)" for 10 US agents; monthly billing is also offered.
 - **PROS:**
   - Priced by agent count only, never by ticket volume.
   - Cloud hosting across six AWS regions.
@@ -331,13 +331,13 @@ On December 5, 2026 we read each tool's official docs, pricing and security page
 Jira Service Management, for most IT teams, because it pairs a free plan with change, problem and asset management. Larger teams should budget for Premium, since change approvals and deployment gating start there.
 
 **Is there an open-source ServiceNow alternative?**
-Yes. GLPI is open source and free to self-host, and Teclib' sells GLPI Network subscriptions from €100 a month, excluding VAT, for up to 10 technical staff, per its [pricing page](https://www.glpi-project.org/en/pricing/). The other six picks are commercial products.
+Yes. GLPI is open source and free to self-host, and Teclib' sells GLPI Network subscriptions in euros, excluding VAT, from a plan for up to 10 technical staff, per its [pricing page](https://www.glpi-project.org/en/pricing/). The other six picks are commercial products.
 
 **Which ServiceNow alternatives run on-premises?**
 GLPI, TOPdesk, SysAid, HaloITSM, Ivanti ITSM and BMC Helix ITSM document self-hosted installs. Atlassian ended Data Center sales to new customers on March 30, 2026, and Data Center reaches end of life on March 28, 2029, per [Atlassian](https://www.atlassian.com/blog/company-news/atlassian-ascend).
 
 **How much do ServiceNow alternatives cost?**
-As of December 2026, entry prices run from $21.50 per agent per month (Jira Service Management Standard) to £66 (HaloITSM), with GLPI's cloud at €19 per user. Ivanti and BMC Helix price by quote, as ServiceNow does, so compare quotes for the same agent count.
+As of December 2026, entry prices run from $21.50 per agent per month (Jira Service Management Standard) to $99 (HaloITSM, 10 US agents); GLPI's cloud is priced in euros. Ivanti and BMC Helix price by quote, as ServiceNow does, so compare quotes for the same agent count.
 
 **Which alternative lets you choose where data is hosted?**
 TOPdesk, SysAid, Jira Service Management and BMC Helix ITSM document a choice of hosting location. BMC says that once a service location is selected, "data remains within the same country for that service," per its [service locations docs](https://docs.helixops.ai/bin/Helix-Common-Services/Other/BMC-Helix-Subscriber-Information/helixsubscriber/Operations/Data-centers-and-architecture/Service-locations).
