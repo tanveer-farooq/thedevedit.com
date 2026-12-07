@@ -230,7 +230,7 @@ AWS documents an upgrade from DataZone domains to Amazon SageMaker unified domai
 - **STANDOUT FEATURES:**
   - **Subscription approvals:** the [user guide](https://docs.aws.amazon.com/datazone/latest/userguide/what-is-datazone.html) lets owners "approve data subscriptions with a governed workflow."
   - **Column-level lineage:** expand column-level lineage in dataset nodes when the source provides it.
-  - **Data quality:** shows AWS Glue Data Quality metrics and accepts third-party quality scores through APIs.
+  - **Data quality:** shows AWS Glue Data Quality metrics and accepts third-party quality metrics through APIs.
   - **Business glossaries:** terms and metadata forms describe assets in business language.
 - **INTEGRATIONS:** Integrations include Amazon Redshift, Amazon Athena, Amazon QuickSight, AWS Glue, AWS Lake Formation and Amazon EventBridge, per the AWS user guide.
 - **PRICING:** As of Dec 2026, [DataZone pricing](https://aws.amazon.com/datazone/pricing/) lists $10 per 100,000 requests after "4,000 free requests in a billing month," plus metered storage and compute.
@@ -296,7 +296,7 @@ Secoda's [acquisition post](https://www.secoda.co/blog/atlassian-acquires-secoda
 - **STANDOUT FEATURES:**
   - **PII identifier:** "finds PII columns, tables or dashboards in your data" ([PII docs](https://docs.secoda.co/resource-and-metadata-management/tags/auto-pii-tagging)).
   - **Lineage:** table and column-level lineage, filled in automatically after you connect sources.
-  - **Monitors:** no-code data monitoring, plus a Data Quality Score on Premium.
+  - **Monitors:** no-code data monitoring, plus a "Data Quality Score" on Premium.
   - **Access requests:** request, approve and audit data access in one place, on Enterprise.
 - **INTEGRATIONS:** Integrations include Tableau, Looker, Metabase, Power BI, Slack, Microsoft Teams and Jira, per Secoda's pricing page.
 - **PRICING:** As of Dec 2026, Secoda's [pricing page](https://www.secoda.co/pricing) lists Core, Premium and Enterprise plans with no prices.
