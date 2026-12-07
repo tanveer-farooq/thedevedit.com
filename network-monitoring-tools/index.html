@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best network monitoring tools | TheDevEdit</title>
-<meta name="description" content="The best network monitoring tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best network monitoring tools for 2026, ranked from official docs on SNMP, flows, deployment, pricing and admin controls. Prices checked Dec 7, 2026.">
 <link rel="canonical" href="https://thedevedit.com/network-monitoring-tools/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best network monitoring tools for 2026",
-   "description": "The best network monitoring tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
-   "datePublished": "2026-12-05",
+   "@id": "https://thedevedit.com/network-monitoring-tools/#article",
+   "headline": "The 7 best network monitoring tools for 2026",
+   "description": "The 7 best network monitoring tools for 2026, ranked from official docs on SNMP, flows, deployment, pricing and admin controls. Prices checked Dec 7, 2026.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/network-monitoring-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/network-monitoring-tools/#list",
+   "name": "The 7 best network monitoring tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Paessler PRTG",
+     "url": "https://thedevedit.com/network-monitoring-tools/#tool-paessler-prtg"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Datadog Network Device Monitoring",
+     "url": "https://thedevedit.com/network-monitoring-tools/#tool-datadog-network-device-monitoring"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Checkmk",
+     "url": "https://thedevedit.com/network-monitoring-tools/#tool-checkmk"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Zabbix",
+     "url": "https://thedevedit.com/network-monitoring-tools/#tool-zabbix"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "LogicMonitor",
+     "url": "https://thedevedit.com/network-monitoring-tools/#tool-logicmonitor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Domotz",
+     "url": "https://thedevedit.com/network-monitoring-tools/#tool-domotz"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Auvik",
+     "url": "https://thedevedit.com/network-monitoring-tools/#tool-auvik"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/network-monitoring-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which network monitoring tools are free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zabbix is free to self-host under the AGPLv3 licence. Checkmk Community is free for about 100 hosts, and the PRTG Freeware Edition covers up to 100 sensors, about 10 devices. The other four offer 14-day trials or paid plans only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which tools can you host on your own servers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PRTG, Zabbix and Checkmk ship self-hosted editions, and each also sells a hosted cloud edition. Datadog, LogicMonitor, Domotz and Auvik run as cloud services that reach your network through an agent or collector on site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do network monitoring tools differ from network security tools?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Network monitoring tools track device health, bandwidth and uptime. Security tools look for threats, so compare our network security tools list, or our SIEM tools list for log-based threat detection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "PRTG or Datadog?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PRTG suits teams that want to self-host and pay by sensor count, from $200 a month billed yearly. Datadog Network Device Monitoring bills $7 per device per month on annual terms and fits teams already on Datadog; see our Datadog alternatives for other options."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which tools analyze NetFlow or sFlow data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PRTG, Datadog, LogicMonitor and Auvik document their own flow collection for NetFlow, sFlow and IPFIX. Checkmk adds bandwidth detail by integrating the separate ntop product."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from network-monitoring-tools/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,226 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="devops" title="Best network monitoring tools" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · DEVOPS &AMP; OBSERVABILITY</span>
-      <h1>The best network monitoring tools <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank network monitoring tools against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best network monitoring tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 network monitoring tools watch routers, switches, firewalls and Wi-Fi, from free self-hosted editions to cloud platforms. We ranked them on one rubric from vendor docs, pricing and trust pages; full APM suites are left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 7, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>14 min</dd><dt>Prices checked</dt><dd>Dec 7, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best network monitoring tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best network monitoring tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-paessler-prtg"><span class="mono">01</span>Paessler PRTG</a><a class="toc-t" href="#tool-datadog-network-device-monitoring"><span class="mono">02</span>Datadog Network Device Monitoring</a><a class="toc-t" href="#tool-checkmk"><span class="mono">03</span>Checkmk</a><a class="toc-t" href="#tool-zabbix"><span class="mono">04</span>Zabbix</a><a class="toc-t" href="#tool-logicmonitor"><span class="mono">05</span>LogicMonitor</a><a class="toc-t" href="#tool-domotz"><span class="mono">06</span>Domotz</a><a class="toc-t" href="#tool-auvik"><span class="mono">07</span>Auvik</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Paessler PRTG is the best network monitoring tool for most IT teams. It runs on your server or as a hosted service, reads SNMP and flow data, and has a free 100-sensor edition. Pick Zabbix for free open-source monitoring, or Domotz for flat per-site pricing.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Pr</span></span><span class="pick-n">Paessler PRTG</span></div><span class="pick-l">Self-hosted or hosted, with a free 100-sensor edition.</span>
+            <div class="pick-a"><a class="btn" href="https://www.paessler.com/prtg" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-paessler-prtg">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OPEN SOURCE</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Zb</span></span><span class="pick-n">Zabbix</span></div><span class="pick-l">Free AGPLv3 server, plus Zabbix Cloud from $50 a month.</span>
+            <div class="pick-a"><a class="btn" href="https://www.zabbix.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-zabbix">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST PER-SITE PRICE</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Dz</span></span><span class="pick-n">Domotz</span></div><span class="pick-l">One price per site, with no per-device or per-user fees.</span>
+            <div class="pick-a"><a class="btn" href="https://www.domotz.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-domotz">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best network monitoring tools compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best network monitoring tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Paessler PRTG"></span>
+                <a class="tdt-tool" href="#tool-paessler-prtg"><span class="n">01</span><span class="lg"><span class="lg-ini">Pr</span></span><span class="tdt-name"><b>Paessler PRTG</b><small>Sensor-based monitoring</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>PRTG 500 $200/mo, paid annually</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted or cloud (Hosted Monitor)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.paessler.com/prtg" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Datadog Network Device Monitoring"></span>
+                <a class="tdt-tool" href="#tool-datadog-network-device-monitoring"><span class="n">02</span><span class="lg"><span class="lg-ini">Dd</span></span><span class="tdt-name"><b>Datadog Network Device Monitoring</b><small>Teams already on Datadog</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$7/device/mo billed annually; $8.50 monthly</b><span class="nofree">No</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (Agent on site)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.datadoghq.com/product/network-monitoring/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Checkmk"></span>
+                <a class="tdt-tool" href="#tool-checkmk"><span class="n">03</span><span class="lg"><span class="lg-ini">Ck</span></span><span class="tdt-name"><b>Checkmk</b><small>Hybrid self-hosted setups</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Pro from $275/mo, billed annually</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted or cloud (Checkmk Cloud)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://checkmk.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare Zabbix"></span>
+                <a class="tdt-tool" href="#tool-zabbix"><span class="n">04</span><span class="lg"><span class="lg-ini">Zb</span></span><span class="tdt-name"><b>Zabbix</b><small>Open-source monitoring</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; Zabbix Cloud from $50/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-hosted or cloud (Zabbix Cloud)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.zabbix.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare LogicMonitor"></span>
+                <a class="tdt-tool" href="#tool-logicmonitor"><span class="n">05</span><span class="lg"><span class="lg-ini">Lm</span></span><span class="tdt-name"><b>LogicMonitor</b><small>Hybrid infrastructure</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>From $19 per Hybrid Unit/mo</b><span class="nofree">No (14-day trial)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (Collectors on site)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.logicmonitor.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Domotz"></span>
+                <a class="tdt-tool" href="#tool-domotz"><span class="n">06</span><span class="lg"><span class="lg-ini">Dz</span></span><span class="tdt-name"><b>Domotz</b><small>Per-site pricing</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Per site; listed on pricing page</b><span class="nofree">No (14-day trial)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (collector per site)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.domotz.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Auvik"></span>
+                <a class="tdt-tool" href="#tool-auvik"><span class="n">07</span><span class="lg"><span class="lg-ini">Av</span></span><span class="tdt-name"><b>Auvik</b><small>Config backup and maps</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Quote only, per device</b><span class="nofree">No (14-day trial)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (collector on site)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.auvik.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in US dollars. Domotz showed us pounds only, so its amount is left off. PRTG and Checkmk Pro bill yearly.</span><span>LogicMonitor's prices are monthly list prices that assume minimum quantities and terms. Auvik gives prices only after a pricing form or call.</span><span><strong>How we rank:</strong> we compare network monitoring, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best network monitoring tools, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best network monitoring tools, reviewed</h2><div>
+        <article id="tool-paessler-prtg" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Pr</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Paessler PRTG</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Paessler PRTG is a sensor-based network monitor you run on your own server or as PRTG Hosted Monitor, with a free 100-sensor edition.</p><a class="btn" href="https://www.paessler.com/prtg" target="_blank" rel="sponsored noopener">Visit Paessler PRTG <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric. It covers all seven network checks, runs self-hosted or hosted with remote probes, and pairs a free edition with a published entry price. It gives up ground on pricing terms: subscriptions bill yearly and Enterprise Monitor is sold by quote.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>IT teams that want SNMP, flow and cloud checks in one tool they can host themselves or let Paessler host.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Auto-discovery:</strong> it &quot;searches for devices in your network&quot; and adds recommended sensors, per the <a href="https://www.paessler.com/manuals/prtg/auto-discovery" target="_blank" rel="noopener">auto-discovery docs</a>.</li><li><strong>Flow sensors:</strong> the IPFIX sensor &quot;receives traffic data from an Internet Protocol Flow Information Export (IPFIX) compatible device&quot; (IPFIX docs<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup>).</li><li><strong>Maps:</strong> &quot;you can create dashboards with monitoring information in a customizable layout&quot; (maps docs<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup>).</li><li><strong>Config backup:</strong> the UVexplorer extension<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup> &quot;Automatically backs up device configurations and enables comparison across scheduled discoveries.&quot;</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Microsoft Entra ID, Okta, Cisco Meraki and AWS, per the PRTG manual<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, PRTG pricing<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup> lists a free Freeware Edition and PRTG 500 at $200 per month, paid annually, &quot;Enough to monitor multiple aspects of 50 devices&quot;.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Freeware Edition covers up to 100 sensors, about 10 devices.</li><li>Remote probes send data from branch sites to one hub.</li><li>Paessler publishes SOC 2 Type II and ISO 27001 reports.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>&quot;PRTG only accepts one license key per server.&quot;</li><li>Topology and config backup come from the UVexplorer extension.</li><li>Over 1,000 devices moves you to Enterprise Monitor, by quote.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-datadog-network-device-monitoring" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Dd</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best for teams already on Datadog</span></span><h3>Datadog Network Device Monitoring</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Datadog Network Device Monitoring is a Datadog SaaS product that polls devices over SNMP and reads NetFlow, sFlow and IPFIX data.</p><a class="btn" href="https://www.datadoghq.com/product/network-monitoring/" target="_blank" rel="sponsored noopener">Visit Datadog Network Device Monitoring <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric, with every network check and every admin control we look for. It sits below PRTG because it runs only as a cloud service and has no free tier for device monitoring.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that already send metrics and logs to Datadog and want switches and firewalls on the same dashboards.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Topology map:</strong> links use &quot;LLDP (Link Layer Discovery Protocol) or CDP&quot; data, per the <a href="https://docs.datadoghq.com/network_monitoring/devices/topology/" target="_blank" rel="noopener">topology docs</a>.</li><li><strong>Flows:</strong> devices can send &quot;NetFlow, jFlow, sFlow, or IPFIX traffic to the Agent NetFlow server&quot; (NetFlow docs<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup>).</li><li><strong>Config tracking:</strong> Network Configuration Management adds &quot;configuration awareness and change tracking&quot; (NCM docs<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup>).</li><li><strong>SD-WAN:</strong> an integration reads tunnel status and WAN link metrics from Cisco Catalyst SD-WAN.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Cisco SD-WAN, VeloCloud SD-WAN, Versa and Cisco Meraki, per the NDM integrations<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup> list.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the Datadog price list<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup> bills NDM &quot;Per network device, per month&quot;: $7 billed annually, $8.50 month-to-month or $10.20 on-demand.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Monthly billing is available, not just annual.</li><li>Audit Trail retention can be set from 3 to 90 days.</li><li>Custom roles combine permissions for fine-grained access.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>The NDM Summary Page is still in Preview.</li><li>Multi-organization accounts need Datadog support to switch on.</li><li>Device fees add to any other Datadog products you pay for.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-checkmk" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ck</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for hybrid self-hosted setups</span></span><h3>Checkmk</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Checkmk is a monitoring platform with a free Community edition for about 100 hosts, paid self-hosted editions and a SaaS edition.</p><a class="btn" href="https://checkmk.com/" target="_blank" rel="sponsored noopener">Visit Checkmk <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric. It offers every deployment model, a free edition and every admin control we look for. It gives up ground on network checks, since flow data comes through a separate ntop product, and on terms, since Pro bills yearly.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want one self-hosted tool for servers and network gear, with an MSP edition for client separation.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Bandwidth alerts:</strong> &quot;Set thresholds for individual ports to receive alerts when bandwidth consumption is high&quot; (<a href="https://checkmk.com/product/network-monitoring-software" target="_blank" rel="noopener">network page</a>).</li><li><strong>Topology view:</strong> Werk 14223 added a view of &quot;complex interconnected networks,&quot; per the Checkmk werk<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup>.</li><li><strong>Distributed monitoring:</strong> remote sites report to a central site, per the distributed docs<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup>.</li><li><strong>Multi-tenancy:</strong> Ultimate with Multi-Tenancy lets MSPs &quot;operate isolated sites for multiple customers&quot; (MSP docs<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Cisco, Palo Alto Networks, FortiGate, F5, AWS, Azure, Grafana and ntopng, per Checkmk's product and pricing pages.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Checkmk pricing<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup> lists Community free &quot;Forever&quot;, and Pro from $3,300 a year ($275 a month), &quot;billed annually&quot;.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Community edition scales to about 100 hosts at no cost.</li><li>Audit log records every configuration change.</li><li>Checkmk achieved ISO/IEC 27001 certification in July 2024.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Self-hosted and Cloud editions can't migrate between each other.</li><li>Built-in SAML needs a commercial edition.</li><li>Checkmk Cloud is capped at 50,000 services.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-zabbix" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Zb</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best open source</span></span><h3>Zabbix</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Zabbix is free, open-source monitoring software you host yourself, with a paid Zabbix Cloud option that starts at $50 a month.</p><a class="btn" href="https://www.zabbix.com/" target="_blank" rel="sponsored noopener">Visit Zabbix <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Zabbix 8.0.0 shipped on November 5, 2026, per the release notes<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup>, under the AGPLv3 licence.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric. It pairs a free server with a priced SaaS edition and remote proxies, and every Zabbix Cloud tier shows a price. It gives up ground on network checks: we credit no flow analysis or config backup.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams with Linux admins who want full control of a free monitoring server across networks, servers and cloud.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Network discovery:</strong> Zabbix &quot;offers automatic network discovery functionality&quot; (<a href="https://www.zabbix.com/documentation/current/en/manual/discovery/network_discovery" target="_blank" rel="noopener">discovery docs</a>).</li><li><strong>Triggers:</strong> &quot;A trigger describes the problem condition, allowing Zabbix to react if the problem happens&quot; (trigger docs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup>).</li><li><strong>Network maps:</strong> &quot;All users can create network maps,&quot; per the maps docs<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup>.</li><li><strong>Proxies:</strong> proxies collect data from remote sites, in self-hosted Zabbix or Zabbix Cloud.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include AWS, Azure and Google Cloud, per the Zabbix homepage<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>, plus SAML identity providers for sign-in.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Zabbix is free to self-host, and Zabbix Cloud<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup> starts at $50 a month (Nano tier), with 10% off annual plans.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Seven Zabbix Cloud tiers, Nano to 2xLarge, all show prices.</li><li>Housekeeping removes outdated data on a schedule you set.</li><li>Zabbix holds ISO/IEC 27001 certification.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>&quot;SNMP checks are performed over the UDP protocol only.&quot;</li><li>Zabbix Cloud drops values above a tier's NVPS limit.</li><li>The Zabbix Cloud trial lasts only 5 days.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-logicmonitor" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Lm</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best for hybrid infrastructure</span></span><h3>LogicMonitor</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">LogicMonitor is a SaaS monitoring platform that reaches on-premises networks through Collectors and prices by Hybrid Unit from $19 a month.</p><a class="btn" href="https://www.logicmonitor.com/" target="_blank" rel="sponsored noopener">Visit LogicMonitor <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">LogicMonitor bought Catchpoint in December 2025, and Catchpoint products now sit in its packages, per the <a href="https://www.logicmonitor.com/pricing" target="_blank" rel="noopener">LogicMonitor pricing</a> FAQ.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric. It covers all seven network checks and publishes a price for each package. It sits lower because it runs only as SaaS, has no free tier, and its list prices assume minimum quantities and terms.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>IT teams that watch on-premises networks and cloud accounts together and want one bill per monitored resource.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Discovery and topology:</strong> it maps devices &quot;using scheduled discovery and dynamic topology views&quot; (network page<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>).</li><li><strong>Flow monitoring:</strong> NetFlow v5, v7 and v9, IPFIX, sFlow and JFlow, per the flow docs<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>.</li><li><strong>Config drift:</strong> LogicMonitor tracks device configuration drift to cut failed changes.</li><li><strong>Collectors:</strong> they &quot;initiate only outbound communications to the LogicMonitor platform&quot; (<a href="https://www.logicmonitor.com/security" target="_blank" rel="noopener">security page</a>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include AWS, Azure, Google Cloud and SAML 2.0 identity providers, per LogicMonitor's network page and SSO docs<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, LogicMonitor lists $19, $37 and $50 per Hybrid Unit per month; one unit equals one on-premises resource.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>All three packages show a starting price.</li><li>Audit logs<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup> record logins and configuration changes.</li><li>LogicMonitor states SOC 2 Type 2 audits.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>&quot;Standard IPFIX sampling Information Elements are not currently recognized.&quot;</li><li>Prices assume minimum quantities and terms that aren't shown.</li><li>Free use is a 14-day trial.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-domotz" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Dz</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best per-site price</span></span><h3>Domotz</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Domotz is a cloud network monitoring and management service priced per site, with config backup and remote access in every plan.</p><a class="btn" href="https://www.domotz.com/" target="_blank" rel="sponsored noopener">Visit Domotz <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric. Its prices are published per site with monthly billing, and every plan includes every feature. It gives up ground because it is cloud-only, offers a trial instead of a free tier, and we credit no flow analysis.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>MSPs and IT teams with many small sites that want a flat price per site, not per device.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Topology:</strong> Domotz can &quot;Auto-plot the endpoints and topology of every network on an interactive map&quot; (<a href="https://www.domotz.com/features.php" target="_blank" rel="noopener">features page</a>).</li><li><strong>SNMP:</strong> monitor any SNMP v1, v2 or v3 OID and set alert thresholds.</li><li><strong>Config backup:</strong> back up and restore configs for switches, firewalls and access points.</li><li><strong>Collectors:</strong> one collector per site runs on 16 targets, including VMs, Docker, NAS and Raspberry Pi.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include ServiceNow, Autotask, Zendesk, Freshdesk, Slack, Microsoft Teams, Zapier and Okta, per the Domotz integrations<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup> page.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Domotz pricing<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup> charges per site per month, 10% off yearly; &quot;You never pay per device or per user&quot;. It showed us pounds only.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Every plan includes every feature, with no add-on tiers.</li><li>SSO/SAML, team roles and audit logging are documented.</li><li>Domotz states SOC 2 Type II and ISO 27001 certification.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Per-device licensing for large estates goes through sales.</li><li>Free use is a 14-day trial.</li><li>Each site needs its own collector.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-auvik" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Av</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best for config backup and maps</span></span><h3>Auvik</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Auvik is a cloud network management platform that maps topology, backs up device configs and analyzes flows, with quote-based pricing.</p><a class="btn" href="https://www.auvik.com/" target="_blank" rel="sponsored noopener">Visit Auvik <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric. It covers all seven network checks and most admin controls. It ranks last on cost visibility: Auvik sells by quote after a pricing call, and free use is a 14-day trial.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>MSPs and network teams that want maps, config history and flow data from one collector with little setup.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Config backups:</strong> &quot;Auvik scans network devices for configuration changes every 60 minutes out of the box&quot; (<a href="https://www.auvik.com/network-management-software/configuration-management-software/" target="_blank" rel="noopener">config page</a>).</li><li><strong>Flows:</strong> &quot;Analyze flows with NetFlow v5/v9, J-Flow, IPFIX, or sFlow&quot; (traffic page<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup>).</li><li><strong>Topology:</strong> maps build from CDP, LLDP, ARP and forwarding tables.</li><li><strong>User audit log:</strong> shows actions on sites, devices, credentials and alert settings, per the audit log<sup class="cite"><a href="#src-26" aria-label="Source 26">[26]</a></sup> article.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Cisco Meraki, Fortinet, Ubiquiti UniFi, ServiceNow, Jira, Slack, Microsoft Teams and Okta, per the Auvik integrations<sup class="cite"><a href="#src-27" aria-label="Source 27">[27]</a></sup> page.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Auvik pricing<sup class="cite"><a href="#src-28" aria-label="Source 28">[28]</a></sup> is quote-based and per device; access points, printers and UPS units &quot;are free and do not count towards your licensing&quot;.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Unlimited users at no extra fee.</li><li>Custom roles add to preset roles for access control.</li><li>Auvik states SOC 2 Type II certification.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SAML SSO is off during trials (SSO guide<sup class="cite"><a href="#src-29" aria-label="Source 29">[29]</a></sup>).</li><li>Data retention periods vary by licensing tier.</li><li>Free use is a 14-day trial.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about network monitoring tools</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best network monitoring tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Which network monitoring tools are free?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Zabbix is free to self-host under the AGPLv3 licence. Checkmk Community is free for about 100 hosts, and the PRTG Freeware Edition covers up to 100 sensors, about 10 devices. The other four offer 14-day trials or paid plans only.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free network monitoring tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Which tools can you host on your own servers?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">PRTG, Zabbix and Checkmk ship self-hosted editions, and each also sells a hosted cloud edition. Datadog, LogicMonitor, Domotz and Auvik run as cloud services that reach your network through an agent or collector on site.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank network monitoring tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>How do network monitoring tools differ from network security tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Network monitoring tools track device health, bandwidth and uptime. Security tools look for threats, so compare our <a href="/network-security-tools/">network security tools</a> list, or our <a href="/siem-tools/">SIEM tools</a> list for log-based threat detection.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>PRTG or Datadog?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">PRTG suits teams that want to self-host and pay by sensor count, from $200 a month billed yearly. Datadog Network Device Monitoring bills $7 per device per month on annual terms and fits teams already on Datadog; see our <a href="/datadog-alternatives/">Datadog alternatives</a> for other options.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Which tools analyze NetFlow or sFlow data?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">PRTG, Datadog, LogicMonitor and Auvik document their own flow collection for NetFlow, sFlow and IPFIX. Checkmk adds bandwidth detail by integrating the separate ntop product.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://www.paessler.com/manuals/prtg/ipfix_sensor" target="_blank" rel="noopener">paessler.com/manuals/prtg/ipfix_sensor</a></li>
+          <li id="src-2"><a href="https://www.paessler.com/manuals/prtg/maps" target="_blank" rel="noopener">paessler.com/manuals/prtg/maps</a></li>
+          <li id="src-3"><a href="https://www.paessler.com/prtg/prtg-uvexplorer" target="_blank" rel="noopener">paessler.com/prtg/prtg-uvexplorer</a></li>
+          <li id="src-4"><a href="https://www.paessler.com/manuals/prtg/cisco_meraki_network_health_sensor" target="_blank" rel="noopener">paessler.com/manuals/prtg/cisco_meraki_network_health_sensor</a></li>
+          <li id="src-5"><a href="https://www.paessler.com/pricing" target="_blank" rel="noopener">paessler.com/pricing</a></li>
+          <li id="src-6"><a href="https://docs.datadoghq.com/network_monitoring/netflow/" target="_blank" rel="noopener">docs.datadoghq.com/network_monitoring/netflow</a></li>
+          <li id="src-7"><a href="https://docs.datadoghq.com/network_monitoring/devices/config_management/" target="_blank" rel="noopener">docs.datadoghq.com/network_monitoring/devices/config_management</a></li>
+          <li id="src-8"><a href="https://docs.datadoghq.com/network_monitoring/devices/integrations/" target="_blank" rel="noopener">docs.datadoghq.com/network_monitoring/devices/integrations</a></li>
+          <li id="src-9"><a href="https://www.datadoghq.com/pricing/list/" target="_blank" rel="noopener">datadoghq.com/pricing/list</a></li>
+          <li id="src-10"><a href="https://werks.checkmk.com/werk/14223" target="_blank" rel="noopener">werks.checkmk.com/werk/14223</a></li>
+          <li id="src-11"><a href="https://docs.checkmk.com/latest/en/distributed_monitoring.html" target="_blank" rel="noopener">docs.checkmk.com/latest/en/distributed_monitoring.html</a></li>
+          <li id="src-12"><a href="https://docs.checkmk.com/latest/en/managed.html" target="_blank" rel="noopener">docs.checkmk.com/latest/en/managed.html</a></li>
+          <li id="src-13"><a href="https://checkmk.com/pricing" target="_blank" rel="noopener">checkmk.com/pricing</a></li>
+          <li id="src-14"><a href="https://www.zabbix.com/release_notes" target="_blank" rel="noopener">zabbix.com/release_notes</a></li>
+          <li id="src-15"><a href="https://www.zabbix.com/documentation/current/en/manual/config/triggers" target="_blank" rel="noopener">zabbix.com/documentation/current/en/manual/config/triggers</a></li>
+          <li id="src-16"><a href="https://www.zabbix.com/documentation/current/en/manual/config/visualization/maps" target="_blank" rel="noopener">zabbix.com/documentation/current/en/manual/config/visualization/maps</a></li>
+          <li id="src-17"><a href="https://www.zabbix.com/" target="_blank" rel="noopener">zabbix.com</a></li>
+          <li id="src-18"><a href="https://www.zabbix.com/cloud" target="_blank" rel="noopener">zabbix.com/cloud</a></li>
+          <li id="src-19"><a href="https://www.logicmonitor.com/network-monitoring" target="_blank" rel="noopener">logicmonitor.com/network-monitoring</a></li>
+          <li id="src-20"><a href="https://www.logicmonitor.com/support/network-traffic-flow-monitoring-new-ui" target="_blank" rel="noopener">logicmonitor.com/support/network-traffic-flow-monitoring-new-ui</a></li>
+          <li id="src-21"><a href="https://www.logicmonitor.com/support/single-sign-on" target="_blank" rel="noopener">logicmonitor.com/support/single-sign-on</a></li>
+          <li id="src-22"><a href="https://www.logicmonitor.com/support/audit-logs" target="_blank" rel="noopener">logicmonitor.com/support/audit-logs</a></li>
+          <li id="src-23"><a href="https://www.domotz.com/integrations.php" target="_blank" rel="noopener">domotz.com/integrations.php</a></li>
+          <li id="src-24"><a href="https://www.domotz.com/pricing.php" target="_blank" rel="noopener">domotz.com/pricing.php</a></li>
+          <li id="src-25"><a href="https://www.auvik.com/network-management-software/network-traffic-analysis-software/" target="_blank" rel="noopener">auvik.com/network-management-software/network-traffic-analysis-software</a></li>
+          <li id="src-26"><a href="https://support.auvik.com/hc/en-us/articles/360040421152-Can-I-see-a-history-of-user-activity" target="_blank" rel="noopener">support.auvik.com/hc/en-us/articles/360040421152-Can-I-see-a-history-…</a></li>
+          <li id="src-27"><a href="https://www.auvik.com/auvik-integrations/" target="_blank" rel="noopener">auvik.com/auvik-integrations</a></li>
+          <li id="src-28"><a href="https://www.auvik.com/pricing/" target="_blank" rel="noopener">auvik.com/pricing</a></li>
+          <li id="src-29"><a href="https://support.auvik.com/hc/en-us/articles/360049894952-Configuring-Auvik-single-sign-on-with-Azure-AD" target="_blank" rel="noopener">support.auvik.com/hc/en-us/articles/360049894952-Configuring-Auvik-si…</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a DevOps tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built a network monitoring tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="/submit-a-tool/">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +609,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Paessler PRTG","bestFor":"Sensor-based monitoring","price":"PRTG 500 $200/mo, paid annually","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted or cloud (Hosted Monitor)","sso":true,"priceSort":200,"site":"https://www.paessler.com/prtg"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Datadog Network Device Monitoring","bestFor":"Teams already on Datadog","price":"$7/device/mo billed annually; $8.50 monthly","freeTier":false,"freeLabel":"No","deployment":"Cloud (Agent on site)","sso":true,"priceSort":7,"site":"https://www.datadoghq.com/product/network-monitoring/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Checkmk","bestFor":"Hybrid self-hosted setups","price":"Pro from $275/mo, billed annually","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted or cloud (Checkmk Cloud)","sso":true,"priceSort":275,"site":"https://checkmk.com/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"Zabbix","bestFor":"Open-source monitoring","price":"Free; Zabbix Cloud from $50/mo","freeTier":true,"freeLabel":"Yes","deployment":"Self-hosted or cloud (Zabbix Cloud)","sso":true,"priceSort":0,"site":"https://www.zabbix.com/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"LogicMonitor","bestFor":"Hybrid infrastructure","price":"From $19 per Hybrid Unit/mo","freeTier":false,"freeLabel":"No (14-day trial)","deployment":"Cloud (Collectors on site)","sso":true,"priceSort":19,"site":"https://www.logicmonitor.com/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Domotz","bestFor":"Per-site pricing","price":"Per site; listed on pricing page","freeTier":false,"freeLabel":"No (14-day trial)","deployment":"Cloud (collector per site)","sso":true,"priceSort":9999,"site":"https://www.domotz.com/"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Auvik","bestFor":"Config backup and maps","price":"Quote only, per device","freeTier":false,"freeLabel":"No (14-day trial)","deployment":"Cloud (collector on site)","sso":true,"priceSort":9999,"site":"https://www.auvik.com/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>
