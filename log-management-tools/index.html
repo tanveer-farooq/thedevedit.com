@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best log management tools | TheDevEdit</title>
-<meta name="description" content="The best log management tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best log management tools for 2026, ranked from official docs on coverage, deployment, free access, pricing and admin. Prices checked Dec 7, 2026.">
 <link rel="canonical" href="https://thedevedit.com/log-management-tools/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best log management tools for 2026",
-   "description": "The best log management tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
-   "datePublished": "2026-12-05",
+   "@id": "https://thedevedit.com/log-management-tools/#article",
+   "headline": "The 7 best log management tools for 2026",
+   "description": "The 7 best log management tools for 2026, ranked from official docs on coverage, deployment, free access, pricing and admin. Prices checked Dec 7, 2026.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/log-management-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/log-management-tools/#list",
+   "name": "The 7 best log management tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Grafana Cloud",
+     "url": "https://thedevedit.com/log-management-tools/#tool-grafana-cloud"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Datadog",
+     "url": "https://thedevedit.com/log-management-tools/#tool-datadog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SigNoz",
+     "url": "https://thedevedit.com/log-management-tools/#tool-signoz"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Better Stack",
+     "url": "https://thedevedit.com/log-management-tools/#tool-better-stack"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Axiom",
+     "url": "https://thedevedit.com/log-management-tools/#tool-axiom"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Coralogix",
+     "url": "https://thedevedit.com/log-management-tools/#tool-coralogix"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Graylog",
+     "url": "https://thedevedit.com/log-management-tools/#tool-graylog"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/log-management-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there a free log management tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Grafana Cloud, Better Stack and Axiom have free hosted plans with monthly limits, and SigNoz Community Edition and Graylog Open are free to self-host. Axiom's Personal plan allows the most, at 500 GB a month of data loading."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does log management differ from a SIEM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Log management collects, stores and searches logs for troubleshooting. A SIEM adds threat detection, correlation and case handling on top of security logs. Graylog sells both; see our SIEM tools list for security-first options."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do log tools charge per GB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most bill by data ingested, and some charge again to index or retain it. Datadog charges per GB ingested plus per million logs indexed, while Coralogix charges one per-GB rate by data type."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which log management tools can run in my own cloud account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Grafana Cloud, Datadog BYOC Logs and SigNoz Enterprise run in your own cloud account. Coralogix and Better Stack keep data in your bucket, but the platform stays in their cloud."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Datadog or Grafana Cloud for logs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both cover logs, metrics, traces, RUM and synthetics. Grafana Cloud has a free tier and a self-hosted open source option; Datadog has no free log tier. For more options, see our Datadog alternatives list."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from log-management-tools/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,222 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="devops" title="Best log management tools" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · DEVOPS &AMP; OBSERVABILITY</span>
-      <h1>The best log management tools <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank log management tools against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best log management tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 log management tools cover hosted, self-hosted and bring-your-own-cloud setups, from free tiers to enterprise contracts. We ranked them on one rubric from vendor docs and pricing pages; SIEM-only products are left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 7, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>13 min</dd><dt>Prices checked</dt><dd>Dec 7, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best log management tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best log management tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-grafana-cloud"><span class="mono">01</span>Grafana Cloud</a><a class="toc-t" href="#tool-datadog"><span class="mono">02</span>Datadog</a><a class="toc-t" href="#tool-signoz"><span class="mono">03</span>SigNoz</a><a class="toc-t" href="#tool-better-stack"><span class="mono">04</span>Better Stack</a><a class="toc-t" href="#tool-axiom"><span class="mono">05</span>Axiom</a><a class="toc-t" href="#tool-coralogix"><span class="mono">06</span>Coralogix</a><a class="toc-t" href="#tool-graylog"><span class="mono">07</span>Graylog</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Grafana Cloud is the best log management tool for most teams. It has a 50 GB free logs tier, a $19 monthly Pro plan, and runs as SaaS, self-hosted Loki or in your own AWS or GCP account. Pick SigNoz for OTel-first logs you can self-host, or Axiom for the largest free allowance.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Gc</span></span><span class="pick-n">Grafana Cloud</span></div><span class="pick-l">Free tier, Pro from $19 and three ways to deploy.</span>
+            <div class="pick-a"><a class="btn" href="https://grafana.com/products/cloud/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-grafana-cloud">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST SELF-HOSTED</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Sz</span></span><span class="pick-n">SigNoz</span></div><span class="pick-l">Free Community Edition, Cloud or BYOC on one stack.</span>
+            <div class="pick-a"><a class="btn" href="https://signoz.io/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-signoz">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FREE ALLOWANCE</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Ax</span></span><span class="pick-n">Axiom</span></div><span class="pick-l">500 GB a month of free data loading, no card needed.</span>
+            <div class="pick-a"><a class="btn" href="https://axiom.co/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-axiom">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best log management tools compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best log management tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Grafana Cloud"></span>
+                <a class="tdt-tool" href="#tool-grafana-cloud"><span class="n">01</span><span class="lg"><span class="lg-ini">Gc</span></span><span class="tdt-name"><b>Grafana Cloud</b><small>Flexible deployment</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Pro $19/mo platform fee + usage</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, self-hosted Loki, BYOC</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://grafana.com/products/cloud/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Datadog"></span>
+                <a class="tdt-tool" href="#tool-datadog"><span class="n">02</span><span class="lg"><img src="/logos/datadog.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Datadog</b><small>All-in-one platform</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.10/GB ingested + indexing</b><span class="nofree">No (free trial)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, BYOC Logs</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.datadoghq.com/product/log-management/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare SigNoz"></span>
+                <a class="tdt-tool" href="#tool-signoz"><span class="n">03</span><span class="lg"><span class="lg-ini">Sz</span></span><span class="tdt-name"><b>SigNoz</b><small>OTel-native logs</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Teams $49/mo incl. $49 usage</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, self-hosted, BYOC</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://signoz.io/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare Better Stack"></span>
+                <a class="tdt-tool" href="#tool-better-stack"><span class="n">04</span><span class="lg"><span class="lg-ini">Bs</span></span><span class="tdt-name"><b>Better Stack</b><small>Logs plus uptime</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.15/GB ingest (US)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://betterstack.com/log-management" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare Axiom"></span>
+                <a class="tdt-tool" href="#tool-axiom"><span class="n">05</span><span class="lg"><span class="lg-ini">Ax</span></span><span class="tdt-name"><b>Axiom</b><small>Large free allowance</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Axiom Cloud $25/mo + usage</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://axiom.co/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Coralogix"></span>
+                <a class="tdt-tool" href="#tool-coralogix"><span class="n">06</span><span class="lg"><span class="lg-ini">Cx</span></span><span class="tdt-name"><b>Coralogix</b><small>One plan, all features</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.42/GB logs</b><span class="nofree">No (14-day trial)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (data in your bucket)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://coralogix.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Graylog"></span>
+                <a class="tdt-tool" href="#tool-graylog"><span class="n">07</span><span class="lg"><img src="/logos/graylog.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Graylog</b><small>Self-managed log stack</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Enterprise from $15,000/yr</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Self-managed, Cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://graylog.org/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in USD. Per-GB rates are entry list rates; Datadog bills indexed logs on top of ingest, and Better Stack's US rate differs by region.</span><span>Grafana Cloud, SigNoz and Axiom add usage charges on top of their monthly fee. Graylog's paid plans are sold per year.</span><span><strong>How we rank:</strong> we compare observability coverage, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best log management tools, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best log management tools, reviewed</h2><div>
+        <article id="tool-grafana-cloud" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Gc</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best for flexible deployment</span></span><h3>Grafana Cloud</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Grafana Cloud is Grafana Labs' hosted observability platform, with logs stored in Loki and a free tier that never expires.</p><a class="btn" href="https://grafana.com/products/cloud/" target="_blank" rel="sponsored noopener">Visit Grafana Cloud <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric. It covers every signal we check, deploys three ways, and pairs a free tier with a low monthly plan. Its one gap on our criteria is an Enterprise tier sold through sales.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want to start free and keep the option to self-host Loki or move into their own cloud account later.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Adaptive Logs:</strong> &quot;Only pay for data you use with the Adaptive Logs feature,&quot; per <a href="https://grafana.com/pricing/" target="_blank" rel="noopener">Grafana pricing</a>.</li><li><strong>Open source core:</strong> &quot;Grafana Loki is a set of open source components&quot; (Loki docs<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup>).</li><li><strong>BYOC:</strong> &quot;Fully managed observability in your AWS or GCP&quot; (BYOC page<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup>).</li><li><strong>Secret redaction:</strong> the Alloy loki.secretfilter component &quot;receives log entries and redacts detected secrets&quot; (component docs<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Grafana Alloy, the OTel Collector, AWS Lambda, Azure and PostgreSQL logs, per the log ingestion docs<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the free tier is &quot;Limited to 50 GB ingested per month&quot; with 14-day retention; Pro has a $19 monthly platform fee, then logs from $0.050/GB processed.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Synthetic Monitoring and Frontend Observability sit in the same stack.</li><li>Holds SOC 2 Type 2 and ISO 27001, per its security page<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup>.</li><li>Pro includes 30 days of log retention.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Audit logs need a <a href="https://grafana.com/docs/grafana/latest/setup-grafana/configure-security/audit-grafana/" target="_blank" rel="noopener">support ticket</a> to enable.</li><li>The secret filter does not cover PII.</li><li>Enterprise starts at a $25,000 yearly spend commit.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-datadog" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/datadog.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best all-in-one platform</span></span><h3>Datadog</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Datadog is a SaaS monitoring platform whose Log Management bills ingest and indexing separately, so you index only the logs you search.</p><a class="btn" href="https://www.datadoghq.com/product/log-management/" target="_blank" rel="sponsored noopener">Visit Datadog <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric. It covers every signal we check and runs as SaaS or as BYOC Logs in your own cloud. It trails Grafana Cloud on entry access: logs have no free tier, only a trial.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams already on Datadog for metrics or APM that want logs, traces and user sessions in one account.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Unified view:</strong> &quot;Datadog Log Management unifies logs, metrics, and traces in a single view&quot; (<a href="https://docs.datadoghq.com/logs/" target="_blank" rel="noopener">Log docs</a>).</li><li><strong>Flex Logs:</strong> &quot;Flexible long-term retention up to 15 months without the need to rehydrate&quot; (Datadog pricing<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup>).</li><li><strong>BYOC Logs:</strong> described as &quot;a self-hosted log management solution&quot; in the BYOC docs<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup>.</li><li><strong>Data Scanner:</strong> a redact rule can &quot;Replace the entire matched data with a single token that you choose&quot; (scanner docs<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include AWS, Azure, Google Cloud, Slack, Jira, ServiceNow and Microsoft Teams, per the integrations index<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the price list<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup> charges $0.10 &quot;Per ingested logs (1GB), per month&quot;, plus $1.70 per million logs indexed for 15 days, billed annually.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Audit Trail shows &quot;who is using Datadog within your organization.&quot;</li><li>Synthetic tests cover API, browser and mobile flows.</li><li>Indexed logs can be bought annually, monthly or on demand.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Flex Compute instance pricing is by quote.</li><li>BYOC Logs is not supported on Datadog for Government sites.</li><li>Two log charges (ingest and index) make bills harder to forecast.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-signoz" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Sz</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for OTel-native logs</span></span><h3>SigNoz</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">SigNoz is an OTel-native observability platform for logs, metrics and traces, sold as a cloud service and a self-hosted edition.</p><a class="btn" href="https://signoz.io/" target="_blank" rel="sponsored noopener">Visit SigNoz <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric, level with Datadog and placed after it alphabetically. It deploys all three ways and has a free self-hosted edition, but its uptime checks run in your own OTel Collector.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams standardizing on OTel that want the same tool in SigNoz Cloud, their own cloud or their own servers.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>BYOC:</strong> &quot;SigNoz Cloud: BYOC, managed by SigNoz in your cloud account,&quot; per <a href="https://signoz.io/pricing/" target="_blank" rel="noopener">SigNoz pricing</a>.</li><li><strong>Self-host:</strong> install guides cover Docker, Linux binaries and cloud container services (install docs<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup>).</li><li><strong>PII scrubbing:</strong> a Collector &quot;transform processor to filter and modify sensitive data before it reaches SigNoz&quot; (PII guide<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>).</li><li><strong>Web Vitals:</strong> frontend monitoring sits next to logs and traces in every edition.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include OTel SDKs, AWS, Azure, GCP and Docker, per SigNoz's docs and install guides.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Teams costs $49 a month including $49 of usage; after that, logs bill at $0.30/GB. Enterprise starts at $4,000 a month.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Unlimited teammates and hosts on Teams.</li><li>Data centers in the US, EU and India.</li><li>SOC 2 Type II and HIPAA compliance listed on pricing.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Audit logs are Enterprise-only, through sales.</li><li>Fine-grained <a href="https://signoz.io/docs/manage/administrator-guide/iam/roles/" target="_blank" rel="noopener">access control</a> is in beta.</li><li>Per-source log retention needs Enterprise.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-better-stack" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Bs</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best for logs plus uptime</span></span><h3>Better Stack</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Better Stack is a hosted observability and incident platform that pairs log search with uptime checks, on-call and status pages.</p><a class="btn" href="https://betterstack.com/log-management" target="_blank" rel="sponsored noopener">Visit Better Stack <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric. It matches the top two on coverage and admin controls, and has a free allowance. It falls behind on deployment: it runs only as SaaS, though data can sit in your own S3 bucket.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Small and mid-size teams that want logs, uptime monitoring and incident alerts from one vendor.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Tracing:</strong> eBPF-based tracing built on the OTel standard, per Better Stack pricing<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup>.</li><li><strong>Uptime checks:</strong> monitor websites and APIs, and run Playwright browser checks.</li><li><strong>VRL transforms:</strong> reshape logs with VRL or JavaScript before they are stored.</li><li><strong>PII controls:</strong> an &quot;Anonymize PII&quot; option sits in the log feature list.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Slack, Microsoft Teams, Jira, Linear, Claude Code and Cursor, per Better Stack's pricing page.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, logs and traces include 3 GB a month retained for 3 days; then US ingest costs $0.15/GB and retention $0.08/GB a month.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Free for personal use.</li><li>Lists SOC 2 Type II, SSO, SCIM and role-based access.</li><li>Session replay and web vitals in the same account.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>No self-hosted or BYOC edition.</li><li>Enterprise terms need a custom quote.</li><li>The free allowance keeps logs only 3 days.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-axiom" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Ax</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best for a large free allowance</span></span><h3>Axiom</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Axiom is a hosted event and telemetry data platform with a permanent free plan and self-serve add-ons for SSO and audit logs.</p><a class="btn" href="https://axiom.co/" target="_blank" rel="sponsored noopener">Visit Axiom <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric, level with Coralogix and placed first alphabetically. It leads on pricing clarity with two priced plans and no sales-only tier. It loses ground on coverage and deployment: SaaS only, with no RUM or synthetic product.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Developers and startups with high log volume who want a free plan and self-serve admin features.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Two data stores:</strong> EventDB for events and logs, and MetricsDB to &quot;Query metrics alongside logs, traces, and events&quot; (<a href="https://axiom.co/docs/query-data/metrics" target="_blank" rel="noopener">metrics docs</a>).</li><li><strong>OTel support:</strong> any OTel shipper, library or tool can send data straight to Axiom's API (OTel docs<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup>).</li><li><strong>Redact operator:</strong> APL's redact operator masks sensitive strings with regular expressions (operator docs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup>).</li><li><strong>Self-serve governance:</strong> SSO, RBAC and audit logs switch on in the Console.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include OTel, Vector, CloudWatch, AWS and a Splunk app, per Axiom's pricing page.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Axiom pricing<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup> lists Personal at &quot;$0 / month Permanent. No credit card required.&quot; and Axiom Cloud at $25 a month plus $1 per compute credit.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Personal includes 500 GB a month of data loading.</li><li>Holds SOC 2 Type II and ISO 27001, per its security docs<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>.</li><li>HIPAA BAA is a self-serve add-on.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SAML SSO costs $100 a month extra.</li><li>Personal keeps data 30 days.</li><li>The Splunk app is in preview.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-coralogix" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Cx</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best for one plan with every feature</span></span><h3>Coralogix</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Coralogix is a hosted observability platform priced per GB, with one plan that includes every feature and stores data in your bucket.</p><a class="btn" href="https://coralogix.com/" target="_blank" rel="sponsored noopener">Visit Coralogix <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric. It has no tiers, so SSO, RBAC and audit trails come at no extra charge, and every rate is published. It sits lower on deployment (SaaS only) and entry access (a trial, no free tier).</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that want every feature at one per-GB rate and long-term log storage in their own bucket.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>TCO Optimizer:</strong> route each log stream to a pipeline priced for how often you search it.</li><li><strong>Your bucket:</strong> logs are &quot;Stored in your bucket&quot; with unlimited retention, per <a href="https://coralogix.com/pricing/" target="_blank" rel="noopener">Coralogix pricing</a>.</li><li><strong>PII rules:</strong> parsing rules &quot;allow you to block, mask, or modify the data before it is stored&quot; (PII docs<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup>).</li><li><strong>RUM:</strong> browser and mobile SDKs report frontend performance from real users (RUM docs<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include OTel, AWS, Azure, GCP and Heroku, per the integrations page<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, logs cost $0.42/GB, traces $0.16/GB and metrics $0.06/GB; a 14-day trial includes all features.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Unlimited users and hosts on every account.</li><li>Audits include SOC 2 Type 2 and ISO 27001<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>.</li><li>All features and 24/7 support included.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>No free tier, only a 14-day trial.</li><li>Masking rules skip logs over the processing size limit.</li><li>Units add a conversion step to cost planning.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-graylog" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/graylog.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best self-managed log stack</span></span><h3>Graylog</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Graylog is a centralized log management and SIEM product with a free source-available edition you run yourself and a hosted Graylog Cloud.</p><a class="btn" href="https://graylog.org/" target="_blank" rel="sponsored noopener">Visit Graylog <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric. It is log-first, with a free edition and strong admin controls, but it has no tracing, RUM or synthetic product, and paid plans are sold per year.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Operations and security teams that want to run their own log stack, with an upgrade path to SIEM.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Data tiering:</strong> Enterprise moves data &quot;across hot, warm and archive&quot; tiers, per <a href="https://graylog.org/pricing/" target="_blank" rel="noopener">Graylog pricing</a>.</li><li><strong>OTLP input:</strong> receives structured OTel logs over OTLP and gRPC (input docs<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup>).</li><li><strong>Redaction:</strong> &quot;Pipeline rules can be used to modify or redact parts of log messages that contain sensitive data&quot; (rule docs<sup class="cite"><a href="#src-23" aria-label="Source 23">[23]</a></sup>).</li><li><strong>Sidecar:</strong> manages log collectors across your hosts from one console.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Syslog, CEF, GELF, NetFlow, a REST API and an MCP server, per Graylog pricing<sup class="cite"><a href="#src-24" aria-label="Source 24">[24]</a></sup>, plus an OTLP input for OTel logs (input docs<sup class="cite"><a href="#src-22" aria-label="Source 22">[22]</a></sup>).</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Graylog Open is free; Enterprise starts at $15,000 a year from 10 GB a day, and Security at $18,000 a year.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Graylog Open has no volume restrictions.</li><li>Enterprise adds SSO, LDAP roles and user audit logs.</li><li>Graylog Cloud runs in a SOC 2 Type 2<sup class="cite"><a href="#src-25" aria-label="Source 25">[25]</a></sup> environment.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>The OTLP input ingests logs only, not metrics or traces.</li><li>Graylog Open is source-available under SSPL, with community support.</li><li>Paid plans are annual subscriptions only.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about log management tools</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best log management tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there a free log management tool?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. Grafana Cloud, Better Stack and Axiom have free hosted plans with monthly limits, and SigNoz Community Edition and Graylog Open are free to self-host. Axiom's Personal plan allows the most, at 500 GB a month of data loading.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free log management tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>How does log management differ from a SIEM?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Log management collects, stores and searches logs for troubleshooting. A SIEM adds threat detection, correlation and case handling on top of security logs. Graylog sells both; see our <a href="/siem-tools/">SIEM tools</a> list for security-first options.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank log management tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Why do log tools charge per GB?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Most bill by data ingested, and some charge again to index or retain it. Datadog charges per GB ingested plus per million logs indexed, while Coralogix charges one per-GB rate by data type.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Which log management tools can run in my own cloud account?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Grafana Cloud, Datadog BYOC Logs and SigNoz Enterprise run in your own cloud account. Coralogix and Better Stack keep data in your bucket, but the platform stays in their cloud.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Datadog or Grafana Cloud for logs?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Both cover logs, metrics, traces, RUM and synthetics. Grafana Cloud has a free tier and a self-hosted open source option; Datadog has no free log tier. For more options, see our <a href="/datadog-alternatives/">Datadog alternatives</a> list.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://grafana.com/docs/loki/latest/" target="_blank" rel="noopener">grafana.com/docs/loki/latest</a></li>
+          <li id="src-2"><a href="https://grafana.com/products/bring-your-own-cloud-byoc/" target="_blank" rel="noopener">grafana.com/products/bring-your-own-cloud-byoc</a></li>
+          <li id="src-3"><a href="https://grafana.com/docs/grafana-cloud/send-data/alloy/reference/components/loki/loki.secretfilter/" target="_blank" rel="noopener">grafana.com/docs/grafana-cloud/send-data/alloy/reference/components/l…</a></li>
+          <li id="src-4"><a href="https://grafana.com/docs/grafana-cloud/send-data/logs/" target="_blank" rel="noopener">grafana.com/docs/grafana-cloud/send-data/logs</a></li>
+          <li id="src-5"><a href="https://grafana.com/security/" target="_blank" rel="noopener">grafana.com/security</a></li>
+          <li id="src-6"><a href="https://www.datadoghq.com/pricing/" target="_blank" rel="noopener">datadoghq.com/pricing</a></li>
+          <li id="src-7"><a href="https://docs.datadoghq.com/byoc-logs.md" target="_blank" rel="noopener">docs.datadoghq.com/byoc-logs.md</a></li>
+          <li id="src-8"><a href="https://docs.datadoghq.com/security/sensitive_data_scanner/" target="_blank" rel="noopener">docs.datadoghq.com/security/sensitive_data_scanner</a></li>
+          <li id="src-9"><a href="https://docs.datadoghq.com/integrations/" target="_blank" rel="noopener">docs.datadoghq.com/integrations</a></li>
+          <li id="src-10"><a href="https://www.datadoghq.com/pricing/list/" target="_blank" rel="noopener">datadoghq.com/pricing/list</a></li>
+          <li id="src-11"><a href="https://signoz.io/docs/install/self-host/" target="_blank" rel="noopener">signoz.io/docs/install/self-host</a></li>
+          <li id="src-12"><a href="https://signoz.io/docs/logs-management/guides/pii-scrubbing/" target="_blank" rel="noopener">signoz.io/docs/logs-management/guides/pii-scrubbing</a></li>
+          <li id="src-13"><a href="https://betterstack.com/pricing" target="_blank" rel="noopener">betterstack.com/pricing</a></li>
+          <li id="src-14"><a href="https://axiom.co/docs/send-data/opentelemetry" target="_blank" rel="noopener">axiom.co/docs/send-data/opentelemetry</a></li>
+          <li id="src-15"><a href="https://axiom.co/docs/apl/tabular-operators/redact-operator" target="_blank" rel="noopener">axiom.co/docs/apl/tabular-operators/redact-operator</a></li>
+          <li id="src-16"><a href="https://axiom.co/pricing" target="_blank" rel="noopener">axiom.co/pricing</a></li>
+          <li id="src-17"><a href="https://axiom.co/docs/platform-overview/security" target="_blank" rel="noopener">axiom.co/docs/platform-overview/security</a></li>
+          <li id="src-18"><a href="https://coralogix.com/docs/user-guides/account-management/data-privacy/handling-pii-and-sensitive-data/" target="_blank" rel="noopener">coralogix.com/docs/user-guides/account-management/data-privacy/handli…</a></li>
+          <li id="src-19"><a href="https://coralogix.com/docs/user-guides/rum/getting-started/real-user-monitoring/" target="_blank" rel="noopener">coralogix.com/docs/user-guides/rum/getting-started/real-user-monitoring</a></li>
+          <li id="src-20"><a href="https://coralogix.com/platform/integrations/" target="_blank" rel="noopener">coralogix.com/platform/integrations</a></li>
+          <li id="src-21"><a href="https://coralogix.com/technical-and-organizational-measures/" target="_blank" rel="noopener">coralogix.com/technical-and-organizational-measures</a></li>
+          <li id="src-22"><a href="https://go2docs.graylog.org/current/getting_in_log_data/opentelemetry__grpc__input.htm" target="_blank" rel="noopener">go2docs.graylog.org/current/getting_in_log_data/opentelemetry__grpc__…</a></li>
+          <li id="src-23"><a href="https://go2docs.graylog.org/current/making_sense_of_your_log_data/rule_builder_use_cases.htm" target="_blank" rel="noopener">go2docs.graylog.org/current/making_sense_of_your_log_data/rule_builde…</a></li>
+          <li id="src-24"><a href="https://graylog.org/pricing/" target="_blank" rel="noopener">graylog.org/pricing</a></li>
+          <li id="src-25"><a href="https://graylog.org/products/cloud/" target="_blank" rel="noopener">graylog.org/products/cloud</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a DevOps tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built a log management tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="/submit-a-tool/">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +605,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Grafana Cloud","bestFor":"Flexible deployment","price":"Pro $19/mo platform fee + usage","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, self-hosted Loki, BYOC","sso":true,"priceSort":19,"site":"https://grafana.com/products/cloud/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Datadog","bestFor":"All-in-one platform","price":"$0.10/GB ingested + indexing","freeTier":false,"freeLabel":"No (free trial)","deployment":"Cloud, BYOC Logs","sso":true,"priceSort":0.1,"site":"https://www.datadoghq.com/product/log-management/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"SigNoz","bestFor":"OTel-native logs","price":"Teams $49/mo incl. $49 usage","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, self-hosted, BYOC","sso":true,"priceSort":49,"site":"https://signoz.io/"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"Better Stack","bestFor":"Logs plus uptime","price":"$0.15/GB ingest (US)","freeTier":true,"freeLabel":"Yes","deployment":"Cloud","sso":true,"priceSort":0.15,"site":"https://betterstack.com/log-management"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"Axiom","bestFor":"Large free allowance","price":"Axiom Cloud $25/mo + usage","freeTier":true,"freeLabel":"Yes","deployment":"Cloud","sso":true,"priceSort":25,"site":"https://axiom.co/"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Coralogix","bestFor":"One plan, all features","price":"$0.42/GB logs","freeTier":false,"freeLabel":"No (14-day trial)","deployment":"Cloud (data in your bucket)","sso":true,"priceSort":0.42,"site":"https://coralogix.com/"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Graylog","bestFor":"Self-managed log stack","price":"Enterprise from $15,000/yr","freeTier":true,"freeLabel":"Yes","deployment":"Self-managed, Cloud","sso":true,"priceSort":15000,"site":"https://graylog.org/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>

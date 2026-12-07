@@ -208,7 +208,7 @@ const LIVE = {
   '/network-monitoring-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/incident-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/ci-cd-tools/': { summary: '7 CI/CD tools ranked from official docs and pricing.', date: 'Dec 07' },
-  '/log-management-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/log-management-tools/': { summary: '7 log management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/alert-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/etl-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/data-integration-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
