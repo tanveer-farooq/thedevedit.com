@@ -206,7 +206,7 @@ const LIVE = {
   '/testing-tools-for-python/': { summary: '7 Python testing tools ranked from official docs.', date: 'Dec 05' },
   '/apm-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/network-monitoring-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/incident-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/incident-management-software/': { summary: '7 incident management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/ci-cd-tools/': { summary: '7 CI/CD tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/log-management-tools/': { summary: '7 log management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/alert-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
