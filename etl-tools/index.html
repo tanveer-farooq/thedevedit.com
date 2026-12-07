@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Best ETL tools | TheDevEdit</title>
-<meta name="description" content="The best ETL tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.">
+<meta name="description" content="The 7 best ETL tools for 2026, ranked from official docs on connectors, deployment, free access, pricing and compliance. Prices checked Dec 7, 2026.">
 <link rel="canonical" href="https://thedevedit.com/etl-tools/">
 <script type="application/ld+json">
 {
@@ -13,9 +13,11 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The best ETL tools for 2026",
-   "description": "The best ETL tools for 2026, ranked from official docs and pricing pages. The full list is coming soon.",
-   "datePublished": "2026-12-05",
+   "@id": "https://thedevedit.com/etl-tools/#article",
+   "headline": "The 7 best ETL tools for 2026",
+   "description": "The 7 best ETL tools for 2026, ranked from official docs on connectors, deployment, free access, pricing and compliance. Prices checked Dec 7, 2026.",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
    "author": {
     "@type": "Person",
     "name": "Sameer Misger",
@@ -27,6 +29,103 @@
     "url": "https://thedevedit.com/"
    },
    "mainEntityOfPage": "https://thedevedit.com/etl-tools/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thedevedit.com/etl-tools/#list",
+   "name": "The 7 best ETL tools for 2026",
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "numberOfItems": 7,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Airbyte",
+     "url": "https://thedevedit.com/etl-tools/#tool-airbyte"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Keboola",
+     "url": "https://thedevedit.com/etl-tools/#tool-keboola"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Informatica Cloud Data Integration",
+     "url": "https://thedevedit.com/etl-tools/#tool-informatica-cloud-data-integration"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "AWS Glue",
+     "url": "https://thedevedit.com/etl-tools/#tool-aws-glue"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Azure Data Factory",
+     "url": "https://thedevedit.com/etl-tools/#tool-azure-data-factory"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Cloud Data Fusion",
+     "url": "https://thedevedit.com/etl-tools/#tool-cloud-data-fusion"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Estuary",
+     "url": "https://thedevedit.com/etl-tools/#tool-estuary"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thedevedit.com/etl-tools/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there a free ETL tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Airbyte Core, the self-hosted edition, costs nothing beyond your own infrastructure. Keboola, Estuary, Informatica and Cloud Data Fusion (Basic edition) also have recurring free allowances, each capped by compute time, data volume or connectors."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between ETL and ELT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ETL transforms data before loading it into the warehouse; ELT loads raw data first and transforms it inside the warehouse. Airbyte and Estuary lean ELT with light in-flight changes, while AWS Glue and Azure Data Factory mapping data flows transform before loading."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use my cloud provider's ETL service?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use it if most of your data already lives in that cloud. AWS Glue, Azure Data Factory and Cloud Data Fusion inherit the provider's identity, logging and compliance, but connect to fewer SaaS apps than Airbyte or Informatica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do ETL tools differ from workflow automation tools?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ETL tools move tables and records in bulk into analytics stores, with schema handling and CDC. Workflow automation tools trigger app-to-app actions one event at a time; see our AI automation tools list for those."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which ETL tools can send data back to business apps?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Airbyte, Keboola, Informatica, AWS Glue, Azure Data Factory and Estuary document writing data back to apps such as Salesforce or HubSpot. This reverse ETL pattern pushes warehouse results, like customer segments, into the tools sales teams use."
+     }
+    }
+   ]
   }
  ]
 }
@@ -35,7 +134,7 @@
 </head>
 <body>
 <x-dc>
-<!-- Tools post, "Cards" layout copied from /ai-tools/. Placeholder: content coming soon. -->
+<!-- Tools post, "Cards" layout of /ai-tools/. Built by build-cards-page.mjs from etl-tools/final.md. No scores on the page. -->
 <helmet>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
   <style>:root{--page:#F5F4F0}
@@ -280,158 +379,218 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     <div class="hero-l">
       <dc-import name="Breadcrumb" category="data" title="Best ETL tools" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · DATA &AMP; DATABASES</span>
-      <h1>The best ETL tools <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank ETL tools against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <h1>The 7 best ETL tools <span style="color:#7f806f">for 2026</span></h1>
+      <p>These 7 ETL tools move data from apps and databases into warehouses and lakes, from open-source to cloud-provider services. We ranked them on one rubric from vendor docs, pricing and trust pages; orchestration-only tools are left out.</p>
     </div>
     <div class="facts">
-      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
-      <dl><dt>Tools ranked</dt><dd>—</dd><dt>Read time</dt><dd>—</dd><dt>Prices checked</dt><dd>—</dd></dl>
+      <div class="by"><img class="avatar" src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></b><span class="kick">UPDATED DEC 7, 2026</span></span></div>
+      <dl><dt>Tools ranked</dt><dd>7</dd><dt>Read time</dt><dd>14 min</dd><dt>Prices checked</dt><dd>Dec 7, 2026</dd></dl>
     </div>
   </div></header>
   <div class="w grid lay">
-    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best ETL tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav></div>
+    <div class="toc"><nav aria-label="On this page"><span class="kick">ON THIS PAGE</span><a class="toc-a" href="#summary">The short answer</a><a class="toc-a" href="#compare">Best ETL tools compared</a><a class="toc-a" href="#reviews">The reviews</a><a class="toc-a" href="#faq">FAQ</a><a class="toc-a" href="#sources">Sources</a></nav><nav aria-label="Jump to tool"><span class="kick">JUMP TO TOOL</span><a class="toc-t" href="#tool-airbyte"><span class="mono">01</span>Airbyte</a><a class="toc-t" href="#tool-keboola"><span class="mono">02</span>Keboola</a><a class="toc-t" href="#tool-informatica-cloud-data-integration"><span class="mono">03</span>Informatica Cloud Data Integration</a><a class="toc-t" href="#tool-aws-glue"><span class="mono">04</span>AWS Glue</a><a class="toc-t" href="#tool-azure-data-factory"><span class="mono">05</span>Azure Data Factory</a><a class="toc-t" href="#tool-cloud-data-fusion"><span class="mono">06</span>Cloud Data Fusion</a><a class="toc-t" href="#tool-estuary"><span class="mono">07</span>Estuary</a></nav></div>
     <main style="min-width:0">
       <section id="summary" class="sec">
-        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Coming soon.</p></div>
+        <div class="short"><span class="kick">THE SHORT ANSWER</span><p class="rt">Airbyte is the best ETL tool for most data teams. It has 700+ connectors, a free self-hosted edition, a $20 monthly cloud plan, and a hybrid option for regulated data. Pick AWS Glue if you already run on AWS, or Keboola for a free plan with transformations built in.</p></div>
         <div class="picks">
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST OVERALL</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><img src="/logos/airbyte.svg" alt="" width="60" height="60"></span><span class="pick-n">Airbyte</span></div><span class="pick-l">700+ connectors, free self-hosting and a $20 cloud plan.</span>
+            <div class="pick-a"><a class="btn" href="https://airbyte.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-airbyte">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST ON AWS</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Gl</span></span><span class="pick-n">AWS Glue</span></div><span class="pick-l">Serverless Spark jobs billed per second, no fixed fee.</span>
+            <div class="pick-a"><a class="btn" href="https://aws.amazon.com/glue/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-aws-glue">Review →</a></div>
           </div></div>
-          <div class="pick"><span class="tab">COMING SOON</span><div class="pick-b">
-            <div class="pick-top"><span class="lg"><span class="lg-ini">—</span></span><span class="pick-n">Coming soon</span></div><span class="pick-l">Pick coming soon.</span>
+          <div class="pick"><span class="tab">BEST FREE PLAN</span><div class="pick-b">
+            <div class="pick-top"><span class="lg"><span class="lg-ini">Kb</span></span><span class="pick-n">Keboola</span></div><span class="pick-l">Free monthly compute, with SQL and Python transformations.</span>
+            <div class="pick-a"><a class="btn" href="https://www.keboola.com/" target="_blank" rel="sponsored noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a class="more" href="#tool-keboola">Review →</a></div>
           </div></div></div>
       </section>
       <section id="compare" class="sec">
-        <h2 class="h2">Best ETL tools compared</h2>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><h2 class="h2">Best ETL tools compared</h2><span style="font-size:13px;color:#5a5a5a">Tick up to 3 tools to compare side by side</span></div>
+        <div class="tbl-tools">
+          <div class="chips"><sc-if value="{{ fOn.all }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip on" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOff.all }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip" onClick="{{ fSet.all }}">All</button></sc-if><sc-if value="{{ fOn.free }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOff.free }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.free }}">Free tier</button></sc-if><sc-if value="{{ fOn.sso }}" hint-placeholder-val="{{ false }}"><button type="button" class="chip on" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if><sc-if value="{{ fOff.sso }}" hint-placeholder-val="{{ true }}"><button type="button" class="chip" onClick="{{ fSet.sso }}">Business plan with SSO</button></sc-if></div>
+          <label class="sortl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M4 6h10"/><path d="M4 12h7"/><path d="M4 18h4"/><path d="M18 6v12"/><path d="M15 15l3 3 3-3"/></svg> Sort <select value="{{ sort }}" onChange="{{ onSort }}"><option value="rank">Our ranking</option><option value="price">Price, low to high</option></select></label>
+        </div>
         <div class="tdt-wrap">
           <div class="tdt">
-            <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">01</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">02</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">03</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">04</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">05</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">06</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
-            <div class="tdt-row">
-              <span class="tdt-chk"></span>
-              <span class="tdt-tool"><span class="n">07</span><span class="lg"><span class="lg-ini">—</span></span><span class="tdt-name"><b>Coming soon</b><small>—</small></span></span>
-              <span class="tdt-cell tdt-price" data-l="Pricing"><b>—</b></span><span class="tdt-cell tdt-dep" data-l="Deployment">—</span>
-              <span class="tdt-visit"></span>
-            </div>
+            <div class="tdt-row tdt-head" style="order:0"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>
+            <sc-if value="{{ show.t1 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t1 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t1 }}" onChange="{{ tog.t1 }}" aria-label="Compare Airbyte"></span>
+                <a class="tdt-tool" href="#tool-airbyte"><span class="n">01</span><span class="lg"><img src="/logos/airbyte.svg" alt="" width="60" height="60"></span><span class="tdt-name"><b>Airbyte</b><small>Open-source ELT</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free Core; Standard from $20/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, self-hosted, hybrid</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://airbyte.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t2 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t2 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t2 }}" onChange="{{ tog.t2 }}" aria-label="Compare Keboola"></span>
+                <a class="tdt-tool" href="#tool-keboola"><span class="n">02</span><span class="lg"><span class="lg-ini">Kb</span></span><span class="tdt-name"><b>Keboola</b><small>All-in-one data platform</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free; extra compute $0.14/minute</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, single-tenant in your cloud</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.keboola.com/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t3 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t3 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t3 }}" onChange="{{ tog.t3 }}" aria-label="Compare Informatica Cloud Data Integration"></span>
+                <a class="tdt-tool" href="#tool-informatica-cloud-data-integration"><span class="n">03</span><span class="lg"><span class="lg-ini">If</span></span><span class="tdt-name"><b>Informatica Cloud Data Integration</b><small>Enterprise data teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Free tier; paid use by quote (IPUs)</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, hybrid agent</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://www.informatica.com/products/cloud-data-integration.html" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t4 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t4 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t4 }}" onChange="{{ tog.t4 }}" aria-label="Compare AWS Glue"></span>
+                <a class="tdt-tool" href="#tool-aws-glue"><span class="n">04</span><span class="lg"><span class="lg-ini">Gl</span></span><span class="tdt-name"><b>AWS Glue</b><small>AWS-based teams</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.44 per DPU-hour</b><span class="nofree">No (Data Catalog allowance only)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (AWS)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://aws.amazon.com/glue/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t5 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t5 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t5 }}" onChange="{{ tog.t5 }}" aria-label="Compare Azure Data Factory"></span>
+                <a class="tdt-tool" href="#tool-azure-data-factory"><span class="n">05</span><span class="lg"><span class="lg-ini">Df</span></span><span class="tdt-name"><b>Azure Data Factory</b><small>Hybrid Azure pipelines</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$1 per 1,000 runs; $0.25 per DIU-hour</b><span class="nofree">No (Azure trial credit only)</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (Azure), self-hosted runtime</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://azure.microsoft.com/en-us/products/data-factory" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t6 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t6 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t6 }}" onChange="{{ tog.t6 }}" aria-label="Compare Cloud Data Fusion"></span>
+                <a class="tdt-tool" href="#tool-cloud-data-fusion"><span class="n">06</span><span class="lg"><span class="lg-ini">Fu</span></span><span class="tdt-name"><b>Cloud Data Fusion</b><small>Visual Google Cloud pipelines</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>Developer $0.35 per instance-hour</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud (Google Cloud)</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://cloud.google.com/data-fusion" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
+            <sc-if value="{{ show.t7 }}" hint-placeholder-val="{{ true }}">
+              <div class="tdt-row" data-ord="{{ ord.t7 }}">
+                <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t7 }}" onChange="{{ tog.t7 }}" aria-label="Compare Estuary"></span>
+                <a class="tdt-tool" href="#tool-estuary"><span class="n">07</span><span class="lg"><span class="lg-ini">Es</span></span><span class="tdt-name"><b>Estuary</b><small>Real-time CDC</small></span></a>
+                <span class="tdt-cell tdt-price" data-l="Pricing"><b>$0.50/GB + $100/connector/mo</b><span class="free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free tier</span></span><span class="tdt-cell tdt-dep" data-l="Deployment">Cloud, private, BYOC</span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="https://estuary.dev/" target="_blank" rel="sponsored noopener">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></span>
+              </div>
+            </sc-if>
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+          <sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div class="norows">No tools match this filter.</div></sc-if>
+        </div><div class="notes"><span>Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in USD. AWS and Azure rates vary by region; the table shows the rates on each pricing page. Airbyte, Keboola and Estuary bill monthly; Informatica, Keboola Enterprise and Estuary Enterprise price by contract.</span><span>Cloud Data Fusion bills each instance by the hour while it exists, plus the Spark clusters that run pipelines. AWS Glue bills Spark jobs per second, with a 2-DPU minimum.</span><span><strong>How we rank:</strong> we compare integration capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. &quot;We found no&quot; means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
       </section>
-      <section id="reviews" class="sec"><h2 class="h2">The best ETL tools, reviewed</h2><div>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+      <section id="reviews" class="sec"><h2 class="h2">The 7 best ETL tools, reviewed</h2><div>
+        <article id="tool-airbyte" class="rv">
+          <div class="rv-head"><span class="lg"><img src="/logos/airbyte.svg" alt="" width="60" height="60"></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 01</span><span class="tab">Best overall</span></span><h3>Airbyte</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Airbyte is a data movement platform with 700+ connectors, sold as free self-hosted software and as a managed cloud.</p><a class="btn" href="https://airbyte.com/" target="_blank" rel="sponsored noopener">Visit Airbyte <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">The <a href="https://airbyte.com/pricing" target="_blank" rel="noopener">pricing FAQ</a> says &quot;Airbyte Core is free to self-host.&quot; You run and maintain it yourself; paid plans add hosting, upgrades and support.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #1 of 7 on our rubric. It covers all six integration features we check, deploys three ways, and pairs a free edition with a $20 monthly plan. Its only gap on our criteria is that Pro and Enterprise Flex are priced by quote.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Data teams that want open-source connectors now and a path to managed or in-network pipelines later.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Connector Builder:</strong> &quot;a no-code tool that’s part of the Airbyte UI&quot; for building connectors to APIs (builder docs<sup class="cite"><a href="#src-1" aria-label="Source 1">[1]</a></sup>).</li><li><strong>Mappings:</strong> per-stream rules to &quot;hash, encrypt, and rename fields, and filter rows&quot; (<a href="https://docs.airbyte.com/platform/using-airbyte/mappings" target="_blank" rel="noopener">mappings docs</a>).</li><li><strong>Data activation:</strong> syncs warehouse data back to tools such as HubSpot, Marketo and Zendesk (activation docs<sup class="cite"><a href="#src-2" aria-label="Source 2">[2]</a></sup>).</li><li><strong>Enterprise Flex:</strong> a hybrid plan that runs in &quot;Your VPC, on-prem, or multi-region.&quot;</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include PostgreSQL, MySQL, Salesforce, HubSpot, Google BigQuery, Amazon S3 and Zendesk, from a catalog of &quot;700+ open-source connectors&quot; (connector catalog<sup class="cite"><a href="#src-3" aria-label="Source 3">[3]</a></sup>).</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Airbyte Core is free to self-host; Cloud Standard starts at $20 a month with 5 credits, and Plus at $189 a month.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Self-hosted Core costs nothing to run beyond your infrastructure.</li><li>Cloud data stays &quot;In the region you choose for each workspace.&quot;</li><li>SOC 2 Type II and ISO/IEC 27001:2022, per its security page<sup class="cite"><a href="#src-4" aria-label="Source 4">[4]</a></sup>.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SSO starts on Plus, at $189 a month.</li><li><a href="https://docs.airbyte.com/platform/access-management/audit-logs" target="_blank" rel="noopener">Audit logging</a> &quot;is available in Pro and Enterprise Flex&quot; only.</li><li>Credit use varies by source type.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-keboola" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Kb</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 02</span><span class="tab">Best free plan</span></span><h3>Keboola</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Keboola is a data platform that bundles connectors, storage, transformations and orchestration in one project, billed by compute time.</p><a class="btn" href="https://www.keboola.com/" target="_blank" rel="sponsored noopener">Visit Keboola <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #2 of 7 on our rubric. It covers all six integration features we check and pairs the largest connector count here with a free plan and a published per-minute rate. It loses ground on compliance: Keboola does not hold ISO 27001.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Small data teams and consultancies that want ingestion, SQL or Python transforms and scheduling without stitching tools together.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Connector catalog:</strong> &quot;1,500+ sources and destinations&quot;, per Keboola pricing<sup class="cite"><a href="#src-5" aria-label="Source 5">[5]</a></sup>.</li><li><strong>Schema changes:</strong> &quot;Most of our connectors can handle Schema changes without enforcing full sync&quot; (<a href="https://help.keboola.com/components/extractors/database/" target="_blank" rel="noopener">connector docs</a>).</li><li><strong>Your own connectors:</strong> build a component or a Generic Extractor for any REST API (extend docs<sup class="cite"><a href="#src-6" aria-label="Source 6">[6]</a></sup>).</li><li><strong>Reverse ETL:</strong> the HubSpot Writer &quot;pushes data from Keboola tables into HubSpot CRM objects&quot; (HubSpot destination<sup class="cite"><a href="#src-7" aria-label="Source 7">[7]</a></sup>).</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Google BigQuery, PostgreSQL, MySQL, Amazon Redshift, Tableau, Looker, Google Sheets and Amazon S3, per Keboola's connector docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, the Free plan gives 120 compute minutes in month one, then 60 a month; extra minutes cost $0.14 each.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Free plan includes the MCP server and Flow Builder.</li><li>Project roles: &quot;Share, Admin, Guest and ReadOnly.&quot;</li><li>SOC 1 and SOC 2 Type II reports, per its security page<sup class="cite"><a href="#src-8" aria-label="Source 8">[8]</a></sup>.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>SSO and VPC deployment are Enterprise-only, priced per contract.</li><li>Free projects run &quot;in MS Azure in the EU&quot; only.</li><li>&quot;Keboola itself does not hold ISO 27001.&quot;</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-informatica-cloud-data-integration" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">If</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 03</span><span class="tab">Best for enterprise data teams</span></span><h3>Informatica Cloud Data Integration</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Informatica Cloud Data Integration is the ETL and ELT service in Informatica's cloud platform, with 300+ connectors and a free tier.</p><a class="btn" href="https://www.informatica.com/products/cloud-data-integration.html" target="_blank" rel="sponsored noopener">Visit Informatica Cloud Data Integration <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Salesforce now owns Informatica, and the site brands it &quot;Informatica from Salesforce&quot; on its <a href="https://www.informatica.com/free-data-integration.html" target="_blank" rel="noopener">free plan page</a>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #3 of 7 on our rubric. It covers all six integration features and every admin and compliance control we check. It loses ground on pricing: paid use runs on Informatica Processing Units sold through sales.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Large organizations that need governed pipelines across cloud and on-premises systems, with procurement-ready compliance reports.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Connector count:</strong> the Informatica homepage<sup class="cite"><a href="#src-9" aria-label="Source 9">[9]</a></sup> lists &quot;300+ connectors, one pipeline.&quot;</li><li><strong>Change data capture:</strong> replication and CDC run through Informatica Cloud Mass Ingestion.</li><li><strong>Dynamic schema handling:</strong> mapping tasks can refresh source schemas on each run when you turn it on.</li><li><strong>Connector Toolkit:</strong> a Java SDK for building your own connectors.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Salesforce, Google BigQuery, PostgreSQL, Azure Synapse SQL, Microsoft Fabric Data Warehouse and Hive, per Informatica's connector guides.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, a free tier covers &quot;Up to 20M rows/10 compute hours (per month)&quot;; paid use is sold in IPUs by quote.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Free tier needs no sales call.</li><li>&quot;ISO 27001 Certified by Schellman&quot;, per its <a href="https://www.informatica.com/trust-center/certifications-assessments-standards.html" target="_blank" rel="noopener">trust center</a>.</li><li>SAML SSO maps identity-provider groups to Informatica roles.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>No self-serve paid plan with a list price.</li><li>IPU consumption depends on which services and runtimes you use.</li><li>Heavier setup than the open-source and serverless tools here.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-aws-glue" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Gl</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 04</span><span class="tab">Best on AWS</span></span><h3>AWS Glue</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">AWS Glue is Amazon's serverless data integration service, running Spark and Python jobs billed per second with no monthly fee.</p><a class="btn" href="https://aws.amazon.com/glue/" target="_blank" rel="sponsored noopener">Visit AWS Glue <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #4 of 7 on our rubric, tied with Azure Data Factory and Cloud Data Fusion and listed first alphabetically. It has the clearest pricing here and inherits AWS identity, logging and compliance. It loses ground on deployment, since jobs run only on AWS-managed workers.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams whose data already sits in Amazon S3, Amazon Redshift or other AWS services.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Job bookmarks:</strong> &quot;Job bookmarks help AWS Glue maintain state information and prevent the reprocessing of old data&quot; (<a href="https://docs.aws.amazon.com/glue/latest/dg/monitor-continuations.html" target="_blank" rel="noopener">bookmark docs</a>).</li><li><strong>Crawlers:</strong> by default, crawlers update Data Catalog schemas to match the source (crawler docs<sup class="cite"><a href="#src-10" aria-label="Source 10">[10]</a></sup>).</li><li><strong>Salesforce writes:</strong> &quot;You can use AWS Glue ETL jobs to write records into Salesforce&quot; (Salesforce docs<sup class="cite"><a href="#src-11" aria-label="Source 11">[11]</a></sup>).</li><li><strong>Custom connectors:</strong> write your own code for data stores Glue doesn't cover.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include Amazon S3, Amazon Redshift, Amazon RDS, Amazon DynamoDB, Apache Kafka, Salesforce and JDBC databases, per the Glue connection docs<sup class="cite"><a href="#src-12" aria-label="Source 12">[12]</a></sup>.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, AWS Glue pricing<sup class="cite"><a href="#src-13" aria-label="Source 13">[13]</a></sup> says &quot;The price of 1 DPU-hour is $0.44&quot;, billed per second with a 1-minute minimum.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>No monthly fee; you pay only while jobs run.</li><li>AWS IAM controls who runs and edits jobs.</li><li>The Data Catalog's first million stored objects are free.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Spark jobs need at least 2 DPUs per run.</li><li>No self-hosted or in-your-network runtime.</li><li>Glue's free allowance covers the Data Catalog, not ETL jobs.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-azure-data-factory" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Df</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 05</span><span class="tab">Best for hybrid Azure</span></span><h3>Azure Data Factory</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Azure Data Factory is Microsoft's cloud pipeline service, with a self-hosted runtime that moves data from private networks into Azure.</p><a class="btn" href="https://azure.microsoft.com/en-us/products/data-factory" target="_blank" rel="sponsored noopener">Visit Azure Data Factory <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          <p class="lead rt">Microsoft calls Data Factory in Microsoft Fabric &quot;the next generation of Azure Data Factory&quot; and points new users there, per the <a href="https://learn.microsoft.com/en-us/azure/data-factory/connector-overview" target="_blank" rel="noopener">connector overview</a>.</p>
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #5 of 7 on our rubric, tied with AWS Glue and Cloud Data Fusion. It adds a hybrid runtime that Glue lacks, with published per-run rates. It loses ground on integration: it has no connector builder, only generic REST, OData and ODBC connectors.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Microsoft shops moving on-premises SQL Server, SAP or file data into Azure.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Self-hosted integration runtime:</strong> links &quot;a cloud data store and a data store in a private network&quot; (runtime docs<sup class="cite"><a href="#src-14" aria-label="Source 14">[14]</a></sup>).</li><li><strong>Schema drift:</strong> mapping data flows accept columns that change between runs (drift docs<sup class="cite"><a href="#src-15" aria-label="Source 15">[15]</a></sup>).</li><li><strong>CDC resource:</strong> &quot;the CDC resource can run continuously&quot;, while pipelines run in batches (CDC docs<sup class="cite"><a href="#src-16" aria-label="Source 16">[16]</a></sup>).</li><li><strong>App sinks:</strong> Copy activity writes to Salesforce and Dynamics 365.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include SQL Server, SAP HANA, Salesforce, Dynamics 365, Google BigQuery, Amazon S3 and ServiceNow, per Microsoft's connector list.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, <a href="https://azure.microsoft.com/en-us/pricing/details/data-factory/data-pipeline/" target="_blank" rel="noopener">Azure pricing</a> lists orchestration at &quot;$1 per 1,000 runs&quot; and data movement at $0.25 per DIU-hour.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Pay per run, with no monthly platform fee.</li><li>Microsoft Entra ID sign-in and Azure role-based access.</li><li>On-premises copies can stay inside your own network.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Microsoft steers new projects toward Fabric Data Factory.</li><li>Self-hosted runtime nodes need Windows machines.</li><li>Several app connectors are still marked Preview.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-cloud-data-fusion" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Fu</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 06</span><span class="tab">Best visual pipelines on Google Cloud</span></span><h3>Cloud Data Fusion</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Cloud Data Fusion is Google Cloud's managed, visual pipeline builder, built on open-source CDAP, with a recurring free allowance.</p><a class="btn" href="https://cloud.google.com/data-fusion" target="_blank" rel="sponsored noopener">Visit Cloud Data Fusion <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #6 of 7 on our rubric, tied with AWS Glue and Azure Data Factory. Pipelines run in your own Google Cloud project, and every edition has a published hourly price. It loses ground on integration: Google documents its Salesforce plugin as a source, not a sink.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Google Cloud teams that want drag-and-drop pipelines into BigQuery without writing Spark code.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>In-project execution:</strong> it provisions &quot;an ephemeral Managed Service for Apache Spark cluster in your customer project&quot; (<a href="https://docs.cloud.google.com/data-fusion/docs/concepts/overview" target="_blank" rel="noopener">overview</a>).</li><li><strong>Replication:</strong> CDC from MySQL and Microsoft SQL Server, replicating schema-change (DDL) events too (replication docs<sup class="cite"><a href="#src-17" aria-label="Source 17">[17]</a></sup>).</li><li><strong>Plugins:</strong> source, transform, aggregate and sink plugins, plus custom plugins you deploy yourself.</li><li><strong>Three editions:</strong> Developer, Basic and Enterprise instances.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include BigQuery, Cloud Storage, Spanner, Salesforce, MySQL and Microsoft SQL Server, per Google's plugin and replication docs.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Data Fusion pricing<sup class="cite"><a href="#src-18" aria-label="Source 18">[18]</a></sup> lists Developer at $0.35, Basic $1.80 and Enterprise $4.20 per instance-hour.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Basic edition: first 120 hours a month free per account.</li><li>Google Cloud IAM and audit logging apply.</li><li>Visual builder suits analysts as well as engineers.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Instances bill hourly even when no pipeline runs.</li><li>Spark cluster costs bill on top of instance hours.</li><li>No self-hosted edition of the managed service.</li></ul></div></div>
         </article>
-        <article class="rv">
-          <div class="rv-head"><span class="lg"><span class="lg-ini">—</span></span>
-            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Coming soon</span></span><h3>Coming soon</h3></span>
+        <article id="tool-estuary" class="rv">
+          <div class="rv-head"><span class="lg"><span class="lg-ini">Es</span></span>
+            <span class="rv-name"><span class="rv-meta"><span class="mono">No. 07</span><span class="tab">Best for real-time CDC</span></span><h3>Estuary</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">Coming soon.</p></div>
-          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Coming soon.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>Coming soon.</p></div></div></div>
-          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Coming soon.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>Coming soon.</li></ul></div></div>
+          <div class="rv-sum"><p class="rt">Estuary is a managed pipeline service for real-time and batch data, built around log-based CDC and priced per GB moved.</p><a class="btn" href="https://estuary.dev/" target="_blank" rel="sponsored noopener">Visit Estuary <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+          
+          <div class="specs"><div class="spec"><h4>Why we picked it</h4><div class="spec-body rt"><p>It ranks #7 of 7 on our rubric. It streams changes in real time, offers bring-your-own-cloud deployment, and bills monthly with no contract. It loses ground on connector count (200+), on entry cost, and on audit logs and ISO 27001, which we found no record of.</p></div></div><div class="spec"><h4>Who it's for</h4><div class="spec-body rt"><p>Teams that need database changes in the warehouse within seconds, not on an hourly schedule.</p></div></div><div class="spec"><h4>Standout features</h4><div class="spec-body rt"><ul><li><strong>Streaming transformations:</strong> SQL and TypeScript on every plan, with Python on private and BYOC deployments.</li><li><strong>Reverse ETL:</strong> &quot;Estuary’s new HubSpot materialization connector supports this reverse ETL workflow&quot; (<a href="https://estuary.dev/product-updates/hubspot-reverse-etl/" target="_blank" rel="noopener">product update</a>).</li><li><strong>Failure alerts:</strong> &quot;By default, the alert fires after 3 failures within an 8-hour window&quot; (alert docs<sup class="cite"><a href="#src-19" aria-label="Source 19">[19]</a></sup>).</li><li><strong>BYOC:</strong> the data plane runs in &quot;Your AWS, GCP, or Azure account&quot; on Enterprise.</li></ul></div></div><div class="spec"><h4>Integrations</h4><div class="spec-body rt"><p>Integrations include PostgreSQL, MySQL, Microsoft SQL Server, NetSuite, Apache Kafka, Apache Iceberg, Google BigQuery and HubSpot, per Estuary's site.</p></div></div><div class="spec"><h4>Pricing</h4><div class="spec-body rt"><p>As of Dec 2026, Estuary pricing<sup class="cite"><a href="#src-20" aria-label="Source 20">[20]</a></sup> lists a free tier &quot;Up to 10GB/month and 2 connectors&quot; and Cloud at $0.50/GB plus $100 per connector monthly.</p></div></div></div>
+          <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4><ul><li>Cloud plan is &quot;Pay monthly, stop anytime.&quot;</li><li>Connector fee drops to $50 after the sixth.</li><li>SOC 2 Type II report, per its security page<sup class="cite"><a href="#src-21" aria-label="Source 21">[21]</a></sup>.</li></ul></div><div class="pc-col pc-cons"><h4>Cons</h4><ul><li>A two-connector paid pipeline costs at least $200 monthly.</li><li>SSO and PrivateLink are Enterprise-only.</li><li>Data is billed when captured and again when delivered.</li></ul></div></div>
         </article>
       </div></section>
       <section id="faq" class="sec"><h2 class="h2">FAQs about ETL tools</h2><div class="faq">
           <details class="tl-faq" open="{{ yes }}">
-            <summary><h3>What are the best ETL tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Is there a free ETL tool?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Yes. Airbyte Core, the self-hosted edition, costs nothing beyond your own infrastructure. Keboola, Estuary, Informatica and Cloud Data Fusion (Basic edition) also have recurring free allowances, each capped by compute time, data volume or connectors.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>Are there free ETL tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>What is the difference between ETL and ELT?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">ETL transforms data before loading it into the warehouse; ELT loads raw data first and transforms it inside the warehouse. Airbyte and Estuary lean ELT with light in-flight changes, while AWS Glue and Azure Data Factory mapping data flows transform before loading.</p>
           </details>
           <details class="tl-faq">
-            <summary><h3>How do we rank ETL tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
-            <p class="rt">Answer coming soon.</p>
+            <summary><h3>Should I use my cloud provider's ETL service?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Use it if most of your data already lives in that cloud. AWS Glue, Azure Data Factory and Cloud Data Fusion inherit the provider's identity, logging and compliance, but connect to fewer SaaS apps than Airbyte or Informatica.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>How do ETL tools differ from workflow automation tools?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">ETL tools move tables and records in bulk into analytics stores, with schema handling and CDC. Workflow automation tools trigger app-to-app actions one event at a time; see our <a href="/ai-automation-tools/">AI automation tools</a> list for those.</p>
+          </details>
+          <details class="tl-faq">
+            <summary><h3>Which ETL tools can send data back to business apps?</h3><span class="tl-sign" aria-hidden="true"></span></summary>
+            <p class="rt">Airbyte, Keboola, Informatica, AWS Glue, Azure Data Factory and Estuary document writing data back to apps such as Salesforce or HubSpot. This reverse ETL pattern pushes warehouse results, like customer segments, into the tools sales teams use.</p>
           </details></div></section>
-      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Sources coming soon.</p></div></section>
+      <section id="sources" class="sec"><h2 class="h2">Sources</h2><div class="srcs"><p>Official pages cited above.</p><ol>
+          <li id="src-1"><a href="https://docs.airbyte.com/platform/connector-development/connector-builder-ui/overview" target="_blank" rel="noopener">docs.airbyte.com/platform/connector-development/connector-builder-ui/…</a></li>
+          <li id="src-2"><a href="https://docs.airbyte.com/platform/move-data/elt-data-activation" target="_blank" rel="noopener">docs.airbyte.com/platform/move-data/elt-data-activation</a></li>
+          <li id="src-3"><a href="https://airbyte.com/connectors" target="_blank" rel="noopener">airbyte.com/connectors</a></li>
+          <li id="src-4"><a href="https://airbyte.com/security" target="_blank" rel="noopener">airbyte.com/security</a></li>
+          <li id="src-5"><a href="https://www.keboola.com/pricing" target="_blank" rel="noopener">keboola.com/pricing</a></li>
+          <li id="src-6"><a href="https://help.keboola.com/extend/" target="_blank" rel="noopener">help.keboola.com/extend</a></li>
+          <li id="src-7"><a href="https://www.keboola.com/integrations/connect-data-to-hubspot" target="_blank" rel="noopener">keboola.com/integrations/connect-data-to-hubspot</a></li>
+          <li id="src-8"><a href="https://www.keboola.com/product/security" target="_blank" rel="noopener">keboola.com/product/security</a></li>
+          <li id="src-9"><a href="https://www.informatica.com/" target="_blank" rel="noopener">informatica.com</a></li>
+          <li id="src-10"><a href="https://docs.aws.amazon.com/glue/latest/dg/crawler-schema-changes-prevent.html" target="_blank" rel="noopener">docs.aws.amazon.com/glue/latest/dg/crawler-schema-changes-prevent.html</a></li>
+          <li id="src-11"><a href="https://docs.aws.amazon.com/glue/latest/dg/salesforce-support.html" target="_blank" rel="noopener">docs.aws.amazon.com/glue/latest/dg/salesforce-support.html</a></li>
+          <li id="src-12"><a href="https://docs.aws.amazon.com/glue/latest/dg/connection-properties.html" target="_blank" rel="noopener">docs.aws.amazon.com/glue/latest/dg/connection-properties.html</a></li>
+          <li id="src-13"><a href="https://aws.amazon.com/glue/pricing/" target="_blank" rel="noopener">aws.amazon.com/glue/pricing</a></li>
+          <li id="src-14"><a href="https://learn.microsoft.com/en-us/azure/data-factory/create-self-hosted-integration-runtime" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/data-factory/create-self-hosted-integ…</a></li>
+          <li id="src-15"><a href="https://learn.microsoft.com/en-us/azure/data-factory/concepts-data-flow-schema-drift" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/data-factory/concepts-data-flow-schem…</a></li>
+          <li id="src-16"><a href="https://learn.microsoft.com/en-us/azure/data-factory/concepts-change-data-capture" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/data-factory/concepts-change-data-cap…</a></li>
+          <li id="src-17"><a href="https://docs.cloud.google.com/data-fusion/docs/concepts/replication" target="_blank" rel="noopener">docs.cloud.google.com/data-fusion/docs/concepts/replication</a></li>
+          <li id="src-18"><a href="https://cloud.google.com/data-fusion/pricing" target="_blank" rel="noopener">cloud.google.com/data-fusion/pricing</a></li>
+          <li id="src-19"><a href="https://docs.estuary.dev/reference/notifications/" target="_blank" rel="noopener">docs.estuary.dev/reference/notifications</a></li>
+          <li id="src-20"><a href="https://estuary.dev/pricing/" target="_blank" rel="noopener">estuary.dev/pricing</a></li>
+          <li id="src-21"><a href="https://estuary.dev/security/" target="_blank" rel="noopener">estuary.dev/security</a></li>
+        </ol></div>
+      </section>
       <section class="abox">
         <img class="avatar avatar-lg" src="/authors/photos/sameer-misger.jpg" alt="Sameer Misger" width="64" height="64" style="object-fit:cover">
-        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. <a href="/authors/sameer-misger/" style="color:inherit;text-underline-offset:3px">More from Sameer</a></span></div>
+        <div class="abox-t"><span class="kick">ABOUT THE AUTHOR</span><span class="abox-n"><a href="/authors/sameer-misger/" style="color:inherit;text-decoration:none">Sameer Misger</a></span><span class="abox-b">Leads application development for omnichannel customer experience systems in Saudi Arabia. Java developer since 2012, now building AI-first. More from Sameer</span></div>
       </section>
       <section class="cta">
-        <div class="cta-t"><span class="cta-h">Built a data tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
+        <div class="cta-t"><span class="cta-h">Built an ETL tool?</span><span>Send it in. We review every submission against the same rubric. Listing is free.</span></div>
         <a class="btn cta-b" href="/submit-a-tool/">Get your tool listed <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;display:block"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
       </section>
     </main>
@@ -442,10 +601,81 @@ summary{list-style:none}summary::-webkit-details-marker{display:none}
     </aside>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+
+  <sc-if value="{{ hasSelection }}" hint-placeholder-val="{{ false }}">
+    <div class="tray">
+      <span class="mono" style="font-size:12px;color:#a8a7a2">{{ selCount }}/3</span>
+      <span style="font-size:14px;font-weight:600">{{ selNames }}</span>
+      <button type="button" onClick="{{ clearSel }}" style="border:1px solid #3a3936;background:transparent;color:#d6d5d0">Clear</button>
+      <button type="button" onClick="{{ openCompare }}" disabled="{{ cantCompare }}" style="border:0;background:#FFCD00;color:#121212;font-weight:600">{{ compareLabel }}</button>
+    </div>
+  </sc-if>
+  <sc-if value="{{ compareOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="modal" onClick="{{ closeCompare }}">
+      <div class="modal-in" onClick="{{ stop }}">
+        <div class="modal-head">
+          <div style="display:flex;flex-direction:column;gap:2px"><span class="kick">Side by side</span><span class="serif" style="font-size:24px;font-weight:500">{{ selNames }}</span></div>
+          <button type="button" onClick="{{ closeCompare }}" aria-label="Close" style="width:36px;height:36px;border:1px solid #E3E1DA;background:#fff;cursor:pointer;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:block"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="modal-cols">
+          <sc-for list="{{ selectedTools }}" as="c" hint-placeholder-count="2">
+            <div class="modal-col">
+              <div style="flex-direction:row;align-items:center;gap:12px;padding:20px"><span class="mono" style="font-size:14px;color:#7f806f">{{ c.rankLabel }}</span><span class="serif" style="font-size:24px;font-weight:500">{{ c.name }}</span></div>
+              <div><span class="kick">BEST FOR</span><span>{{ c.bestFor }}</span></div><div><span class="kick">PRICING</span><span>{{ c.price }}</span></div><div><span class="kick">FREE TIER</span><span>{{ c.freeLabel }}</span></div><div><span class="kick">DEPLOYMENT</span><span>{{ c.deployment }}</span></div>
+              <div style="flex-direction:row;justify-content:space-between;align-items:center;margin-top:auto;border-bottom:0"><a class="btn" href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;font-size:13px">Visit site</a></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-class Component extends DCLogic { renderVals() { return { yes: true }; } }
+// Only the comparison table is interactive: filter, sort and pick up to 3 tools to compare.
+const TOOLS = [{"k":"t1","rank":1,"rankLabel":"01","name":"Airbyte","bestFor":"Open-source ELT","price":"Free Core; Standard from $20/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, self-hosted, hybrid","sso":true,"priceSort":0,"site":"https://airbyte.com/"},
+  {"k":"t2","rank":2,"rankLabel":"02","name":"Keboola","bestFor":"All-in-one data platform","price":"Free; extra compute $0.14/minute","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, single-tenant in your cloud","sso":true,"priceSort":0,"site":"https://www.keboola.com/"},
+  {"k":"t3","rank":3,"rankLabel":"03","name":"Informatica Cloud Data Integration","bestFor":"Enterprise data teams","price":"Free tier; paid use by quote (IPUs)","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, hybrid agent","sso":true,"priceSort":0,"site":"https://www.informatica.com/products/cloud-data-integration.html"},
+  {"k":"t4","rank":4,"rankLabel":"04","name":"AWS Glue","bestFor":"AWS-based teams","price":"$0.44 per DPU-hour","freeTier":false,"freeLabel":"No (Data Catalog allowance only)","deployment":"Cloud (AWS)","sso":true,"priceSort":0.44,"site":"https://aws.amazon.com/glue/"},
+  {"k":"t5","rank":5,"rankLabel":"05","name":"Azure Data Factory","bestFor":"Hybrid Azure pipelines","price":"$1 per 1,000 runs; $0.25 per DIU-hour","freeTier":false,"freeLabel":"No (Azure trial credit only)","deployment":"Cloud (Azure), self-hosted runtime","sso":true,"priceSort":1,"site":"https://azure.microsoft.com/en-us/products/data-factory"},
+  {"k":"t6","rank":6,"rankLabel":"06","name":"Cloud Data Fusion","bestFor":"Visual Google Cloud pipelines","price":"Developer $0.35 per instance-hour","freeTier":true,"freeLabel":"Yes","deployment":"Cloud (Google Cloud)","sso":true,"priceSort":0.35,"site":"https://cloud.google.com/data-fusion"},
+  {"k":"t7","rank":7,"rankLabel":"07","name":"Estuary","bestFor":"Real-time CDC","price":"$0.50/GB + $100/connector/mo","freeTier":true,"freeLabel":"Yes","deployment":"Cloud, private, BYOC","sso":true,"priceSort":0.5,"site":"https://estuary.dev/"}];
+const FILTERS = { all: () => true, free: t => !!t.freeTier, sso: t => !!t.sso };
+class Component extends DCLogic {
+  state = { filter: 'all', sort: 'rank', selected: [], compareOpen: false };
+  toggleSel(k) {
+    this.setState(s => {
+      if (s.selected.includes(k)) { const sel = s.selected.filter(x => x !== k); return { selected: sel, compareOpen: sel.length >= 2 && s.compareOpen }; }
+      if (s.selected.length >= 3) return null;
+      return { selected: [...s.selected, k] };
+    });
+  }
+  renderVals() {
+    const { filter, sort, selected } = this.state;
+    const test = FILTERS[filter] || FILTERS.all;
+    let order = TOOLS.slice();
+    if (sort === 'rating') order.sort((a, b) => b.score - a.score || a.rank - b.rank);
+    if (sort === 'price') order.sort((a, b) => a.priceSort - b.priceSort || a.rank - b.rank);
+    const show = {}, ord = {}, sel = {}, tog = {};
+    order.forEach((t, i) => { show[t.k] = test(t); ord[t.k] = i + 1; sel[t.k] = selected.includes(t.k); tog[t.k] = () => this.toggleSel(t.k); });
+    const fOn = {}, fOff = {}, fSet = {};
+    Object.keys(FILTERS).forEach(key => { fOn[key] = key === filter; fOff[key] = key !== filter; fSet[key] = () => this.setState({ filter: key }); });
+    const selTools = selected.map(k => TOOLS.find(t => t.k === k)).filter(Boolean);
+    return {
+      yes: true, show, ord, sel, tog, fOn, fOff, fSet,
+      noRows: !TOOLS.some(test),
+      sort, onSort: e => this.setState({ sort: e.target.value }),
+      hasSelection: selected.length > 0, selCount: selected.length, selNames: selTools.map(t => t.name).join(' vs '),
+      cantCompare: selected.length < 2, compareLabel: selected.length < 2 ? 'Pick one more' : 'Compare side by side',
+      clearSel: () => this.setState({ selected: [], compareOpen: false }),
+      openCompare: () => { if (selected.length >= 2) this.setState({ compareOpen: true }); },
+      closeCompare: () => this.setState({ compareOpen: false }),
+      stop: e => e.stopPropagation(),
+      compareOpen: this.state.compareOpen,
+      selectedTools: selTools
+    };
+  }
+}
 </script>
 </body>
 </html>

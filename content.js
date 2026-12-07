@@ -210,7 +210,7 @@ const LIVE = {
   '/ci-cd-tools/': { summary: '7 CI/CD tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/log-management-tools/': { summary: '7 log management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/alert-management-software/': { summary: '7 alert management tools ranked from official docs and pricing.', date: 'Dec 07' },
-  '/etl-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/etl-tools/': { summary: '7 ETL tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/data-integration-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/data-visualization-tools/': { summary: '7 data visualization tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/data-governance-tools/': { summary: '7 data governance tools ranked from official docs and pricing.', date: 'Dec 07' },
