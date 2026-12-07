@@ -95,6 +95,9 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | Python testing tools | `testing-tools-for-python` |
 | Regression testing (browser test frameworks) | `cypress-vs-playwright` |
 | AI agent builders | `agentic-ai-platforms` |
+| Network monitoring | `network-monitoring-tools` |
+| Alert management | `alert-management-tools` |
+| Data governance | `data-governance-tools` |
 
 If a category has two ids, use the one whose criteria fit the page. Don't mix rules from the two.
 
@@ -837,3 +840,33 @@ Source page type: review (house template)
 | Free and entry access | 15% | 10 = free for personal use plus free or a paid licence at or below $200 for commercial use; 8 = one holds; 6 = neither. Trials don't count. |
 | Pricing clarity | 15% | From 10, minus 1 each: commercial price not published, sales-only licensing, subscription-only or minimum terms, support contract required. |
 | Security and management | 25% | From 10, minus 1 each missing: VM encryption, virtual TPM, Secure Boot for guests, restricted or managed VMs, documented security advisories (floor 4). |
+## network-monitoring-tools
+Status: approved (user, 2026-12-07)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Network monitoring | 30% | Auto-discovery and topology maps, SNMP polling, flow analysis (NetFlow, sFlow or IPFIX), configurable alert thresholds, device and interface dashboards, network configuration backup or change tracking, cloud or SD-WAN monitoring. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud (SaaS), self-hosted (on-premises), remote collectors or probes for distributed sites. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a published entry price. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, per-device or per-sensor rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data retention controls, multi-tenancy or site separation, SOC 2 or ISO 27001 (floor 4). |
+
+## alert-management-tools
+Status: approved (user, 2026-12-07)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Alert handling | 30% | Ingest from monitoring tools through integrations or a generic API or webhook, deduplication, grouping or correlation, routing rules, escalation policies with on-call schedules, notification over phone, SMS, push and email, maintenance windows or suppression. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted, mobile app for responders. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $25 per user per month. 8 = one holds; 6 = neither. Trials don't count. A tool free for commercial use with no paid plan scores 10. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, phone or SMS notification rates not published, annual-only or minimum terms on the entry plan. A tool with no paid plan scores 10. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, SCIM provisioning, RBAC, audit logs, data residency options, SOC 2 or ISO 27001 (floor 4). |
+
+## data-governance-tools
+Status: approved (user, 2026-12-07)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Governance features | 30% | Data catalog with search, column-level lineage, a business glossary, sensitive-data classification, access policies or access request workflows, data quality checks or monitoring, ownership and stewardship workflows. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted, open-source edition. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free open-source edition plus a published entry price. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage or connector rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, SCIM provisioning, private networking or data residency options, SOC 2 or ISO 27001 (floor 4). |
+
