@@ -60,7 +60,7 @@ const RAW = {
   ],
   'it-management': [
     ['Remote desktop software', 'MDM software', 'RMM software', 'Virtualization software', 'IT asset management software', 'Help desk software'],
-    [['TeamViewer', 'Cross-platform remote access and support', 9.0], ['AnyDesk', 'Fast, lightweight remote desktop', 9.4], ['Jamf', 'Apple device management for business', 8.4], ['NinjaOne', 'RMM and patching for MSPs and IT teams', null], ['VMware Workstation', 'Desktop virtualization for Windows and Linux', 9.5], ['Freshservice', 'ITSM help desk with asset tracking', 8.5]],
+    [['TeamViewer', 'Cross-platform remote access and support', 9.0], ['AnyDesk', 'Fast, lightweight remote desktop', 9.4], ['Jamf', 'Apple device management for business', 8.4], ['NinjaOne', 'RMM and patching for MSPs and IT teams', 9.4], ['VMware Workstation', 'Desktop virtualization for Windows and Linux', 9.5], ['Freshservice', 'ITSM help desk with asset tracking', 8.5]],
     ['TeamViewer', 'Jamf', 'ServiceNow'],
     [['anydesk', 'teamviewer'], ['jamf', 'kandji']],
   ],
@@ -172,7 +172,7 @@ const LIVE = {
   '/tableau-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/teamviewer-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/anydesk-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
-  '/ninjaone-review/': { summary: 'Full review coming soon.', date: 'Dec 05', soon: true },
+  '/ninjaone-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/vmware-workstation-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/freshservice-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
   '/notion-review/': { summary: 'Reviewed from official docs and pricing.', date: 'Dec 07' },
