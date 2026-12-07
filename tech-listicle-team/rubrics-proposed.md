@@ -133,3 +133,12 @@ Approved by the user on 2026-12-06 and moved to rubrics.md.
 
 ## team-chat-tools
 Approved by the user on 2026-12-06 and moved to rubrics.md.
+
+## code-hosting-platforms
+Approved by the user on 2026-12-07 and moved to rubrics.md.
+
+## rmm-tools
+Approved by the user on 2026-12-07 and moved to rubrics.md.
+
+## desktop-virtualization-software
+Approved by the user on 2026-12-07 and moved to rubrics.md.

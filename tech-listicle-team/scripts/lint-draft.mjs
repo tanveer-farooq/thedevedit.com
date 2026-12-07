@@ -114,7 +114,7 @@ if (/—/.test(text)) fail('page', `${(text.match(/—/g) || []).length} em dash
     // Review-page exceptions (user, 2026-12-06: "Write all 12 reviews"): each only on its own review page.
     'github-review': 'GitHub', 'github-actions-review': ['GitHub Actions', 'GitHub'], 'pagerduty-review': 'PagerDuty', 'new-relic-review': 'New Relic',
     'sentry-review': 'Sentry', 'fivetran-review': 'Fivetran', 'snowflake-review': 'Snowflake', 'teamviewer-review': 'TeamViewer',
-    'ninjaone-review': 'NinjaOne', 'vmware-workstation-review': 'VMware', 'freshservice-review': ['Freshservice', 'Freshworks'], 'podman-review': 'Podman' };
+    'ninjaone-review': 'NinjaOne', 'vmware-workstation-review': ['VMware', 'Broadcom'], 'freshservice-review': ['Freshservice', 'Freshworks'], 'podman-review': 'Podman' };
   const subj = SUBJECT_OK[fmv('slug')];
   for (const v of ex) {
     if (/^(Cursor|LangChain)$/i.test(v.name)) continue;

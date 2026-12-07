@@ -75,6 +75,9 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | Test automation platforms (Katalon and so on) | `test-automation-platforms` |
 | Data transformation (dbt and so on) | `data-transformation-tools` |
 | Team chat | `team-chat-tools` |
+| Code hosting platforms | `code-hosting-platforms` |
+| RMM software | `rmm-tools` |
+| Desktop virtualization | `desktop-virtualization-software` |
 | Code editors | `vs-code-review` |
 | Browser test frameworks | `playwright-review` (same as `cypress-vs-playwright`) |
 | Databases | `postgresql-review` |
@@ -801,3 +804,36 @@ Source page type: compare (house template)
 | Free and entry access | 15% | 10 = a free tier plus a paid plan at or below $10 per user per month on monthly billing; 8 = one holds; 6 = neither. Trials don't count. |
 | Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
 | Admin and compliance | 25% | From 10, minus 1 each missing: SAML SSO, SCIM, audit logs, data retention controls, enterprise key management or data residency, SOC 2 Type 2 or ISO 27001 (floor 4). |
+
+## code-hosting-platforms
+Status: approved (user, 2026-12-07, "Approve all 3"; written for /github-review/)
+Source page type: review (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Code hosting capability | 30% | Six named elements: Git repository hosting, pull or merge requests with code review, built-in CI/CD, issue tracking, package or container registry, code security scanning. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Managed cloud, self-hosted server, and a dedicated or data-residency cloud. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier with private repositories plus a paid plan at or below $5 per user per month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates (CI minutes, storage) not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, SCIM provisioning, audit logs, branch protection or required reviews, data residency, SOC 2 or ISO 27001 (floor 4). |
+
+## rmm-tools
+Status: approved (user, 2026-12-07, "Approve all 3"; written for /ninjaone-review/)
+Source page type: review (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Endpoint management capability | 30% | Six named elements: device monitoring and alerts, OS patching, third-party app patching, remote access, scripting or automation, software deployment. 10, minus 1 for each not documented, floor 5. |
+| Deployment options | 15% | Cloud console, Windows and macOS agents, Linux agent. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a published paid price at or below $5 per device per month; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, add-on rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, multi-factor authentication enforcement, role-based permissions, audit or activity logs, SOC 2 or ISO 27001 (floor 4). |
+
+## desktop-virtualization-software
+Status: approved (user, 2026-12-07, "Approve all 3"; written for /vmware-workstation-review/)
+Source page type: review (house template)
+| Criterion | Weight | Rule |
+|---|---|---|
+| Virtualization capability | 30% | Six named elements: snapshots, clones, virtual networking options, shared folders or drag and drop, 3D graphics acceleration, a command-line or API for automation. 10, minus 1 for each not documented, floor 5. |
+| Platform support | 15% | Windows host, Linux host, macOS host. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = free for personal use plus free or a paid licence at or below $200 for commercial use; 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: commercial price not published, sales-only licensing, subscription-only or minimum terms, support contract required. |
+| Security and management | 25% | From 10, minus 1 each missing: VM encryption, virtual TPM, Secure Boot for guests, restricted or managed VMs, documented security advisories (floor 4). |
