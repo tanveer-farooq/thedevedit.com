@@ -209,7 +209,7 @@ const LIVE = {
   '/incident-management-software/': { summary: '7 incident management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/ci-cd-tools/': { summary: '7 CI/CD tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/log-management-tools/': { summary: '7 log management tools ranked from official docs and pricing.', date: 'Dec 07' },
-  '/alert-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/alert-management-software/': { summary: '7 alert management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/etl-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/data-integration-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/data-visualization-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
