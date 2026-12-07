@@ -98,6 +98,8 @@ Most live tools lists already follow this shape. Only the parameters in angle br
 | Network monitoring | `network-monitoring-tools` |
 | Alert management | `alert-management-tools` |
 | Data governance | `data-governance-tools` |
+| IT asset management | `it-asset-management-tools` |
+| Data replication and CDC | `data-replication-tools` |
 
 If a category has two ids, use the one whose criteria fit the page. Don't mix rules from the two.
 
@@ -870,3 +872,22 @@ Status: approved (user, 2026-12-07)
 | Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage or connector rates not published, annual-only or minimum terms on the entry plan. |
 | Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, SCIM provisioning, private networking or data residency options, SOC 2 or ISO 27001 (floor 4). |
 
+## it-asset-management-tools
+Status: approved (user, 2026-12-08; for /it-asset-management-software/)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Asset management | 30% | Agent-based and agentless discovery, hardware and software inventory, software license management, asset lifecycle tracking (procurement to disposal), a CMDB or relationship mapping, contract and warranty tracking, integration with a service desk. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted (on-premises), open-source edition. 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free edition plus a published entry price. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, per-asset or per-node rates not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, data residency options, API access, SOC 2 or ISO 27001 (floor 4). |
+
+## data-replication-tools
+Status: approved (user, 2026-12-08; for /data-replication-software/)
+| Criterion | Weight | How it is scored |
+|---|---|---|
+| Replication features | 30% | Log-based change data capture, initial full load or snapshot, continuous low-latency streaming, schema change handling, support for 10+ source databases, delivery to warehouses and to other databases, monitoring with lag alerts. 10 = all seven, minus 1 each missing (floor 5). |
+| Deployment options | 15% | Managed cloud, self-hosted, hybrid (managed control plane with data processed in your own cloud or network). 10 = all three, 8 = two, 6 = one. |
+| Free and entry access | 15% | 10 = a free tier or free open-source edition plus a published entry price. 8 = one holds; 6 = neither. Trials don't count. |
+| Pricing clarity | 15% | From 10, minus 1 each: sales-only top tier, no published entry price, usage rates (rows, GB or compute) not published, annual-only or minimum terms on the entry plan. |
+| Admin and compliance | 25% | From 10, minus 1 each missing: SSO, RBAC, audit logs, encryption in transit with private networking (VPC peering, PrivateLink or SSH tunnel), data residency choice, SOC 2 or ISO 27001 (floor 4). |
