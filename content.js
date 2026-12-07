@@ -212,7 +212,7 @@ const LIVE = {
   '/alert-management-software/': { summary: '7 alert management tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/etl-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/data-integration-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
-  '/data-visualization-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/data-visualization-tools/': { summary: '7 data visualization tools ranked from official docs and pricing.', date: 'Dec 07' },
   '/data-governance-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/database-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
   '/data-replication-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
