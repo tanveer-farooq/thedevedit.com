@@ -227,7 +227,7 @@ const LIVE = {
   '/wiki-software/': { summary: '7 wiki tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/note-taking-apps/': { summary: '7 note-taking apps ranked from official docs and pricing.', date: 'Dec 08' },
   '/team-chat-apps/': { summary: '7 team chat apps ranked from official docs and pricing.', date: 'Dec 08' },
-  '/whiteboard-tools/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/whiteboard-tools/': { summary: '7 online whiteboard tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/documentation-tools/': { summary: '7 documentation tools ranked from official docs and pricing.', date: 'Dec 08' },
   // Placeholder alternatives: live pages in the Switch layout, content coming soon.
   '/docker-alternatives/': { summary: '4 Docker alternatives ranked from official docs.', date: 'Dec 06' },
