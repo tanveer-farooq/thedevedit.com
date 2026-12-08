@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Level">
+  <defs>
+    <linearGradient id="layer-bottom" x1="32" y1="34" x2="32" y2="55" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8e78ff"/>
+      <stop offset="1" stop-color="#5870f3"/>
+    </linearGradient>
+    <linearGradient id="layer-middle" x1="32" y1="24" x2="32" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#179bff"/>
+      <stop offset="0.68" stop-color="#87baff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#8effff" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="layer-top" x1="32" y1="14" x2="32" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0eeffe"/>
+      <stop offset="0.66" stop-color="#93e7ff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#c5ffff" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0c111d"/>
+  <path d="M10 44.5 32 53l22-8.5L32 36l-22 8.5Z" fill="url(#layer-bottom)"/>
+  <path d="M10 36.5 32 45l22-8.5L32 28l-22 8.5Z" fill="url(#layer-middle)"/>
+  <path d="M10 28.5 32 37l22-8.5L32 20l-22 8.5Z" fill="url(#layer-top)"/>
+</svg>
