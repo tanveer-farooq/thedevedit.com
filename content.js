@@ -221,7 +221,7 @@ const LIVE = {
   '/mdm-software/': { summary: '7 MDM tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/rmm-software/': { summary: '7 RMM tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/virtualization-software/': { summary: '7 virtualization tools ranked from official docs and pricing.', date: 'Dec 08' },
-  '/it-asset-management-software/': { summary: 'Full list coming soon.', date: 'Dec 05', soon: true },
+  '/it-asset-management-software/': { summary: '7 IT asset management tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/help-desk-software/': { summary: '7 help desk tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/project-management-software/': { summary: '7 project management tools ranked from official docs and pricing.', date: 'Dec 08' },
   '/wiki-software/': { summary: '7 wiki tools ranked from official docs and pricing.', date: 'Dec 08' },
