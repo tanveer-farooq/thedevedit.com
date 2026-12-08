@@ -369,6 +369,8 @@ export const LOGOS = {
   'Windows Sandbox': '/logos/microsoft.png', 'Woodpecker CI': '/logos/woodpecker-ci.png', Xcode: '/logos/xcode.svg', xMatters: '/logos/xmatters.png',
   XWiki: '/logos/xwiki.png', Yaak: '/logos/yaak.svg', YugabyteDB: '/logos/yugabytedb.svg', Zabbix: '/logos/zabbix.png', Zendesk: '/logos/zendesk.svg',
   Zulip: '/logos/zulip.svg',
+  Conceptboard: '/logos/conceptboard.svg', 'GNOME Boxes': '/logos/gnome-boxes.svg', 'i-doit': '/logos/i-doit.png', iTop: '/logos/itop.png', Lansweeper: '/logos/lansweeper.png',
+  Reftab: '/logos/reftab.png', Rivery: '/logos/rivery.png', 'Snipe-IT': '/logos/snipe-it.png', 'Zoom Whiteboard': '/logos/zoom.png', 'Google endpoint management': '/logos/google.svg',
 };
 
 // Category hub copy. The hub owns the broad category; it never publishes a full ranking of its own.
