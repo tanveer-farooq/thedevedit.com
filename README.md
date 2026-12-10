@@ -28,7 +28,8 @@ Each clean URL is a folder holding a small `index.html` that imports its templat
 ## Cookies and llms.txt
 
 - `consent.js` (loaded by `Site Footer.dc.html`) shows the cookie banner. The site has no optional services yet. Load any analytics, ad or embed script only through `window.tdeConsent.onAccept(...)`, raise `VERSION` in that file, and update `/cookie-policy/` and `/privacy-policy/`.
-- `llms.txt` lists every published page except samples and previews. Add a line when you publish a page.
+- `llms.txt` lists every published page except samples and previews. After publishing, run `python build-llms.py`: it adds new articles from their title and meta description and keeps existing lines as written.
+- `sitemap.xml` is generated: run `python build-sitemap.py` from the repo root after publishing or updating pages, and commit the result. Preview and sample folders are skipped (`EXCLUDE` in the script). `robots.txt` points to it.
 
 ## Category hubs
 

@@ -1,3 +1,8 @@
 User-agent: *
 Disallow: /tech-listicle-team/
 Disallow: /.claude/
+Disallow: /hub-preview/
+Disallow: /tools-preview/
+Disallow: /future-home-2041/
+
+Sitemap: https://thedevedit.com/sitemap.xml
