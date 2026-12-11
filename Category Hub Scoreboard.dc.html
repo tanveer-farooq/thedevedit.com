@@ -149,7 +149,7 @@
       </div>
     </sc-if>
     <div style="display:flex;flex-direction:column;gap:6px">
-      <div class="sb-head"><h2 class="sb-h2">&gt; changelog</h2><span class="sb-label">RE-TESTED AT LEAST MONTHLY</span></div>
+      <div class="sb-head"><h2 class="sb-h2">&gt; changelog</h2><span class="sb-label">RE-CHECKED AT LEAST MONTHLY</span></div>
       <sc-for list="{{ log }}" as="l" hint-placeholder-count="6">
         <a href="{{ l.href }}" class="sb-mono" style="display:grid;grid-template-columns:64px 104px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid #2A2A28;font-size:13px;text-decoration:none" style-hover="color:#FFCD00">
           <span style="color:#8C8C84">{{ l.date }}</span><span style="color:#FFCD00">{{ l.kind }}</span><span style="font-family:'BDO Grotesk','Manrope',sans-serif;font-size:15px">{{ l.heading }}</span>
