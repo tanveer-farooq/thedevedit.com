@@ -55,8 +55,6 @@ Prices checked by hand on Dec 6, 2026 from vendor pricing pages, in US dollars o
 
 How we rank: we compare remote access capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Splashtop is the best TeamViewer alternative on our rubric. It documents every remote access feature we check, offers cloud and On-Prem Gateway editions, and publishes a Solo plan at $6 a month, billed yearly.

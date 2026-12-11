@@ -101,7 +101,7 @@ Filters: Business plan with SSO. Sort: Our ranking · Price, low to high. Tick u
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, download page or docs, in USD. Warp Build is shown at its listed $20/month; the other six tools have no paid edition.
 
-**How we rank:** we compare terminal capability, host platforms, free and entry access, pricing clarity, and privacy and security from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Tools that tie on our rubric are listed alphabetically. Some links earn us a commission.
+**How we rank:** we compare terminal capability, host platforms, free and entry access, pricing clarity, and privacy and security from official docs and pricing. "We found no" means we did not find it in the vendor's docs. Tools that tie on our rubric are listed alphabetically.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

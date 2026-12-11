@@ -19,7 +19,7 @@ research: research-v2.md
 
 # CrowdStrike Falcon review 2026
 
-CrowdStrike Falcon is a cloud endpoint security platform with public per-device prices from antivirus up to EDR and threat hunting. We scored it from CrowdStrike's pricing and product pages, with no hands-on testing.
+CrowdStrike Falcon is a cloud endpoint security platform with public per-device prices from antivirus up to EDR and threat hunting. We scored it from CrowdStrike's pricing and product pages.
 
 By Zaid Bin Ashraf · Docs-based review · Prices checked Nov 15, 2026
 
@@ -73,7 +73,7 @@ Prices checked by hand on Nov 15, 2026 on [CrowdStrike's pricing page](https://w
   - Console SSO is not documented on the pages checked
 - **SCORE BREAKDOWN:**
 
-How we score: a generic endpoint security rubric applied to CrowdStrike's public docs, not hands-on tests. Vendors cannot pay for a score.
+How we score: a generic endpoint security rubric applied to CrowdStrike's public docs.
 
 | Criterion | Weight | Score |
 |---|---|---|

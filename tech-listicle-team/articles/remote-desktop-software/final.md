@@ -40,7 +40,7 @@ jump_to_tool:
 
 # The 7 best remote desktop software for 2026
 
-These 7 remote desktop tools let you reach your own computers or support other people's, from free plans to self-hosted servers. We ranked them on one rubric from vendor docs, pricing and trust pages, with no hands-on testing.
+These 7 remote desktop tools let you reach your own computers or support other people's, from free plans to self-hosted servers. We ranked them on one rubric from vendor docs, pricing and trust pages.
 
 Zaid Bin Ashraf · 14 min read · 7 tools ranked · prices checked Dec 8, 2026
 
@@ -100,7 +100,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's pricing page, in USD. A
 
 Splashtop, AnyDesk and RustDesk bill entry plans annually; Jump Desktop and HelpWire offer monthly or yearly billing, and Parsec Teams costs $35 billed monthly.
 
-**How we rank:** we compare remote access capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare remote access capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

@@ -156,7 +156,7 @@ Yes, after conversion. k6's [migration guide](https://grafana.com/docs/k6/latest
 Java 8 or later. JMeter's [getting started](https://jmeter.apache.org/usermanual/get-started.html) guide says "JMeter is compatible with Java 8 or higher" and advises installing the latest minor version of your major release.
 
 **About the author**
-Sameer Misger compared Grafana k6 and JMeter from official docs, Grafana's pricing page and Microsoft Learn, with no hands-on testing; prices checked Dec 5, 2026.
+Sameer Misger compared Grafana k6 and JMeter from official docs, Grafana's pricing page and Microsoft Learn; prices checked Dec 5, 2026.
 
 `// COMPARE MORE`
 

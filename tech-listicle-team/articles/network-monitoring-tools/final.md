@@ -100,7 +100,7 @@ Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in US dol
 
 LogicMonitor's prices are monthly list prices that assume minimum quantities and terms. Auvik gives prices only after a pricing form or call.
 
-**How we rank:** we compare network monitoring, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare network monitoring, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

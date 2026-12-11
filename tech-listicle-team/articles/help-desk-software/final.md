@@ -102,7 +102,7 @@ SysAid's price is its example for 70 agents, billed annually. Halo's US price co
 
 How we rank: we compare service management, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-These are docs-based rankings, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.
+These are docs-based rankings.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

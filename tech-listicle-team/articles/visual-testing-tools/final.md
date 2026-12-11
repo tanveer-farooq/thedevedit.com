@@ -100,7 +100,7 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, in USD. Percy Desktop and Applitools Starter are shown billed annually; Chromatic, Argos and Vizzly list monthly prices, Happo takes 10% off yearly, and Sauce Labs offers both.
 
-**How we rank:** we compare visual testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare visual testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

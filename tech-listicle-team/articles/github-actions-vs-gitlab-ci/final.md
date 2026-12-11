@@ -147,7 +147,7 @@ GitHub bills the overage, but its [billing docs](https://docs.github.com/en/bill
 Yes. GitLab documents the feature as GitLab CI/CD, and its [CI/CD docs](https://docs.gitlab.com/ci/) list it on the "Free, Premium, Ultimate" tiers.
 
 **About the author**
-Sameer Misger compared GitHub Actions and GitLab CI from GitHub and GitLab docs, pricing and trust pages, with no hands-on testing; prices checked Dec 6, 2026.
+Sameer Misger compared GitHub Actions and GitLab CI from GitHub and GitLab docs, pricing and trust pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

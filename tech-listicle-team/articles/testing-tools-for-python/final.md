@@ -98,7 +98,7 @@ Filters: Free tier. Sort: Our ranking · Price, low to high. Tick up to 3 tools 
 
 Prices checked by hand on Dec 5, 2026 from each project's licence page or PyPI listing. All 7 are free, open-source software, so no price here has a billing period.
 
-**How we rank:** we compare test capability, Python support, free access, pricing clarity and maintenance from official docs and PyPI, not hands-on tests. "We found no" means we did not find it in the project's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare test capability, Python support, free access, pricing clarity and maintenance from official docs and PyPI. "We found no" means we did not find it in the project's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

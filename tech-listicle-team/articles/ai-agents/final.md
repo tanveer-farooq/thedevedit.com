@@ -50,7 +50,7 @@ AI agents take a goal and do the steps themselves: they browse, act in your apps
 
 Sameer Misger · 17 min read · 7 tools reviewed · prices checked Nov 14, 2026
 
-We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)
+We scored every tool with the same published rubric from documentation. [How we evaluated](#how-we-evaluated)
 
 <!-- 1.2 -->
 

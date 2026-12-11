@@ -41,7 +41,7 @@ jump_to_tool:
 
 # The 7 best regression testing tools for 2026
 
-These 7 tools run browser UI regression suites in CI or on a schedule; we compare their retries, flaky-test handling and screenshot baselines. We ranked them on one rubric from vendor docs and pricing, not hands-on tests; API and load tools are left out.
+These 7 tools run browser UI regression suites in CI or on a schedule; we compare their retries, flaky-test handling and screenshot baselines. We ranked them on one rubric from vendor docs and pricing; API and load tools are left out.
 
 Sameer Misger · 14 min read · 7 tools ranked · prices checked Dec 5, 2026
 
@@ -93,7 +93,7 @@ Filters: Free tier · Business plan with SSO. Sort: Our ranking · Price, low to
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or docs, in USD. Paid plans shown are Cypress Cloud Team, Katalon Studio Professional and Ghost Inspector Starter, all billed annually; Ghost Inspector Starter is $125 billed monthly.
 
-**How we rank:** we compare stability, authoring speed, browser coverage, CI fit and price at scale from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare stability, authoring speed, browser coverage, CI fit and price at scale from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

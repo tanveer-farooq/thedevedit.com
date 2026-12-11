@@ -56,8 +56,6 @@ Prices checked by hand on Dec 6, 2026 from vendor pricing pages, in USD, for the
 
 How we rank: we compare warehouse capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 BigQuery is the best Snowflake alternative on our rubric: a free tier that outlasts the trial, per-TiB on-demand queries, and an engine that also runs in AWS and Azure regions.

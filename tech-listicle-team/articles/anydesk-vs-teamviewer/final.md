@@ -156,7 +156,7 @@ No, both stop at viewing an iPhone screen. AnyDesk's [iOS guide](https://support
 Both renew automatically each year. AnyDesk's [subscription guide](https://support.anydesk.com/docs/manage-license-subscription) says to cancel "at least 30 days before your renewal date", and TeamViewer's [plans FAQ](https://www.teamviewer.com/en-us/pricing/overview/) needs notice "at least 28 days before the end of the initial term".
 
 **About the author**
-Zaid Bin Ashraf compared AnyDesk and TeamViewer from official help centers, trust pages and pricing pages, with no hands-on testing; prices checked Dec 6, 2026.
+Zaid Bin Ashraf compared AnyDesk and TeamViewer from official help centers, trust pages and pricing pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

@@ -170,7 +170,7 @@ Yes, on Enterprise edition or on-demand. [BigQuery Omni](https://docs.cloud.goog
 No, both have limits. BigQuery's [editions guide](https://docs.cloud.google.com/bigquery/docs/editions-intro) lists "No access to BigQuery ML" for Standard edition, while Snowflake's [Cortex docs](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql) say the functions are "Available to accounts in select regions".
 
 **About the author**
-Sameer Misger compared BigQuery and Snowflake from official docs, release notes, compliance pages and pricing pages, with no hands-on testing; prices checked Dec 6, 2026.
+Sameer Misger compared BigQuery and Snowflake from official docs, release notes, compliance pages and pricing pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

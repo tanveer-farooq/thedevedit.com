@@ -96,9 +96,7 @@ Filters: Free tier · Self-hosted option. Sort: Our ranking · Rating · Price l
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for the entry plans; most vendors bill annually.
 
-How we score: protection coverage 30% · platform coverage 15% · free and entry access 15% · pricing clarity 15% · deployment and admin 25%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: protection coverage 30% · platform coverage 15% · free and entry access 15% · pricing clarity 15% · deployment and admin 25%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

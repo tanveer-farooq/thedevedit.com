@@ -114,7 +114,7 @@ Prices checked by hand on Dec 5, 2026 (as of Dec 2026). Playwright Workspaces is
 - **Price at scale (10):** workers and shards are options in the free runner, so suite size adds no licence bill. Azure cloud browsers are an optional extra.
   - Rule: No paid plan needed for parallel runs at any volume = 10; free tier capped, paid from up to $100/month = 7; above = 4
 
-How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted. No hands-on testing.
+How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted.
 
 `// ALTERNATIVES`
 

@@ -163,7 +163,7 @@ Yes, both can at build time. Docker's [SBOM docs](https://docs.docker.com/build/
 Yes. [podman kube play](https://docs.podman.io/en/latest/markdown/podman-kube-play.1.html) reads a cluster manifest file, and "It recreates the containers, pods, or volumes described in the YAML." That lets you try a manifest on your machine before you deploy it to a cluster.
 
 **About the author**
-Sameer Misger compared Docker and Podman from official docs, man pages, release notes and pricing pages, with no hands-on testing; prices checked Dec 6, 2026.
+Sameer Misger compared Docker and Podman from official docs, man pages, release notes and pricing pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

@@ -100,7 +100,7 @@ Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in USD. P
 
 Grafana adds usage charges (metrics, logs, AI users) on top of its $19 platform fee. Quick Sight adds a $250 monthly account fee once Pro users or Q&A are on; in AWS Regions where Quick is available, Readers move to Quick Essentials ($3 per user plus the $250 account fee). Data Studio Pro is billed per user per Google Cloud project.
 
-**How we rank:** we compare analytics features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare analytics features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

@@ -56,8 +56,6 @@ Prices checked by hand on Dec 6, 2026 from vendor pricing pages, in USD; most pl
 
 How we rank: we compare integration capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Airbyte is the best Fivetran alternative on our rubric. It pairs a free self-hosted edition with a $20 monthly cloud plan, 700+ connectors and hybrid data planes on Enterprise Flex.

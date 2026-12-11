@@ -100,7 +100,7 @@ Prices checked by hand on Dec 5, 2026 from each vendor's pricing, store or licen
 
 GitKraken's page showed local currency from our location, so its US prices come from the pricing API behind that page. GitKraken (60% off the first Pro seat for the first year, no end date shown) and Tower (up to 50% off the first year, until Dec 6) ran discounts; the table shows list prices.
 
-**How we rank:** we compare Git capability, host platforms, free and entry access, pricing clarity, and security and admin from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare Git capability, host platforms, free and entry access, pricing clarity, and security and admin from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

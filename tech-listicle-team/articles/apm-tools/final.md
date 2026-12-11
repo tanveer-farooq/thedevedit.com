@@ -40,7 +40,7 @@ jump_to_tool:
 
 # The 7 best APM tools for 2026
 
-These 7 APM tools cover open-source, cloud-provider and SaaS options for tracing production apps. We ranked them on one rubric from vendor docs, pricing and trust pages, with no hands-on testing.
+These 7 APM tools cover open-source, cloud-provider and SaaS options for tracing production apps. We ranked them on one rubric from vendor docs, pricing and trust pages.
 
 Sameer Misger · 14 min read · 7 tools ranked · prices checked Dec 7, 2026
 
@@ -100,7 +100,7 @@ Prices checked by hand on Dec 7, 2026 from each vendor's pricing page or officia
 
 Azure and AWS fill their per-GB rates by script, so those two figures come from the Azure Retail Prices API and the AWS Price List API. Datadog's $31 needs a yearly commitment; on demand, APM is $36 per host.
 
-**How we rank:** we compare observability coverage, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare observability coverage, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

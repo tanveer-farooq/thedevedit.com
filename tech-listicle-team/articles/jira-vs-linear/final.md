@@ -144,7 +144,7 @@ They can stay in use, on renewed subscriptions, until end of life on March 28, 2
 Jira's paid plans include monthly Rovo credits, and its [pricing FAQ](https://www.atlassian.com/software/jira/pricing) says "Jira includes 25 credits per user on Standard, 70 on Premium, and 150 on Enterprise." Linear's [credits page](https://linear.app/docs/ai-credits) says "Using AI credits is opt-in", with a prepaid balance for coding sessions and automations.
 
 **About the author**
-Sameer Misger compared Jira and Linear from Atlassian and Linear docs, pricing and trust pages, with no hands-on testing; prices checked Dec 5, 2026.
+Sameer Misger compared Jira and Linear from Atlassian and Linear docs, pricing and trust pages; prices checked Dec 5, 2026.
 
 `// COMPARE MORE`
 

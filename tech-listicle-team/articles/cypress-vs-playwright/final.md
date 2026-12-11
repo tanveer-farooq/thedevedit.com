@@ -33,8 +33,6 @@ We compared Cypress and Playwright from their official docs, pricing pages and s
 
 By Sameer Misger · 2 tools compared · Prices checked Nov 15, 2026
 
-Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
-
 <!-- 3.2 THE SHORT ANSWER -->
 
 `// THE SHORT ANSWER`
@@ -86,7 +84,7 @@ The [languages page](https://playwright.dev/docs/languages) says it is "availabl
 
 ## How they scored
 
-Scores come from a documentation rubric, not from hands-on tests. Each criterion has a literal rule, and the full sheet with sources is in our research notes.
+Scores come from a documentation rubric. Each criterion has a literal rule, and the full sheet with sources is in our research notes.
 
 | Criterion | Weight | Cypress | Playwright | Winner |
 |---|---|---|---|---|

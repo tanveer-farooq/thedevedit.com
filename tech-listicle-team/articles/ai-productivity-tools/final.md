@@ -99,9 +99,7 @@ Filters: Free tier · Business plan with SSO. Sort: Our ranking · Rating · Pri
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for the entry paid plans (annual billing where shown).
 
-How we score: AI features 30% · integrations 15% · free and entry access 15% · pricing clarity 15% · admin and data controls 25%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: AI features 30% · integrations 15% · free and entry access 15% · pricing clarity 15% · admin and data controls 25%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

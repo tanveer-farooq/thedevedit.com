@@ -162,7 +162,7 @@ Yes, both can. Notion's [pricing page](https://www.notion.com/pricing) lists "Pu
 It depends on the plan. Notion's [pricing page](https://www.notion.com/pricing) lists page history of 7 days on Free, 30 on Plus and 90 on Business. Obsidian's [Sync history](https://obsidian.md/help/Obsidian+Sync/Version+history) keeps notes "for 1 month" on Standard and 12 months on Plus, and free [File recovery](https://obsidian.md/help/plugins/file-recovery) snapshots are "kept for 7 days" by default.
 
 **About the author**
-Sameer Misger compared Notion and Obsidian from official docs, help centers, roadmaps and pricing pages, with no hands-on testing; prices checked Dec 5, 2026.
+Sameer Misger compared Notion and Obsidian from official docs, help centers, roadmaps and pricing pages; prices checked Dec 5, 2026.
 
 `// COMPARE MORE`
 

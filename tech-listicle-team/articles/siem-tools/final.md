@@ -44,7 +44,7 @@ These are the 7 best SIEM tools in 2026 for security and IT teams: open core, cl
 
 Zaid Bin Ashraf · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
-We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)
+We scored every tool with the same published rubric from documentation. [How we evaluated](#how-we-evaluated)
 
 <!-- 1.2 -->
 
@@ -98,9 +98,7 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for the entry paid plans; most SIEMs also charge by data volume, assets or users.
 
-How we score: detection and response 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and compliance 25%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: detection and response 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and compliance 25%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

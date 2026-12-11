@@ -98,7 +98,7 @@ Filters: Free tier. Sort: Our ranking · Price, low to high. Tick up to 3 tools 
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, in USD. BrowserStack prices shown are billed annually; Katalon and Sauce Labs also sell month-to-month, and Sauce prices are per parallel test. AWS meters device time after its trial minutes.
 
-**How we rank:** we compare mobile testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. AWS Device Farm, Katalon and Kobiton tie on our rubric, so we break the tie alphabetically. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare mobile testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. AWS Device Farm, Katalon and Kobiton tie on our rubric, so we break the tie alphabetically.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

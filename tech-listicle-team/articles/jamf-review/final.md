@@ -29,11 +29,9 @@ research: research.md
 
 # Jamf review
 
-Jamf makes device management and security software for Apple fleets only. This review is docs-based: we scored it from Jamf's product, pricing and trust pages, with no hands-on testing.
+Jamf makes device management and security software for Apple fleets only. This review is docs-based: we scored it from Jamf's product, pricing and trust pages.
 
 By Zaid Bin Ashraf · Docs-based review · Prices checked Nov 15, 2026
-
-Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
 
 **8.4 /10** (docs-based score)
 
@@ -71,7 +69,7 @@ A [May 2026 Jamf release](https://www.jamf.com/resources/press-releases/jamf-nam
 
 `// SCORE BREAKDOWN`
 
-Scores come from a generic MDM rubric applied to Jamf's docs, not from hands-on tests. Each criterion has a literal rule that fits any Apple or cross-platform tool, and the full sheet is in our research notes.
+Scores come from a generic MDM rubric applied to Jamf's docs. Each criterion has a literal rule that fits any Apple or cross-platform tool, and the full sheet is in our research notes.
 
 | Criterion | Weight | Score |
 |---|---|---|

@@ -74,7 +74,7 @@ Prices checked on Tenable's buy page on Nov 15, 2026. One-year license; 2 and 3 
 | Team and access controls | 10% | 6.0 |
 | **Total** | 100% | **8.2** |
 
-How we score: each criterion is rated from vendor documentation and pricing pages, weighted, then rounded to one decimal. Vendors cannot pay for a score.
+How we score: each criterion is rated from vendor documentation and pricing pages, weighted, then rounded to one decimal.
 
 // ALTERNATIVES
 

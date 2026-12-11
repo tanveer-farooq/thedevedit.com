@@ -19,7 +19,7 @@ research: research-v2.md
 
 # Microsoft Sentinel review 2026
 
-Microsoft Sentinel is a cloud SIEM that collects logs, runs detections and automates response inside Azure. We scored it from Microsoft's docs and pricing pages, with no hands-on testing, to see who it suits.
+Microsoft Sentinel is a cloud SIEM that collects logs, runs detections and automates response inside Azure. We scored it from Microsoft's docs and pricing pages, to see who it suits.
 
 By Zaid Bin Ashraf · Docs-based review · Prices checked Nov 15, 2026
 
@@ -76,7 +76,7 @@ US East list prices from Microsoft's [Azure Retail Prices API](https://prices.az
 
 **SCORE BREAKDOWN:**
 
-How we score: a generic SIEM rubric applied to vendor docs, not hands-on tests; vendors cannot pay for a score.
+How we score: a generic SIEM rubric applied to vendor docs.
 
 | Criterion | Weight | Score |
 |---|---|---|

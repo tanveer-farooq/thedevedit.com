@@ -41,7 +41,7 @@ jump_to_tool:
 
 # The 7 best note-taking apps for 2026
 
-These 7 note-taking apps cover personal notes and shared team notes, from free apps to workspaces with admin controls. We ranked them on one rubric from vendor docs, pricing and trust pages, with no hands-on testing.
+These 7 note-taking apps cover personal notes and shared team notes, from free apps to workspaces with admin controls. We ranked them on one rubric from vendor docs, pricing and trust pages.
 
 Sameer Misger · 13 min read · 7 tools ranked · prices checked Dec 8, 2026
 
@@ -101,7 +101,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's pricing page, in USD ex
 
 Microsoft OneNote is a free app; the price shown is Microsoft 365 Business Basic, the entry business plan that includes it. AppFlowy Pro costs $16 a member on monthly billing.
 
-**How we rank:** we compare notes and knowledge features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare notes and knowledge features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

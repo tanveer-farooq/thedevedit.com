@@ -26,7 +26,7 @@ research: research.md
 
 # Jamf vs Kandji 2026
 
-Jamf vs Kandji (now Iru) compared from official docs and pricing pages, without hands-on testing: platforms, deployment, bundled security, compliance and pricing, so you can pick the right tool for your team.
+Jamf vs Kandji (now Iru) compared from official docs and pricing pages: platforms, deployment, bundled security, compliance and pricing, so you can pick the right tool for your team.
 
 `// VERDICT`
 

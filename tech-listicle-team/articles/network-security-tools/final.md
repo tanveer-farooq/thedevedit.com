@@ -96,9 +96,7 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, for the entry paid plans; NetBird lists prices in euros only, and OPNsense's USD price was checked Dec 7, 2026.
 
-How we score: network protection coverage 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and compliance 25%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: network protection coverage 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and compliance 25%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

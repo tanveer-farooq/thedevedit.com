@@ -100,7 +100,7 @@ Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in USD. A
 
 Cloud Data Fusion bills each instance by the hour while it exists, plus the Spark clusters that run pipelines. AWS Glue bills Spark jobs per second, with a 2-DPU minimum.
 
-**How we rank:** we compare integration capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare integration capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

@@ -97,9 +97,7 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for the entry paid plans; some plans add usage charges.
 
-How we score: security coverage 30% · pipeline fit 15% · deployment options 10% · free and entry access 15% · pricing clarity 10% · admin and compliance 20%. Ties break on admin and compliance, then name (A to Z). Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: security coverage 30% · pipeline fit 15% · deployment options 10% · free and entry access 15% · pricing clarity 10% · admin and compliance 20%. Ties break on admin and compliance, then name (A to Z). Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

@@ -96,9 +96,7 @@ Filters: Self-hosted option. Sort: Our ranking · Rating · Price low to high. T
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD; vendors without a published price sell through sales.
 
-How we score: threat coverage 30% · platform coverage 15% · deployment and BYOD 15% · pricing clarity 15% · admin and integration 25%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: threat coverage 30% · platform coverage 15% · deployment and BYOD 15% · pricing clarity 15% · admin and integration 25%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

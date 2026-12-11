@@ -143,7 +143,7 @@ Yes, both run an EU region. Datadog's [site list](https://docs.datadoghq.com/get
 Yes, on paid terms for both. New Relic's [retention docs](https://docs.newrelic.com/docs/data-apis/manage-data/manage-data-retention/) say "30 days of additional data retention for your organization costs $0.05 per GB ingested per month." Datadog's [index docs](https://docs.datadoghq.com/logs/log_configuration/indexes/) route longer log retention through Customer Success.
 
 **About the author**
-Sameer Misger compared Datadog and New Relic from vendor docs, pricing and trust pages, with no hands-on testing; prices checked Dec 6, 2026.
+Sameer Misger compared Datadog and New Relic from vendor docs, pricing and trust pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

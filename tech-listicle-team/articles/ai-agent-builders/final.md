@@ -101,7 +101,7 @@ Filters: Free tier · Self-hosted option. Sort: Our ranking · Price, low to hig
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page or billing docs, in USD. n8n's pricing page lists paid plans in euros, so we show no n8n figure. Dify and Botpress prices shown are annual billing; model usage, credits or overages can bill on top.
 
-**How we rank:** we compare building blocks, openness, governance, free start and pricing transparency from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare building blocks, openness, governance, free start and pricing transparency from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

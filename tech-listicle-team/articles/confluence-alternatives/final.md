@@ -56,8 +56,6 @@ Prices checked by hand on Dec 5, 2026 from vendor pricing pages, in USD, for the
 
 How we rank: we compare docs and knowledge features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Notion is the best Confluence alternative on our rubric, covering every docs feature we check. SAML SSO starts on Business, and Enterprise adds SCIM, audit logs and data residency.

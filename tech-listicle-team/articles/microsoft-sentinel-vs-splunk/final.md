@@ -160,7 +160,7 @@ SCORE BREAKDOWN: Microsoft Sentinel 8.4 = 2.25 + 1.6 + 1.8 + 0.9 + 0.9 + 0.9 (8.
 
 SCORE BREAKDOWN: Splunk 8.3 = 2.25 + 1.8 + 1.0 + 1.5 + 0.8 + 0.9 (8.25, rounded).
 
-How we score: each criterion is rated 0 to 10 from official docs and pricing pages only, then weighted. No hands-on testing.
+How we score: each criterion is rated 0 to 10 from official docs and pricing pages only, then weighted.
 
 <!-- // FAQ -->
 
@@ -182,6 +182,6 @@ Related: [Best SIEM tools](https://thedevedit.com/siem-tools/) · [Cybersecurity
 
 <!-- // AUTHOR + CTA -->
 
-**About the author.** Zaid Bin Ashraf reviews developer and security tools from official documentation, pricing pages and changelogs. Vendors cannot pay for a score.
+**About the author.** Zaid Bin Ashraf reviews developer and security tools from official documentation, pricing pages and changelogs.
 
 **Next step:** start the [Microsoft Sentinel free trial](https://www.microsoft.com/en-us/security/pricing/microsoft-sentinel/) or the [Splunk Enterprise trial](https://www.splunk.com/en_us/products/splunk-enterprise.html) and run your own log volume through each.

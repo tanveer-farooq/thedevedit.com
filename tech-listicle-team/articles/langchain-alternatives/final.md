@@ -96,9 +96,7 @@ On November 15, 2026 we read each framework's official docs and pricing pages. W
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD. The frameworks are free to use; prices are for each vendor's paid platform.
 
-How we score: agent orchestration 30% · language support 15% · RAG and data 15% · observability and evals 20% · pricing and licensing 20%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: agent orchestration 30% · language support 15% · RAG and data 15% · observability and evals 20% · pricing and licensing 20%. Editorial scores from official docs and pricing.
 
 `// THE REVIEWS`
 

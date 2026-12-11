@@ -127,7 +127,7 @@ const faqH2 = `FAQs about ${topic}`;
 const toc = [{ href: '#summary', label: 'The short answer' }, { href: '#compare', label: tableH2 }, { href: '#reviews', label: 'The reviews' }, { href: '#faq', label: 'FAQ' }];
 const crit = k => /^[A-Z][a-z]/.test(k) ? k[0].toLowerCase() + k.slice(1) : k; // "Agent jobs" -> "agent jobs", "AI steps" stays
 const rubric = (d.method && d.method.rubric) || [];
-const howScore = rubric.length ? `**How we score:** ${rubric.map(r => `${crit(r.k)} ${r.w}`).join(' · ')}. Editorial scores from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.` : '';
+const howScore = rubric.length ? `**How we score:** ${rubric.map(r => `${crit(r.k)} ${r.w}`).join(' · ')}. Editorial scores from official docs and pricing. "We found no" means we did not find it in the vendor's docs.` : '';
 // Images under each card: <article folder>/images.json maps tool id -> { type: "screenshot" | "logo", src, alt, caption }.
 const imgPath = path.join(path.dirname(path.resolve(contentPath)), 'images.json');
 const IMAGES = fs.existsSync(imgPath) ? JSON.parse(fs.readFileSync(imgPath, 'utf8')) : {};
@@ -238,7 +238,7 @@ ${(d.quickPicks || []).map(q => { const t = byId(q.id); return `          <div s
             <span style="font-size:${nameSize(t.name)}px;line-height:28px;height:28px;font-weight:500;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(t.name)}</span>
             <span style="font-size:14px;line-height:21px;min-height:42px;color:#4D4D4D">${md(q.line)}</span>
             <div style="display:flex;gap:14px;align-items:center;margin-top:auto">
-              <a href="${esc(t.site)}" target="_blank" rel="sponsored noopener" style="height:34px;padding:0 12px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap" style-hover="background:#3C3C3C;color:#fff">Visit site ${up}</a>
+              <a href="${esc(t.site)}" target="_blank" rel="nofollow noopener" style="height:34px;padding:0 12px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap" style-hover="background:#3C3C3C;color:#fff">Visit site ${up}</a>
               <a href="#tool-${t.id}" style="font-size:13px;font-weight:500;color:#121212;white-space:nowrap;text-underline-offset:3px">Read review</a>
             </div>
           </div>`; }).join('\n')}
@@ -285,7 +285,7 @@ ${tools.map(t => `            <sc-if value="{{ show.${t.k} }}" hint-placeholder-
                 <span class="tdt-cell" data-l="Deployment" style="color:#4D4D4D;font-size:14px;line-height:20px">${esc(t.deployment)}</span>${hasSso ? `
                 <span class="tdt-cell" data-l="SSO" style="color:#4D4D4D;font-size:14px;line-height:20px">${esc(t.ssoLabel || '')}</span>` : ''}
                 <span class="tdt-cell" data-l="Score"><span style="display:inline-flex;align-items:baseline;gap:1px;padding:4px 10px;border-radius:999px;background:#121212;color:#fff;${JB};font-size:13px;font-weight:500">${t.scoreLabel}<span style="font-size:10.5px;color:#b5b3ad">/10</span></span></span>
-                <span class="tdt-visit"><a href="${esc(t.site)}" target="_blank" rel="sponsored noopener" style="display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 12px;border-radius:8px;background:#121212;color:#fff;font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap" style-hover="background:#3C3C3C;color:#fff">Visit ${up}</a></span>
+                <span class="tdt-visit"><a href="${esc(t.site)}" target="_blank" rel="nofollow noopener" style="display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 12px;border-radius:8px;background:#121212;color:#fff;font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap" style-hover="background:#3C3C3C;color:#fff">Visit ${up}</a></span>
               </div>
             </sc-if>`).join('\n')}
           </div>
@@ -335,7 +335,7 @@ ${fieldHtml(fieldList[k + 1], '              ')}
             </div>
             <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
               <span style="${JB};font-size:20px;font-weight:500">${t.scoreLabel}<span style="font-size:12px;color:#999">/10</span></span>
-              <a href="${esc(t.site)}" target="_blank" rel="sponsored noopener" style="height:36px;padding:0 14px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap" style-hover="background:#3C3C3C;color:#fff">Visit ${esc(t.name)} ${up}</a>
+              <a href="${esc(t.site)}" target="_blank" rel="nofollow noopener" style="height:36px;padding:0 14px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap" style-hover="background:#3C3C3C;color:#fff">Visit ${esc(t.name)} ${up}</a>
             </div>
           </div>
 ${(() => { const im = IMAGES[t.id]; if (!im) return '';
@@ -440,7 +440,7 @@ ${d.faqs.map((x, i) => `          <details class="tl-faq" style="border-bottom:1
               <div style="padding:14px 20px;border-bottom:1px solid #ebeae5;display:flex;flex-direction:column;gap:4px"><span style="${MONO};font-size:10.5px;letter-spacing:.06em;color:#7f806f">BUSINESS PLAN WITH SSO</span><span style="font-size:14px;line-height:21px">{{ c.ssoLabel }}</span></div>` : ''}
               <div style="padding:16px 20px;display:flex;justify-content:space-between;align-items:center;margin-top:auto">
                 <span style="${JB};font-size:20px;font-weight:500">{{ c.scoreLabel }}<span style="font-size:12px;color:#999">/10</span></span>
-                <a href="{{ c.site }}" target="_blank" rel="sponsored noopener" style="height:34px;padding:0 12px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:13px;font-weight:500;text-decoration:none">Visit site</a>
+                <a href="{{ c.site }}" target="_blank" rel="nofollow noopener" style="height:34px;padding:0 12px;display:inline-flex;align-items:center;gap:6px;background:#121212;color:#fff;font-size:13px;font-weight:500;text-decoration:none">Visit site</a>
               </div>
             </div>
           </sc-for>

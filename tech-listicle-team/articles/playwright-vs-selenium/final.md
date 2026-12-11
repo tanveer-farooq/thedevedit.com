@@ -145,7 +145,7 @@ No, not on current releases. Selenium's [getting started](https://www.selenium.d
 Both document mobile browser emulation. Playwright's [install guide](https://playwright.dev/docs/intro) lists "native mobile emulation for Chrome (Android) and Mobile Safari", and Selenium's [DevTools page](https://www.selenium.dev/documentation/webdriver/bidi/cdp/) says "Chrome provides a great API for setting Mobile Emulation in the Options classes". Selenium's [Safari page](https://www.selenium.dev/documentation/webdriver/browsers/safari/) points iOS Safari automation to a separate project.
 
 **About the author**
-Sameer Misger compared Playwright and Selenium from official docs, Microsoft Learn and Azure pricing pages, with no hands-on testing; prices checked Dec 5, 2026.
+Sameer Misger compared Playwright and Selenium from official docs, Microsoft Learn and Azure pricing pages; prices checked Dec 5, 2026.
 
 `// COMPARE MORE`
 

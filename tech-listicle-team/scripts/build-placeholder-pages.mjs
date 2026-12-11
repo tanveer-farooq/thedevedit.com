@@ -179,7 +179,7 @@ ${ahelmet}
     <main class="one"><dc-import name="Breadcrumb" category="${cat}" title="${X.name} alternatives" hint-size="100%,18px"></dc-import>
     <header class="dh"><span class="kick blue">Alternatives · ${CATS[cat]}</span><h1>The ${N} best ${X.name} alternatives <span class="dim">for 2026</span></h1><p class="dek rt">${N} ${X.name} alternatives, ranked from official docs and pricing pages on one set of criteria. The full list is coming soon.</p><div class="by"><img class="avatar" src="/authors/photos/${au.slug}.jpg" alt="" width="36" height="36" style="object-fit:cover"><span><b><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></b><span class="kick">Updated DEC 05, 2026 · list in progress</span></span></div>
     </header>
-    <section id="compare" class="from" aria-label="${X.name} alternatives compared"><div class="fr-a"><span class="kick">Switching from</span>${lg(X)}<b class="n">${X.name}</b><dl class="fr-f"><div><dt>Best for</dt><dd>${DASH}</dd></div><div><dt>Pricing &amp; free access</dt><dd>${DASH}</dd></div></dl></div><div class="fr-m"><span aria-hidden="true">→</span></div><div class="fr-b"><table class="ft"><caption><h2>${X.name} alternatives compared</h2></caption><thead><tr><th scope="col" class="n" style="width:30px"><span class="sr-only">Rank</span></th><th scope="col" style="width:42%">Tool</th><th scope="col" style="width:48.0%">Pricing &amp; free access</th></tr></thead><tbody>${rows}</tbody></table></div><div class="fr-z"><p>Prices coming soon.</p><p>How we rank: coming soon.</p><p>Vendors can't pay for a ranking. Some links earn us a commission.</p></div></section>
+    <section id="compare" class="from" aria-label="${X.name} alternatives compared"><div class="fr-a"><span class="kick">Switching from</span>${lg(X)}<b class="n">${X.name}</b><dl class="fr-f"><div><dt>Best for</dt><dd>${DASH}</dd></div><div><dt>Pricing &amp; free access</dt><dd>${DASH}</dd></div></dl></div><div class="fr-m"><span aria-hidden="true">→</span></div><div class="fr-b"><table class="ft"><caption><h2>${X.name} alternatives compared</h2></caption><thead><tr><th scope="col" class="n" style="width:30px"><span class="sr-only">Rank</span></th><th scope="col" style="width:42%">Tool</th><th scope="col" style="width:48.0%">Pricing &amp; free access</th></tr></thead><tbody>${rows}</tbody></table></div><div class="fr-z"><p>Prices coming soon.</p><p>How we rank: coming soon.</p><p></p></div></section>
     <section id="answer" class="short"><span class="kick">The short answer</span><p class="rt">${SOON}</p></section><div class="picks">${picks}</div>
     <section id="reviews" class="revs"><h2>The ${N} best ${X.name} alternatives, reviewed</h2><div class="ix">
 ${listings}</div></section>
@@ -261,7 +261,7 @@ ${rhelmet}
     <section id="the-review" class="panel"><h2>The review</h2>${spec('Why it scores well', `<p>${SOON}</p>`)}${spec("Who it's for", `<p>${SOON}</p>`)}${spec('Standout features', ul)}${spec('Integrations', `<p>${SOON}</p>`)}</section>
     <section id="pricing" class="panel"><h2>Pricing</h2><div class="pt">${tiers}</div></section>
     <section id="pros-and-cons" class="panel"><h2>Pros and cons</h2><div class="pc rt"><div class="pc-col pc-pros"><h3>Pros</h3>${ul}</div><div class="pc-col pc-cons"><h3>Cons</h3>${ul}</div></div></section>
-    <section id="score-breakdown" class="panel"><h2>Score breakdown</h2><div class="bd"><div class="bd-row"><span>Criteria coming soon</span><span class="w">${DASH}</span><span class="bar"><i style="width:0%"></i></span><b>${DASH}</b></div></div><p class="total-l rt">How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted. No hands-on testing. Scores coming soon.</p></section>
+    <section id="score-breakdown" class="panel"><h2>Score breakdown</h2><div class="bd"><div class="bd-row"><span>Criteria coming soon</span><span class="w">${DASH}</span><span class="bar"><i style="width:0%"></i></span><b>${DASH}</b></div></div><p class="total-l rt">How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted. Scores coming soon.</p></section>
     <section id="alternatives" class="panel"><h2>Alternatives</h2><div class="alts">${alts}</div></section>
     <section id="faq" class="panel"><h2>FAQs about ${X}</h2><div class="faq">${faq(`Is ${X} free?`, true)}${faq(`How much does ${X} cost?`)}${faq(`Who is ${X} for?`)}</div></section></div>
     <section class="abox panel"><img class="avatar avatar-lg" src="/authors/photos/${au.slug}.jpg" alt="${au.name}" width="64" height="64" style="object-fit:cover"><div><span class="kick">About the author</span><b class="abox-n"><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></b><p class="rt">${au.bio} <a href="/authors/${au.slug}/" style="color:inherit;text-underline-offset:3px">More from ${au.first}</a></p></div></section>
@@ -351,7 +351,7 @@ ${lhelmet}
       <dc-import name="Breadcrumb" category="${cat}" title="Best ${t}" hint-size="100%,18px"></dc-import>
       <span class="kick blue">BEST-OF LIST · ${CATS_ALL[cat].toUpperCase()}</span>
       <h1>The best ${t} <span style="color:#7f806f">for 2026</span></h1>
-      <p>We rank ${t} against one set of editorial criteria from vendor docs and pricing, not hands-on tests. The full list is coming soon.</p>
+      <p>We rank ${t} against one set of editorial criteria from vendor docs and pricing. The full list is coming soon.</p>
     </div>
     <div class="facts">
       <div class="by"><img class="avatar" src="/authors/photos/${au.slug}.jpg" alt="" width="36" height="36" style="object-fit:cover"><span style="display:flex;flex-direction:column"><b style="font-weight:600"><a href="/authors/${au.slug}/" style="color:inherit;text-decoration:none">${au.name}</a></b><span class="kick">UPDATED DEC 05, 2026</span></span></div>
@@ -371,7 +371,7 @@ ${lhelmet}
           <div class="tdt">
             <div class="tdt-row tdt-head"><span></span><span>Tool</span><span>Pricing</span><span>Deployment</span><span></span></div>${rows}
           </div>
-        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.</span></div>
+        </div><div class="notes"><span>Prices will be checked by hand from each vendor's pricing page, in USD.</span><span><strong style="font-weight:600">How we rank:</strong> we compare tools from official docs and pricing.</span></div>
       </section>
       <section id="reviews" class="sec"><h2 class="h2">The best ${t}, reviewed</h2><div>${reviews}
       </div></section>

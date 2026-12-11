@@ -41,7 +41,7 @@ jump_to_tool:
 
 # The 7 best data integration tools for 2026
 
-These 7 data integration tools cover ELT, iPaaS, change data capture (CDC) streaming and reverse ETL. We ranked them on one rubric from vendor docs, pricing and trust pages, with no hands-on testing.
+These 7 data integration tools cover ELT, iPaaS, change data capture (CDC) streaming and reverse ETL. We ranked them on one rubric from vendor docs, pricing and trust pages.
 
 Sameer Misger · 14 min read · 7 tools ranked · prices checked Dec 7, 2026
 
@@ -101,7 +101,7 @@ Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in USD, m
 
 Estuary's Cloud plan needs a capture and a materialization, so the smallest pipeline is two $100 connector instances plus data. Informatica, Hightouch and Matillion sell paid plans through sales.
 
-**How we rank:** we compare integration capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare integration capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

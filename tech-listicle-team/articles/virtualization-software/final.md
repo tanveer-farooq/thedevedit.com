@@ -101,7 +101,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's site, in USD. OrbStack 
 
 Hyper-V and Windows Sandbox carry no separate charge, but they need a Windows Pro, Enterprise or Education licence. Neither runs on Windows Home.
 
-**How we rank:** we compare virtualization capability, platform support, free and entry access, pricing clarity, and security and management from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare virtualization capability, platform support, free and entry access, pricing clarity, and security and management from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

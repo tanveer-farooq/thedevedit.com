@@ -56,8 +56,6 @@ Prices checked by hand on Dec 5, 2026 from vendor pricing pages, in USD; most pl
 
 How we rank: we compare observability coverage, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Grafana Cloud is the best Datadog alternative on our rubric. It covers metrics, logs, traces, real user and synthetic monitoring, and Grafana Labs sells it as SaaS, self-managed software or in your own cloud.

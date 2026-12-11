@@ -66,8 +66,6 @@ Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, in USD be
 
 How we rank: we compare extensibility, language support, platform reach, AI features and price at scale from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Kiro is the best VS Code alternative on our rubric. Built on Code OSS, it adds custom agents, 50 free AI credits a month and a private extension registry for admins.

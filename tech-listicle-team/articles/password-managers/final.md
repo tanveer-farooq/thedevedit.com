@@ -91,7 +91,7 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, in USD, for the entry business plan billed annually. LastPass and Keeper load prices with scripts, so their figures come from the page as rendered in a browser. Enpass sets its prices by region as the page loads, so its US price is not shown here.
 
-**How we rank:** we compare security evidence, admin and identity controls, deployment and data control, free and entry access, and pricing clarity from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare security evidence, admin and identity controls, deployment and data control, free and entry access, and pricing clarity from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

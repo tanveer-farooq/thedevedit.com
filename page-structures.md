@@ -151,7 +151,7 @@ White full-width band: text on the left, facts box on the right.
 - Empty state: "No tools match this filter."
 - **Notes under the table, 2 short blocks:**
   1. Price note: checked when, where, currency, billing basis and any exception.
-  2. **How we rank:** "we compare <criteria, no weights> from official docs and pricing, not hands-on tests." · what "We found no" means · "Vendors can't pay for a ranking. Some links earn us a commission."
+  2. **How we rank:** "we compare <criteria, no weights> from official docs and pricing." · what "We found no" means · ""
 
 #### 1.4 The reviews (`#reviews`)
 
@@ -242,7 +242,7 @@ White full-width band: text on the left, facts box on the right.
 - **Left (sticky)**: `ON THIS PAGE` (The short answer · the table H2 · The reviews · FAQ · Sources) and `JUMP TO TOOL` (ranked list)
 - **Right (sticky)**: the labelled sponsored slot ("Sponsorship never changes a rank, a score or a review.") and the newsletter box ("The Tuesday Table"). No sponsor box sits between the table and the reviews.
 - **Compare tray**: with 1 to 3 tools ticked, a bar shows `n/3`, the names, `Clear` and `Compare`. The side-by-side view shows best for, pricing, free tier, deployment and Visit site.
-- **Links**: Visit buttons use `rel="sponsored noopener"`; source links use `rel="noopener"`. Both open in a new tab.
+- **Links**: Visit buttons use `rel="nofollow noopener"`; source links use `rel="noopener"`. Both open in a new tab.
 
 #### 1.8 Layout and look
 
@@ -349,7 +349,7 @@ White card with a yellow left edge. Label `VERDICT`, then one serif sentence of 
 - **H2**: `Score breakdown`
 - 5 to 6 criteria, one row each: name · weight (`25%`) · bar · score (`9.0`). Weights add up to 100%.
 - Use the same criteria and weights for every review in the category, so scores compare.
-- Under it: "How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted. No hands-on testing."
+- Under it: "How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted."
 
 #### 2.8 Alternatives (`#alternatives`)
 
@@ -532,7 +532,7 @@ One white card, 3 parts:
 - **Left, the tool you are leaving**: `SWITCHING FROM`, logo, name (no score ring), then 2 rows: `Best for` and `Pricing & free access` (price on top, free tier or trial underneath)
 - **Middle**: an arrow
 - **Right, the comparison table**: a real `<table>` whose caption is the H2 `<Tool> alternatives compared`. Columns: `Rank` · `Tool` (logo, name, "Best for …" underneath, links to its listing) · `Pricing & free access as of <Mon YYYY>` (price on top, free tier or trial as a grey line under it). No other columns, and no `Score` column.
-- **Bottom strip, 3 short notes**: the price check (when, where, currency, what was priced) · "How we rank: we compare <criteria, no weights> from official docs and pricing." · "Vendors can't pay for a ranking. Some links earn us a commission."
+- **Bottom strip, 3 short notes**: the price check (when, where, currency, what was priced) · "How we rank: we compare <criteria, no weights> from official docs and pricing." · ""
 
 #### 4.3 The short answer (`#answer`) and quick picks
 
@@ -589,7 +589,7 @@ One white card, 3 parts:
 
 1. **Each review**: between the lead line and `<!-- END OF CARD -->`, the 4.4 opening summary: 2 paragraphs, each at most 2 sentences and 45 words, 70 to 90 words in all. Paragraph 1 ends "It ranks #N of 7 <Tool> alternatives on our rubric." Paragraph 2 starts "As of <Mon YYYY>,". No overview paragraph after `END OF CARD`.
 2. **Every review** has `- **SWITCH IF:**` and `- **STAY WITH <TOOL> IF:**` after CONS and before SCORE BREAKDOWN, one sentence each, at most 25 words.
-3. **COMPARISON TABLE** columns exactly `| TOOL | BEST FOR | PRICING (as of <Mon YYYY>) | FREE TIER | |` (the last column holds the Visit link). No SCORE or DEPLOYMENT column. The first row is the tool being left, marked `(reference)`; then the alternatives in rank order. Below the table, three lines: the price check; "How we rank: we compare <the 5 criteria, lower case, no weights> from official docs and pricing."; "Vendors can't pay for a ranking. Some links earn us a commission."
+3. **COMPARISON TABLE** columns exactly `| TOOL | BEST FOR | PRICING (as of <Mon YYYY>) | FREE TIER | |` (the last column holds the Visit link). No SCORE or DEPLOYMENT column. The first row is the tool being left, marked `(reference)`; then the alternatives in rank order. Below the table, three lines: the price check; "How we rank: we compare <the 5 criteria, lower case, no weights> from official docs and pricing."; ""
 4. **HOW WE EVALUATED**: a lead paragraph of at most 35 words (when the docs and pricing pages were read; no tool installed, run or benchmarked), then the rubric table with a 4th column `What we check`: one reader-facing line per criterion, with no numbers or scoring arithmetic. The weight and scoring columns stay internal; the builder shows only the criterion and what we check.
 5. **WHY TEAMS SWITCH**: exactly 4 bullets, `- **<2 to 4 word title>:** <one sentence, at most 25 words>`, usually a quoted, linked fact about the tool being left.
 

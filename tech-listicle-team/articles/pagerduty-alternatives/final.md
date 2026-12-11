@@ -56,8 +56,6 @@ Prices checked by hand on Dec 6, 2026 from vendor pricing pages, in USD; entry p
 
 How we rank: we compare incident response features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 ilert is the best PagerDuty alternative on our rubric. It documents every incident response feature we check and publishes every plan and add-on price, with data kept in Frankfurt and Stockholm.

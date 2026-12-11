@@ -143,7 +143,7 @@ const toc = `<div class="toc"><nav aria-label="On this page"><span class="kick">
 const pickHtml = picks.map(p => { const t = byName(p.name); return `
           <div class="pick"><span class="tab">${esc(p.label)}</span><div class="pick-b">
             <div class="pick-top">${lg(t)}<span class="pick-n">${esc(t.name)}</span></div><span class="pick-l">${md(p.line)}</span>
-            <div class="pick-a"><a class="btn" href="${esc(p.site || t.site)}" target="_blank" rel="sponsored noopener">Visit site ${arrow}</a><a class="more" href="#tool-${t.id}">Review →</a></div>
+            <div class="pick-a"><a class="btn" href="${esc(p.site || t.site)}" target="_blank" rel="nofollow noopener">Visit site ${arrow}</a><a class="more" href="#tool-${t.id}">Review →</a></div>
           </div></div>`; }).join('');
 const chip = (k, label, on) => `<sc-if value="{{ fOn.${k} }}" hint-placeholder-val="{{ ${on} }}"><button type="button" class="chip on" onClick="{{ fSet.${k} }}">${label}</button></sc-if><sc-if value="{{ fOff.${k} }}" hint-placeholder-val="{{ ${!on} }}"><button type="button" class="chip" onClick="{{ fSet.${k} }}">${label}</button></sc-if>`;
 const rowsHtml = tools.map(t => `
@@ -152,7 +152,7 @@ const rowsHtml = tools.map(t => `
                 <span class="tdt-chk"><input type="checkbox" checked="{{ sel.t${t.i + 1} }}" onChange="{{ tog.t${t.i + 1} }}" aria-label="Compare ${esc(t.name)}"></span>
                 <a class="tdt-tool" href="#tool-${t.id}"><span class="n">${nn(t.i)}</span>${lg(t)}<span class="tdt-name"><b>${esc(t.name)}</b><small>${esc(t.bestFor)}</small></span></a>
                 <span class="tdt-cell tdt-price" data-l="Pricing"><b>${esc(t.price)}</b>${t.freeTier ? `<span class="free">${check}Free tier</span>` : `<span class="nofree">${esc(t.freeLabel)}</span>`}</span><span class="tdt-cell tdt-dep" data-l="Deployment">${esc(t.deployment)}</span>
-                <span class="tdt-visit"><a class="btn btn-sm" href="${esc(t.site)}" target="_blank" rel="sponsored noopener">Visit ${arrow}</a></span>
+                <span class="tdt-visit"><a class="btn btn-sm" href="${esc(t.site)}" target="_blank" rel="nofollow noopener">Visit ${arrow}</a></span>
               </div>
             </sc-if>`).join('');
 const spec = (h, inner) => `<div class="spec"><h4>${h}</h4><div class="spec-body rt">${inner}</div></div>`;
@@ -163,7 +163,7 @@ const reviews = tools.map(t => `
           <div class="rv-head">${lg(t)}
             <span class="rv-name"><span class="rv-meta"><span class="mono">No. ${nn(t.i)}</span><span class="tab">${esc(t.tab)}</span></span><h3>${esc(t.name)}</h3></span>
           </div>
-          <div class="rv-sum"><p class="rt">${md(t.lead)}</p><a class="btn" href="${esc(t.site)}" target="_blank" rel="sponsored noopener">Visit ${esc(t.name)} ${arrow}</a></div>
+          <div class="rv-sum"><p class="rt">${md(t.lead)}</p><a class="btn" href="${esc(t.site)}" target="_blank" rel="nofollow noopener">Visit ${esc(t.name)} ${arrow}</a></div>
           ${t.more.map(p => `<p class="lead rt">${md(p)}</p>`).join('')}
           <div class="specs">${spec('Why we picked it', `<p>${md(t.why)}</p>`)}${spec("Who it's for", `<p>${md(t.who)}</p>`)}${spec('Standout features', `<ul>${t.feats.map(x => `<li>${featLi(x)}</li>`).join('')}</ul>`)}${spec('Integrations', `<p>${md(t.integ)}</p>`)}${spec('Pricing', `<p>${md(t.pricing)}</p>`)}</div>
           <div class="pc rt"><div class="pc-col pc-pros"><h4>Pros</h4>${ul(t.pros)}</div><div class="pc-col pc-cons"><h4>Cons</h4>${ul(t.cons)}</div></div>

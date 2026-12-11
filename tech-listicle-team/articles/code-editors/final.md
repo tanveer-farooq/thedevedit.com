@@ -98,7 +98,7 @@ Filters: Free tier. Sort: Our ranking · Price, low to high. Tick up to 3 tools 
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing, store or license page, in USD. Zed Pro is billed monthly, Sublime Text business seats yearly, and Nova renewals yearly; Zed usage beyond included tokens bills on top.
 
-**How we rank:** we compare extensibility, language support, platform reach, AI features and price at scale from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare extensibility, language support, platform reach, AI features and price at scale from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

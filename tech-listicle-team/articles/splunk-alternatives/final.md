@@ -95,9 +95,7 @@ Some well-known SIEMs were left out by editorial policy. Ties are ordered by the
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD; most plans add usage or volume charges.
 
-How we score: detection and response 30% · deployment options 10% · free and entry access 20% · pricing clarity 10% · data controls 30%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: detection and response 30% · deployment options 10% · free and entry access 20% · pricing clarity 10% · data controls 30%. Editorial scores from official docs and pricing.
 
 `// THE REVIEWS`
 

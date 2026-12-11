@@ -100,7 +100,7 @@ Prices checked on Dec 8, 2026 from each vendor's pricing page, per user or seat 
 
 Jira's price is the monthly-billing rate, and annual billing saves up to 17%. Notion lists Plus at $10 and Business at $20 per seat per month, and yearly billing saves up to 20%.
 
-**How we rank:** we compare work tracking, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare work tracking, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

@@ -29,11 +29,9 @@ research: research.md
 
 # VS Code review
 
-Visual Studio Code is a free code editor from Microsoft. This review is docs-based: we scored it 9.1 /10 from its official documentation, with no hands-on testing.
+Visual Studio Code is a free code editor from Microsoft. This review is docs-based: we scored it 9.1 /10 from its official documentation.
 
 By Sameer Misger · Docs-based review · Prices checked Nov 15, 2026
-
-Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
 
 **Score:** 9.1 /10 (docs-based)
 
@@ -70,7 +68,7 @@ If your team wants one free editor that covers most languages, start with VS Cod
 
 ## How VS Code scored
 
-Scores come from a documentation rubric, not from hands-on tests. Each criterion has a literal rule, shown under it below.
+Scores come from a documentation rubric. Each criterion has a literal rule, shown under it below.
 
 | Criterion | Weight | Score |
 |---|---|---|

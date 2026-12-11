@@ -102,7 +102,7 @@ Snipe-IT and Jira Service Management also bill monthly. iTop sells its paid edit
 
 How we rank: we compare asset management, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-These are docs reviews, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+These are docs reviews. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

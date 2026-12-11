@@ -53,8 +53,6 @@ Prices checked Dec 5, 2026 on each project's pricing, license or package page, i
 
 How we rank: we compare stability, authoring speed, browser coverage, CI fit and price at scale from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Playwright is the best Selenium alternative for most teams. It auto-waits, drives Chromium, Firefox and WebKit from four languages, and debugs CI failures with a free trace viewer.

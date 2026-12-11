@@ -54,8 +54,6 @@ Prices checked Dec 5, 2026 on each vendor's own pricing page, in USD, for the en
 
 How we rank: we compare platform coverage, deployment automation, security in the bundle, compliance evidence and price transparency from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Fleet is the best Jamf alternative for most IT teams. It manages Macs, iPhones, Windows and Linux, includes vulnerability scanning and malware detection, and you can self-host it.

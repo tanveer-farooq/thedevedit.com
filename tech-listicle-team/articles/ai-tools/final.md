@@ -43,11 +43,11 @@ jump_to_tool:
 
 # The 7 best AI tools for 2026
 
-These are the 7 best AI tools for work in 2026: writing, research, coding, automation and model hosting, but not image, video or voice. We ranked them with one editorial rubric from vendor docs and pricing, not hands-on tests.
+These are the 7 best AI tools for work in 2026: writing, research, coding, automation and model hosting, but not image, video or voice. We ranked them with one editorial rubric from vendor docs and pricing.
 
 Sameer Misger · 17 min read · 7 tools reviewed · prices checked Nov 14, 2026
 
-We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)
+We scored every tool with the same published rubric from documentation. [How we evaluated](#how-we-evaluated)
 
 <!-- 1.2 -->
 

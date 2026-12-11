@@ -66,7 +66,7 @@ Ollama runs open models on your own machine and adds paid cloud models when loca
   - Integrations and API (20%): 8.5
   - Privacy and data handling (15%): 8.5
   - Team and admin features (20%): 6.5
-  - How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted. No hands-on testing.
+  - How we score: each criterion is rated 1 to 10 from vendor docs and pricing pages, then weighted.
 
 // ALTERNATIVES
 

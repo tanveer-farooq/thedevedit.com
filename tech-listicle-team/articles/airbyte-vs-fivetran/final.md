@@ -145,7 +145,7 @@ Airbyte Standard and Plus spend credits per row or GB synced, while Fivetran bil
 No. Airbyte's [setup docs](https://docs.airbyte.com/platform/enterprise-setup/) say "Airbyte no longer sells Self-Managed Enterprise." For data that must stay in your network, Airbyte now sells Enterprise Flex, its hybrid plan.
 
 **About the author**
-Sameer Misger compared Airbyte and Fivetran from vendor docs, pricing, trust and release-note pages, with no hands-on testing; prices checked Dec 6, 2026.
+Sameer Misger compared Airbyte and Fivetran from vendor docs, pricing, trust and release-note pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

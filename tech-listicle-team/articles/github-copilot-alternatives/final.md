@@ -98,9 +98,7 @@ Filters: Free plan · Own editor · Business plan with SSO. Sort: Our ranking ·
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for entry paid plans; several plans add usage charges.
 
-How we score: agent capability 30% · surface coverage 20% · free and entry access 15% · pricing clarity 15% · admin and data controls 20%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: agent capability 30% · surface coverage 20% · free and entry access 15% · pricing clarity 15% · admin and data controls 20%. Editorial scores from official docs and pricing.
 
 `// THE REVIEWS`
 

@@ -101,7 +101,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's pricing page, in USD ex
 
 Confluence Standard and Premium show monthly rates, and annual billing saves up to 17%. Atlassian Guard, which adds SAML SSO and SCIM, is billed per user on top.
 
-**How we rank:** we compare docs and knowledge features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare docs and knowledge features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

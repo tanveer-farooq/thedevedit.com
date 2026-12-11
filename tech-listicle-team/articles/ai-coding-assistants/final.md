@@ -92,9 +92,7 @@ Filters: Free tier · Self-hosted option. Sort: Our ranking · Rating · Price l
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for the entry paid plan (annual billing where shown). Most tools also bill usage or credits beyond the plan price.
 
-How we score: agent capability 30% · surface coverage 20% · free and entry access 15% · pricing clarity 15% · admin and data 20%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: agent capability 30% · surface coverage 20% · free and entry access 15% · pricing clarity 15% · admin and data 20%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

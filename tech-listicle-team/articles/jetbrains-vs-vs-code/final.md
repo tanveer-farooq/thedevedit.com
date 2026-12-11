@@ -145,7 +145,7 @@ List prices rise, for example IntelliJ IDEA Ultimate from $719 to $785 per user 
 IntelliJ IDEA keeps running on its free features. A December 2025 [JetBrains blog post](https://blog.jetbrains.com/idea/2025/12/intellij-idea-unified-release/) says Ultimate users are not locked out "even if your subscription lapses while you are on vacation or between renewals". For other IDEs, the [JetBrains store](https://www.jetbrains.com/store/) says "All yearly subscriptions include a perpetual fallback license".
 
 **About the author**
-Sameer Misger compared JetBrains IDEs and VS Code from JetBrains and Microsoft docs, store and pricing pages, with no hands-on testing; prices checked Dec 6, 2026.
+Sameer Misger compared JetBrains IDEs and VS Code from JetBrains and Microsoft docs, store and pricing pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

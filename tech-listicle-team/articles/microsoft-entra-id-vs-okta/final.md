@@ -160,7 +160,7 @@ SCORE BREAKDOWN: Microsoft Entra ID 8.8 /10 = 2.0 + 1.8 + 1.5 + 1.8 + 0.9 + 0.8.
 
 SCORE BREAKDOWN: Okta 8.4 /10 = 2.5 + 1.8 + 1.2 + 1.4 + 0.6 + 0.9.
 
-How we score: each criterion uses a written rule applied to official docs and pricing pages fetched on Nov 15, 2026, with no hands-on testing. See [how we test](https://thedevedit.com/how-we-test/).
+How we score: each criterion uses a written rule applied to official docs and pricing pages fetched on Nov 15, 2026. See [how we test](https://thedevedit.com/how-we-test/).
 
 // FAQ
 
@@ -180,7 +180,7 @@ Okta documents more than 8,000 prebuilt integrations in its network. We did not 
 
 // AUTHOR
 
-By Zaid Bin Ashraf. We compare tools from official docs, pricing pages and changelogs, and vendors cannot pay for a score.
+By Zaid Bin Ashraf. We compare tools from official docs, pricing pages and changelogs.
 
 // CTA
 

@@ -98,7 +98,7 @@ Filters: Free tier · Self-hosted option · Business plan with SSO. Sort: Our ra
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, in USD, for the entry paid plan at the annual-billing rate, with the monthly rate in brackets where we could read one. Insomnia's page doesn't label a billing period (its toggle offers monthly or annual billing, "Save 17%", and its Buy links use an annual schedule), and Postman AI credits and cloud performance tests bill on top.
 
-**How we rank:** we compare testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Exact ties would break alphabetically; this list has none. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs. Exact ties would break alphabetically; this list has none.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

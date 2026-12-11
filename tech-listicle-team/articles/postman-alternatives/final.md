@@ -53,8 +53,6 @@ Prices checked Dec 5, 2026 on each vendor's pricing page, in USD, for the entry 
 
 How we rank: we compare API client features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Apidog is the best Postman alternative for most teams. It sends GraphQL, gRPC and WebSocket requests, runs on desktop, web or offline, and lists SSO, SCIM and audit logs on Enterprise.

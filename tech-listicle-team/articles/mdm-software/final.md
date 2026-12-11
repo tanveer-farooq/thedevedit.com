@@ -42,7 +42,7 @@ jump_to_tool:
 
 These 7 MDM tools manage Apple devices beside Windows or Android from one console. We ranked them on one rubric from vendor docs, pricing and trust pages; Apple-only tools are left out.
 
-Zaid Bin Ashraf · 13 min read · 7 tools ranked · prices checked Dec 8, 2026 · reviewed from official docs and pricing, no hands-on testing
+Zaid Bin Ashraf · 13 min read · 7 tools ranked · prices checked Dec 8, 2026 · reviewed from official docs and pricing
 
 <!-- 1.2 -->
 
@@ -100,7 +100,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's pricing page, in USD. I
 
 Entry plans differ in scope: Scalefusion's $2 and Hexnode's $2.2 plans cover mobile devices, and Macs start on their $5 and $3.2 plans. Jamf for Mac costs $12.50 a device.
 
-**How we rank:** we compare platform coverage, deployment automation, security in the bundle, compliance evidence and price transparency from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare platform coverage, deployment automation, security in the bundle, compliance evidence and price transparency from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

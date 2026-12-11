@@ -40,7 +40,7 @@ jump_to_tool:
 
 # The 7 best AI governance tools for 2026
 
-Seven AI governance platforms for risk, compliance and AI platform teams, scored from vendor docs on AI inventory, risk reviews, EU AI Act, NIST and ISO 42001 coverage, monitoring and audit evidence. No hands-on testing.
+Seven AI governance platforms for risk, compliance and AI platform teams, scored from vendor docs on AI inventory, risk reviews, EU AI Act, NIST and ISO 42001 coverage, monitoring and audit evidence.
 
 Sameer Misger · 13 min read · 7 tools reviewed · prices checked Nov 15, 2026
 
@@ -95,9 +95,7 @@ Filters: none (no free tier, self-hosted option or SSO plan is documented in a w
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages and docs, in USD; six of the seven publish no prices.
 
-How we score: inventory 20% · risk workflow 20% · frameworks 20% · monitoring and evidence 20% · integrations 10% · pricing transparency 10%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: inventory 20% · risk workflow 20% · frameworks 20% · monitoring and evidence 20% · integrations 10% · pricing transparency 10%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

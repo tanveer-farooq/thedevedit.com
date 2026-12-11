@@ -92,9 +92,7 @@ On November 15, 2026 we reviewed each database's official docs, pricing pages an
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD; most plans add usage charges.
 
-How we score: search features 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and data controls 25%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: search features 30% · deployment options 15% · free and entry access 15% · pricing clarity 15% · admin and data controls 25%. Editorial scores from official docs and pricing.
 
 `// THE REVIEWS`
 

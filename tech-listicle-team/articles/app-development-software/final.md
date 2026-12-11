@@ -98,7 +98,7 @@ Filters: Free tier. Sort: Our ranking · Price, low to high. Tick up to 3 tools 
 
 Prices checked by hand on Dec 5, 2026 from vendor license, pricing and store pages, in USD. Visual Studio Professional is $45 per user monthly or $99.99 a month paid yearly; Avalonia seats are priced per year before VAT.
 
-**How we rank:** we compare build capability, developer platforms, free and entry access, pricing clarity, and maintenance and support from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Avalonia UI and Flutter tie on our rubric, so they are listed alphabetically. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare build capability, developer platforms, free and entry access, pricing clarity, and maintenance and support from official docs and pricing. "We found no" means we did not find it in the vendor's docs. Avalonia UI and Flutter tie on our rubric, so they are listed alphabetically.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

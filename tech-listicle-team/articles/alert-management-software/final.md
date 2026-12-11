@@ -98,7 +98,7 @@ Filters: Free tier · Business plan with SSO. Sort: Our ranking · Price, low to
 
 Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in USD. Datadog, Better Stack and ilert show yearly-billed rates here; AlertOps and SIGNL4 also bill monthly.
 
-**How we rank:** we compare alert handling, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare alert handling, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

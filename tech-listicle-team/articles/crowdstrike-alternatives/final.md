@@ -96,9 +96,7 @@ We scored CrowdStrike Falcon on the same rubric as a reference. Huntress was lef
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD; several vendors sell only through partners or quotes.
 
-How we score: protection coverage 30% · platform coverage 15% · free and entry access 15% · pricing clarity 15% · deployment and admin 25%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: protection coverage 30% · platform coverage 15% · free and entry access 15% · pricing clarity 15% · deployment and admin 25%. Editorial scores from official docs and pricing.
 
 `// THE REVIEWS`
 

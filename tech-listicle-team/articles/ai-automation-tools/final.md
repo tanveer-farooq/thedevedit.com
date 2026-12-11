@@ -44,11 +44,11 @@ jump_to_tool:
 
 # The 7 best AI automation tools for 2026
 
-These seven AI automation platforms run business workflows with AI steps and agents, and we scored each on one rubric from docs, pricing and trust pages, not hands-on tests. Every pick has a free plan or edition.
+These seven AI automation platforms run business workflows with AI steps and agents, and we scored each on one rubric from docs, pricing and trust pages. Every pick has a free plan or edition.
 
 Sameer Misger · 15 min read · 7 tools reviewed · prices checked Nov 14, 2026
 
-We scored every tool with the same published rubric from documentation, and vendors cannot pay for a ranking. Some links earn us a commission. [How we evaluated](#how-we-evaluated)
+We scored every tool with the same published rubric from documentation. [How we evaluated](#how-we-evaluated)
 
 <!-- 1.2 -->
 

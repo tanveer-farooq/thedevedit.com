@@ -55,8 +55,6 @@ Prices checked by hand on Dec 6, 2026 from vendor pricing pages, in USD; monthly
 
 How we rank: we compare pipeline features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Azure Pipelines is the best Jenkins alternative on our rubric. It covers every pipeline feature we check, runs as a cloud service or on Azure DevOps Server, and is free for the first 5 users.

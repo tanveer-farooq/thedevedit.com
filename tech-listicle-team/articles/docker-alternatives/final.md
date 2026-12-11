@@ -51,8 +51,6 @@ Prices checked Dec 5, 2026 on each vendor's pricing, license or download page, i
 
 How we rank: we compare container workflow, platform support, free and entry access, pricing clarity and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Finch is the best Docker alternative for most teams leaving Docker Desktop. It is free and open source, installs on macOS, Windows and Linux, and builds images and runs Compose files.

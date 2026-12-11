@@ -100,7 +100,7 @@ Prices checked by hand on Dec 7, 2026 from each vendor's pricing page, in USD. D
 
 Grafana Cloud IRM bills monthly active IRM users on top of the Pro platform fee, which covers 3 active users. Spike and All Quiet show monthly prices.
 
-**How we rank:** we compare incident response, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare incident response, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

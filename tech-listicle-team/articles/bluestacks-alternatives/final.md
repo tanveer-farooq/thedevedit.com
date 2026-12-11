@@ -53,8 +53,6 @@ Prices checked Dec 5, 2026 on each vendor's pricing, download or help pages, in 
 
 How we rank: we compare android compatibility, platform support, free and entry access, pricing clarity and safety and upkeep from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 The Android Emulator in Android Studio is the best BlueStacks alternative on our rubric. It is free and ad-free, runs on Windows, Apple silicon Macs and Linux, and offers Google Play device images.

@@ -29,15 +29,13 @@ research: research.md
 
 # PostgreSQL review
 
-Free, open source object-relational database from the PostgreSQL Global Development Group. This review is docs-based: we scored it from postgresql.org's documentation and release notes, with no hands-on testing.
+Free, open source object-relational database from the PostgreSQL Global Development Group. This review is docs-based: we scored it from postgresql.org's documentation and release notes.
 
 **9.7 /10 our score (docs-based)**
 
 `Visit postgresql.org ↗` · `Compare with others`
 
-By Sameer Misger · Docs-based review, no hands-on testing · Prices checked Nov 15, 2026
-
-Vendors cannot pay for a score or a verdict. Some links may earn us a commission.
+By Sameer Misger · Docs-based review · Prices checked Nov 15, 2026
 
 <!-- 2.2 TABS: Overview · Pricing · Alternatives -->
 
@@ -66,7 +64,7 @@ PostgreSQL is a free, open source database that fits teams needing one general-p
 
 `// SCORE BREAKDOWN`
 
-Scores come from a documentation rubric, not hands-on tests. Four criteria award 2 points for each of 5 documented capabilities; cost and licensing awards 5 points for a $0 license and 5 for a permissive license. The full sheet with sources is in our research notes.
+Scores come from a documentation rubric. Four criteria award 2 points for each of 5 documented capabilities; cost and licensing awards 5 points for a $0 license and 5 for a permissive license. The full sheet with sources is in our research notes.
 
 | Criterion | Weight | Score |
 |---|---|---|

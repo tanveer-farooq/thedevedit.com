@@ -53,8 +53,6 @@ Prices checked Dec 5, 2026 on each vendor's pricing page (TOPdesk and HaloITSM o
 
 How we rank: we compare service management, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Jira Service Management is the best ServiceNow alternative for most IT teams. It covers incident, problem, change and asset work, starts free for 3 agents, and adds audit logs and data residency on Standard.

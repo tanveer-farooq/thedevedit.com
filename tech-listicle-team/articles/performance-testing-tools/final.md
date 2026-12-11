@@ -96,7 +96,7 @@ Filters: Free tier · Self-hosted option. Sort: Our ranking · Price, low to hig
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page. Gatling lists prices in euros only; the others are in USD, with OctoPerf's USD prices checked Dec 7, 2026. Gatling and Artillery offer monthly or annual billing, NBomber sells 1-year subscriptions, and usage beyond a plan's allowance bills on top for Grafana Cloud k6.
 
-**How we rank:** we compare load testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Exact ties break alphabetically. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare load testing capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs. Exact ties break alphabetically.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

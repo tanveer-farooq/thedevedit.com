@@ -83,7 +83,7 @@ Prices checked on Nov 15, 2026 from bitwarden.com. USD, annual billing, taxes no
 | Ease of setup | 10% | 7.5 |
 | **Total** | **100%** | **9.0** |
 
-How we score: each criterion is rated from Bitwarden's public pricing pages and help docs, checked on Nov 15, 2026, then weighted and rounded to one decimal. Vendors cannot pay for a score.
+How we score: each criterion is rated from Bitwarden's public pricing pages and help docs, checked on Nov 15, 2026, then weighted and rounded to one decimal.
 
 // ALTERNATIVES
 

@@ -40,7 +40,7 @@ jump_to_tool:
 
 # The 7 best RMM software for 2026
 
-These 7 RMM tools monitor, patch, script and remote into Windows, macOS and Linux endpoints, for MSPs and internal IT teams. We ranked them on one rubric from vendor docs, pricing and trust pages, with no hands-on testing.
+These 7 RMM tools monitor, patch, script and remote into Windows, macOS and Linux endpoints, for MSPs and internal IT teams. We ranked them on one rubric from vendor docs, pricing and trust pages.
 
 Zaid Bin Ashraf · 14 min read · 7 tools ranked · prices checked Dec 8, 2026
 
@@ -100,7 +100,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's pricing page, in USD. L
 
 Splashtop AEM requires at least 100 endpoints and LogMeIn Resolve at least 25. Tactical RMM's free edition runs Windows agents only; macOS and Linux agents start at its $55 tier.
 
-**How we rank:** we compare endpoint management capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare endpoint management capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

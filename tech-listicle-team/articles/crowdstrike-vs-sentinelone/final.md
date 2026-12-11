@@ -176,7 +176,7 @@ CrowdStrike's pricing FAQ says Falcon supports Windows, macOS and Linux. Sentine
 
 ## About the author
 
-**Zaid Bin Ashraf** compares developer and security tools from official documentation and pricing pages. Vendors cannot pay for a score or a verdict.
+**Zaid Bin Ashraf** compares developer and security tools from official documentation and pricing pages.
 
 See more options in our [endpoint security software list](https://thedevedit.com/endpoint-security-software/) and the [security hub](https://thedevedit.com/security/).
 

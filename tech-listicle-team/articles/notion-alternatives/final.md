@@ -56,8 +56,6 @@ Prices checked by hand on Dec 5, 2026 from vendor pricing pages, in USD per user
 
 How we rank: we compare docs and knowledge features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 ClickUp is the best Notion alternative on our rubric: its Docs add nested pages and per-doc permissions, and Enterprise covers SAML, SCIM and data residency.

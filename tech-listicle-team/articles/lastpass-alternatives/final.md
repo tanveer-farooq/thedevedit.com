@@ -92,9 +92,7 @@ On November 15, 2026 we reviewed each password manager's official pricing and pr
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, annual billing.
 
-How we score: security evidence 25% · admin and identity 25% · deployment and data control 15% · free and entry access 15% · pricing clarity 20%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: security evidence 25% · admin and identity 25% · deployment and data control 15% · free and entry access 15% · pricing clarity 20%. Editorial scores from official docs and pricing.
 
 `// THE REVIEWS`
 

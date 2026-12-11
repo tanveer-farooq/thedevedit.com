@@ -100,7 +100,7 @@ Filters: Free tier · Business plan with SSO. Sort: Our ranking · Price, low to
 
 Prices checked by hand on Dec 5, 2026 from each vendor's pricing page, in USD. Power Apps Premium is billed yearly per user; Bubble, FlutterFlow Studio, Jotform, Adalo and Thunkable show monthly and yearly rates; Bubble's workload overages and Power Apps pay-as-you-go bill on top.
 
-**How we rank:** we compare builder capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "Not listed" means we did not find it on the vendor's pages. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare builder capability, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "Not listed" means we did not find it on the vendor's pages.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

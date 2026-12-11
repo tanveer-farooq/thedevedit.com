@@ -55,8 +55,6 @@ Prices checked by hand on Dec 5, 2026 from vendor pricing pages, in USD; yearly 
 
 How we rank: we compare analytics features, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Microsoft Power BI is the best Tableau alternative on our rubric. It pairs a free account and Desktop app with a $14 Pro plan, and runs in the cloud or on premises through Power BI Report Server.

@@ -98,9 +98,7 @@ JumpCloud and Auth0 are not listed: Auth0 is an Okta product. CyberArk and AWS I
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for the entry paid plans.
 
-How we score: workforce access features 25% · deployment options 15% · free and entry access 20% · pricing clarity 20% · integrations 20%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: workforce access features 25% · deployment options 15% · free and entry access 20% · pricing clarity 20% · integrations 20%. Editorial scores from official docs and pricing.
 
 `// THE REVIEWS`
 

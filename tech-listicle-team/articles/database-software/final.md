@@ -100,7 +100,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's license and pricing pag
 
 Five of the seven engines charge no license fee for any use. CockroachDB's free license applies only to businesses under $10M in annual revenue, and SQL Server's free Express edition has size and core caps.
 
-**How we rank:** we compare data model and SQL features, reliability and recovery, extensibility, operations and upgrades, and cost and licensing from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare data model and SQL features, reliability and recovery, extensibility, operations and upgrades, and cost and licensing from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

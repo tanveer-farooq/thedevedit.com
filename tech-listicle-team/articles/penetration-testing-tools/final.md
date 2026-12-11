@@ -96,9 +96,7 @@ Filters: Self-hosted option · Business plan with SSO. Sort: Our ranking · Rati
 
 Prices checked by hand on Nov 15, 2026 from vendor pricing pages, in USD, for the entry paid editions.
 
-How we score: testing coverage 30% · automation 15% · free and entry access 20% · pricing clarity 15% · team and admin controls 20%. Editorial scores from official docs and pricing, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: testing coverage 30% · automation 15% · free and entry access 20% · pricing clarity 15% · team and admin controls 20%. Editorial scores from official docs and pricing.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

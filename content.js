@@ -697,7 +697,7 @@ export const hubModel = want => {
   return {
     cat, slug, num: pad(CATEGORIES.indexOf(cat) + 1), hub, types, ranked, upcoming, byTool, vs, alts, latest, byline,
     updated: latest.length ? latest[0].date : '',
-    faqs: [...hub.faqs, ['Can vendors pay for a ranking?', 'No. Some links earn a commission, and sponsored slots are always labelled. Neither changes a score.']],
+    faqs: [...hub.faqs, ['Can vendors pay for a ranking?', 'No. Sponsored spots are always marked with a Sponsored tag.']],
     related: hub.related.map(s => ({ ...catBySlug(s), href: `/${s}/`, total: ITEMS.filter(i => i.cat === s).length })),
     all: t => `/${t}/?category=${slug}`,
   };

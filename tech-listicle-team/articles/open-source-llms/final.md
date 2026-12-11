@@ -96,9 +96,7 @@ Filters: none (all 7 have free weights, run self-hosted and have no business pla
 
 Licenses and sizes checked by hand on Nov 15, 2026 from publisher model cards and Ollama library pages; running costs depend on your hardware.
 
-How we score: license terms 25% · capability evidence 25% · size range and hardware fit 20% · local footprint 15% · availability 15%. Editorial scores from official model cards, not hands-on tests.
-
-Vendors can't pay for a ranking. Some links earn us a commission.
+How we score: license terms 25% · capability evidence 25% · size range and hardware fit 20% · local footprint 15% · availability 15%. Editorial scores from official model cards.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

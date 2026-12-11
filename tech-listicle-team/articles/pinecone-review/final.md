@@ -81,7 +81,7 @@ Cons:
 
 **SCORE BREAKDOWN:**
 
-How we score: weighted criteria judged from official docs and pricing pages. Vendors cannot pay for a score.
+How we score: weighted criteria judged from official docs and pricing pages.
 
 | Criterion | Weight | Score |
 |---|---|---|

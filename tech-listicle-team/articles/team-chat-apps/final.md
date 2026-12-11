@@ -100,7 +100,7 @@ Prices checked by hand on Dec 8, 2026 from each vendor's pricing page, per user 
 
 Microsoft Teams Essentials is an annual subscription. Mattermost and Rocket.Chat sell paid plans through sales only.
 
-**How we rank:** we compare messaging capability, deployment and apps, free and entry access, pricing clarity, and admin and compliance from official docs and pricing, not hands-on tests. "We found no" means we did not find it in the vendor's docs. Vendors can't pay for a ranking. Some links earn us a commission.
+**How we rank:** we compare messaging capability, deployment and apps, free and entry access, pricing clarity, and admin and compliance from official docs and pricing. "We found no" means we did not find it in the vendor's docs.
 
 <!-- Empty filter state (template text): "No tools match this filter." -->
 

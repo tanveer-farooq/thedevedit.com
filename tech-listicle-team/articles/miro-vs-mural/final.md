@@ -153,7 +153,7 @@ Yes, both export to PDF and images. Miro's [export guide](https://help.miro.com/
 Yes. Miro's [Teams guide](https://help.miro.com/hc/en-us/articles/4411292563602-Add-Miro-as-a-tab-in-Microsoft-Teams) covers "Microsoft Teams meetings, channels, and calendar events" on every Miro plan. Mural's [Teams guide](https://support.mural.co/s/article/mural-app-for-microsoft-teams-user-guide) says "Add a mural directly into any channel, chat, meeting invite".
 
 **About the author**
-Sameer Misger compared Miro and Mural from their pricing pages, help centers and trust pages, with no hands-on testing; prices checked Dec 6, 2026.
+Sameer Misger compared Miro and Mural from their pricing pages, help centers and trust pages; prices checked Dec 6, 2026.
 
 `// COMPARE MORE`
 

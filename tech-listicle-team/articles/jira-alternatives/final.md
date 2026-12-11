@@ -54,8 +54,6 @@ Prices checked Dec 5, 2026 on each vendor's pricing page, per user per month for
 
 How we rank: we compare work tracking, deployment options, free and entry access, pricing clarity, and admin and compliance from official docs and pricing.
 
-Vendors can't pay for a ranking. Some links earn us a commission.
-
 `// THE SHORT ANSWER`
 
 Plane is the best Jira alternative for most software teams. It pairs cycles, burndown charts and trigger-based automations with a choice of cloud or a self-hosted AGPL-3.0 edition.
