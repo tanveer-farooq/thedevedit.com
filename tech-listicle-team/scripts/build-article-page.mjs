@@ -4,6 +4,7 @@
 // Usage: node build-article-page.mjs <final.md> <out index.html>
 import fs from 'fs';
 import path from 'path';
+import { fixLinks } from './fix-links.mjs';
 // Only Zaid Bin Ashraf and Sameer Misger write for the site (user, 2026-12-01); data in AUTHORS in /content.js.
 const { AUTHORS } = await import(new URL('../../content.js', import.meta.url).href);
 const [, , inPath, outPath] = process.argv;
@@ -147,5 +148,5 @@ class Component extends DCLogic { renderVals() { return { yes: true }; } }
 </html>
 `;
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
-fs.writeFileSync(outPath, html);
+fs.writeFileSync(outPath, fixLinks(html).page); // links rule: page-structures.md section 0
 console.log(`wrote ${outPath} ${html.length} bytes, ${faqs.length} FAQs, ~${words} words`);

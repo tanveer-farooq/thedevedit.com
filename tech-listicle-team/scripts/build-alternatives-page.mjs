@@ -9,6 +9,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { fixLinks } from './fix-links.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
@@ -247,5 +248,5 @@ const main = `<main class="one"><dc-import name="Breadcrumb" category="${cat.slu
 const html = head + refHtml.slice(a, b) + main + refHtml.slice(z);
 if (/\[(LINK PENDING|NEEDS)/.test(html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, ''))) die('a marker survived into the page');
 fs.mkdirSync(path.dirname(out), { recursive: true });
-fs.writeFileSync(out, html);
+fs.writeFileSync(out, fixLinks(html).page); // links rule: page-structures.md section 0
 console.log(`built ${out}: ${tools.length} alternatives to ${TOOL}, ${qa.length} FAQs, ${Math.round(html.length / 1024)} KB`);

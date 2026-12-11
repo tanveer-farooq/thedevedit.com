@@ -4,6 +4,7 @@
 // "compare more" box stay as they are (Tanveer's placeholder markup); only the content blocks are replaced.
 // Usage: node build-compare-page.mjs <final.md> <page index.html> [out.html]   (out defaults to the page file)
 import fs from 'fs';
+import { fixLinks } from './fix-links.mjs';
 const { LOGOS } = await import(new URL('../../content.js', import.meta.url).href);
 
 const [, , mdPath, pagePath, outArg] = process.argv;
@@ -151,5 +152,5 @@ const left = (mainHtml.match(/Coming soon|coming soon|To be decided|comparison i
 if (left.length) die(`placeholder text left: ${[...new Set(left)].join(', ')}`);
 if (/>—</.test(mainHtml)) die('an empty "—" cell is left');
 if (/\b\d{1,2}(?:\.\d)?\s*\/\s*10\b/.test(plain(mainHtml.replace(/<[^>]+>/g, ' ')))) die('a score ("x/10") appears on the page');
-fs.writeFileSync(outPath, page);
+fs.writeFileSync(outPath, fixLinks(page).page); // links rule: page-structures.md section 0
 console.log(`wrote ${outPath}: ${feats.length} features (${n.a} ${A}, ${n.t} tied, ${n.b} ${B}), ${faqs.length} FAQs, about ${words} words`);

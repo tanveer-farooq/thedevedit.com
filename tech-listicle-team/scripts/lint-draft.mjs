@@ -353,6 +353,7 @@ const NEG = /\b(no|not|nothing|none|without|never|didn't|did not|isn't|wasn't|ra
   const ns = (body.match(/\[NEEDS SOURCE[^\]]*\]/g) || []).length; if (ns) fail('sourcing', `${ns} [NEEDS SOURCE] marker(s): source the fact from a primary page or cut it`);
   // 2. Docs-based rule: no testing claims, no /how-we-test/, no "Our test" sections
   for (const s of allSent) { const p = plain(s); if (/\bour tests?\b|\bwe (tested|ran|benchmarked|measured|installed|tried|used)\b|\bhands-on\b|\bin our (testing|experience|trials?)\b|\bour team found\b/i.test(p) && !NEG.test(p)) fail('docs-based', `testing claim on a docs-based page: "${short(s)}"`); }
+  for (const s of allSent) if (/\bhands-on\b|\bhands on\b/i.test(plain(s))) fail('docs-based', `"hands-on" wording is not allowed, even negated (user 2026-12-11): "${short(s)}"`);
   if (/how-we-test/.test(body)) fail('docs-based', 'link to /how-we-test/ implies hands-on testing');
   if (/^#{2,4} .*\bour test/im.test(text)) fail('docs-based', 'an "Our test" heading: drop the section (docs-based rule)');
   // 3. Byline: only Zaid Bin Ashraf (security and IT) or Sameer Misger (everything else)

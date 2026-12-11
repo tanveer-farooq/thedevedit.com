@@ -3,6 +3,7 @@
 // is the template: head styles, logo, author box and CTA stay; content blocks, score card and head meta are replaced.
 // Usage: node build-review-page.mjs <final.md> <page index.html> [out.html]   (out defaults to the page file)
 import fs from 'fs';
+import { fixLinks } from './fix-links.mjs';
 
 const [, , mdPath, pagePath, outArg] = process.argv;
 if (!mdPath || !pagePath) { console.error('Usage: node build-review-page.mjs <final.md> <page index.html> [out.html]'); process.exit(2); }
@@ -140,5 +141,5 @@ const mainHtml = page.slice(page.indexOf('<aside'), page.indexOf('</main>'));
 const left = mainHtml.match(/Coming soon|coming soon|review in progress|Answer coming soon|Criteria coming soon/g);
 if (left) die(`placeholder text left: ${[...new Set(left)].join(', ')}`);
 if (/>—</.test(mainHtml)) die('an empty "—" cell is left');
-fs.writeFileSync(outPath, page);
+fs.writeFileSync(outPath, fixLinks(page).page); // links rule: page-structures.md section 0
 console.log(`wrote ${outPath}: score ${T}/10, ${crit.length} criteria, ${faqs.length} FAQs, about ${words} words`);

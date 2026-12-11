@@ -8,6 +8,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { fixLinks } from './fix-links.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const { AUTHORS, LOGOS, CATEGORIES } = await import(new URL('file:///' + path.join(root, 'content.js').replace(/\\/g, '/')).href);
@@ -262,5 +263,5 @@ ${tailOut}
 const outScores = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>|<script type="text\/x-dc"[\s\S]*?<\/script>|<style>[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ');
 if (/\b\d{1,2}\.\d\s*\/\s*10\b/.test(outScores)) throw new Error('a score reached the page');
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
-fs.writeFileSync(outPath, html);
+fs.writeFileSync(outPath, fixLinks(html).page); // links rule: page-structures.md section 0
 console.log('wrote', outPath, '·', tools.length, 'tools ·', faqs.length, 'FAQs ·', picks.length, 'picks');

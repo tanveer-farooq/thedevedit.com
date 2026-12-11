@@ -2,6 +2,7 @@
 // every other source link becomes a numbered citation to a Sources list under the FAQ. Visible wording never changes.
 // Usage: node cite-cards-page.mjs <page/index.html>
 import fs from 'fs';
+import { fixLinks } from './fix-links.mjs';
 const f = process.argv[2]; const h = fs.readFileSync(f, 'utf8');
 if (h.includes('id="sources"')) { console.log('already cited', f); process.exit(0); }
 const GAP = 120, VERB = /\b(lists|says|notes|states|includes|offers|shows|adds|explains|confirms|describes|warns)$/i;
@@ -40,5 +41,5 @@ main = main.slice(0, ls) + sources + main.slice(ls);
 let out = h.slice(0, s0) + main + h.slice(s1);
 out = out.replace('<a class="toc-a" href="#faq">FAQ</a>', m => m + '<a class="toc-a" href="#sources">Sources</a>');
 const se = out.lastIndexOf('</style>'); out = out.slice(0, se) + css + out.slice(se);
-fs.writeFileSync(f, out);
+fs.writeFileSync(f, fixLinks(out).page); // links rule: page-structures.md section 0
 console.log(f, 'inline', inl.length, inl.join(' | '), '| markers', (out.match(/class="cite"/g) || []).length, '| sources', cites.size);

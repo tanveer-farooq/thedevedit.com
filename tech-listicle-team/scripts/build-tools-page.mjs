@@ -5,6 +5,7 @@
 import fs from 'fs';
 import path from 'path';
 import { pathToFileURL } from 'url';
+import { fixLinks } from './fix-links.mjs';
 const [, , srcPath, headPath, outPath] = process.argv;
 const contentPath = srcPath;
 const d = (await import(pathToFileURL(srcPath).href)).default;
@@ -502,5 +503,5 @@ if (cites.size) {
   outHtml = outHtml.replace(/(<ol[^>]*>\n)((?:\s*<li id="src-\d+"[\s\S]*?<\/li>\n)+)/, (_, open, items) => open + items.split('\n').filter(Boolean)
     .map(l => [order.get(l.match(/id="src-(\d+)"/)[1]), l]).sort((a, b) => a[0] - b[0]).map(([n, l]) => l.replace(/id="src-\d+"/, `id="src-${n}"`)).join('\n') + '\n');
 }
-fs.writeFileSync(outPath, outHtml);
+fs.writeFileSync(outPath, fixLinks(outHtml).page); // links rule: page-structures.md section 0
 console.log('wrote', outPath, outHtml.length, 'bytes', CITE ? `(${inlined.size} inline links, ${cites.size} cited sources)` : '');

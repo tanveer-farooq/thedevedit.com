@@ -171,7 +171,7 @@ Never claim Googlebot access, indexing, or Search Console submission that was no
 
 ## 14. Listicle requirements
 
-- **Methodology**: a short section stating inclusion criteria, how candidates were found, how they are ordered, and what was and was not done (for example "documentation and pricing review, no hands-on testing").
+- **Methodology**: a short section stating inclusion criteria, how candidates were found, how they are ordered, and which official pages were used (for example "built from vendor pricing pages, documentation and changelogs"). Never use "hands-on" wording, even negated; links follow page-structures.md section 0, "Links and sources".
 - **Ordering**: by use case, alphabetically, or by the stated criteria. No invented rankings. Use "best" only when the methodology and evidence justify it.
 - **Count**: the title number matches the number of items.
 - **Comparison table** near the top: name, best for, starting price (as of date), key differentiator.

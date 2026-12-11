@@ -26,6 +26,17 @@ Writing rules (voice, banned words, sourcing, SEO/AEO/GEO) live in `tech-listicl
 - Alternatives: `/<tool>-alternatives/`.
 - A tool keeps the same slug everywhere: `playwright-review`, `playwright-alternatives`, `cypress-vs-playwright`.
 
+### Links and sources (user, 2026-12-11; replaces the 2026-11-18 citation rule)
+
+Applies to every page type. `scripts/fix-links.mjs` enforces it, and every build script runs it before writing a page.
+
+- **No inline links to vendor or docs pages** in the content. State the fact in plain text.
+- **No citation numbers** (`[1]`) and no numbered source list.
+- **Sources (`#sources`)**: H2 `Sources` under the FAQ with one sentence naming the kinds of official pages used, without links. Review: "We built this review from <Tool>'s official pricing pages, documentation and changelogs, checked on the date in the byline." Other pages: "We built this page from each vendor's official …".
+- **Don't link a tool just because it is mentioned.** Internal links go only where the reader would click next: Alternatives cards, one FAQ link to a related comparison or review, the "compare more" box, and card buttons. Each URL once per page, anchor text 3 words at most.
+- **Outside links that stay** (Visit buttons) carry `rel="nofollow noopener"`.
+- **No "hands-on" wording**, not even negated ("not hands-on tests", "No hands-on testing"). Say what the page is built from instead. `lint-draft.mjs` fails it.
+
 ### Registration in `content.js`
 
 Each post is one entry with:
@@ -226,11 +237,7 @@ White full-width band: text on the left, facts box on the right.
   - How do <topic> differ from <neighbouring category>?
   - <Tool A> or <Tool B>? (link to the comparison page when it is live)
 
-**Links and citations (user, 2026-11-18):**
-- **Anchor text is 3 words at most.** Never link a full sentence, a clause or a quotation.
-- **Few inline links:** each URL once per page, about 120 words or more apart. Internal links also follow the 3-word limit.
-- **Every other source is a numbered citation** (`[1]`) after the claim, numbered in reading order. One URL keeps one number, shown once per paragraph or bullet.
-- **Sources (`#sources`)**: H2 `Sources` under the FAQ, a numbered list of the cited URLs. Two columns on desktop, one on phones.
+**Links and sources:** see section 0, "Links and sources".
 
 #### 1.6 Footer blocks
 
@@ -327,7 +334,7 @@ White card with a yellow left edge. Label `VERDICT`, then one serif sentence of 
   |---|---|---|
   | Why it scores well | The documented reasons behind the score, with a quote from the vendor | 1 to 2 sentences, 45 words at most |
   | Who it's for | The team or user type it suits | 1 sentence, 25 words at most |
-  | Standout features | One documented feature per bullet, with a source link | 4 to 5 bullets, 15 words at most each |
+  | Standout features | One documented feature per bullet, no link | 4 to 5 bullets, 15 words at most each |
   | Integrations | Names from the vendor's integration docs; allowed vendors only | 1 line, 4 to 8 names |
 
 - Add a topic row only when the category needs it (`Price transparency` on `/microsoft-sentinel-review/`), never more than 2.
@@ -606,7 +613,8 @@ One white card, 3 parts:
 - [ ] Review scores use the category's standard criteria and weights
 - [ ] The page follows its reference page (section 1, 2, 3 or 4), including the layout markup, and has no trust line
 - [ ] Sponsored blocks are labelled and sit outside rankings and verdicts
-- [ ] Cross-links: list ↔ review ↔ comparison ↔ alternatives for every tool that has those pages
+- [ ] Cross-links: list ↔ review ↔ comparison ↔ alternatives for every tool that has those pages, placed only where section 0 "Links and sources" allows
+- [ ] No inline vendor links, no citation numbers, one Sources sentence, outside links nofollow, no "hands-on" wording (section 0)
 - [ ] FAQ questions are not already answered in the body
 - [ ] No chunky paragraphs: every paragraph is at most 2 sentences and 45 words (section 0)
 - [ ] Every review uses the 1.4 fields in order and stays within each field's limit (bullets for features, pros and cons)
