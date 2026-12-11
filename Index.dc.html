@@ -43,7 +43,10 @@
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px">
         <sc-for list="{{ items }}" as="it" hint-placeholder-count="9">
           <a href="{{ it.href }}" style="background:#fff;border:1px solid #D3D2CD;padding:20px;display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:start;color:#121212;text-decoration:none;transition:border-color .2s" style-hover="border-color:#121212">
+            <sc-if value="{{ it.hasLg }}" hint-placeholder-val="{{ false }}"><span style="width:48px;height:48px;border:1px solid #D3D2CD;background:#fff;display:grid;place-items:center"><img src="{{ it.lgSrc }}" alt="" width="30" height="30" style="display:block"></span></sc-if>
+            <sc-if value="{{ it.noLg }}" hint-placeholder-val="{{ true }}">
             <span style="width:48px;height:48px;border:1px solid #D3D2CD;background:#F5F4F0;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:500">{{ it.logo }}</span>
+            </sc-if>
             <span style="display:flex;flex-direction:column;gap:4px;min-width:0">
               <span style="font-size:17px;font-weight:600">{{ it.title }}</span>
               <span style="font-size:14px;line-height:20px;color:#4D4D4D">{{ it.summary }}</span>
@@ -92,6 +95,7 @@ class Component extends DCLogic {
     const cat = this.state.cat;
     const name = s => d ? d.catBySlug(s).name : '';
     const items = ofType.filter(i => !cat || d.inCat(i, cat)).map(i => ({ ...i, catName: name(i.cat).toUpperCase(), rated: !!i.rating, unrated: !i.rating }));
+    items.forEach(i => { i.lgSrc = (d.LOGOS && d.LOGOS[i.tool]) || ''; i.hasLg = !!i.lgSrc; i.noLg = !i.lgSrc; }); // real logo when content.js has one
     const cats = d ? d.CATEGORIES : [];
     const f = (slug, label, n) => { const on = (cat || null) === slug; return { label, n, on, bar: on ? '#121212' : 'transparent', fw: on ? 600 : 500, color: on ? '#121212' : '#4D4D4D', onClick: () => this.setCat(slug) }; };
     return {
