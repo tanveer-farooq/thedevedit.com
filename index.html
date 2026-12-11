@@ -286,6 +286,7 @@ class Component extends DCLogic {
     const d = this.state.d;
     if (!d) return { desks: [], vs: [], reviews: [], grain: GRAIN, desks8: [], deskSel: [], deskTotal: '', ...VOICE_VALS };
     const I = d.ITEMS, name = s => d.catBySlug(s).name;
+    Object.assign(TOOL_LOGOS, d.LOGOS, { ...TOOL_LOGOS }); // use the full logo map from content.js
     const t = i => i.type === 'reviews' ? `${i.title} review` : i.title;
     const topReviews = REVIEW_PICKS.map(n => I.find(i => i.type === 'reviews' && i.tool === n)).filter(Boolean);
     const sel = this.state.desk;
