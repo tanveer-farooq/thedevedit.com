@@ -198,7 +198,7 @@ class Component extends DCLogic {
     return {
       num: m.num, caps: m.cat.name.toUpperCase(), updated: m.updated.toUpperCase(), catName: m.cat.name, catDesc: m.cat.desc,
       metrics: [
-        { k: 'TOOLS SCORED', v: m.ranked.length, note: 'hands-on reviews', color: WHITE },
+        { k: 'TOOLS SCORED', v: m.ranked.length, note: 'sourced reviews', color: WHITE },
         { k: 'TOP SCORE', v: top ? top.rating : '–', note: top ? top.tool : '', color: YEL },
         { k: 'MEDIAN SCORE', v: median ? median.toFixed(1) : '–', note: 'across reviewed tools', color: WHITE },
         { k: 'RANKINGS', v: m.types.length, note: `${m.vs.length} head to heads`, color: WHITE },

@@ -44,7 +44,7 @@
         <div style="display:flex;flex-direction:column;gap:2px">
           <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em;color:#666;margin-bottom:10px">ON THIS PAGE</span>
           <a href="#summary" style="font-size:14px;line-height:20px;padding:6px 0 6px 12px;border-left:2px solid #121212;color:#121212;font-weight:500;text-decoration:none">The short answer</a>
-          <a href="#how-we-tested" style="font-size:14px;line-height:20px;padding:6px 0 6px 12px;border-left:2px solid #D3D2CD;color:#4D4D4D;text-decoration:none" style-hover="color:#121212">How we tested</a>
+          <a href="#how-we-researched" style="font-size:14px;line-height:20px;padding:6px 0 6px 12px;border-left:2px solid #D3D2CD;color:#4D4D4D;text-decoration:none" style-hover="color:#121212">How we researched</a>
           <a href="#compare" style="font-size:14px;line-height:20px;padding:6px 0 6px 12px;border-left:2px solid #D3D2CD;color:#4D4D4D;text-decoration:none" style-hover="color:#121212">Comparison table</a>
           <a href="#reviews" style="font-size:14px;line-height:20px;padding:6px 0 6px 12px;border-left:2px solid #D3D2CD;color:#4D4D4D;text-decoration:none" style-hover="color:#121212">The 10 tools, reviewed</a>
           <a href="#choose" style="font-size:14px;line-height:20px;padding:6px 0 6px 12px;border-left:2px solid #D3D2CD;color:#4D4D4D;text-decoration:none" style-hover="color:#121212">How to choose</a>
@@ -78,7 +78,7 @@
           <img src="/authors/photos/sameer-misger.jpg" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:50%;object-fit:cover;flex-shrink:0">
           <div style="display:flex;flex-direction:column;gap:2px;font-size:14px;line-height:20px">
             <span><a href="/authors/sameer-misger/" style="font-weight:600;color:#121212;text-decoration:none">Sameer Misger</a></span>
-            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#666">14 min read · 10 tools tested · 30 test runs</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#666">14 min read · 10 tools compared</span>
           </div>
         </div>
         <div style="display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:1px solid #D3D2CD;background:#fff;font-size:13px;line-height:20px;color:#4D4D4D">
@@ -112,9 +112,9 @@
         </div>
       </section>
 
-      <section id="how-we-tested" style="display:flex;flex-direction:column;gap:18px">
-        <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;color:#7f806f">// HOW WE TESTED</span>
-        <h2 style="margin:0;font-size:36px;line-height:1.1;font-weight:500;letter-spacing:-.03em">One suite, ten tools, <span style="color:#7f806f">no shortcuts.</span></h2>
+      <section id="how-we-researched" style="display:flex;flex-direction:column;gap:18px">
+        <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;color:#7f806f">// HOW WE RESEARCHED</span>
+        <h2 style="margin:0;font-size:36px;line-height:1.1;font-weight:500;letter-spacing:-.03em">One method, ten tools, <span style="color:#7f806f">no shortcuts.</span></h2>
         <div style="border-radius:12px;overflow:hidden;background:#141312">
           <div style="background:#242320;padding:10px 14px;display:flex;align-items:center;gap:8px">
             <span style="width:10px;height:10px;border-radius:50%;background:#4a4844"></span>
@@ -275,7 +275,7 @@
       <section style="display:flex;flex-direction:column;gap:18px">
         <div style="display:flex;flex-direction:column;gap:10px">
           <span style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;color:#7f806f">// ALSO CONSIDERED</span>
-          <h2 style="margin:0;font-size:28px;line-height:1.15;font-weight:500;letter-spacing:-.02em">Tested, but not in the top 10</h2>
+          <h2 style="margin:0;font-size:28px;line-height:1.15;font-weight:500;letter-spacing:-.02em">Reviewed, but not in the top 10</h2>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));border-top:1px solid #D3D2CD;border-left:1px solid #D3D2CD;background:#fff">
           <sc-for list="{{ alsoConsidered }}" as="a" hint-placeholder-count="8">
@@ -421,7 +421,7 @@
 <script type="text/x-dc" data-dc-script data-props="{&quot;layout&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;sidebar&quot;,&quot;editorial&quot;],&quot;default&quot;:&quot;sidebar&quot;,&quot;tsType&quot;:&quot;'sidebar' | 'editorial'&quot;,&quot;section&quot;:&quot;Layout&quot;}}">
 const TOOLS = [
   { id:'playwright', name:'Playwright', initial:'Pw', bestFor:'Best overall', bestForShort:'Code-first teams', score:9.4, price:'Free (open source)', priceSort:0, freeTier:true, oss:true, deployment:'Self-hosted', langs:'TypeScript, JavaScript, Python, Java, .NET',
-    summary:'The fastest, most stable framework we tested. Auto-waiting removed every flaky step in our suite without a single manual wait.',
+    summary:'Fast and stable, with built-in auto-waiting, per its official docs.',
     whoFor:'Engineering teams who want tests in the same repo and language as the app.', standout:'Trace viewer: every failed run opens as a step-by-step replay with DOM, network and console.', pricingDetail:'Free and open source. You pay for CI minutes or a cloud grid if you need one.', limits:'No real mobile devices. Needs engineers to write and maintain tests.',
     pass:'50/50', median:'38s', flaky:0, authoring:'2h 40m' },
   { id:'cypress', name:'Cypress', initial:'Cy', bestFor:'Best for front-end devs', bestForShort:'Front-end developers', score:8.7, price:'Free · Cloud from $67/mo', priceSort:0.5, freeTier:true, oss:true, deployment:'Self-hosted + cloud', langs:'JavaScript, TypeScript',
@@ -430,7 +430,7 @@ const TOOLS = [
     pass:'50/50', median:'1m 04s', flaky:1, authoring:'2h 55m' },
   { id:'selenium', name:'Selenium', initial:'Se', bestFor:'Best for language choice', bestForShort:'Widest language support', score:8.2, price:'Free (open source)', priceSort:0, freeTier:true, oss:true, deployment:'Self-hosted', langs:'Java, Python, C#, JavaScript, Ruby, Kotlin',
     summary:'Still the standard for teams on Java or C#, with the largest ecosystem of grids, plugins and hiring pool.',
-    whoFor:'Enterprises with existing Java or C# suites and their own grid.', standout:'W3C WebDriver standard, so it runs on every major cloud grid unchanged.', pricingDetail:'Free and open source. Grid hosting is on you.', limits:'Most verbose setup we tested. Needed explicit waits to stay stable.',
+    whoFor:'Enterprises with existing Java or C# suites and their own grid.', standout:'W3C WebDriver standard, so it runs on every major cloud grid unchanged.', pricingDetail:'Free and open source. Grid hosting is on you.', limits:'Verbose setup. Needs explicit waits for stable runs, per its docs.',
     pass:'49/50', median:'1m 21s', flaky:2, authoring:'4h 10m' },
   { id:'katalon', name:'Katalon', initial:'Ka', bestFor:'Best low-code', bestForShort:'Mixed-skill QA teams', score:8.0, price:'Free · paid from $84/mo', priceSort:84, freeTier:true, oss:false, deployment:'Desktop + cloud', langs:'Low-code, Groovy, Java',
     summary:'Record, edit and run without code, then drop into Groovy when you need to. The easiest on-ramp for manual testers.',
