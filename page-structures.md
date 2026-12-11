@@ -13,6 +13,8 @@ These four pages, as Tanveer pushed them (2026-11-18 to 2026-12-01), are the fin
 
 Writing rules (voice, banned words, sourcing, SEO/AEO/GEO) live in `tech-listicle-team/content.md`. This file only covers what goes on the page and in what order.
 
+Keywords live in [`tech-listicle-team/keywords.md`](tech-listicle-team/keywords.md), the keyword memory. It has every live page with its URL, primary and secondary keywords, fan-out queries and latest `/devedit-article-score` result. Add a page there when it goes live (`node tech-listicle-team/scripts/build-keywords.mjs`).
+
 ---
 
 ## 0. Rules for every post type
