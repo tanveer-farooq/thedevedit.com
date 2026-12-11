@@ -22,12 +22,16 @@
     <dc-import name="Breadcrumb" category="" title="About us" hint-size="100%,18px"></dc-import>
     <span class="in-kick">// ABOUT</span>
     <h1>About <span style="color:#6b6c5d">TheDevEdit</span></h1>
-    <p class="in-dek">TheDevEdit compares the software that engineering, security and IT teams buy. This page covers who we are, how we score tools and how we make money.</p>
+    <p class="in-dek">TheDevEdit compares the software that engineering, security and IT teams buy. This page covers why we exist, what we publish and who writes here.</p>
     <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
   </header>
   <div class="in-w in-lay">
-    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#what">What we publish</a><a href="#score">How we score tools</a><a href="#who">Who writes here</a><a href="#money">How we make money</a><a href="#where">Where we are</a><a href="#fix">Corrections</a></nav>
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#why">Why we exist</a><a href="#what">What we publish</a><a href="#score">How we score tools</a><a href="#who">Who writes here</a><a href="#fix">Corrections</a></nav>
     <main class="in-card">
+<section id="why"><h2>Why we exist</h2>
+<p><strong>Tech moves fast. You don't have to chase it.</strong></p>
+<p>Staying current in tech means following dozens of sites, newsletters and feeds, and still missing what matters. TheDevEdit brings honest reviews, clear comparisons and the latest tech news into one place.</p>
+<p>Every fact is sourced, so you can check it yourself. Pages are updated as tech changes, so you can choose with confidence and stay up to date.</p></section>
 <section id="what"><h2>What we publish</h2>
 <p>We cover eight categories: <a href="/ai/">AI &amp; LLMs</a>, <a href="/dev-tools/">developer tools</a>, <a href="/testing/">testing &amp; QA</a>, <a href="/devops/">DevOps &amp; observability</a>, <a href="/data/">data &amp; databases</a>, <a href="/security/">security</a>, <a href="/it-management/">IT management</a> and <a href="/productivity/">productivity &amp; collaboration</a>.</p>
 <p>We publish four kinds of page:</p>
@@ -35,12 +39,8 @@
 <section id="score"><h2>How we score tools</h2>
 <p>We score tools against written criteria, and every tool on a list gets the same ones. Where scores come from official documentation and pricing pages, the page says so. Our <a href="/editorial-policy/">editorial policy</a> has the details.</p></section>
 <section id="who"><h2>Who writes here</h2>
-<sc-for list="{{ authors }}" as="a" hint-placeholder-count="2"><p><a href="{{ a.href }}">{{ a.name }}</a>. {{ a.card }}</p></sc-for>
-<p>Our <a href="/authors/">authors</a>, Zaid Bin Ashraf and Sameer Misger, research tools from vendor documentation, pricing pages and changelogs.</p></section>
-<section id="money"><h2>How we make money</h2>
-<p> We offer sponsored slots, which are always labelled and sit outside the rankings. They never change a rank, a score or a review. Read the <a href="/how-we-test/#vendor-policy">vendor relationship policy</a>.</p></section>
-<section id="where"><h2>Where we are</h2>
-<p>TheDevEdit is based in {{ s.address }}.</p></section>
+<p>Our writers are practitioners with years of experience in their fields, from software engineering and testing to security, data and IT. They research every page from primary sources: official documentation, pricing pages and changelogs.</p>
+<p>Meet them on our <a href="/authors/">authors page</a>.</p></section>
 <section id="fix"><h2>Corrections</h2>
 <p>If a price, feature or claim is wrong, email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address and a source. We check it, and if you are right we fix the page. Vendors can send corrections too, with evidence.</p></section>
     </main>
