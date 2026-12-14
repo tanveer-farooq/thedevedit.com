@@ -1,8 +1,9 @@
 // Site-wide links rule (page-structures.md section 0, user 2026-12-11). Edits pages in place, so other edits stay.
 // - Inside <main>: outside links in the content become plain text, citation numbers (<sup class="cite">) are removed.
 //   Buttons (class "btn…") stay as links.
-// - One Sources line names the kinds of official pages used, with no links. Replaces a numbered Sources list,
-//   or is added under the FAQ when the page has none.
+// - One Sources line names the kinds of official pages used. Replaces a numbered Sources list,
+//   or is added under the FAQ when the page has none. A review's `<ul class="src-list">` of nofollow
+//   source links under that line is kept (user, 2026-12-14).
 // - Every outside link left on the page gets rel="nofollow noopener".
 // - "hands-on" wording is removed.
 // Usage: node fix-links.mjs <page/index.html>... [--dry]
@@ -43,7 +44,8 @@ export function fixLinks(page) {
     const TOOL = (page.match(/<span class="kick">Our score<\/span><b>([^<]+)<\/b>/) || [])[1];
     const who = isReview && TOOL ? `this review from ${esc(TOOL)}&#39;s` : 'this page from each vendor&#39;s';
     const line = `<p class="rt">We built ${who} official ${list}, checked on the date in the byline.</p>`;
-    if (src && !urls.size) { /* already one line: keep */ }
+    if (src && /class="src-list"/.test(src[0])) { /* review Sources link list (user 2026-12-14): keep */ }
+    else if (src && !urls.size) { /* already one line: keep */ }
     else if (src) {
       const h2 = (src[2].match(/<h2[^>]*>[\s\S]*?<\/h2>/) || ['<h2>Sources</h2>'])[0];
       main = main.replace(srcRe, (_, o, _b, c) => `${o}${h2}${line}${c}`);

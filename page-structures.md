@@ -34,7 +34,9 @@ Applies to every page type. `scripts/fix-links.mjs` enforces it, and every build
 
 - **No inline links to vendor or docs pages** in the content. State the fact in plain text.
 - **No citation numbers** (`[1]`) and no numbered source list.
-- **Sources (`#sources`)**: H2 `Sources` under the FAQ with one sentence naming the kinds of official pages used, without links. Review: "We built this review from <Tool>'s official pricing pages, documentation and changelogs, checked on the date in the byline." Other pages: "We built this page from each vendor's official …".
+- **Sources (`#sources`)**: H2 `Sources` under the FAQ with one sentence naming the kinds of official pages used, without links in the sentence (reviews add a link list under it, see below). Review: "We built this review from <Tool>'s official pricing pages, documentation and changelogs, checked on the date in the byline." Other pages: "We built this page from each vendor's official …".
+- **Review pages (user, 2026-12-14):** under that Sources sentence, add `<ul class="src-list">` with one `<li>` per official page used (pricing, docs, trust or security, changelog), each `<a href="…" rel="nofollow noopener">` with a short label. Name the check date (YYYY-MM-DD) in the sentence. Still no inline vendor links and no citation numbers in the content. `fix-links.mjs` keeps this list.
+- **Disclosure (reviews, user 2026-12-14):** one line under the byline: "No sponsored placements or affiliate links on this page." Never add ranking, commission or hands-on wording.
 - **Don't link a tool just because it is mentioned.** Internal links go only where the reader would click next: Alternatives cards, one FAQ link to a related comparison or review, the "compare more" box, and card buttons. Each URL once per page, anchor text 3 words at most.
 - **Outside links that stay** (Visit buttons) carry `rel="nofollow noopener"`.
 - **No "hands-on" wording**, not even negated ("not hands-on tests", "No hands-on testing"). Say what the page is built from instead. `lint-draft.mjs` fails it.
