@@ -610,6 +610,7 @@ One white card, 3 parts:
 - [ ] The number in the H1 matches the number of items
 - [ ] Every price has a "checked <date>" or "as of <month year>" note
 - [ ] The meta description is filled in and the canonical is the page's own URL
+- [ ] Social tags are in place: run `node tech-listicle-team/scripts/add-social-meta.mjs <slug>/index.html` after every build (Open Graph + Twitter, from the title, meta description, canonical and first /images/ picture)
 - [ ] Every test claim (steps, timings, flaky counts) comes from a real run. Never invent test results.
 - [ ] Scores appear only on review pages, and match the tool's rating in `content.js`. Tools, comparison and alternatives pages carry no score in body, meta or JSON-LD.
 - [ ] Review scores use the category's standard criteria and weights

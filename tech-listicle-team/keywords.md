@@ -7,7 +7,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - **Refresh** with `node tech-listicle-team/scripts/build-keywords.mjs` after new pages go live. It keeps everything already here and only fills gaps.
 - Edit any field by hand; hand edits are kept. Fan-out queries are separated by ` ; `.
 
-154 live pages, 1 scored. Built 2026-12-11.
+154 live pages, 47 scored. Built 2026-12-11.
 
 | Page | Primary keyword | Last score |
 |---|---|---|
@@ -22,12 +22,12 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 | [/ai-coding-assistants/](#ai-coding-assistants) | ai coding assistants | 59/100 (Needs work) |
 | [/open-source-llms/](#open-source-llms) | open source llms | not scored yet |
 | [/ai-productivity-tools/](#ai-productivity-tools) | ai productivity tools | not scored yet |
-| [/claude-code-review/](#claude-code-review) | claude code review | not scored yet |
-| [/github-copilot-review/](#github-copilot-review) | github copilot review | not scored yet |
-| [/cursor-review/](#cursor-review) | cursor review | not scored yet |
-| [/pinecone-review/](#pinecone-review) | pinecone review | not scored yet |
-| [/langchain-review/](#langchain-review) | langchain review | not scored yet |
-| [/ollama-review/](#ollama-review) | ollama review | not scored yet |
+| [/claude-code-review/](#claude-code-review) | claude code review | 79/100 (Good) |
+| [/github-copilot-review/](#github-copilot-review) | github copilot review | 59/100 (Needs work) |
+| [/cursor-review/](#cursor-review) | cursor review | 76/100 (Good) |
+| [/pinecone-review/](#pinecone-review) | pinecone review | 59/100 (Needs work) |
+| [/langchain-review/](#langchain-review) | langchain review | 78/100 (Good) |
+| [/ollama-review/](#ollama-review) | ollama review | 77/100 (Good) |
 | [/langchain-alternatives/](#langchain-alternatives) | langchain alternatives | not scored yet |
 | [/github-copilot-alternatives/](#github-copilot-alternatives) | github copilot alternatives | not scored yet |
 | [/pinecone-alternatives/](#pinecone-alternatives) | pinecone alternatives | not scored yet |
@@ -59,47 +59,47 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 | [/mobile-security-software/](#mobile-security-software) | mobile security software | not scored yet |
 | [/computer-security-software/](#computer-security-software) | computer security software | not scored yet |
 | [/cyber-security-tools/](#cyber-security-tools) | cyber security tools | not scored yet |
-| [/crowdstrike-falcon-review/](#crowdstrike-falcon-review) | crowdstrike falcon review | not scored yet |
-| [/bitwarden-review/](#bitwarden-review) | bitwarden review | not scored yet |
-| [/nessus-review/](#nessus-review) | tenable nessus review | not scored yet |
-| [/microsoft-sentinel-review/](#microsoft-sentinel-review) | microsoft sentinel review | not scored yet |
-| [/vs-code-review/](#vs-code-review) | vs code review | not scored yet |
-| [/postgresql-review/](#postgresql-review) | postgresql review | not scored yet |
-| [/jamf-review/](#jamf-review) | jamf review | not scored yet |
-| [/playwright-review/](#playwright-review) | playwright review | not scored yet |
+| [/crowdstrike-falcon-review/](#crowdstrike-falcon-review) | crowdstrike falcon review | 83/100 (Good) |
+| [/bitwarden-review/](#bitwarden-review) | bitwarden review | 78/100 (Good) |
+| [/nessus-review/](#nessus-review) | tenable nessus review | 83/100 (Good) |
+| [/microsoft-sentinel-review/](#microsoft-sentinel-review) | microsoft sentinel review | 89/100 (Strong) |
+| [/vs-code-review/](#vs-code-review) | vs code review | 76/100 (Good) |
+| [/postgresql-review/](#postgresql-review) | postgresql review | 84/100 (Good) |
+| [/jamf-review/](#jamf-review) | jamf review | 59/100 (Needs work) |
+| [/playwright-review/](#playwright-review) | playwright review | 83/100 (Good) |
 | [/automation-testing-tools/](#automation-testing-tools) | automation testing tools | not scored yet |
-| [/android-studio-review/](#android-studio-review) | android studio review | not scored yet |
-| [/warp-review/](#warp-review) | warp review | not scored yet |
-| [/docker-review/](#docker-review) | docker review | not scored yet |
-| [/podman-review/](#podman-review) | podman review | not scored yet |
-| [/github-review/](#github-review) | GitHub review | not scored yet |
-| [/cypress-review/](#cypress-review) | cypress review | not scored yet |
-| [/selenium-review/](#selenium-review) | selenium review | not scored yet |
-| [/postman-review/](#postman-review) | postman review | not scored yet |
-| [/grafana-k6-review/](#grafana-k6-review) | grafana k6 review | not scored yet |
-| [/katalon-review/](#katalon-review) | katalon review | not scored yet |
-| [/datadog-review/](#datadog-review) | datadog review | not scored yet |
-| [/grafana-review/](#grafana-review) | grafana review | not scored yet |
-| [/pagerduty-review/](#pagerduty-review) | pagerduty review | not scored yet |
-| [/new-relic-review/](#new-relic-review) | new relic review | not scored yet |
-| [/github-actions-review/](#github-actions-review) | GitHub Actions review | not scored yet |
-| [/sentry-review/](#sentry-review) | sentry review | not scored yet |
-| [/fivetran-review/](#fivetran-review) | fivetran review | not scored yet |
-| [/dbt-review/](#dbt-review) | dbt review | not scored yet |
-| [/airbyte-review/](#airbyte-review) | airbyte review | not scored yet |
-| [/snowflake-review/](#snowflake-review) | snowflake review | not scored yet |
-| [/tableau-review/](#tableau-review) | tableau review | not scored yet |
-| [/teamviewer-review/](#teamviewer-review) | teamviewer review | not scored yet |
-| [/anydesk-review/](#anydesk-review) | anydesk review | not scored yet |
-| [/ninjaone-review/](#ninjaone-review) | ninjaone review | not scored yet |
-| [/vmware-workstation-review/](#vmware-workstation-review) | vmware workstation review | not scored yet |
-| [/freshservice-review/](#freshservice-review) | freshservice review | not scored yet |
-| [/notion-review/](#notion-review) | notion review | not scored yet |
-| [/linear-review/](#linear-review) | linear review | not scored yet |
-| [/jira-review/](#jira-review) | jira review | not scored yet |
-| [/slack-review/](#slack-review) | slack review | not scored yet |
-| [/confluence-review/](#confluence-review) | confluence review | not scored yet |
-| [/miro-review/](#miro-review) | miro review | not scored yet |
+| [/android-studio-review/](#android-studio-review) | android studio review | 84/100 (Good) |
+| [/warp-review/](#warp-review) | warp review | 80/100 (Good) |
+| [/docker-review/](#docker-review) | docker review | 82/100 (Good) |
+| [/podman-review/](#podman-review) | podman review | 80/100 (Good) |
+| [/github-review/](#github-review) | GitHub review | 80/100 (Good) |
+| [/cypress-review/](#cypress-review) | cypress review | 82/100 (Good) |
+| [/selenium-review/](#selenium-review) | selenium review | 82/100 (Good) |
+| [/postman-review/](#postman-review) | postman review | 77/100 (Good) |
+| [/grafana-k6-review/](#grafana-k6-review) | grafana k6 review | 81/100 (Good) |
+| [/katalon-review/](#katalon-review) | katalon review | 80/100 (Good) |
+| [/datadog-review/](#datadog-review) | datadog review | 80/100 (Good) |
+| [/grafana-review/](#grafana-review) | grafana review | 82/100 (Good) |
+| [/pagerduty-review/](#pagerduty-review) | pagerduty review | 83/100 (Good) |
+| [/new-relic-review/](#new-relic-review) | new relic review | 59/100 (Needs work) |
+| [/github-actions-review/](#github-actions-review) | GitHub Actions review | 83/100 (Good) |
+| [/sentry-review/](#sentry-review) | sentry review | 86/100 (Strong) |
+| [/fivetran-review/](#fivetran-review) | fivetran review | 80/100 (Good) |
+| [/dbt-review/](#dbt-review) | dbt review | 84/100 (Good) |
+| [/airbyte-review/](#airbyte-review) | airbyte review | 80/100 (Good) |
+| [/snowflake-review/](#snowflake-review) | snowflake review | 85/100 (Strong) |
+| [/tableau-review/](#tableau-review) | tableau review | 78/100 (Good) |
+| [/teamviewer-review/](#teamviewer-review) | teamviewer review | 73/100 (Good) |
+| [/anydesk-review/](#anydesk-review) | anydesk review | 79/100 (Good) |
+| [/ninjaone-review/](#ninjaone-review) | ninjaone review | 84/100 (Good) |
+| [/vmware-workstation-review/](#vmware-workstation-review) | vmware workstation review | 83/100 (Good) |
+| [/freshservice-review/](#freshservice-review) | freshservice review | 82/100 (Good) |
+| [/notion-review/](#notion-review) | notion review | 82/100 (Good) |
+| [/linear-review/](#linear-review) | linear review | 83/100 (Good) |
+| [/jira-review/](#jira-review) | jira review | 86/100 (Strong) |
+| [/slack-review/](#slack-review) | slack review | 79/100 (Good) |
+| [/confluence-review/](#confluence-review) | confluence review | 86/100 (Strong) |
+| [/miro-review/](#miro-review) | miro review | 82/100 (Good) |
 | [/crowdstrike-vs-sentinelone/](#crowdstrike-vs-sentinelone) | crowdstrike falcon vs sentinelone | not scored yet |
 | [/microsoft-sentinel-vs-splunk/](#microsoft-sentinel-vs-splunk) | microsoft sentinel vs splunk | not scored yet |
 | [/microsoft-entra-id-vs-okta/](#microsoft-entra-id-vs-okta) | microsoft entra id vs okta | not scored yet |
@@ -258,49 +258,49 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 
 - Page: [claude-code-review/index.html](../claude-code-review/index.html) · https://thedevedit.com/claude-code-review/
 - Primary: claude code review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: claude code pricing ; claude code vs cursor ; claude code review github ; claude code enterprise ; is claude code free
+- Fan-out: how much does claude code cost ; is claude code free ; which claude plan for teams and enterprise ; does claude code support sso and compliance ; what does claude code integrate with ; where can i run claude code ; claude code alternatives ; claude code vs cursor vs github copilot ; how does claude code review work on pull requests ; claude code usage limits per plan ; claude code data privacy and retention ; how to install claude code
+- Last score: 79/100 (Good) · 2026-12-11 · [score-1](scores/claude-code-review/score-1.md)
 
 ### /github-copilot-review/
 
 - Page: [github-copilot-review/index.html](../github-copilot-review/index.html) · https://thedevedit.com/github-copilot-review/
 - Primary: github copilot review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: copilot pricing ; github copilot plans ; copilot business price ; copilot vs cursor ; copilot free plan limits
+- Fan-out: is github copilot free ; how much is github copilot pro ; github copilot business and enterprise price ; which editors does github copilot support ; does github copilot support sso ; which models does github copilot include ; github copilot agent mode ; does github copilot do code review ; github copilot vs cursor ; github copilot ip indemnity and data privacy ; is github copilot worth it ; github copilot usage limits and ai credits
+- Last score: 59/100 (Needs work) · 2026-12-11 · [score-1](scores/github-copilot-review/score-1.md)
 
 ### /cursor-review/
 
 - Page: [cursor-review/index.html](../cursor-review/index.html) · https://thedevedit.com/cursor-review/
 - Primary: cursor review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: Grok Build review ; Cursor pricing ; Cursor vs GitHub Copilot ; Cursor Bugbot ; Cursor SSO
+- Fan-out: How much does Cursor cost? ; Is Cursor free? ; Does Cursor support SSO? ; Which models can Cursor use? ; Does Cursor train on my code? ; How do Cursor usage limits work? ; Is Cursor worth it? ; Cursor vs GitHub Copilot ; Cursor alternatives ; How much does Bugbot cost? ; Is Cursor SOC 2 certified? ; Is Cursor now Grok Build?
+- Last score: 76/100 (Good) · 2026-12-11 · [score-1](scores/cursor-review/score-1.md)
 
 ### /pinecone-review/
 
 - Page: [pinecone-review/index.html](../pinecone-review/index.html) · https://thedevedit.com/pinecone-review/
 - Primary: pinecone review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: pinecone pricing ; pinecone free tier ; pinecone vs weaviate ; pinecone self-hosted ; pinecone hybrid search
+- Fan-out: is pinecone free ; how much does pinecone cost for production ; pinecone free tier limits ; does pinecone support hybrid search ; can i self-host pinecone ; does pinecone have sso and rbac ; is pinecone soc 2 or hipaa compliant ; pinecone pros and cons ; pinecone vs weaviate vs qdrant ; does pinecone work with langchain ; how expensive is pinecone at scale ; pinecone performance and latency
+- Last score: 59/100 (Needs work) · 2026-12-11 · [score-1](scores/pinecone-review/score-1.md)
 
 ### /langchain-review/
 
 - Page: [langchain-review/index.html](../langchain-review/index.html) · https://thedevedit.com/langchain-review/
 - Primary: langchain review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: langchain pricing ; langsmith pricing ; langgraph vs langchain ; langchain alternatives ; langsmith self-hosted
+- Fan-out: is langchain free ; how much does langsmith cost ; langchain vs langgraph vs langsmith ; can i self-host langsmith ; does langsmith support sso and soc 2 ; langchain integrations and model providers ; best langchain alternatives ; is langchain hard to learn ; langchain vs crewai ; is langchain stable for production ; langchain performance overhead
+- Last score: 78/100 (Good) · 2026-12-11 · [score-1](scores/langchain-review/score-1.md)
 
 ### /ollama-review/
 
 - Page: [ollama-review/index.html](../ollama-review/index.html) · https://thedevedit.com/ollama-review/
 - Primary: ollama review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: ollama pricing ; ollama cloud ; ollama alternatives ; is ollama free
+- Fan-out: is ollama free ; how much do ollama cloud plans cost ; ollama hardware requirements ; does ollama support gpu ; which operating systems does ollama support ; is the ollama api openai compatible ; does ollama train on prompts ; does ollama need an account ; which models can ollama run ; ollama for teams sso ; ollama alternatives ; ollama vs lm studio
+- Last score: 77/100 (Good) · 2026-12-11 · [score-1](scores/ollama-review/score-1.md)
 
 ### /langchain-alternatives/
 
@@ -554,65 +554,65 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 
 - Page: [crowdstrike-falcon-review/index.html](../crowdstrike-falcon-review/index.html) · https://thedevedit.com/crowdstrike-falcon-review/
 - Primary: crowdstrike falcon review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: crowdstrike falcon pricing ; crowdstrike falcon go ; crowdstrike falcon enterprise ; falcon complete mdr
+- Fan-out: how much does crowdstrike falcon cost ; is there a free version of crowdstrike falcon ; which falcon bundle includes edr ; can i pay for crowdstrike falcon monthly ; what is falcon complete ; what operating systems does crowdstrike falcon support ; does crowdstrike falcon support sso ; how is crowdstrike falcon deployed ; is crowdstrike falcon good for small business ; crowdstrike falcon alternatives ; crowdstrike falcon vs microsoft defender for business ; is crowdstrike falcon fedramp or soc 2 compliant
+- Last score: 83/100 (Good) · 2026-12-11 · [score-1](scores/crowdstrike-falcon-review/score-1.md)
 
 ### /bitwarden-review/
 
 - Page: [bitwarden-review/index.html](../bitwarden-review/index.html) · https://thedevedit.com/bitwarden-review/
 - Primary: bitwarden review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: bitwarden pricing ; bitwarden sso ; bitwarden self-hosted ; bitwarden teams vs enterprise ; bitwarden secrets manager pricing
+- Fan-out: is bitwarden free ; how much does bitwarden cost for business ; does bitwarden support sso ; can you self-host bitwarden ; is bitwarden soc 2 compliant ; bitwarden families plan ; bitwarden secrets manager pricing ; bitwarden alternatives ; is bitwarden easy to use ; bitwarden supported platforms ; is bitwarden open source and audited ; is bitwarden zero knowledge
+- Last score: 78/100 (Good) · 2026-12-11 · [score-1](scores/bitwarden-review/score-1.md)
 
 ### /nessus-review/
 
 - Page: [nessus-review/index.html](../nessus-review/index.html) · https://thedevedit.com/nessus-review/
 - Primary: tenable nessus review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: nessus pricing ; nessus professional vs expert ; nessus essentials free ; nessus alternatives
+- Fan-out: How much does Nessus cost? ; Is Nessus free? ; Nessus Professional vs Expert ; Does Nessus do compliance audits? ; Can Nessus run on a VM? ; How many plugins and CVEs does Nessus cover? ; Does Nessus support SSO? ; Nessus integrations ; Can teams use Nessus with multiple users? ; Nessus alternatives
+- Last score: 83/100 (Good) · 2026-12-11 · [score-1](scores/nessus-review/score-1.md)
 
 ### /microsoft-sentinel-review/
 
 - Page: [microsoft-sentinel-review/index.html](../microsoft-sentinel-review/index.html) · https://thedevedit.com/microsoft-sentinel-review/
 - Primary: microsoft sentinel review
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: microsoft sentinel pricing ; microsoft sentinel cost per gb ; microsoft sentinel free trial ; microsoft sentinel data lake ; microsoft sentinel defender portal
+- Fan-out: how much does microsoft sentinel cost ; is microsoft sentinel free ; how long does microsoft sentinel keep data ; is microsoft sentinel moving to the defender portal ; does microsoft sentinel work with aws and gcp ; microsoft sentinel connectors and integrations ; can microsoft sentinel be self-hosted ; microsoft sentinel alternatives ; microsoft sentinel vs splunk ; how to reduce microsoft sentinel costs ; microsoft sentinel compliance certifications
+- Last score: 89/100 (Strong) · 2026-12-11 · [score-1](scores/microsoft-sentinel-review/score-1.md)
 
 ### /vs-code-review/
 
 - Page: [vs-code-review/index.html](../vs-code-review/index.html) · https://thedevedit.com/vs-code-review/
 - Primary: vs code review
 - Secondary: is vs code free, vs code alternatives, vs code extensions
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is vs code free ; vs code vs cursor ; best vs code extensions ; vs code alternatives ; is vs code good for beginners ; vs code performance on large projects ; vs code telemetry privacy ; vs code vs visual studio ; vs code copilot pricing ; vs code remote development ; vs code system requirements
+- Last score: 76/100 (Good) · 2026-12-11 · [score-1](scores/vs-code-review/score-1.md)
 
 ### /postgresql-review/
 
 - Page: [postgresql-review/index.html](../postgresql-review/index.html) · https://thedevedit.com/postgresql-review/
 - Primary: postgresql review
 - Secondary: postgresql pros and cons (proposed), is postgresql free (proposed), postgresql features
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is postgresql free for commercial use ; how much does postgresql cost to run ; postgresql features ; postgresql pros and cons ; latest postgresql version ; how long is a postgresql version supported ; how to upgrade postgresql major version ; postgresql size limits ; postgresql security features ; who should use postgresql ; managed postgresql options ; postgresql vs mysql
+- Last score: 84/100 (Good) · 2026-12-11 · [score-1](scores/postgresql-review/score-1.md)
 
 ### /jamf-review/
 
 - Page: [jamf-review/index.html](../jamf-review/index.html) · https://thedevedit.com/jamf-review/
 - Primary: jamf review
 - Secondary: jamf pricing (proposed), jamf pro review (proposed), jamf alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does jamf cost ; is there a free version of jamf ; does jamf manage windows or android ; jamf pro vs jamf for mac ; jamf security certifications ; jamf free trial ; is jamf hard to set up ; jamf support quality ; jamf school pricing ; jamf okta entra integration ; jamf vs intune ; jamf alternatives
+- Last score: 59/100 (Needs work) · 2026-12-11 · [score-1](scores/jamf-review/score-1.md)
 
 ### /playwright-review/
 
 - Page: [playwright-review/index.html](../playwright-review/index.html) · https://thedevedit.com/playwright-review/
 - Primary: playwright review
 - Secondary: is playwright free, playwright pricing, playwright alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is playwright free ; playwright pricing ; playwright supported browsers ; playwright supported languages ; playwright parallel tests ci ; playwright vs cypress ; playwright vs selenium ; playwright learning curve ; playwright component testing ; playwright mcp ai agents ; playwright mobile testing ; playwright api testing
+- Last score: 83/100 (Good) · 2026-12-11 · [score-1](scores/playwright-review/score-1.md)
 
 ### /automation-testing-tools/
 
@@ -627,256 +627,256 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Page: [android-studio-review/index.html](../android-studio-review/index.html) · https://thedevedit.com/android-studio-review/
 - Primary: android studio review
 - Secondary: is android studio free, android studio pricing, gemini in android studio, android studio system requirements, android studio alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is android studio free ; how much does gemini in android studio cost ; android studio system requirements ; is android studio heavy on ram ; is android studio hard to learn ; android studio alternatives ; android studio languages supported ; android studio emulator ; android studio for cross-platform ; does gemini in android studio train on my code ; android studio vs vs code ; how often is android studio updated
+- Last score: 84/100 (Good) · 2026-12-11 · [score-1](scores/android-studio-review/score-1.md)
 
 ### /warp-review/
 
 - Page: [warp-review/index.html](../warp-review/index.html) · https://thedevedit.com/warp-review/
 - Primary: warp review
 - Secondary: warp terminal, warp terminal pricing, is warp terminal free, warp terminal alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is warp terminal free ; how much does warp cost ; is warp open source ; does warp support sso ; does warp require an account ; what platforms does warp run on ; which shells does warp support ; is warp worth it for teams ; what do warp ai agents do ; warp privacy and telemetry ; warp terminal alternatives ; warp vs iterm2
+- Last score: 80/100 (Good) · 2026-12-11 · [score-1](scores/warp-review/score-1.md)
 
 ### /docker-review/
 
 - Page: [docker-review/index.html](../docker-review/index.html) · https://thedevedit.com/docker-review/
 - Primary: docker review
 - Secondary: docker desktop review, docker desktop pricing, is docker desktop free, docker business plan, docker desktop license
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is docker desktop free ; how much does docker cost ; docker business plan features ; docker desktop license rules ; is docker engine open source ; does docker support sso ; docker security and compliance ; docker alternatives ; docker vs podman ; docker desktop performance on mac
+- Last score: 82/100 (Good) · 2026-12-11 · [score-1](scores/docker-review/score-1.md)
 
 ### /podman-review/
 
 - Page: [podman-review/index.html](../podman-review/index.html) · https://thedevedit.com/podman-review/
 - Primary: podman review
 - Secondary: is podman free, podman desktop review, podman vs docker desktop, podman pricing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is podman free ; podman pricing ; can podman replace docker ; podman vs docker desktop ; podman desktop review ; does podman run on mac and windows ; does podman support sso ; is podman rootless and secure ; podman compose and kubernetes support ; podman alternatives ; how to install podman ; podman performance vs docker
+- Last score: 80/100 (Good) · 2026-12-11 · [score-1](scores/podman-review/score-1.md)
 
 ### /github-review/
 
 - Page: [github-review/index.html](../github-review/index.html) · https://thedevedit.com/github-review/
 - Primary: GitHub review
 - Secondary: GitHub pricing, GitHub Team plan, GitHub Enterprise pricing, GitHub Enterprise Server, GitHub data residency
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is GitHub free ; how much does GitHub cost ; GitHub Team vs Enterprise ; can GitHub be self-hosted ; GitHub data residency regions ; GitHub SAML SSO plan ; GitHub SOC 2 compliance ; does GitHub Enterprise include Copilot ; GitHub Actions minutes included ; GitHub vs GitLab ; GitHub integrations ; who should not use GitHub
+- Last score: 80/100 (Good) · 2026-12-11 · [score-1](scores/github-review/score-1.md)
 
 ### /cypress-review/
 
 - Page: [cypress-review/index.html](../cypress-review/index.html) · https://thedevedit.com/cypress-review/
 - Primary: cypress review
 - Secondary: is cypress free, cypress pricing, cypress cloud pricing, cypress alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is cypress free ; cypress cloud pricing ; does cypress support safari ; cypress vs playwright ; cypress alternatives ; cypress supported languages ; cypress parallel testing free ; cypress component testing ; cypress sso security ; cypress ci integrations ; cypress limitations ; cypress system requirements
+- Last score: 82/100 (Good) · 2026-12-11 · [score-1](scores/cypress-review/score-1.md)
 
 ### /selenium-review/
 
 - Page: [selenium-review/index.html](../selenium-review/index.html) · https://thedevedit.com/selenium-review/
 - Primary: selenium review
 - Secondary: is selenium free, selenium grid, selenium ide, selenium alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is selenium free ; what is selenium grid ; what is selenium ide ; selenium alternatives ; selenium vs playwright ; latest selenium version ; is selenium hard to learn ; which languages does selenium support ; selenium mobile testing appium ; does selenium support safari ; selenium ci docker ; is selenium still relevant in 2026
+- Last score: 82/100 (Good) · 2026-12-11 · [score-1](scores/selenium-review/score-1.md)
 
 ### /postman-review/
 
 - Page: [postman-review/index.html](../postman-review/index.html) · https://thedevedit.com/postman-review/
 - Primary: postman review
 - Secondary: postman pricing, is postman free, postman free plan limits, postman sso, postman cli
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is postman free ; how much does postman cost ; postman free plan limits ; does postman support sso ; can postman run tests in ci ; can i use postman without an account ; postman security and compliance ; postman integrations ; postman pros and cons ; postman vs insomnia vs bruno ; is postman slow with large collections
+- Last score: 77/100 (Good) · 2026-12-11 · [score-1](scores/postman-review/score-1.md)
 
 ### /grafana-k6-review/
 
 - Page: [grafana-k6-review/index.html](../grafana-k6-review/index.html) · https://thedevedit.com/grafana-k6-review/
 - Primary: grafana k6 review
 - Secondary: k6 load testing, grafana cloud k6 pricing, is k6 free, k6 browser testing, k6 thresholds
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is k6 free ; how much does grafana cloud k6 cost ; who is k6 for ; can k6 run browser tests ; how do k6 thresholds work ; which protocols does k6 support ; does k6 integrate with ci ; k6 vs jmeter ; can k6 be self-hosted or distributed ; does k6 have a test recorder ; what licence is k6 under ; what are k6 limitations
+- Last score: 81/100 (Good) · 2026-12-11 · [score-1](scores/grafana-k6-review/score-1.md)
 
 ### /katalon-review/
 
 - Page: [katalon-review/index.html](../katalon-review/index.html) · https://thedevedit.com/katalon-review/
 - Primary: katalon review
 - Secondary: katalon pricing, katalon studio review, is katalon free, katalon studio enterprise, katalon alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does katalon cost ; is katalon free ; what does katalon studio do ; what does katalon enterprise add ; katalon alternatives ; can katalon run tests in ci/cd ; does katalon support sso ; katalon vs playwright ; katalon pros and cons ; katalon compliance certifications ; can katalon be self-hosted on-premises ; is katalon easy to use and fast
+- Last score: 80/100 (Good) · 2026-12-11 · [score-1](scores/katalon-review/score-1.md)
 
 ### /datadog-review/
 
 - Page: [datadog-review/index.html](../datadog-review/index.html) · https://thedevedit.com/datadog-review/
 - Primary: datadog review
 - Secondary: datadog pricing, is datadog worth it, datadog free tier, datadog pros and cons, datadog alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does datadog cost ; is there a datadog free tier ; is datadog worth it ; datadog pros and cons ; datadog alternatives ; can datadog be self-hosted ; datadog eu data residency ; datadog soc 2 iso 27001 ; datadog sso and rbac ; datadog opentelemetry support ; how to control datadog bills ; datadog vs new relic vs grafana
+- Last score: 80/100 (Good) · 2026-12-11 · [score-1](scores/datadog-review/score-1.md)
 
 ### /grafana-review/
 
 - Page: [grafana-review/index.html](../grafana-review/index.html) · https://thedevedit.com/grafana-review/
 - Primary: grafana review
 - Secondary: grafana cloud pricing, is grafana free, grafana cloud free tier, grafana pros and cons, grafana alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is grafana free ; how much does grafana cloud cost ; what does the grafana cloud free tier include ; grafana pros and cons ; grafana alternatives ; does grafana support saml sso ; can grafana be self-hosted ; can grafana keep data in my own cloud ; grafana compliance certifications ; is grafana hard to learn ; grafana open source vs cloud vs enterprise ; grafana vs datadog
+- Last score: 82/100 (Good) · 2026-12-11 · [score-1](scores/grafana-review/score-1.md)
 
 ### /pagerduty-review/
 
 - Page: [pagerduty-review/index.html](../pagerduty-review/index.html) · https://thedevedit.com/pagerduty-review/
 - Primary: pagerduty review
 - Secondary: pagerduty pricing, is pagerduty free, pagerduty pros and cons, pagerduty alternatives, pagerduty on-call
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does pagerduty cost ; is pagerduty free ; who is pagerduty for ; does pagerduty support sso and scim ; can pagerduty keep data in the eu ; pagerduty pros and cons ; can pagerduty be self-hosted ; is pagerduty soc 2 iso 27001 certified ; does pagerduty have mobile apps ; pagerduty integrations ; best pagerduty alternatives ; is pagerduty alert grouping aiops extra
+- Last score: 83/100 (Good) · 2026-12-11 · [score-1](scores/pagerduty-review/score-1.md)
 
 ### /new-relic-review/
 
 - Page: [new-relic-review/index.html](../new-relic-review/index.html) · https://thedevedit.com/new-relic-review/
 - Primary: new relic review
 - Secondary: new relic pricing, new relic free tier, is new relic worth it, new relic pros and cons, new relic alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does new relic cost ; is the new relic free tier enough ; is new relic worth it ; new relic pros and cons ; new relic alternatives ; does new relic support sso ; is new relic soc 2 compliant ; can new relic be self-hosted ; does new relic support opentelemetry ; can new relic keep data in the eu ; can new relic retention be extended ; how do new relic user types work
+- Last score: 59/100 (Needs work) · 2026-12-11 · [score-1](scores/new-relic-review/score-1.md)
 
 ### /github-actions-review/
 
 - Page: [github-actions-review/index.html](../github-actions-review/index.html) · https://thedevedit.com/github-actions-review/
 - Primary: GitHub Actions review
 - Secondary: GitHub Actions pricing, GitHub Actions free minutes, self-hosted runners, GitHub Actions features
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: Is GitHub Actions free ; How much does GitHub Actions cost ; GitHub Actions free minutes per plan ; GitHub Actions overage rates by OS ; GitHub Actions self-hosted runners ; What happens when GitHub Actions minutes run out ; GitHub Actions SSO and admin controls ; GitHub Actions security and compliance ; GitHub Actions integrations ; GitHub Actions alternatives ; GitHub Actions vs GitLab CI ; GitHub Actions limits
+- Last score: 83/100 (Good) · 2026-12-11 · [score-1](scores/github-actions-review/score-1.md)
 
 ### /sentry-review/
 
 - Page: [sentry-review/index.html](../sentry-review/index.html) · https://thedevedit.com/sentry-review/
 - Primary: sentry review
 - Secondary: sentry pricing, is sentry free, sentry self-hosted, sentry pros and cons, sentry alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: sentry pricing ; is sentry free ; sentry self-hosted ; sentry saml sso ; sentry data residency ; sentry data retention ; sentry pros and cons ; sentry soc 2 iso 27001 ; sentry integrations ; sentry alternatives ; sentry vs datadog ; is sentry worth it
+- Last score: 86/100 (Strong) · 2026-12-11 · [score-1](scores/sentry-review/score-1.md)
 
 ### /fivetran-review/
 
 - Page: [fivetran-review/index.html](../fivetran-review/index.html) · https://thedevedit.com/fivetran-review/
 - Primary: fivetran review
 - Secondary: fivetran pricing, is fivetran free, fivetran free plan, fivetran hybrid deployment, fivetran mar
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does fivetran cost ; is fivetran free ; how does fivetran MAR billing work ; can fivetran be self-hosted or hybrid ; does fivetran support sso and audit logs ; is fivetran soc 2 and iso 27001 compliant ; how many connectors does fivetran have ; fivetran alternatives ; is fivetran worth it for a small team ; fivetran vs airbyte ; is fivetran part of dbt labs ; fivetran pricing changes 2026
+- Last score: 80/100 (Good) · 2026-12-11 · [score-1](scores/fivetran-review/score-1.md)
 
 ### /dbt-review/
 
 - Page: [dbt-review/index.html](../dbt-review/index.html) · https://thedevedit.com/dbt-review/
 - Primary: dbt review
 - Secondary: dbt pricing, dbt Core vs dbt platform, dbt Semantic Layer, dbt features, dbt OSS
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is dbt free ; how much does dbt cost ; dbt Core vs dbt platform ; dbt features ; dbt Semantic Layer plan ; does dbt support SSO ; who is dbt for ; dbt alternatives ; is dbt worth it for small teams ; dbt supported warehouses ; is dbt hard to set up ; dbt Rust engine v2 changes
+- Last score: 84/100 (Good) · 2026-12-11 · [score-1](scores/dbt-review/score-1.md)
 
 ### /airbyte-review/
 
 - Page: [airbyte-review/index.html](../airbyte-review/index.html) · https://thedevedit.com/airbyte-review/
 - Primary: airbyte review
 - Secondary: airbyte pricing, is airbyte free, airbyte cloud, airbyte core, airbyte self-hosted
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is airbyte free ; airbyte pricing ; airbyte cloud vs self-hosted ; does airbyte support sso and rbac ; airbyte soc 2 security ; how many connectors does airbyte have ; airbyte cdc support ; what happens if i run out of airbyte credits ; airbyte cons and limitations ; is airbyte worth it for a small team ; airbyte alternatives ; airbyte vs fivetran
+- Last score: 80/100 (Good) · 2026-12-11 · [score-1](scores/airbyte-review/score-1.md)
 
 ### /snowflake-review/
 
 - Page: [snowflake-review/index.html](../snowflake-review/index.html) · https://thedevedit.com/snowflake-review/
 - Primary: snowflake review
 - Secondary: snowflake pricing, snowflake credit cost, snowflake editions, snowflake free trial, snowflake features
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does snowflake cost ; snowflake credit cost ; snowflake editions ; snowflake free trial ; snowflake features ; snowflake pros and cons ; snowflake security and compliance ; is snowflake worth it for small teams ; how to control snowflake costs ; snowflake vs bigquery ; snowflake vs databricks ; snowflake performance
+- Last score: 85/100 (Strong) · 2026-12-11 · [score-1](scores/snowflake-review/score-1.md)
 
 ### /tableau-review/
 
 - Page: [tableau-review/index.html](../tableau-review/index.html) · https://thedevedit.com/tableau-review/
 - Primary: tableau review
 - Secondary: tableau pricing, is tableau free, tableau cloud vs tableau server, tableau pros and cons, tableau alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does tableau cost ; is tableau free ; tableau cloud vs tableau server ; tableau pros and cons ; tableau alternatives ; is tableau hard to learn ; does tableau handle large datasets ; tableau vs power bi ; tableau sso security and compliance ; who is tableau for ; can tableau be self-hosted ; what ai features does tableau have
+- Last score: 78/100 (Good) · 2026-12-11 · [score-1](scores/tableau-review/score-1.md)
 
 ### /teamviewer-review/
 
 - Page: [teamviewer-review/index.html](../teamviewer-review/index.html) · https://thedevedit.com/teamviewer-review/
 - Primary: teamviewer review
 - Secondary: teamviewer pricing, is teamviewer free, teamviewer security, teamviewer remote access plan, teamviewer tensor
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does teamviewer cost ; is teamviewer free ; is teamviewer secure ; is teamviewer safe ; does teamviewer support sso ; do supported users need a teamviewer license ; teamviewer device and user limits per plan ; teamviewer tensor features ; teamviewer macos and mobile support ; is teamviewer easy to use ; teamviewer alternatives ; teamviewer vs anydesk
+- Last score: 73/100 (Good) · 2026-12-11 · [score-1](scores/teamviewer-review/score-1.md)
 
 ### /anydesk-review/
 
 - Page: [anydesk-review/index.html](../anydesk-review/index.html) · https://thedevedit.com/anydesk-review/
 - Primary: anydesk review
 - Secondary: anydesk pricing, is anydesk free, anydesk on-premises, anydesk sso, anydesk alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does anydesk cost ; is anydesk free ; can anydesk be self-hosted on-premises ; does anydesk support sso ; is anydesk safe ; best anydesk alternatives ; anydesk vs teamviewer ; can anydesk control iphone or android ; which operating systems does anydesk support ; do customers need an anydesk license ; anydesk free version limits for commercial use
+- Last score: 79/100 (Good) · 2026-12-11 · [score-1](scores/anydesk-review/score-1.md)
 
 ### /ninjaone-review/
 
 - Page: [ninjaone-review/index.html](../ninjaone-review/index.html) · https://thedevedit.com/ninjaone-review/
 - Primary: ninjaone review
 - Secondary: ninjaone pricing, is ninjaone free, ninjaone rmm, ninjaone sso, ninjaone alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does ninjaone cost ; is ninjaone free ; does ninjaone have a free trial ; what plans does ninjaone have ; does ninjaone support sso and mfa ; which operating systems does ninjaone patch ; what does ninjaone integrate with ; is ninjaone for msps or internal it ; is ninjaone soc 2 or iso 27001 certified ; does ninjaone offer month-to-month billing ; ninjaone alternatives ; ninjaone downsides
+- Last score: 84/100 (Good) · 2026-12-11 · [score-1](scores/ninjaone-review/score-1.md)
 
 ### /vmware-workstation-review/
 
 - Page: [vmware-workstation-review/index.html](../vmware-workstation-review/index.html) · https://thedevedit.com/vmware-workstation-review/
 - Primary: vmware workstation review
 - Secondary: is vmware workstation free, vmware workstation free for commercial use, vmware workstation pro 26h1, vmware workstation hyper-v, vmware workstation vtpm
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is vmware workstation free ; is vmware workstation free for commercial use ; what support do free vmware workstation users get ; vmware workstation supported host os ; vmware workstation with hyper-v enabled ; what's new in vmware workstation 26h1 ; can vmware workstation run containers ; vmware workstation windows 11 vtpm ; how to download vmware workstation ; vmware workstation vs virtualbox ; vmware workstation vs hyper-v ; vmware workstation for mac
+- Last score: 83/100 (Good) · 2026-12-11 · [score-1](scores/vmware-workstation-review/score-1.md)
 
 ### /freshservice-review/
 
 - Page: [freshservice-review/index.html](../freshservice-review/index.html) · https://thedevedit.com/freshservice-review/
 - Primary: freshservice review
 - Secondary: freshservice pricing, freshservice features, freshservice ITSM, freshservice pros and cons, freshservice alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does freshservice cost ; is freshservice free ; freshservice plan features ; does freshservice support sso ; freshservice security compliance ; can freshservice be self-hosted ; is freshservice good for small it teams ; freshservice integrations ; freshservice alternatives ; freshservice vs jira service management ; freshservice freddy ai ; freshservice setup and learning curve
+- Last score: 82/100 (Good) · 2026-12-11 · [score-1](scores/freshservice-review/score-1.md)
 
 ### /notion-review/
 
 - Page: [notion-review/index.html](../notion-review/index.html) · https://thedevedit.com/notion-review/
 - Primary: notion review
 - Secondary: notion pricing, is notion free, notion ai pricing, notion alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does notion cost ; is notion free ; how much is notion ai ; does notion have sso ; which notion plan has scim and audit logs ; can notion be self-hosted ; is notion soc 2 compliant ; does notion ai train on my data ; does notion work offline ; notion integrations ; notion alternatives ; is notion worth it for small teams
+- Last score: 82/100 (Good) · 2026-12-11 · [score-1](scores/notion-review/score-1.md)
 
 ### /linear-review/
 
 - Page: [linear-review/index.html](../linear-review/index.html) · https://thedevedit.com/linear-review/
 - Primary: linear review
 - Secondary: linear pricing, is linear free, linear app review, linear issue tracker, linear sso
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is linear free ; how much does linear cost ; can i self-host linear ; does linear support sso ; do linear ai features cost extra ; is linear soc 2 compliant ; linear integrations ; does linear have custom fields ; linear vs jira ; linear alternatives ; is linear good for large teams ; who is linear for
+- Last score: 83/100 (Good) · 2026-12-11 · [score-1](scores/linear-review/score-1.md)
 
 ### /jira-review/
 
 - Page: [jira-review/index.html](../jira-review/index.html) · https://thedevedit.com/jira-review/
 - Primary: jira review
 - Secondary: jira pricing, is jira free, jira software review, jira data center end of life, jira sso
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does jira cost ; is jira free ; can i self-host jira ; does jira support sso ; does jira charge for automation ; jira integrations ; jira pros and cons ; is jira secure soc 2 ; jira alternatives ; jira vs linear ; is jira good for small teams ; is jira hard to learn
+- Last score: 86/100 (Strong) · 2026-12-11 · [score-1](scores/jira-review/score-1.md)
 
 ### /slack-review/
 
 - Page: [slack-review/index.html](../slack-review/index.html) · https://thedevedit.com/slack-review/
 - Primary: slack review
 - Secondary: slack pricing, is slack free, slack huddles, slack alternatives
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does slack cost ; is slack free ; slack huddle limits ; slack alternatives ; slack sso and compliance ; slack integrations ; how long does slack keep messages ; is slack worth it for a small team ; slack vs microsoft teams ; slack enterprise features
+- Last score: 79/100 (Good) · 2026-12-11 · [score-1](scores/slack-review/score-1.md)
 
 ### /confluence-review/
 
 - Page: [confluence-review/index.html](../confluence-review/index.html) · https://thedevedit.com/confluence-review/
 - Primary: confluence review
 - Secondary: confluence pricing, confluence free plan, confluence data center end of life, confluence rovo, confluence sso
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does confluence cost ; is confluence free ; does confluence support sso ; can i still self-host confluence ; what is confluence rovo ai ; is confluence worth it for jira teams ; confluence page permissions and admin controls ; confluence storage and user limits ; confluence security and compliance ; confluence alternatives ; confluence vs notion ; is confluence easy to use
+- Last score: 86/100 (Strong) · 2026-12-11 · [score-1](scores/confluence-review/score-1.md)
 
 ### /miro-review/
 
 - Page: [miro-review/index.html](../miro-review/index.html) · https://thedevedit.com/miro-review/
 - Primary: miro review
 - Secondary: miro pricing, is miro free, miro free plan limits, miro enterprise sso, miro data residency
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: how much does miro cost ; is miro free ; miro free plan limits ; does miro have sso ; miro scim and audit logs ; miro data residency ; miro soc 2 iso 27001 ; miro integrations ; miro free trial ; does miro train ai on my data ; miro alternatives ; miro vs mural ; is miro worth it for small teams
+- Last score: 82/100 (Good) · 2026-12-11 · [score-1](scores/miro-review/score-1.md)
 
 ### /crowdstrike-vs-sentinelone/
 
