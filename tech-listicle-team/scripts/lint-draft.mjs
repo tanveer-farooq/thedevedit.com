@@ -491,6 +491,13 @@ const out = [`# Lint: ${path.basename(file)} (${new Date().toLocaleString('sv-SE
   ...(R.FAIL.length ? ['## FAIL (fix before audit)', ...R.FAIL.map(x => '- ' + x), ''] : []),
   ...(R.WARN.length ? ['## WARN (check by eye)', ...R.WARN.map(x => '- ' + x), ''] : []),
   ...(R.INFO.length ? ['## Info', ...R.INFO.map(x => '- ' + x), ''] : [])].join('\n');
-fs.writeFileSync(path.join(path.dirname(file), 'lint.md'), out);
+// Pipeline drafts keep lint.md beside them. Anything else (a live page folder such as
+// cursor-review/) writes to the git-ignored cache, never into a page folder (user, 2026-12-14).
+const dir = path.resolve(path.dirname(file));
+const inArticles = dir.split(path.sep).join('/').includes('tech-listicle-team/articles/');
+const lintOut = inArticles ? path.join(dir, 'lint.md')
+  : path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..', 'cache', 'lint', path.basename(dir) + '.md');
+fs.mkdirSync(path.dirname(lintOut), { recursive: true });
+fs.writeFileSync(lintOut, out);
 console.log(out);
 process.exit(R.FAIL.length ? 1 : 0);
