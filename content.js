@@ -574,7 +574,7 @@ export const SITE = {
   address: 'Delhi, India', // location; a full postal address is needed before the newsletter starts
   email: 'marketing@thedevedit.com', // general, corrections and privacy requests
   adsEmail: 'marketing@thedevedit.com', // advertising and sponsorship
-  law: 'the laws of India, and the courts of Delhi, India have jurisdiction over disputes about them', // reads after "These terms are governed by"
+  law: 'the laws of India', // reads after "These terms are governed by"
 };
 const SITE_LABELS = { legalName: 'legal name', address: 'location', email: 'contact email', adsEmail: 'advertising email', law: 'governing law and courts' };
 export const siteFacts = (...need) => {
