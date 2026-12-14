@@ -1,0 +1,14 @@
+# GitHub Pages build settings.
+# Files below are private working files: they must NEVER be published,
+# even when the site goes live (owner rule, 2026-12-14).
+# Pages without YAML front matter are copied as-is, so the site is unchanged.
+# Dot folders (.claude, .github) are skipped by Jekyll automatically.
+exclude:
+  - tech-listicle-team/
+  - "*.dc.html"
+  - "*.md"
+  - "*.py"
+  - "*.mjs"
+  - _config.yml
+  - nul
+  - .env
