@@ -121,6 +121,10 @@ Only after `PASS`. Spawn `devedit-tech-listicle-formatter` with the article fold
 
 Read the "Claim-bearing changes" table in `format-log.md`. If it lists any rows, spawn `devedit-tech-listicle-auditor` in **regression mode** on `final.md` (it writes `audit-final.md`). If that verdict is `REVISE`, send it back to the formatter once, then stop either way.
 
+### C6b. Clean up working files (user, 2026-12-14: "no unnessary files in new articles")
+
+Once the page is live and verified, delete every file in `tech-listicle-team/articles/<slug>/` except `final.md` (brief, research, drafts, lint, source-check, audits, diffs, revisions, logs, page-content, images.json). Never write notes to the `articles/` root or to a page folder; use `tech-listicle-team/cache/`. Finish with `git status --short`: it must list only the page, `final.md` and files you meant to change.
+
 ### C7. Report to the user
 
 - Final file path (or the last draft if it never passed) and `publish-kit.md` path

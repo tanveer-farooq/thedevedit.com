@@ -18,3 +18,7 @@ tech-listicle-team/articles/*/*
 
 # Personal editor settings stay local
 .vscode/
+
+# Loose notes in the articles root stay local too (user, 2026-12-14)
+tech-listicle-team/articles/*.*
+!tech-listicle-team/articles/.gitkeep
