@@ -31,6 +31,14 @@ Each clean URL is a folder holding a small `index.html` that imports its templat
 - `llms.txt` lists every published page except samples and previews. After publishing, run `python build-llms.py`: it adds new articles from their title and meta description and keeps existing lines as written.
 - `sitemap.xml` is generated: run `python build-sitemap.py` from the repo root after publishing or updating pages, and commit the result. Preview and sample folders are skipped (`EXCLUDE` in the script). `robots.txt` points to it.
 
+## Prerendered homepage
+
+`index.html` is built by `prerender.mjs`, so its content is in the HTML before any JavaScript runs. Needs Node 22+ and Chrome.
+
+- Run `node prerender.mjs index.html` after changing `content.js`, `Site Header.dc.html` or `Site Footer.dc.html`, and commit the result. Otherwise crawlers see the old content.
+- To edit the homepage, change the template inside `<script id="dc-source">` (or the script below it), then run the same command. Don't edit `#dc-prerender`: it is overwritten.
+- `node prerender.mjs --restore index.html` puts the plain template page back.
+
 ## Category hubs
 
 Each hub (`/testing/`, `/ai/` …) uses `Category Hub.dc.html`, laid out as a buyer's guide to the whole category. Top to bottom: headline, a **search box** (matches the category's tools, rankings, reviews, comparisons and alternatives as you type; Enter opens the top match, Esc clears), the byline, **Our picks** (reviewed tools by score, with a "best for" label), **Compare at a glance**, **Which type of tool do you need?** (each ranking with a one-line summary, plus its top three once that list is published), **How we score**, comparisons and alternatives, FAQs and **Recently updated**.
