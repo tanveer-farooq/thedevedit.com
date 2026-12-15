@@ -3,9 +3,9 @@
 # even when the site goes live (owner rule, 2026-12-14).
 # Pages without YAML front matter are copied as-is, so the site is unchanged.
 # Dot folders (.claude, .github) are skipped by Jekyll automatically.
+# Do not exclude *.dc.html: browsers load those files to build the header, footer, hubs and index pages.
 exclude:
   - tech-listicle-team/
-  - "*.dc.html"
   - "*.md"
   - "*.py"
   - "*.mjs"
