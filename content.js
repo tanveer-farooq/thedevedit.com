@@ -573,7 +573,7 @@ export const SITE = {
   legalName: 'TheDevEdit', // company or person that publishes the site
   address: 'Delhi, India', // location; a full postal address is needed before the newsletter starts
   email: 'editorial@thedevedit.com', // general, corrections and privacy requests
-  adsEmail: 'editorial@thedevedit.com', // advertising and sponsorship
+  adsEmail: 'marketing@thedevedit.com', // advertising and sponsorship
   law: 'the laws of India', // reads after "These terms are governed by"
 };
 const SITE_LABELS = { legalName: 'legal name', address: 'location', email: 'contact email', adsEmail: 'advertising email', law: 'governing law and courts' };
