@@ -19,7 +19,7 @@
       <h2 style="margin:0;font-size:44px;line-height:1.08;font-weight:500;letter-spacing:-.04em;text-wrap:pretty">One comparison table in your inbox, <span style="color:#7f806f">every Tuesday.</span></h2>
       <p style="margin:0;font-size:16px;line-height:26px;color:#a8a7a2;max-width:520px">Pricing changes, new tools and new comparisons. Written for engineering leads. No vendor money decides what goes in.</p>
     </div>
-    <form action="https://thedevedit.substack.com/subscribe" method="get" target="_blank" style="display:flex;flex-direction:column;gap:12px;width:100%;max-width:520px"><div style="display:flex;gap:8px;flex-wrap:wrap"><label for="nl-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label><input id="nl-email" type="email" name="email" required placeholder="you@company.com" autocomplete="email" style="flex:1 1 240px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid #3a3935;background:#1d1c1a;color:#fff;font:inherit;font-size:16px"><button type="submit" style="min-height:52px;padding:0 28px;border:0;border-radius:999px;background:#FFCD00;color:#121212;font:inherit;font-size:16px;font-weight:600;cursor:pointer">Subscribe</button></div><p style="margin:0;font-size:13px;line-height:20px;color:#807d78">Free, every Tuesday. Unsubscribe anytime.</p></form>
+    <div style="display:flex;flex-direction:column;gap:12px;width:100%;max-width:520px"><sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:18px;line-height:28px;color:#fff">You’re in. Check your inbox to confirm your subscription.</p></sc-if><sc-if value="{{ open }}" hint-placeholder-val="{{ true }}"><div style="display:flex;gap:8px;flex-wrap:wrap"><label for="nl-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label><input id="nl-email" type="email" name="email" required placeholder="you@company.com" autocomplete="email" style="flex:1 1 240px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid #3a3935;background:#1d1c1a;color:#fff;font:inherit;font-size:16px"><button type="button" onClick="{{ sub }}" style="min-height:52px;padding:0 28px;border:0;border-radius:999px;background:#FFCD00;color:#121212;font:inherit;font-size:16px;font-weight:600;cursor:pointer">Subscribe</button></div><sc-if value="{{ err }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font-size:14px;color:#ff8a7a">{{ err }}</p></sc-if><p style="margin:0;font-size:13px;line-height:20px;color:#807d78">Free, every Tuesday. Unsubscribe anytime.</p></sc-if></div>
   </div>
   <div style="max-width:1440px;margin:0 auto;padding:56px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:40px">
     <div style="display:flex;flex-direction:column;gap:14px">
@@ -66,6 +66,24 @@
   </div>
 </footer>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;1440px&quot;,&quot;height&quot;:&quot;640px&quot;}}"></script>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;1440px&quot;,&quot;height&quot;:&quot;640px&quot;}}">
+class Component extends DCLogic {
+  state = { sent: false, err: '' };
+  sub() {
+    const el = document.getElementById('nl-email');
+    const email = (el && el.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { this.setState({ err: 'Please enter a valid email address.' }); return; }
+    this.setState({ err: '' });
+    fetch('https://thedevedit.substack.com/api/v1/free', {
+      method: 'POST', mode: 'no-cors',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ email, first_url: location.href, source: 'embed' })
+    }).then(() => this.setState({ sent: true })).catch(() => this.setState({ err: 'Something went wrong. Please try again.' }));
+  }
+  renderVals() {
+    return { sent: this.state.sent, open: !this.state.sent, err: this.state.err, sub: () => this.sub() };
+  }
+}
+</script>
 </body>
 </html>

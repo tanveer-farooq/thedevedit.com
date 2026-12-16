@@ -35,7 +35,7 @@
     <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
   </header>
   <div class="in-w in-lay">
-    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#general">General questions</a><a href="#corrections">Report a mistake</a><a href="#list-a-tool">Get your tool listed</a><a href="#advertising">Advertising</a><a href="#privacy">Privacy requests</a><a href="#legal">Legal and copyright</a><a href="#post">Where we are</a></nav>
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#general">General questions</a><a href="#corrections">Report a mistake</a><a href="#list-a-tool">Get your tool listed</a><a href="#advertising">Advertising</a><a href="#privacy">Privacy requests</a><a href="#legal">Legal and copyright</a></nav>
     <main class="in-card">
 <section id="general"><h2>General questions</h2>
 <p>Email <a href="{{ s.mail }}">{{ s.email }}</a>.</p></section>
@@ -50,8 +50,6 @@
 <p>To see, correct or delete personal data we hold about you, email <a href="{{ s.mail }}">{{ s.email }}</a>. Our <a href="/privacy-policy/">privacy policy</a> explains your rights.</p></section>
 <section id="legal"><h2>Legal and copyright</h2>
 <p>If you think something here infringes your rights, email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address, the material involved, proof that you own it or act for the owner, and your contact details.</p></section>
-<section id="post"><h2>Where we are</h2>
-<p>{{ s.legalName }}<br>{{ s.address }}</p></section>
     </main>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
