@@ -12,3 +12,11 @@ exclude:
   - _config.yml
   - nul
   - .env
+# Design mock-ups: kept in the repo for reference, never published (owner, 2026-12-16).
+  - hub-preview/
+  - tools-preview/
+  - "Home.dc.html"
+  - "Home 2.dc.html"
+  - "Home 3.dc.html"
+  - "Home 4.dc.html"
+  - "Hub Preview Bar.dc.html"
