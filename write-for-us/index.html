@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write for us | TheDevEdit</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TheDevEdit">
+<meta property="og:title" content="Write for us">
+<meta property="og:url" content="https://thedevedit.com/write-for-us/">
+<meta name="twitter:card" content="summary">
+<meta name="description" content="Write for TheDevEdit. We publish reviews, comparisons and tech news by people with real experience in their field. Send us a pitch.">
+<link rel="canonical" href="https://thedevedit.com/write-for-us/">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Pixelify+Sans:wght@400;500;600&display=swap">
+  <style>@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-Medium.woff2) format('woff2');font-weight:500;font-display:swap}@font-face{font-family:'BDO Grotesk';src:url(/fonts/BDOGrotesk-DemiBold.woff2) format('woff2');font-weight:600;font-display:swap}</style>
+  <link rel="stylesheet" href="/info.css">
+  <style>
+    .wf-form{display:grid;gap:16px;margin-top:20px}
+    .wf-form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+    .wf-form label span{font-weight:400;color:#6b6c5d}
+    .wf-form input,.wf-form textarea{font:inherit;font-size:15px;padding:10px 12px;border:1px solid #d6d4cc;border-radius:10px;background:#fff;color:#121212}
+    .wf-form textarea{min-height:110px;resize:vertical}
+    .wf-form input:focus,.wf-form textarea:focus{outline:2px solid #121212;outline-offset:1px}
+    .wf-form .in-btn{border:0;cursor:pointer;justify-self:start;margin-top:4px}
+    .wf-err{color:#a12b1f;font-size:14px;margin:0}
+    .wf-note{font-size:14px;color:#6b6c5d}
+  </style>
+</helmet>
+<div style="min-height:100vh;background:#F5F4F0">
+  <dc-import name="Site Header" hint-size="100%,102px"></dc-import>
+  <header class="in-w in-hero">
+    <dc-import name="Breadcrumb" category="" title="Write for us" hint-size="100%,18px"></dc-import>
+    <span class="in-kick">// WRITE FOR US</span>
+    <h1>Write for <span style="color:#6b6c5d">TheDevEdit</span></h1>
+    <p class="in-dek">Know your field? Help readers keep up with tech. We publish honest reviews, clear comparisons and the latest tech news, written by people who do the work.</p>
+    <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
+  </header>
+  <div class="in-w in-lay">
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#who">Who we want</a><a href="#topics">What we publish</a><a href="#rules">Our standards</a><a href="#pitch">Send a pitch</a><a href="#next">What happens next</a></nav>
+    <main class="in-card">
+<section id="who"><h2>Who we want</h2>
+<p>We work with writers who have real experience in their field. That includes software engineers, testers, DevOps and security people, data engineers, IT admins and tech leads.</p>
+<p>You don't need to be a full-time writer. You need to know the subject, write clearly and back up what you say.</p></section>
+<section id="topics"><h2>What we publish</h2>
+<ul><li><strong>Reviews:</strong> one product in depth, what it does, what it costs and where it falls short.</li><li><strong>Comparisons:</strong> two or more options side by side, and who each one suits.</li><li><strong>Tech news:</strong> launches, price changes, acquisitions and shutdowns, and why they matter.</li><li><strong>Guides:</strong> practical how-tos and explainers from your own work.</li></ul>
+<p>We cover AI, developer tools, testing, DevOps, data, security, IT management and productivity.</p></section>
+<section id="rules"><h2>Our standards</h2>
+<ul><li><strong>Original:</strong> written for us and not published anywhere else.</li><li><strong>Sourced:</strong> facts, prices and features link to official docs, pricing pages or announcements.</li><li><strong>Plain and direct:</strong> short paragraphs, simple words, no filler.</li><li><strong>Prices in USD:</strong> as the vendor states them.</li><li><strong>No paid placements:</strong> we don't accept paid guest posts or link insertions. Vendors who want visibility can see <a href="/advertise/">Advertise with us</a>.</li></ul>
+<p>Every piece follows our <a href="/editorial-policy/">editorial policy</a>.</p></section>
+<section id="pitch"><h2>Send a pitch</h2>
+<p>Fill in the form and press the button. It opens an email to <a href="{{ s.mail }}">{{ s.email }}</a> in your mail app with your answers filled in, so you can check it before you send it. If nothing opens, email us the same details directly.</p>
+<div class="wf-form" id="wf-form">
+  <label>Your name<input id="wf-name" type="text" autocomplete="name" required></label>
+  <label>Your role and experience <span>For example, "QA lead, 8 years in test automation"</span><input id="wf-role" type="text" required></label>
+  <label>Topic idea<input id="wf-topic" type="text" required></label>
+  <label>Why it matters to readers <span>Two or three lines</span><textarea id="wf-why"></textarea></label>
+  <label>Writing samples or profile <span>Links to articles, a blog, GitHub or LinkedIn</span><input id="wf-links" type="text"></label>
+  <sc-if value="{{ err }}" hint-placeholder-val="{{ false }}"><p class="wf-err" role="alert">{{ err }}</p></sc-if>
+  <button type="button" class="in-btn" onClick="{{ send }}">Open email with my pitch</button>
+  <p class="wf-note">We do not store what you type here. Nothing is sent until you send the email yourself.</p>
+</div></section>
+<section id="next"><h2>What happens next</h2>
+<p>We read every pitch and reply if the idea fits. We agree the outline with you before you write. Our editors check the facts and edit for clarity, and you see the final version before it goes live.</p>
+<p>Published writers get a byline and a profile on our <a href="/authors/">authors page</a>.</p></section>
+    </main>
+  </div>
+  <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { d: null, err: '' };
+  componentDidMount() {
+    import(new URL('/content.js', document.baseURI).href).then(m => this.setState({ d: m }, () => {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView();
+    }));
+  }
+  send() {
+    const d = this.state.d;
+    if (!d || !d.SITE.email) { this.setState({ err: 'Email is not set up yet. Please try again later.' }); return; }
+    const v = id => (document.getElementById(id) || {}).value?.trim() || '';
+    const name = v('wf-name'), role = v('wf-role'), topic = v('wf-topic');
+    if (!name || !role || !topic) { this.setState({ err: 'Please add your name, your experience and a topic idea.' }); return; }
+    this.setState({ err: '' });
+    const lines = [
+      'Name: ' + name,
+      'Role and experience: ' + role,
+      'Topic idea: ' + topic,
+      'Why it matters: ' + (v('wf-why') || '-'),
+      'Samples or profile: ' + (v('wf-links') || '-')
+    ];
+    location.href = 'mailto:' + d.SITE.email + '?subject=' + encodeURIComponent('Write for us: ' + topic) + '&body=' + encodeURIComponent(lines.join('\n'));
+  }
+  renderVals() {
+    const d = this.state.d;
+    return {
+      s: d ? d.siteFacts('email') : {},
+      err: this.state.err,
+      send: () => this.send()
+    };
+  }
+}
+</script>
+</body>
+</html>

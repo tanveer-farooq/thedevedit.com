@@ -24,7 +24,7 @@ NOT_ARTICLES = {
     "productivity", "tools", "reviews", "compare", "alternatives", "about",
     "how-we-test", "editorial-policy", "authors", "contact", "advertise",
     "privacy-policy", "cookie-policy", "terms-and-conditions", "accessibility",
-    "submit-a-tool",
+    "submit-a-tool", "write-for-us",
 }
 SECTIONS = ["Tools lists", "Reviews", "Comparisons", "Alternatives"]
 
