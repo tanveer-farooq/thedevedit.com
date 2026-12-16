@@ -19,7 +19,7 @@ html{scroll-padding-top:24px}
 .in-card ul{margin:12px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
 .in-card a{color:#121212;font-weight:500;text-underline-offset:3px}
 .in-btn{display:inline-flex;align-items:center;min-height:44px;margin-top:20px;padding:0 20px;border-radius:999px;background:#121212;font-size:15px;text-decoration:none}
-.in-card a.in-btn{color:#fff}
+.in-card a.in-btn,.in-btn{color:#fff;font-family:inherit}
 .in-btn:hover{background:#3C3C3C}
 .in-btn:focus-visible,.in-card a:focus-visible,.in-toc a:focus-visible{outline:2px solid #336EF6;outline-offset:2px}
 @media (max-width:900px){.in-lay{grid-template-columns:minmax(0,1fr);gap:24px}.in-toc{display:none}}
