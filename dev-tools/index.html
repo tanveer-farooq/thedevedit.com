@@ -21,10 +21,745 @@
 <meta name="twitter:title" content="Developer tools">
 <meta name="twitter:description" content="Reviews and ranked lists of developer tools: code editors, Git clients, terminal emulators, API platforms, documentation and app builders.">
 <script src="/support.js"></script>
-</head>
+<!--prerender-head--><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" data-dc-tpl="1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" data-dc-tpl="1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Pixelify+Sans:wght@400;500;600&amp;display=swap" data-dc-tpl="1">
+<style data-prerender>.sc-placeholder { background: color-mix(in srgb, currentcolor 8%, transparent 92%); border: 1px solid color-mix(in srgb, currentcolor, transparent); border-radius: 2px; box-sizing: border-box; overflow: hidden; }
+@keyframes sc-shine { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+html.sc-dc-streaming .sc-placeholder, html.sc-dc-streaming .sc-interp.sc-missing { position: relative; background: color-mix(in srgb, currentcolor 5%, transparent 95%); border-color: transparent; }
+html.sc-dc-streaming .sc-placeholder::before, html.sc-dc-streaming .sc-interp.sc-missing::before { content: ""; position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(217, 119, 87, 0) 25%, rgba(247, 225, 211, 0.95) 37%, rgba(217, 119, 87, 0) 63%) 0% 0% / 400% 100%; animation: 1.4s ease 0s infinite normal none running sc-shine; }
+html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before, html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before { animation: auto ease 0s 1 normal none running none; background: color-mix(in srgb, currentcolor 8%, transparent 92%); }
+.sc-placeholder-error { padding: 4px 8px; font: 11px / 1.4 ui-monospace, monospace; color: color-mix(in srgb, currentcolor 70%, transparent 30%); word-break: break-word; }
+.sc-interp.sc-missing { display: inline-block; width: 2em; height: 1em; overflow: hidden; vertical-align: text-bottom; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(0, 0, 0, 0.5); border-radius: 2px; box-sizing: border-box; color: transparent; user-select: none; }
+.sc-interp.sc-unresolved { font-family: ui-monospace, monospace; font-size: 0.85em; color: color-mix(in srgb, currentcolor, transparent); background: color-mix(in srgb, currentcolor 10%, transparent 90%); border-radius: 3px; padding: 0px 3px; }
+.sc-host.sc-has-error { position: relative; }
+.sc-logic-error { position: absolute; top: 8px; left: 8px; z-index: 2147483647; max-width: 60ch; padding: 6px 10px; background: rgb(176, 0, 32); color: rgb(255, 255, 255); font: 12px / 1.4 ui-monospace, monospace; border-radius: 4px; white-space: pre-wrap; pointer-events: none; }
+@media print {
+  @page { margin: 0.5cm; }
+  figure, table { break-inside: avoid; }
+  #dc-prerender, #dc-prerender > .sc-host { height: auto; }
+  *, ::before, ::after { print-color-adjust: exact; backdrop-filter: none !important; animation-delay: -99s !important; animation-duration: 0.001s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; animation-play-state: running !important; transition-duration: 0s !important; }
+}
+html, body { height: 100%; margin: 0px; }
+#dc-prerender, #dc-prerender > .sc-host { height: 100%; }
+.scp0:hover { background: rgb(245, 244, 240) !important; }
+.scp1:hover { border-left-color: rgb(18, 18, 18) !important; color: rgb(18, 18, 18) !important; }
+.scp2:hover { text-decoration: underline !important; text-underline-offset: 3px !important; }
+.scp3:hover { border-color: rgb(18, 18, 18) !important; }
+.scp4:hover { color: rgb(18, 18, 18) !important; }
+.scp5:hover { background: rgb(255, 255, 255) !important; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-DemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+html, body { margin: 0px; background: rgb(255, 255, 255); color: rgb(18, 18, 18); font-family: "BDO Grotesk", Manrope, sans-serif; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+a { color: rgb(18, 18, 18); }
+.gd-wrap { max-width: 1240px; margin: 0px auto; padding-left: 32px; padding-right: 32px; }
+.gd-serif { font-family: Newsreader, Georgia, serif; }
+.gd-grid { display: grid; grid-template-columns: 190px minmax(0px, 1fr) 280px; gap: 56px; align-items: start; }
+.gd-toc { position: sticky; top: 96px; display: flex; flex-direction: column; gap: 2px; }
+.gd-rail { position: sticky; top: 96px; }
+.gd-h2 { margin: 0px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 36px; line-height: 1.1; letter-spacing: -0.01em; }
+.gd-kick { font-family: "Space Mono", monospace; font-size: 11px; letter-spacing: 0.08em; color: rgb(127, 128, 111); }
+.gd-sec { display: flex; flex-direction: column; gap: 20px; padding-top: 56px; scroll-margin-top: 96px; }
+.gd-table { min-width: 560px; font-size: 15px; }
+.gd-tr { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(150px, 1.3fr) minmax(150px, 1.2fr) 64px; gap: 12px; align-items: center; padding: 14px 4px; border-bottom: 1px solid rgb(227, 225, 218); }
+.gd-th { font-family: "Space Mono", monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111); padding: 10px 4px; border-bottom: 2px solid rgb(18, 18, 18); }
+.gd-two { display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); gap: 32px; }
+.gd-search { display: flex; align-items: center; gap: 12px; background: rgb(255, 255, 255); border: 2px solid rgb(18, 18, 18); border-radius: 14px; padding: 0px 18px; height: 58px; }
+.gd-search:focus-within { box-shadow: rgba(51, 110, 246, 0.25) 0px 0px 0px 4px; }
+.gd-results { position: absolute; left: 0px; right: 0px; top: calc(100% + 8px); z-index: 20; background: rgb(255, 255, 255); border: 2px solid rgb(18, 18, 18); border-radius: 14px; max-height: 440px; overflow-y: auto; box-shadow: rgba(18, 18, 18, 0.12) 0px 12px 32px; }
+@media (max-width: 1100px) {
+  .gd-grid { grid-template-columns: minmax(0px, 1fr) 260px; gap: 40px; }
+  .gd-toc { display: none; }
+}
+@media (max-width: 820px) {
+  .gd-grid { grid-template-columns: minmax(0px, 1fr); }
+  .gd-rail { position: static; }
+  .gd-two { grid-template-columns: minmax(0px, 1fr); }
+}
+@media (max-width: 620px) {
+  .gd-wrap { padding-left: 16px; padding-right: 16px; }
+  .gd-h2 { font-size: 30px; }
+  .gd-table { min-width: 0px; }
+  .gd-tr { grid-template-columns: minmax(0px, 1fr) minmax(0px, 1.1fr) 52px; }
+  .gd-tr > :nth-child(2) { display: none; }
+}
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-DemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-DemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+x-dc{display:none!important}
+html[data-prerendered] #dc-root{position:absolute;top:0;left:0;width:100%;height:0!important;overflow:hidden;visibility:hidden}
+/* The snapshot has the desktop header. On narrow screens, hide what doesn't fit until the live header arrives. */
+@media(max-width:1179px){#dc-prerender header nav+button{width:44px!important}#dc-prerender header nav+button span{display:none!important}}
+@media(max-width:959px){#dc-prerender header nav,#dc-prerender header nav+button{display:none!important}#dc-prerender header div:has(>nav){min-height:68px!important}}</style><!--/prerender-head--></head>
 <body>
-<x-dc>
+<!--prerender-body--><div id="dc-prerender"><div class="sc-host" data-sc-name="Root"><div class="sc-host" data-sc-name="Category Hub"><div style="min-height: 100vh; background: rgb(255, 255, 255);">
+  <div class="sc-host" data-sc-name="Site Header"><header style="width: 100%; font-family: &quot;BDO Grotesk&quot;, Manrope, sans-serif; position: relative; z-index: 30;">
+  <div style="background: rgb(18, 18, 18); color: rgb(255, 255, 255); padding: 9px 20px; display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; line-height: 20px;">
+    <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; background: rgb(255, 205, 0); color: rgb(18, 18, 18); padding: 1px 7px;">NEW REVIEW</span>
+    <span style="color: rgb(214, 213, 208);">Claude Code review: pricing, features and who it suits</span>
+    <a href="/claude-code-review/" style="color: rgb(255, 255, 255); text-decoration: underline rgba(255, 255, 255, 0.4); text-underline-offset: 3px;">Read the review</a>
+  </div>
+  <div style="background: rgb(245, 244, 240); border-bottom: 1px solid rgb(211, 210, 205); position: relative;">
+    <div style="max-width: 1440px; margin: 0px auto; padding: 12px 32px; min-height: 64px; display: flex; align-items: center; gap: 12px 28px;">
+      <a href="/" style="display: flex; align-items: center; gap: 10px; color: rgb(18, 18, 18); text-decoration: none; flex-shrink: 0;">
+        <span style="width: 24px; height: 24px; background: rgb(18, 18, 18); display: grid; place-items: center;"><span style="width: 8px; height: 8px; background: rgb(255, 205, 0);"></span></span>
+        <span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em;">TheDev<span style="color: rgb(127, 128, 111);">Edit</span></span>
+      </a>
+      
+        <nav style="display: flex; align-items: center; gap: 2px; font-size: 14px; font-weight: 500; flex: 1 1 auto; min-width: 0px;">
+          <button type="button" aria-expanded="false" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; gap: 6px; border: 0px; background: transparent; color: rgb(18, 18, 18); font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; white-space: nowrap;">Categories <span style="display: inline-flex; transform: none; transition: transform 0.15s;"></span></button>
+          
+            <a href="/tools/" class="scp5" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent;"><span class="sc-interp">Tools</span></a>
+          
+            <a href="/reviews/" class="scp5" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent;"><span class="sc-interp">Reviews</span></a>
+          
+            <a href="/compare/" class="scp5" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent;"><span class="sc-interp">Compare</span></a>
+          
+            <a href="/alternatives/" class="scp5" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent;"><span class="sc-interp">Alternatives</span></a>
+          
+        </nav>
+        <button type="button" aria-label="Search" style="margin-left: auto; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0px 10px; background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); border-radius: 4px; width: 240px; justify-content: center; color: rgb(102, 102, 102); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; flex-shrink: 0;">
+          
+          
+            <span style="flex: 1 1 0%; text-align: left;">Search</span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); border: 1px solid rgb(211, 210, 205); padding: 0px 5px; border-radius: 3px;">⌘K</span>
+          
+        </button>
+      
+      
+    </div>
+    
+    
+  </div>
+  </header></div>
+
+  <header class="gd-wrap" style="padding-top: 40px; padding-bottom: 36px; border-bottom: 1px solid rgb(227, 225, 218);">
+    <div style="max-width: 820px; display: flex; flex-direction: column; gap: 16px;">
+      <div class="sc-host" data-sc-name="Breadcrumb"><nav aria-label="Breadcrumb" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; line-height: 18px; color: rgb(102, 102, 102);">
+  <a href="/" class="scp4" style="color: rgb(102, 102, 102); text-decoration: none;">Home</a>
+  <span aria-hidden="true">›</span>
+  
+    <a href="/dev-tools/" class="scp4" style="color: rgb(102, 102, 102); text-decoration: none;"><span class="sc-interp">Developer Tools</span></a>
+  
+  
+  <span aria-current="page" style="color: rgb(18, 18, 18);"><span class="sc-interp"></span></span></nav></div>
+      <span class="gd-kick" style="color: rgb(51, 110, 246);">BUYER'S GUIDE · <span class="sc-interp">DEVELOPER TOOLS</span></span>
+      <h1 class="gd-serif" style="margin: 0px; font-weight: 500; font-size: clamp(40px, 5.5vw, 64px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance;">The <span class="sc-interp">Developer Tools</span> guide</h1>
+      <p style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(77, 77, 77); text-wrap: pretty;"><span class="sc-interp">Editors, emulators, terminals and app builders. Researched from official docs, release notes and pricing.</span></p>
+
+      
+      <div style="position: relative; margin-top: 4px;">
+        <label class="gd-search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+          <input type="text" placeholder="Search 21 Developer Tools" aria-label="Search 21 Developer Tools" autocomplete="off" value="" style="flex: 1 1 0%; min-width: 0px; border: 0px; outline: 0px; background: transparent; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: 17px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(18, 18, 18);">
+          
+        </label>
+        
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-top: 8px;">
+        <span style="display: flex;">
+          
+            <span style="width: 36px; height: 36px; border-radius: 50%; overflow: hidden; border: 2px solid rgb(255, 255, 255); margin-right: -8px; background: rgb(255, 205, 0); display: grid; place-items: center; font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; font-weight: 700;">
+              <img src="/authors/photos/zaid-bin-ashraf.jpg" alt="" width="36" height="36" style="display: block; width: 36px; height: 36px; object-fit: cover;">
+              
+            </span>
+          
+            <span style="width: 36px; height: 36px; border-radius: 50%; overflow: hidden; border: 2px solid rgb(255, 255, 255); margin-right: -8px; background: rgb(255, 205, 0); display: grid; place-items: center; font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; font-weight: 700;">
+              <img src="/authors/photos/sameer-misger.jpg" alt="" width="36" height="36" style="display: block; width: 36px; height: 36px; object-fit: cover;">
+              
+            </span>
+          
+        </span>
+        <span style="font-size: 15px; padding-left: 10px;">By
+          <a href="/authors/zaid-bin-ashraf/" style="font-weight: 600; text-underline-offset: 3px;"><span class="sc-interp">Zaid Bin Ashraf</span></a><span class="sc-interp"> and </span><a href="/authors/sameer-misger/" style="font-weight: 600; text-underline-offset: 3px;"><span class="sc-interp">Sameer Misger</span></a><span class="sc-interp"></span>
+        </span>
+        <span class="gd-kick">· UPDATED <span class="sc-interp">DEC 07</span> · <span class="sc-interp">6 TOOLS REVIEWED</span></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="gd-wrap gd-grid" style="padding-bottom: 96px;">
+    <nav class="gd-toc" aria-label="On this page" style="padding-top: 56px;">
+      <span class="gd-kick" style="padding-bottom: 10px;">ON THIS PAGE</span>
+      
+        <a href="#picks" class="scp1" style="padding: 7px 0px 7px 12px; border-left: 2px solid rgb(227, 225, 218); font-size: 14px; line-height: 20px; color: rgb(58, 58, 58); text-decoration: none;"><span class="sc-interp">Our picks</span></a>
+      
+        <a href="#glance" class="scp1" style="padding: 7px 0px 7px 12px; border-left: 2px solid rgb(227, 225, 218); font-size: 14px; line-height: 20px; color: rgb(58, 58, 58); text-decoration: none;"><span class="sc-interp">Compare at a glance</span></a>
+      
+        <a href="#types" class="scp1" style="padding: 7px 0px 7px 12px; border-left: 2px solid rgb(227, 225, 218); font-size: 14px; line-height: 20px; color: rgb(58, 58, 58); text-decoration: none;"><span class="sc-interp">Which type do you need?</span></a>
+      
+        <a href="#method" class="scp1" style="padding: 7px 0px 7px 12px; border-left: 2px solid rgb(227, 225, 218); font-size: 14px; line-height: 20px; color: rgb(58, 58, 58); text-decoration: none;"><span class="sc-interp">How we score</span></a>
+      
+        <a href="#decide" class="scp1" style="padding: 7px 0px 7px 12px; border-left: 2px solid rgb(227, 225, 218); font-size: 14px; line-height: 20px; color: rgb(58, 58, 58); text-decoration: none;"><span class="sc-interp">Comparing or switching?</span></a>
+      
+        <a href="#faq" class="scp1" style="padding: 7px 0px 7px 12px; border-left: 2px solid rgb(227, 225, 218); font-size: 14px; line-height: 20px; color: rgb(58, 58, 58); text-decoration: none;"><span class="sc-interp">Questions we get</span></a>
+      
+        <a href="#more" class="scp1" style="padding: 7px 0px 7px 12px; border-left: 2px solid rgb(227, 225, 218); font-size: 14px; line-height: 20px; color: rgb(58, 58, 58); text-decoration: none;"><span class="sc-interp">Recently updated</span></a>
+      
+    </nav>
+
+    <main style="min-width: 0px;">
+      
+        <section id="picks" class="gd-sec">
+          <h2 class="gd-h2">Our picks</h2>
+          
+            <article style="border: 1px solid rgb(227, 225, 218); display: flex; flex-direction: column;">
+              <span style="align-self: flex-start; background: rgb(255, 205, 0); padding: 5px 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.06em;"><span class="sc-interp">BEST FOR CODE HOSTING</span></span>
+              <div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 14px;">
+                <div style="display: flex; align-items: center; gap: 16px;">
+                  <span style="flex-shrink: 0; width: 56px; height: 56px; border: 1px solid rgb(227, 225, 218); display: grid; place-items: center; background: rgb(255, 255, 255);">
+                    <img src="/logos/github.svg" alt="" width="34" height="34" style="display: block;">
+                    
+                  </span>
+                  <span class="gd-serif" style="flex: 1 1 0%; min-width: 0px; font-size: 28px; line-height: 1.1; font-weight: 500;"><span class="sc-interp">GitHub</span></span>
+                  <span style="text-align: right;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 24px; font-weight: 500;"><span class="sc-interp">10.0</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111);">/10</span></span>
+                </div>
+                <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">Reviewed from official docs and pricing.</span></p>
+                <a href="/github-review/" style="align-self: flex-start; font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read our <span class="sc-interp">GitHub</span> review →</a>
+              </div>
+            </article>
+          
+            <article style="border: 1px solid rgb(227, 225, 218); display: flex; flex-direction: column;">
+              <span style="align-self: flex-start; background: rgb(255, 205, 0); padding: 5px 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.06em;"><span class="sc-interp">BEST FOR CONTAINERS</span></span>
+              <div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 14px;">
+                <div style="display: flex; align-items: center; gap: 16px;">
+                  <span style="flex-shrink: 0; width: 56px; height: 56px; border: 1px solid rgb(227, 225, 218); display: grid; place-items: center; background: rgb(255, 255, 255);">
+                    <img src="/logos/docker.svg" alt="" width="34" height="34" style="display: block;">
+                    
+                  </span>
+                  <span class="gd-serif" style="flex: 1 1 0%; min-width: 0px; font-size: 28px; line-height: 1.1; font-weight: 500;"><span class="sc-interp">Docker</span></span>
+                  <span style="text-align: right;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 24px; font-weight: 500;"><span class="sc-interp">9.6</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111);">/10</span></span>
+                </div>
+                <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">Reviewed from official docs and pricing.</span></p>
+                <a href="/docker-review/" style="align-self: flex-start; font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read our <span class="sc-interp">Docker</span> review →</a>
+              </div>
+            </article>
+          
+            <article style="border: 1px solid rgb(227, 225, 218); display: flex; flex-direction: column;">
+              <span style="align-self: flex-start; background: rgb(255, 205, 0); padding: 5px 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.06em;"><span class="sc-interp">BEST ROOTLESS CONTAINERS</span></span>
+              <div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 14px;">
+                <div style="display: flex; align-items: center; gap: 16px;">
+                  <span style="flex-shrink: 0; width: 56px; height: 56px; border: 1px solid rgb(227, 225, 218); display: grid; place-items: center; background: rgb(255, 255, 255);">
+                    <img src="/logos/podman.svg" alt="" width="34" height="34" style="display: block;">
+                    
+                  </span>
+                  <span class="gd-serif" style="flex: 1 1 0%; min-width: 0px; font-size: 28px; line-height: 1.1; font-weight: 500;"><span class="sc-interp">Podman</span></span>
+                  <span style="text-align: right;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 24px; font-weight: 500;"><span class="sc-interp">9.5</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111);">/10</span></span>
+                </div>
+                <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">Reviewed from official docs and pricing.</span></p>
+                <a href="/podman-review/" style="align-self: flex-start; font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read our <span class="sc-interp">Podman</span> review →</a>
+              </div>
+            </article>
+          
+          
+            <div style="display: flex; flex-direction: column;">
+              <span class="gd-kick" style="padding-bottom: 8px;">ALSO GREAT</span>
+              
+                <a href="/android-studio-review/" style="display: flex; align-items: center; gap: 14px; padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+                  <span style="flex-shrink: 0; width: 36px; height: 36px; border: 1px solid rgb(227, 225, 218); display: grid; place-items: center; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px;">
+                    <img src="/logos/android-studio.svg" alt="" width="22" height="22" style="display: block;">
+                    
+                  </span>
+                  <span style="flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; gap: 2px;"><span style="font-size: 17px; font-weight: 600;"><span class="sc-interp">Android Studio</span></span><span style="font-size: 14px; color: rgb(90, 90, 90);"><span class="sc-interp">Best for Android</span></span></span>
+                  <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 15px;"><span class="sc-interp">9.2</span></span>
+                </a>
+              
+                <a href="/warp-review/" style="display: flex; align-items: center; gap: 14px; padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+                  <span style="flex-shrink: 0; width: 36px; height: 36px; border: 1px solid rgb(227, 225, 218); display: grid; place-items: center; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px;">
+                    <img src="/logos/warp.svg" alt="" width="22" height="22" style="display: block;">
+                    
+                  </span>
+                  <span style="flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; gap: 2px;"><span style="font-size: 17px; font-weight: 600;"><span class="sc-interp">Warp</span></span><span style="font-size: 14px; color: rgb(90, 90, 90);"><span class="sc-interp">Best modern terminal</span></span></span>
+                  <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 15px;"><span class="sc-interp">9.2</span></span>
+                </a>
+              
+                <a href="/vs-code-review/" style="display: flex; align-items: center; gap: 14px; padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+                  <span style="flex-shrink: 0; width: 36px; height: 36px; border: 1px solid rgb(227, 225, 218); display: grid; place-items: center; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px;">
+                    <img src="/logos/vscode.svg" alt="" width="22" height="22" style="display: block;">
+                    
+                  </span>
+                  <span style="flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; gap: 2px;"><span style="font-size: 17px; font-weight: 600;"><span class="sc-interp">VS Code</span></span><span style="font-size: 14px; color: rgb(90, 90, 90);"><span class="sc-interp">Best overall editor</span></span></span>
+                  <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 15px;"><span class="sc-interp">9.1</span></span>
+                </a>
+              
+            </div>
+          
+        </section>
+
+        <section id="glance" class="gd-sec">
+          <h2 class="gd-h2">Compare at a glance</h2>
+          <div style="overflow-x: auto;">
+            <div class="gd-table" role="table">
+              <div class="gd-tr gd-th" role="row"><span role="columnheader">TOOL</span><span role="columnheader">BEST FOR</span><span role="columnheader">OUR SCORE</span><span></span></div>
+              
+                <div class="gd-tr" role="row">
+                  <span role="cell" style="font-weight: 600;"><span class="sc-interp">GitHub</span></span>
+                  <span role="cell" style="color: rgb(58, 58, 58);"><span class="sc-interp">Best for code hosting</span></span>
+                  <span role="cell" style="display: flex; align-items: center; gap: 10px;"><span style="flex: 1 1 0%; height: 8px; background: rgb(240, 238, 232);"><span style="display: block; height: 8px; background: rgb(18, 18, 18); width: 100%;"></span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px;"><span class="sc-interp">10.0</span></span></span>
+                  <a role="cell" href="/github-review/" style="color: rgb(51, 110, 246); font-weight: 600; text-underline-offset: 3px;">Review</a>
+                </div>
+              
+                <div class="gd-tr" role="row">
+                  <span role="cell" style="font-weight: 600;"><span class="sc-interp">Docker</span></span>
+                  <span role="cell" style="color: rgb(58, 58, 58);"><span class="sc-interp">Best for containers</span></span>
+                  <span role="cell" style="display: flex; align-items: center; gap: 10px;"><span style="flex: 1 1 0%; height: 8px; background: rgb(240, 238, 232);"><span style="display: block; height: 8px; background: rgb(18, 18, 18); width: 96%;"></span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px;"><span class="sc-interp">9.6</span></span></span>
+                  <a role="cell" href="/docker-review/" style="color: rgb(51, 110, 246); font-weight: 600; text-underline-offset: 3px;">Review</a>
+                </div>
+              
+                <div class="gd-tr" role="row">
+                  <span role="cell" style="font-weight: 600;"><span class="sc-interp">Podman</span></span>
+                  <span role="cell" style="color: rgb(58, 58, 58);"><span class="sc-interp">Best rootless containers</span></span>
+                  <span role="cell" style="display: flex; align-items: center; gap: 10px;"><span style="flex: 1 1 0%; height: 8px; background: rgb(240, 238, 232);"><span style="display: block; height: 8px; background: rgb(18, 18, 18); width: 95%;"></span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px;"><span class="sc-interp">9.5</span></span></span>
+                  <a role="cell" href="/podman-review/" style="color: rgb(51, 110, 246); font-weight: 600; text-underline-offset: 3px;">Review</a>
+                </div>
+              
+                <div class="gd-tr" role="row">
+                  <span role="cell" style="font-weight: 600;"><span class="sc-interp">Android Studio</span></span>
+                  <span role="cell" style="color: rgb(58, 58, 58);"><span class="sc-interp">Best for Android</span></span>
+                  <span role="cell" style="display: flex; align-items: center; gap: 10px;"><span style="flex: 1 1 0%; height: 8px; background: rgb(240, 238, 232);"><span style="display: block; height: 8px; background: rgb(18, 18, 18); width: 92%;"></span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px;"><span class="sc-interp">9.2</span></span></span>
+                  <a role="cell" href="/android-studio-review/" style="color: rgb(51, 110, 246); font-weight: 600; text-underline-offset: 3px;">Review</a>
+                </div>
+              
+                <div class="gd-tr" role="row">
+                  <span role="cell" style="font-weight: 600;"><span class="sc-interp">Warp</span></span>
+                  <span role="cell" style="color: rgb(58, 58, 58);"><span class="sc-interp">Best modern terminal</span></span>
+                  <span role="cell" style="display: flex; align-items: center; gap: 10px;"><span style="flex: 1 1 0%; height: 8px; background: rgb(240, 238, 232);"><span style="display: block; height: 8px; background: rgb(18, 18, 18); width: 92%;"></span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px;"><span class="sc-interp">9.2</span></span></span>
+                  <a role="cell" href="/warp-review/" style="color: rgb(51, 110, 246); font-weight: 600; text-underline-offset: 3px;">Review</a>
+                </div>
+              
+                <div class="gd-tr" role="row">
+                  <span role="cell" style="font-weight: 600;"><span class="sc-interp">VS Code</span></span>
+                  <span role="cell" style="color: rgb(58, 58, 58);"><span class="sc-interp">Best overall editor</span></span>
+                  <span role="cell" style="display: flex; align-items: center; gap: 10px;"><span style="flex: 1 1 0%; height: 8px; background: rgb(240, 238, 232);"><span style="display: block; height: 8px; background: rgb(18, 18, 18); width: 91%;"></span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px;"><span class="sc-interp">9.1</span></span></span>
+                  <a role="cell" href="/vs-code-review/" style="color: rgb(51, 110, 246); font-weight: 600; text-underline-offset: 3px;">Review</a>
+                </div>
+              
+            </div>
+          </div>
+        </section>
+      
+
+      <section id="types" class="gd-sec">
+        <h2 class="gd-h2">Which type of tool do you need?</h2>
+        <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">Developer Tools</span> covers several kinds of tool. Start with the job you need done; each type has its own full ranking.</p>
+        <ol style="margin: 0px; padding: 0px; list-style: none; display: flex; flex-direction: column;">
+          
+            <li style="display: grid; grid-template-columns: 44px minmax(0px, 1fr); gap: 4px 12px; padding: 22px 0px; border-top: 1px solid rgb(227, 225, 218);">
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 14px; color: rgb(127, 128, 111); padding-top: 4px;"><span class="sc-interp">01</span></span>
+              <span style="display: flex; flex-direction: column; gap: 8px; min-width: 0px;">
+                <a href="/code-editors/" class="scp2" style="font-size: 21px; line-height: 27px; font-weight: 600; text-decoration: none;"><span class="sc-interp">Code editors</span></a>
+                <span class="gd-serif" style="font-size: 17px; line-height: 26px; color: rgb(58, 58, 58);"><span class="sc-interp">Where you write code, from lightweight editors to full IDEs with debuggers and refactoring.</span></span>
+                
+                  <span style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px;"><span style="color: rgb(127, 128, 111); margin-right: 2px;">Our top picks:</span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/vscode.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">VS Code</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/intellijidea.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">IntelliJ IDEA</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/zed.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Zed</span>
+                      </span>
+                    
+                  </span>
+                
+                <a href="/code-editors/" style="font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read the full ranking of <span class="sc-interp">7</span> tools →</a>
+              </span>
+            </li>
+          
+            <li style="display: grid; grid-template-columns: 44px minmax(0px, 1fr); gap: 4px 12px; padding: 22px 0px; border-top: 1px solid rgb(227, 225, 218);">
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 14px; color: rgb(127, 128, 111); padding-top: 4px;"><span class="sc-interp">02</span></span>
+              <span style="display: flex; flex-direction: column; gap: 8px; min-width: 0px;">
+                <a href="/android-emulators/" class="scp2" style="font-size: 21px; line-height: 27px; font-weight: 600; text-decoration: none;"><span class="sc-interp">Android emulators</span></a>
+                <span class="gd-serif" style="font-size: 17px; line-height: 26px; color: rgb(58, 58, 58);"><span class="sc-interp">Run Android apps on a desktop for development, testing or gaming.</span></span>
+                
+                  <span style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px;"><span style="color: rgb(127, 128, 111); margin-right: 2px;">Our top picks:</span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/android-studio.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Android Studio</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/genymotion.png" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Genymotion</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/bluestacks.png" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">BlueStacks</span>
+                      </span>
+                    
+                  </span>
+                
+                <a href="/android-emulators/" style="font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read the full ranking of <span class="sc-interp">7</span> tools →</a>
+              </span>
+            </li>
+          
+            <li style="display: grid; grid-template-columns: 44px minmax(0px, 1fr); gap: 4px 12px; padding: 22px 0px; border-top: 1px solid rgb(227, 225, 218);">
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 14px; color: rgb(127, 128, 111); padding-top: 4px;"><span class="sc-interp">03</span></span>
+              <span style="display: flex; flex-direction: column; gap: 8px; min-width: 0px;">
+                <a href="/terminal-emulators/" class="scp2" style="font-size: 21px; line-height: 27px; font-weight: 600; text-decoration: none;"><span class="sc-interp">Terminal emulators</span></a>
+                <span class="gd-serif" style="font-size: 17px; line-height: 26px; color: rgb(58, 58, 58);"><span class="sc-interp">The window your shell runs in, with tabs, splits, search and themes.</span></span>
+                
+                  <span style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px;"><span style="color: rgb(127, 128, 111); margin-right: 2px;">Our top picks:</span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/warp.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Warp</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/iterm2.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">iTerm2</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/wezterm.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">WezTerm</span>
+                      </span>
+                    
+                  </span>
+                
+                <a href="/terminal-emulators/" style="font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read the full ranking of <span class="sc-interp">7</span> tools →</a>
+              </span>
+            </li>
+          
+            <li style="display: grid; grid-template-columns: 44px minmax(0px, 1fr); gap: 4px 12px; padding: 22px 0px; border-top: 1px solid rgb(227, 225, 218);">
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 14px; color: rgb(127, 128, 111); padding-top: 4px;"><span class="sc-interp">04</span></span>
+              <span style="display: flex; flex-direction: column; gap: 8px; min-width: 0px;">
+                <a href="/app-development-software/" class="scp2" style="font-size: 21px; line-height: 27px; font-weight: 600; text-decoration: none;"><span class="sc-interp">App development software</span></a>
+                <span class="gd-serif" style="font-size: 17px; line-height: 26px; color: rgb(58, 58, 58);"><span class="sc-interp">Frameworks and platforms for building and shipping mobile and desktop apps.</span></span>
+                
+                  <span style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px;"><span style="color: rgb(127, 128, 111); margin-right: 2px;">Our top picks:</span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/flutter.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Flutter</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/react.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">React Native</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/xcode.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Xcode</span>
+                      </span>
+                    
+                  </span>
+                
+                <a href="/app-development-software/" style="font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read the full ranking of <span class="sc-interp">7</span> tools →</a>
+              </span>
+            </li>
+          
+            <li style="display: grid; grid-template-columns: 44px minmax(0px, 1fr); gap: 4px 12px; padding: 22px 0px; border-top: 1px solid rgb(227, 225, 218);">
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 14px; color: rgb(127, 128, 111); padding-top: 4px;"><span class="sc-interp">05</span></span>
+              <span style="display: flex; flex-direction: column; gap: 8px; min-width: 0px;">
+                <a href="/no-code-app-builders/" class="scp2" style="font-size: 21px; line-height: 27px; font-weight: 600; text-decoration: none;"><span class="sc-interp">No-code app builders</span></a>
+                <span class="gd-serif" style="font-size: 17px; line-height: 26px; color: rgb(58, 58, 58);"><span class="sc-interp">Build internal tools and simple apps by dragging components, not writing code.</span></span>
+                
+                  <span style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px;"><span style="color: rgb(127, 128, 111); margin-right: 2px;">Our top picks:</span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/retool.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Retool</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/bubble.png" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Bubble</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/glide.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Glide</span>
+                      </span>
+                    
+                  </span>
+                
+                <a href="/no-code-app-builders/" style="font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read the full ranking of <span class="sc-interp">7</span> tools →</a>
+              </span>
+            </li>
+          
+            <li style="display: grid; grid-template-columns: 44px minmax(0px, 1fr); gap: 4px 12px; padding: 22px 0px; border-top: 1px solid rgb(227, 225, 218);">
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 14px; color: rgb(127, 128, 111); padding-top: 4px;"><span class="sc-interp">06</span></span>
+              <span style="display: flex; flex-direction: column; gap: 8px; min-width: 0px;">
+                <a href="/git-clients/" class="scp2" style="font-size: 21px; line-height: 27px; font-weight: 600; text-decoration: none;"><span class="sc-interp">Git clients</span></a>
+                <span class="gd-serif" style="font-size: 17px; line-height: 26px; color: rgb(58, 58, 58);"><span class="sc-interp">A visual layer over Git for staging, history, branches and conflicts.</span></span>
+                
+                  <span style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px;"><span style="color: rgb(127, 128, 111); margin-right: 2px;">Our top picks:</span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/github.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">GitHub Desktop</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/gitkraken.svg" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">GitKraken</span>
+                      </span>
+                    
+                      <span style="display: inline-flex; align-items: center; gap: 6px; background: rgb(245, 244, 240); padding: 3px 9px 3px 4px; font-weight: 500;">
+                        <img src="/logos/fork.png" alt="" width="16" height="16" style="display: block;">
+                        <span class="sc-interp">Fork</span>
+                      </span>
+                    
+                  </span>
+                
+                <a href="/git-clients/" style="font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">Read the full ranking of <span class="sc-interp">7</span> tools →</a>
+              </span>
+            </li>
+          
+        </ol>
+      </section>
+
+      <section id="method" class="gd-sec">
+        <h2 class="gd-h2">How we score</h2>
+        <div style="background: rgb(245, 244, 240); padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+          <span style="font-size: 22px; font-weight: 600; letter-spacing: -0.01em;">One rubric. Every tool.</span>
+          <ul class="gd-serif" style="margin: 0px; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 18px; line-height: 27px;">
+            <li>Every tool in a list is scored against the same weighted criteria.</li>
+            <li>Scores come from each vendor’s official docs and pricing, checked by hand on the date shown on each page.</li>
+            <li></li>
+          </ul>
+          <a href="/how-we-test/" style="align-self: flex-start; font-size: 15px; font-weight: 600; color: rgb(51, 110, 246); text-underline-offset: 3px;">How we test and rank →</a>
+        </div>
+      </section>
+
+      
+        <section id="decide" class="gd-sec">
+          <h2 class="gd-h2">Comparing or switching?</h2>
+          <div class="gd-two">
+            
+              <div style="display: flex; flex-direction: column;">
+                <span class="gd-kick" style="padding-bottom: 8px;">HEAD TO HEAD</span>
+                
+                  <a href="/docker-vs-podman/" style="padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); font-size: 17px; font-weight: 500; text-underline-offset: 3px;"><span class="sc-interp">Docker vs Podman</span></a>
+                
+                  <a href="/jetbrains-vs-vs-code/" style="padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); font-size: 17px; font-weight: 500; text-underline-offset: 3px;"><span class="sc-interp">JetBrains vs VS Code</span></a>
+                
+              </div>
+            
+            
+              <div style="display: flex; flex-direction: column;">
+                <span class="gd-kick" style="padding-bottom: 8px;">ALTERNATIVES</span>
+                
+                  <a href="/docker-alternatives/" style="padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); font-size: 17px; font-weight: 500; text-underline-offset: 3px;"><span class="sc-interp">Docker alternatives</span></a>
+                
+                  <a href="/vs-code-alternatives/" style="padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); font-size: 17px; font-weight: 500; text-underline-offset: 3px;"><span class="sc-interp">VS Code alternatives</span></a>
+                
+                  <a href="/bluestacks-alternatives/" style="padding: 14px 0px; border-top: 1px solid rgb(227, 225, 218); font-size: 17px; font-weight: 500; text-underline-offset: 3px;"><span class="sc-interp">BlueStacks alternatives</span></a>
+                
+              </div>
+            
+          </div>
+        </section>
+      
+
+      <section id="faq" class="gd-sec">
+        <h2 class="gd-h2">Questions we get</h2>
+        
+          <div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px;">
+            <h3 style="margin: 0px; font-size: 19px; line-height: 26px; font-weight: 600;"><span class="sc-interp">Is VS Code still the best code editor?</span></h3>
+            <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">For most teams, yes. It is free, fast enough and has the largest extension ecosystem. JetBrains IDEs win on deep refactoring for Java and Kotlin.</span></p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px;">
+            <h3 style="margin: 0px; font-size: 19px; line-height: 26px; font-weight: 600;"><span class="sc-interp">Docker or Podman?</span></h3>
+            <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">Docker has the smoother desktop app and more docs. Podman runs without a daemon or root, which suits locked-down Linux servers.</span></p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px;">
+            <h3 style="margin: 0px; font-size: 19px; line-height: 26px; font-weight: 600;"><span class="sc-interp">Do developer tools need to be paid?</span></h3>
+            <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">Rarely to start. Most tools here have strong free tiers. Paid plans add team features, SSO and support.</span></p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 6px; padding-top: 4px;">
+            <h3 style="margin: 0px; font-size: 19px; line-height: 26px; font-weight: 600;"><span class="sc-interp">Can vendors pay for a ranking?</span></h3>
+            <p class="gd-serif" style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(58, 58, 58);"><span class="sc-interp">No. However, sponsored spots are available, and they are always marked with a Sponsored tag.</span></p>
+          </div>
+        
+      </section>
+
+      <section id="more" class="gd-sec">
+        <h2 class="gd-h2">Recently updated</h2>
+        <div style="display: flex; flex-direction: column;">
+          
+            <a href="/android-studio-review/" class="scp2" style="display: flex; gap: 16px; align-items: baseline; padding: 13px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+              <span class="gd-kick" style="flex-shrink: 0; width: 96px;"><span class="sc-interp">REVIEW</span></span>
+              <span style="flex: 1 1 0%; font-size: 17px; font-weight: 500;"><span class="sc-interp">Android Studio review</span></span>
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111); white-space: nowrap;"><span class="sc-interp">Dec 07</span></span>
+            </a>
+          
+            <a href="/warp-review/" class="scp2" style="display: flex; gap: 16px; align-items: baseline; padding: 13px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+              <span class="gd-kick" style="flex-shrink: 0; width: 96px;"><span class="sc-interp">REVIEW</span></span>
+              <span style="flex: 1 1 0%; font-size: 17px; font-weight: 500;"><span class="sc-interp">Warp review</span></span>
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111); white-space: nowrap;"><span class="sc-interp">Dec 07</span></span>
+            </a>
+          
+            <a href="/docker-review/" class="scp2" style="display: flex; gap: 16px; align-items: baseline; padding: 13px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+              <span class="gd-kick" style="flex-shrink: 0; width: 96px;"><span class="sc-interp">REVIEW</span></span>
+              <span style="flex: 1 1 0%; font-size: 17px; font-weight: 500;"><span class="sc-interp">Docker review</span></span>
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111); white-space: nowrap;"><span class="sc-interp">Dec 07</span></span>
+            </a>
+          
+            <a href="/podman-review/" class="scp2" style="display: flex; gap: 16px; align-items: baseline; padding: 13px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+              <span class="gd-kick" style="flex-shrink: 0; width: 96px;"><span class="sc-interp">REVIEW</span></span>
+              <span style="flex: 1 1 0%; font-size: 17px; font-weight: 500;"><span class="sc-interp">Podman review</span></span>
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111); white-space: nowrap;"><span class="sc-interp">Dec 07</span></span>
+            </a>
+          
+            <a href="/github-review/" class="scp2" style="display: flex; gap: 16px; align-items: baseline; padding: 13px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+              <span class="gd-kick" style="flex-shrink: 0; width: 96px;"><span class="sc-interp">REVIEW</span></span>
+              <span style="flex: 1 1 0%; font-size: 17px; font-weight: 500;"><span class="sc-interp">GitHub review</span></span>
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111); white-space: nowrap;"><span class="sc-interp">Dec 07</span></span>
+            </a>
+          
+            <a href="/docker-alternatives/" class="scp2" style="display: flex; gap: 16px; align-items: baseline; padding: 13px 0px; border-top: 1px solid rgb(227, 225, 218); text-decoration: none;">
+              <span class="gd-kick" style="flex-shrink: 0; width: 96px;"><span class="sc-interp">SWITCHING</span></span>
+              <span style="flex: 1 1 0%; font-size: 17px; font-weight: 500;"><span class="sc-interp">Docker alternatives</span></span>
+              <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(127, 128, 111); white-space: nowrap;"><span class="sc-interp">Dec 06</span></span>
+            </a>
+          
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-top: 4px;">
+          <span class="gd-kick" style="margin-right: 4px;">BROWSE ALL</span>
+          
+            <a href="/tools/?category=dev-tools" class="scp3" style="height: 34px; padding: 0px 12px; display: flex; align-items: center; gap: 8px; border: 1px solid rgb(227, 225, 218); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap;"><span class="sc-interp">Rankings</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(127, 128, 111);"><span class="sc-interp">6</span></span></a>
+          
+            <a href="/reviews/?category=dev-tools" class="scp3" style="height: 34px; padding: 0px 12px; display: flex; align-items: center; gap: 8px; border: 1px solid rgb(227, 225, 218); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap;"><span class="sc-interp">Reviews</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(127, 128, 111);"><span class="sc-interp">6</span></span></a>
+          
+            <a href="/compare/?category=dev-tools" class="scp3" style="height: 34px; padding: 0px 12px; display: flex; align-items: center; gap: 8px; border: 1px solid rgb(227, 225, 218); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap;"><span class="sc-interp">Comparisons</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(127, 128, 111);"><span class="sc-interp">2</span></span></a>
+          
+            <a href="/alternatives/?category=dev-tools" class="scp3" style="height: 34px; padding: 0px 12px; display: flex; align-items: center; gap: 8px; border: 1px solid rgb(227, 225, 218); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap;"><span class="sc-interp">Alternatives</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(127, 128, 111);"><span class="sc-interp">3</span></span></a>
+          
+        </div>
+      </section>
+    </main>
+
+    <aside class="gd-rail" style="padding-top: 56px; display: flex; flex-direction: column; gap: 20px;">
+      
+        <div style="border: 2px solid rgb(18, 18, 18); padding: 20px; display: flex; flex-direction: column; gap: 14px;">
+          <span class="gd-kick" style="color: rgb(18, 18, 18);">AT A GLANCE</span>
+          <span style="font-size: 13px; color: rgb(90, 90, 90);">If you only try one</span>
+          <span style="display: flex; align-items: center; gap: 12px;">
+            <span style="width: 44px; height: 44px; border: 1px solid rgb(227, 225, 218); display: grid; place-items: center; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 14px;">
+              <img src="/logos/github.svg" alt="" width="28" height="28" style="display: block;">
+              
+            </span>
+            <span style="display: flex; flex-direction: column;"><span style="font-size: 19px; font-weight: 600;"><span class="sc-interp">GitHub</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px;"><span class="sc-interp">10.0</span>/10</span></span>
+          </span>
+          <a href="/github-review/" style="display: block; text-align: center; background: rgb(18, 18, 18); color: rgb(255, 255, 255); padding: 11px; font-size: 14px; font-weight: 600; text-decoration: none;">Read the review</a>
+          <dl style="margin: 0px; display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; font-size: 14px; padding-top: 12px; border-top: 1px solid rgb(227, 225, 218);">
+            <dt style="color: rgb(90, 90, 90);"><span class="sc-interp">Tools reviewed</span></dt><dd style="margin: 0px; font-family: &quot;JetBrains Mono&quot;, monospace;"><span class="sc-interp">6</span></dd><dt style="color: rgb(90, 90, 90);"><span class="sc-interp">Rankings</span></dt><dd style="margin: 0px; font-family: &quot;JetBrains Mono&quot;, monospace;"><span class="sc-interp">6</span></dd><dt style="color: rgb(90, 90, 90);"><span class="sc-interp">Comparisons</span></dt><dd style="margin: 0px; font-family: &quot;JetBrains Mono&quot;, monospace;"><span class="sc-interp">2</span></dd><dt style="color: rgb(90, 90, 90);"><span class="sc-interp">Switching guides</span></dt><dd style="margin: 0px; font-family: &quot;JetBrains Mono&quot;, monospace;"><span class="sc-interp">3</span></dd>
+          </dl>
+        </div>
+      
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <span class="gd-kick">RELATED GUIDES</span>
+        
+          <a href="/ai/" style="font-size: 16px; font-weight: 600; text-underline-offset: 3px;"><span class="sc-interp">AI &amp; LLMs</span> →</a>
+        
+          <a href="/devops/" style="font-size: 16px; font-weight: 600; text-underline-offset: 3px;"><span class="sc-interp">DevOps &amp; Observability</span> →</a>
+        
+      </div>
+    </aside>
+  </div>
+
+  <div class="sc-host" data-sc-name="Site Footer"><footer style="background: rgb(18, 18, 18); color: rgb(255, 255, 255); font-family: &quot;BDO Grotesk&quot;, Manrope, sans-serif; width: 100%;">
+  <div id="newsletter" style="max-width: 1440px; margin: 0px auto; padding: 72px 32px 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: end; border-bottom: 1px solid rgb(46, 45, 42);">
+    <div style="display: flex; flex-direction: column; gap: 16px;">
+      <h2 style="margin: 0px; font-size: 44px; line-height: 1.08; font-weight: 500; letter-spacing: -0.04em; text-wrap: pretty;">One comparison table in your inbox, <span style="color: rgb(127, 128, 111);">every Tuesday.</span></h2>
+      <p style="margin: 0px; font-size: 16px; line-height: 26px; color: rgb(168, 167, 162); max-width: 520px;">Pricing changes, new tools and new comparisons. Written for engineering leads. No vendor money decides what goes in.</p>
+    </div>
+    <form action="https://thedevedit.substack.com/subscribe" method="get" target="_blank" style="display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 520px;"><div style="display: flex; gap: 8px; flex-wrap: wrap;"><label for="nl-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap;">Email address</label><input id="nl-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" style="flex: 1 1 240px; min-height: 52px; padding: 0px 20px; border-radius: 999px; border: 1px solid rgb(58, 57, 53); background: rgb(29, 28, 26); color: rgb(255, 255, 255); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: 16px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit;"><button type="submit" style="min-height: 52px; padding: 0px 28px; border: 0px; border-radius: 999px; background: rgb(255, 205, 0); color: rgb(18, 18, 18); font-style: inherit; font-variant: inherit; font-weight: 600; font-stretch: inherit; font-size: 16px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer;">Subscribe</button></div><p style="margin: 0px; font-size: 13px; line-height: 20px; color: rgb(128, 125, 120);">Free, every Tuesday. Unsubscribe anytime.</p></form>
+  </div>
+  <div style="max-width: 1440px; margin: 0px auto; padding: 56px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 40px;">
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      <span style="display: flex; align-items: center; gap: 10px;">
+        <span style="width: 24px; height: 24px; background: rgb(255, 255, 255); display: grid; place-items: center;"><span style="width: 8px; height: 8px; background: rgb(255, 205, 0);"></span></span>
+        <span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em;">TheDev<span style="color: rgb(127, 128, 111);">Edit</span></span>
+      </span>
+      <p style="margin: 0px; font-size: 14px; line-height: 22px; color: rgb(168, 167, 162); max-width: 260px;">Compare the software engineering, security and IT teams buy, with every fact sourced from official docs and pricing.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+      <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.08em; color: rgb(128, 125, 120); margin-bottom: 4px;">CATEGORIES</span>
+      <a href="/ai/" style="color: rgb(214, 213, 208); text-decoration: none;">AI &amp; LLMs</a>
+      <a href="/dev-tools/" style="color: rgb(214, 213, 208); text-decoration: none;">Developer Tools</a>
+      <a href="/testing/" style="color: rgb(214, 213, 208); text-decoration: none;">Testing &amp; QA</a>
+      <a href="/devops/" style="color: rgb(214, 213, 208); text-decoration: none;">DevOps &amp; Observability</a>
+      <a href="/data/" style="color: rgb(214, 213, 208); text-decoration: none;">Data &amp; Databases</a>
+      <a href="/security/" style="color: rgb(214, 213, 208); text-decoration: none;">Security</a>
+      <a href="/it-management/" style="color: rgb(214, 213, 208); text-decoration: none;">IT Management</a>
+      <a href="/productivity/" style="color: rgb(214, 213, 208); text-decoration: none;">Productivity &amp; Collaboration</a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+      <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.08em; color: rgb(128, 125, 120); margin-bottom: 4px;">BROWSE</span>
+      <a href="/tools/" style="color: rgb(214, 213, 208); text-decoration: none;">Tools</a>
+      <a href="/reviews/" style="color: rgb(214, 213, 208); text-decoration: none;">Reviews</a>
+      <a href="/compare/" style="color: rgb(214, 213, 208); text-decoration: none;">Compare</a>
+      <a href="/alternatives/" style="color: rgb(214, 213, 208); text-decoration: none;">Alternatives</a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+      <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.08em; color: rgb(128, 125, 120); margin-bottom: 4px;">COMPANY</span>
+      <a href="/about/" style="color: rgb(214, 213, 208); text-decoration: none;">About</a>
+      <a href="/how-we-test/" style="color: rgb(214, 213, 208); text-decoration: none;">How we rank</a>
+      <a href="/authors/" style="color: rgb(214, 213, 208); text-decoration: none;">Authors</a>
+      <a href="/editorial-policy/" style="color: rgb(214, 213, 208); text-decoration: none;">Editorial policy</a>
+      <a href="/how-we-test/#vendor-policy" style="color: rgb(214, 213, 208); text-decoration: none;">Vendor relationship policy</a>
+      <a href="/submit-a-tool/" style="color: rgb(214, 213, 208); text-decoration: none;">Get your tool listed</a>
+      <a href="/write-for-us/" style="color: rgb(214, 213, 208); text-decoration: none;">Write for us</a>
+      <a href="/advertise/" style="color: rgb(214, 213, 208); text-decoration: none;">Advertise with us</a>
+      <a href="/contact/" style="color: rgb(214, 213, 208); text-decoration: none;">Contact</a>
+    </div>
+  </div>
+  <div style="max-width: 1440px; margin: 0px auto; padding: 20px 32px 28px; border-top: 1px solid rgb(46, 45, 42); display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 12px; line-height: 18px; color: rgb(128, 125, 120);">
+    <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="/privacy-policy/" style="color: rgb(168, 167, 162);">Privacy policy</a><a href="/terms-and-conditions/" style="color: rgb(168, 167, 162);">Terms &amp; conditions</a><a href="/cookie-policy/" style="color: rgb(168, 167, 162);">Cookie policy</a><a href="/cookie-policy/" data-cookie-settings="1" role="button" style="color: rgb(168, 167, 162);">Cookie settings</a><a href="/accessibility/" style="color: rgb(168, 167, 162);">Accessibility</a></span>
+    <span style="font-family: &quot;JetBrains Mono&quot;, monospace;"><a href="/llms.txt" style="color: rgb(168, 167, 162);">llms.txt</a> · <a href="/sitemap.xml" style="color: rgb(168, 167, 162);">sitemap.xml</a> · RSS</span>
+  </div></footer></div></div></div></div></div>
+<script type="text/x-dc-source" id="dc-source"><x-dc>
 <dc-import name="Category Hub" category="dev-tools"></dc-import>
-</x-dc>
+</x-dc></script>
+<script>(function handoff() {
+  const snap = document.getElementById('dc-prerender'), root = document.documentElement;
+  const holder = document.createElement('div');
+  holder.innerHTML = document.getElementById('dc-source').textContent;
+  snap.after(holder.firstElementChild);
+  root.setAttribute('data-prerendered', '');
+  const heads = el => el.querySelectorAll('h1,h2,h3').length;
+  const want = heads(snap), start = Date.now();
+  let last = '', timer = setInterval(() => {
+    const live = document.getElementById('dc-root');
+    if (!live) return;
+    const now = live.innerHTML, still = now === last;
+    last = now;
+    const built = live.querySelector('header') && live.querySelector('footer') && live.querySelector('h1') && !live.querySelector('.sc-placeholder,.sc-missing');
+    // The snapshot can be older than content.js, so stop insisting on the same heading count after 6s.
+    if (!still || !built || (heads(live) < want && Date.now() - start < 6000)) return;
+    clearInterval(timer);
+    const y = scrollY;
+    snap.remove();
+    root.removeAttribute('data-prerendered');
+    document.querySelectorAll('style[data-prerender]').forEach(s => s.remove());
+    if (scrollY !== y) scrollTo({ top: y, behavior: 'instant' });
+  }, 60);
+})()</script><!--/prerender-body-->
 </body>
 </html>

@@ -21,10 +21,398 @@
 <meta name="twitter:title" content="Software alternatives">
 <meta name="twitter:description" content="Alternatives to popular software, with why teams switch, what each option does better and how pricing compares, sourced from vendor docs.">
 <script src="/support.js"></script>
-</head>
+<!--prerender-head--><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" data-dc-tpl="1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Pixelify+Sans:wght@400;500;600&amp;display=swap" data-dc-tpl="1">
+<style data-prerender>.sc-placeholder { background: color-mix(in srgb, currentcolor 8%, transparent 92%); border: 1px solid color-mix(in srgb, currentcolor, transparent); border-radius: 2px; box-sizing: border-box; overflow: hidden; }
+@keyframes sc-shine { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+html.sc-dc-streaming .sc-placeholder, html.sc-dc-streaming .sc-interp.sc-missing { position: relative; background: color-mix(in srgb, currentcolor 5%, transparent 95%); border-color: transparent; }
+html.sc-dc-streaming .sc-placeholder::before, html.sc-dc-streaming .sc-interp.sc-missing::before { content: ""; position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(217, 119, 87, 0) 25%, rgba(247, 225, 211, 0.95) 37%, rgba(217, 119, 87, 0) 63%) 0% 0% / 400% 100%; animation: 1.4s ease 0s infinite normal none running sc-shine; }
+html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before, html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before { animation: auto ease 0s 1 normal none running none; background: color-mix(in srgb, currentcolor 8%, transparent 92%); }
+.sc-placeholder-error { padding: 4px 8px; font: 11px / 1.4 ui-monospace, monospace; color: color-mix(in srgb, currentcolor 70%, transparent 30%); word-break: break-word; }
+.sc-interp.sc-missing { display: inline-block; width: 2em; height: 1em; overflow: hidden; vertical-align: text-bottom; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(0, 0, 0, 0.5); border-radius: 2px; box-sizing: border-box; color: transparent; user-select: none; }
+.sc-interp.sc-unresolved { font-family: ui-monospace, monospace; font-size: 0.85em; color: color-mix(in srgb, currentcolor, transparent); background: color-mix(in srgb, currentcolor 10%, transparent 90%); border-radius: 3px; padding: 0px 3px; }
+.sc-host.sc-has-error { position: relative; }
+.sc-logic-error { position: absolute; top: 8px; left: 8px; z-index: 2147483647; max-width: 60ch; padding: 6px 10px; background: rgb(176, 0, 32); color: rgb(255, 255, 255); font: 12px / 1.4 ui-monospace, monospace; border-radius: 4px; white-space: pre-wrap; pointer-events: none; }
+@media print {
+  @page { margin: 0.5cm; }
+  figure, table { break-inside: avoid; }
+  #dc-prerender, #dc-prerender > .sc-host { height: auto; }
+  *, ::before, ::after { print-color-adjust: exact; backdrop-filter: none !important; animation-delay: -99s !important; animation-duration: 0.001s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; animation-play-state: running !important; transition-duration: 0s !important; }
+}
+html, body { height: 100%; margin: 0px; }
+#dc-prerender, #dc-prerender > .sc-host { height: 100%; }
+.scp0:hover { border-color: rgb(18, 18, 18) !important; }
+.scp1:hover { background: rgb(255, 255, 255) !important; }
+.scp2:hover { background: rgb(245, 244, 240) !important; }
+.scp3:hover { color: rgb(18, 18, 18) !important; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-DemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+html, body { margin: 0px; background: rgb(245, 244, 240); color: rgb(18, 18, 18); font-family: "BDO Grotesk", Manrope, sans-serif; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+a { color: rgb(18, 18, 18); }
+a:hover { color: rgb(18, 18, 18); }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-DemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "BDO Grotesk"; src: url("/fonts/BDOGrotesk-DemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+x-dc{display:none!important}
+html[data-prerendered] #dc-root{position:absolute;top:0;left:0;width:100%;height:0!important;overflow:hidden;visibility:hidden}
+/* The snapshot has the desktop header. On narrow screens, hide what doesn't fit until the live header arrives. */
+@media(max-width:1179px){#dc-prerender header nav+button{width:44px!important}#dc-prerender header nav+button span{display:none!important}}
+@media(max-width:959px){#dc-prerender header nav,#dc-prerender header nav+button{display:none!important}#dc-prerender header div:has(>nav){min-height:68px!important}}</style><!--/prerender-head--></head>
 <body>
-<x-dc>
+<!--prerender-body--><div id="dc-prerender"><div class="sc-host" data-sc-name="Root"><div class="sc-host" data-sc-name="Index"><div style="min-height: 100vh; background: rgb(245, 244, 240);">
+  <div class="sc-host" data-sc-name="Site Header"><header style="width: 100%; font-family: &quot;BDO Grotesk&quot;, Manrope, sans-serif; position: relative; z-index: 30;">
+  <div style="background: rgb(18, 18, 18); color: rgb(255, 255, 255); padding: 9px 20px; display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; line-height: 20px;">
+    <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; background: rgb(255, 205, 0); color: rgb(18, 18, 18); padding: 1px 7px;">NEW REVIEW</span>
+    <span style="color: rgb(214, 213, 208);">Claude Code review: pricing, features and who it suits</span>
+    <a href="/claude-code-review/" style="color: rgb(255, 255, 255); text-decoration: underline rgba(255, 255, 255, 0.4); text-underline-offset: 3px;">Read the review</a>
+  </div>
+  <div style="background: rgb(245, 244, 240); border-bottom: 1px solid rgb(211, 210, 205); position: relative;">
+    <div style="max-width: 1440px; margin: 0px auto; padding: 12px 32px; min-height: 64px; display: flex; align-items: center; gap: 12px 28px;">
+      <a href="/" style="display: flex; align-items: center; gap: 10px; color: rgb(18, 18, 18); text-decoration: none; flex-shrink: 0;">
+        <span style="width: 24px; height: 24px; background: rgb(18, 18, 18); display: grid; place-items: center;"><span style="width: 8px; height: 8px; background: rgb(255, 205, 0);"></span></span>
+        <span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em;">TheDev<span style="color: rgb(127, 128, 111);">Edit</span></span>
+      </a>
+      
+        <nav style="display: flex; align-items: center; gap: 2px; font-size: 14px; font-weight: 500; flex: 1 1 auto; min-width: 0px;">
+          <button type="button" aria-expanded="false" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; gap: 6px; border: 0px; background: transparent; color: rgb(18, 18, 18); font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; white-space: nowrap;">Categories <span style="display: inline-flex; transform: none; transition: transform 0.15s;"></span></button>
+          
+            <a href="/tools/" class="scp1" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent;"><span class="sc-interp">Tools</span></a>
+          
+            <a href="/reviews/" class="scp1" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent;"><span class="sc-interp">Reviews</span></a>
+          
+            <a href="/compare/" class="scp1" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent;"><span class="sc-interp">Compare</span></a>
+          
+            <a href="/alternatives/" class="scp1" style="height: 36px; padding: 0px 12px; display: flex; align-items: center; color: rgb(18, 18, 18); text-decoration: none; white-space: nowrap; border-bottom: 2px solid rgb(18, 18, 18);"><span class="sc-interp">Alternatives</span></a>
+          
+        </nav>
+        <button type="button" aria-label="Search" style="margin-left: auto; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0px 10px; background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); border-radius: 4px; width: 240px; justify-content: center; color: rgb(102, 102, 102); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; flex-shrink: 0;">
+          
+          
+            <span style="flex: 1 1 0%; text-align: left;">Search</span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); border: 1px solid rgb(211, 210, 205); padding: 0px 5px; border-radius: 3px;">⌘K</span>
+          
+        </button>
+      
+      
+    </div>
+    
+    
+  </div>
+  </header></div>
+
+  <section data-screen-label="Index intro" style="max-width: 1440px; margin: 0px auto; padding: 48px 32px 32px; display: flex; flex-direction: column; gap: 18px;">
+    <div class="sc-host" data-sc-name="Breadcrumb"><nav aria-label="Breadcrumb" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; line-height: 18px; color: rgb(102, 102, 102);">
+  <a href="/" class="scp3" style="color: rgb(102, 102, 102); text-decoration: none;">Home</a>
+  <span aria-hidden="true">›</span>
+  
+  
+  <span aria-current="page" style="color: rgb(18, 18, 18);"><span class="sc-interp">Alternatives</span></span></nav></div>
+    <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.08em; color: rgb(127, 128, 111);"><span class="sc-interp">/alternatives/</span></span>
+    <h1 style="margin: 0px; font-size: clamp(44px, 6vw, 80px); line-height: 1.02; font-weight: 500; letter-spacing: -0.04em;"><span class="sc-interp">All alternatives</span></h1>
+    <p style="margin: 0px; font-size: 18px; line-height: 28px; color: rgb(77, 77, 77); max-width: 620px;"><span class="sc-interp">Switching away from a tool? Ranked replacements, with migration notes.</span></p>
+  </section>
+
+  <div style="border-top: 1px solid rgb(211, 210, 205); border-bottom: 1px solid rgb(211, 210, 205); background: rgb(255, 255, 255); position: sticky; top: 0px; z-index: 10;">
+    <div style="max-width: 1440px; margin: 0px auto; padding: 0px 32px; display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none;">
+      
+        <button type="button" aria-pressed="true" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor rgb(18, 18, 18); border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 600; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(18, 18, 18); cursor: pointer;"><span class="sc-interp">All</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">26</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">AI &amp; LLMs</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">3</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">Developer Tools</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">3</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">Testing &amp; QA</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">4</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">DevOps &amp; Observability</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">4</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">Data &amp; Databases</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">3</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">Security</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">4</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">IT Management</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">3</span></span></button>
+      
+        <button type="button" aria-pressed="false" style="flex-shrink: 0; white-space: nowrap; height: 52px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; color: rgb(77, 77, 77); cursor: pointer;"><span class="sc-interp">Productivity &amp; Collaboration</span> <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102);"><span class="sc-interp">3</span></span></button>
+      
+    </div>
+  </div>
+
+  <section style="max-width: 1440px; margin: 0px auto; padding: 32px 32px 96px; display: flex; flex-direction: column; gap: 20px;">
+    <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(102, 102, 102);"><span class="sc-interp">26 alternatives</span></span>
+    
+    
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px;">
+        
+          <a href="/langchain-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">AI &amp; LLMS</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Nov 15</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">LangChain alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 LangChain alternatives scored from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/langchain-alternatives/</span></span>
+          </a>
+        
+          <a href="/github-copilot-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">AI &amp; LLMS</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Nov 15</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">GitHub Copilot alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 GitHub Copilot alternatives scored from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/github-copilot-alternatives/</span></span>
+          </a>
+        
+          <a href="/pinecone-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">AI &amp; LLMS</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Nov 15</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Pinecone alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Pinecone alternatives scored from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/pinecone-alternatives/</span></span>
+          </a>
+        
+          <a href="/docker-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DEVELOPER TOOLS</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Docker alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">4 Docker alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/docker-alternatives/</span></span>
+          </a>
+        
+          <a href="/vs-code-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DEVELOPER TOOLS</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 05</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">VS Code alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 VS Code alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/vs-code-alternatives/</span></span>
+          </a>
+        
+          <a href="/bluestacks-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DEVELOPER TOOLS</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">BlueStacks alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">6 BlueStacks alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/bluestacks-alternatives/</span></span>
+          </a>
+        
+          <a href="/browserstack-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">TESTING &amp; QA</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 5</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">BrowserStack alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 BrowserStack alternatives scored from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/browserstack-alternatives/</span></span>
+          </a>
+        
+          <a href="/cypress-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">TESTING &amp; QA</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 05</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Cypress alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Cypress alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/cypress-alternatives/</span></span>
+          </a>
+        
+          <a href="/selenium-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">TESTING &amp; QA</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 05</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Selenium alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Selenium alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/selenium-alternatives/</span></span>
+          </a>
+        
+          <a href="/postman-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">TESTING &amp; QA</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Postman alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Postman alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/postman-alternatives/</span></span>
+          </a>
+        
+          <a href="/datadog-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DEVOPS &amp; OBSERVABILITY</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Datadog alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Datadog alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/datadog-alternatives/</span></span>
+          </a>
+        
+          <a href="/pagerduty-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DEVOPS &amp; OBSERVABILITY</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 07</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">PagerDuty alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 PagerDuty alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/pagerduty-alternatives/</span></span>
+          </a>
+        
+          <a href="/jenkins-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DEVOPS &amp; OBSERVABILITY</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 07</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Jenkins alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Jenkins alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/jenkins-alternatives/</span></span>
+          </a>
+        
+          <a href="/fivetran-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DATA &amp; DATABASES</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Fivetran alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Fivetran alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/fivetran-alternatives/</span></span>
+          </a>
+        
+          <a href="/tableau-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DATA &amp; DATABASES</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Tableau alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Tableau alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/tableau-alternatives/</span></span>
+          </a>
+        
+          <a href="/snowflake-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">DATA &amp; DATABASES</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 07</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Snowflake alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Snowflake alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/snowflake-alternatives/</span></span>
+          </a>
+        
+          <a href="/crowdstrike-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">SECURITY</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Nov 15</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">CrowdStrike alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">Alternatives scored from official docs and pricing.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/crowdstrike-alternatives/</span></span>
+          </a>
+        
+          <a href="/splunk-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">SECURITY</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Nov 15</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Splunk alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">Alternatives scored from official docs and pricing.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/splunk-alternatives/</span></span>
+          </a>
+        
+          <a href="/lastpass-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">SECURITY</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Nov 15</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">LastPass alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">Alternatives scored from official docs and pricing.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/lastpass-alternatives/</span></span>
+          </a>
+        
+          <a href="/okta-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">SECURITY</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Nov 15</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Okta alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">Alternatives scored from official docs and pricing.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/okta-alternatives/</span></span>
+          </a>
+        
+          <a href="/teamviewer-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">IT MANAGEMENT</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 07</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">TeamViewer alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">6 TeamViewer alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/teamviewer-alternatives/</span></span>
+          </a>
+        
+          <a href="/jamf-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">IT MANAGEMENT</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Jamf alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Jamf alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/jamf-alternatives/</span></span>
+          </a>
+        
+          <a href="/servicenow-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">IT MANAGEMENT</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">ServiceNow alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 ServiceNow alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/servicenow-alternatives/</span></span>
+          </a>
+        
+          <a href="/notion-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">PRODUCTIVITY &amp; COLLABORATION</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Notion alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Notion alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/notion-alternatives/</span></span>
+          </a>
+        
+          <a href="/jira-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">PRODUCTIVITY &amp; COLLABORATION</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Jira alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Jira alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/jira-alternatives/</span></span>
+          </a>
+        
+          <a href="/confluence-alternatives/" class="scp0" style="background: rgb(255, 255, 255); border: 1px solid rgb(211, 210, 205); padding: 22px; display: flex; flex-direction: column; gap: 12px; color: rgb(18, 18, 18); text-decoration: none; transition: border-color 0.2s;">
+            <span style="display: flex; justify-content: space-between; gap: 12px; font-family: &quot;Space Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.06em; color: rgb(127, 128, 111);"><span><span class="sc-interp">PRODUCTIVITY &amp; COLLABORATION</span></span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; color: rgb(102, 102, 102); letter-spacing: 0px;"><span class="sc-interp">Dec 06</span></span></span>
+            <span style="font-size: 21px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance;"><span class="sc-interp">Confluence alternatives</span></span>
+            <span style="font-size: 14px; line-height: 20px; color: rgb(77, 77, 77);"><span class="sc-interp">7 Confluence alternatives ranked from official docs.</span></span>
+            <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(102, 102, 102); margin-top: auto; padding-top: 10px; border-top: 1px solid rgb(235, 234, 229);"><span class="sc-interp">/confluence-alternatives/</span></span>
+          </a>
+        
+      </div>
+    
+  </section>
+
+  <div class="sc-host" data-sc-name="Site Footer"><footer style="background: rgb(18, 18, 18); color: rgb(255, 255, 255); font-family: &quot;BDO Grotesk&quot;, Manrope, sans-serif; width: 100%;">
+  <div id="newsletter" style="max-width: 1440px; margin: 0px auto; padding: 72px 32px 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: end; border-bottom: 1px solid rgb(46, 45, 42);">
+    <div style="display: flex; flex-direction: column; gap: 16px;">
+      <h2 style="margin: 0px; font-size: 44px; line-height: 1.08; font-weight: 500; letter-spacing: -0.04em; text-wrap: pretty;">One comparison table in your inbox, <span style="color: rgb(127, 128, 111);">every Tuesday.</span></h2>
+      <p style="margin: 0px; font-size: 16px; line-height: 26px; color: rgb(168, 167, 162); max-width: 520px;">Pricing changes, new tools and new comparisons. Written for engineering leads. No vendor money decides what goes in.</p>
+    </div>
+    <form action="https://thedevedit.substack.com/subscribe" method="get" target="_blank" style="display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 520px;"><div style="display: flex; gap: 8px; flex-wrap: wrap;"><label for="nl-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap;">Email address</label><input id="nl-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" style="flex: 1 1 240px; min-height: 52px; padding: 0px 20px; border-radius: 999px; border: 1px solid rgb(58, 57, 53); background: rgb(29, 28, 26); color: rgb(255, 255, 255); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: 16px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit;"><button type="submit" style="min-height: 52px; padding: 0px 28px; border: 0px; border-radius: 999px; background: rgb(255, 205, 0); color: rgb(18, 18, 18); font-style: inherit; font-variant: inherit; font-weight: 600; font-stretch: inherit; font-size: 16px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer;">Subscribe</button></div><p style="margin: 0px; font-size: 13px; line-height: 20px; color: rgb(128, 125, 120);">Free, every Tuesday. Unsubscribe anytime.</p></form>
+  </div>
+  <div style="max-width: 1440px; margin: 0px auto; padding: 56px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 40px;">
+    <div style="display: flex; flex-direction: column; gap: 14px;">
+      <span style="display: flex; align-items: center; gap: 10px;">
+        <span style="width: 24px; height: 24px; background: rgb(255, 255, 255); display: grid; place-items: center;"><span style="width: 8px; height: 8px; background: rgb(255, 205, 0);"></span></span>
+        <span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em;">TheDev<span style="color: rgb(127, 128, 111);">Edit</span></span>
+      </span>
+      <p style="margin: 0px; font-size: 14px; line-height: 22px; color: rgb(168, 167, 162); max-width: 260px;">Compare the software engineering, security and IT teams buy, with every fact sourced from official docs and pricing.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+      <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.08em; color: rgb(128, 125, 120); margin-bottom: 4px;">CATEGORIES</span>
+      <a href="/ai/" style="color: rgb(214, 213, 208); text-decoration: none;">AI &amp; LLMs</a>
+      <a href="/dev-tools/" style="color: rgb(214, 213, 208); text-decoration: none;">Developer Tools</a>
+      <a href="/testing/" style="color: rgb(214, 213, 208); text-decoration: none;">Testing &amp; QA</a>
+      <a href="/devops/" style="color: rgb(214, 213, 208); text-decoration: none;">DevOps &amp; Observability</a>
+      <a href="/data/" style="color: rgb(214, 213, 208); text-decoration: none;">Data &amp; Databases</a>
+      <a href="/security/" style="color: rgb(214, 213, 208); text-decoration: none;">Security</a>
+      <a href="/it-management/" style="color: rgb(214, 213, 208); text-decoration: none;">IT Management</a>
+      <a href="/productivity/" style="color: rgb(214, 213, 208); text-decoration: none;">Productivity &amp; Collaboration</a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+      <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.08em; color: rgb(128, 125, 120); margin-bottom: 4px;">BROWSE</span>
+      <a href="/tools/" style="color: rgb(214, 213, 208); text-decoration: none;">Tools</a>
+      <a href="/reviews/" style="color: rgb(214, 213, 208); text-decoration: none;">Reviews</a>
+      <a href="/compare/" style="color: rgb(214, 213, 208); text-decoration: none;">Compare</a>
+      <a href="/alternatives/" style="color: rgb(214, 213, 208); text-decoration: none;">Alternatives</a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+      <span style="font-family: &quot;Space Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.08em; color: rgb(128, 125, 120); margin-bottom: 4px;">COMPANY</span>
+      <a href="/about/" style="color: rgb(214, 213, 208); text-decoration: none;">About</a>
+      <a href="/how-we-test/" style="color: rgb(214, 213, 208); text-decoration: none;">How we rank</a>
+      <a href="/authors/" style="color: rgb(214, 213, 208); text-decoration: none;">Authors</a>
+      <a href="/editorial-policy/" style="color: rgb(214, 213, 208); text-decoration: none;">Editorial policy</a>
+      <a href="/how-we-test/#vendor-policy" style="color: rgb(214, 213, 208); text-decoration: none;">Vendor relationship policy</a>
+      <a href="/submit-a-tool/" style="color: rgb(214, 213, 208); text-decoration: none;">Get your tool listed</a>
+      <a href="/write-for-us/" style="color: rgb(214, 213, 208); text-decoration: none;">Write for us</a>
+      <a href="/advertise/" style="color: rgb(214, 213, 208); text-decoration: none;">Advertise with us</a>
+      <a href="/contact/" style="color: rgb(214, 213, 208); text-decoration: none;">Contact</a>
+    </div>
+  </div>
+  <div style="max-width: 1440px; margin: 0px auto; padding: 20px 32px 28px; border-top: 1px solid rgb(46, 45, 42); display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 12px; line-height: 18px; color: rgb(128, 125, 120);">
+    <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="/privacy-policy/" style="color: rgb(168, 167, 162);">Privacy policy</a><a href="/terms-and-conditions/" style="color: rgb(168, 167, 162);">Terms &amp; conditions</a><a href="/cookie-policy/" style="color: rgb(168, 167, 162);">Cookie policy</a><a href="/cookie-policy/" data-cookie-settings="1" role="button" style="color: rgb(168, 167, 162);">Cookie settings</a><a href="/accessibility/" style="color: rgb(168, 167, 162);">Accessibility</a></span>
+    <span style="font-family: &quot;JetBrains Mono&quot;, monospace;"><a href="/llms.txt" style="color: rgb(168, 167, 162);">llms.txt</a> · <a href="/sitemap.xml" style="color: rgb(168, 167, 162);">sitemap.xml</a> · RSS</span>
+  </div></footer></div></div></div></div></div>
+<script type="text/x-dc-source" id="dc-source"><x-dc>
 <dc-import name="Index" type="alternatives"></dc-import>
-</x-dc>
+</x-dc></script>
+<script>(function handoff() {
+  const snap = document.getElementById('dc-prerender'), root = document.documentElement;
+  const holder = document.createElement('div');
+  holder.innerHTML = document.getElementById('dc-source').textContent;
+  snap.after(holder.firstElementChild);
+  root.setAttribute('data-prerendered', '');
+  const heads = el => el.querySelectorAll('h1,h2,h3').length;
+  const want = heads(snap), start = Date.now();
+  let last = '', timer = setInterval(() => {
+    const live = document.getElementById('dc-root');
+    if (!live) return;
+    const now = live.innerHTML, still = now === last;
+    last = now;
+    const built = live.querySelector('header') && live.querySelector('footer') && live.querySelector('h1') && !live.querySelector('.sc-placeholder,.sc-missing');
+    // The snapshot can be older than content.js, so stop insisting on the same heading count after 6s.
+    if (!still || !built || (heads(live) < want && Date.now() - start < 6000)) return;
+    clearInterval(timer);
+    const y = scrollY;
+    snap.remove();
+    root.removeAttribute('data-prerendered');
+    document.querySelectorAll('style[data-prerender]').forEach(s => s.remove());
+    if (scrollY !== y) scrollTo({ top: y, behavior: 'instant' });
+  }, 60);
+})()</script><!--/prerender-body-->
 </body>
 </html>
