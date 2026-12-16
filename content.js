@@ -572,7 +572,7 @@ export const HUBS = {
 export const SITE = {
   legalName: 'TheDevEdit', // company or person that publishes the site
   address: 'Delhi, India', // location; a full postal address is needed before the newsletter starts
-  email: 'marketing@thedevedit.com', // general, corrections and privacy requests
+  email: 'editorial@thedevedit.com', // general, corrections and privacy requests
   adsEmail: 'marketing@thedevedit.com', // advertising and sponsorship
   law: 'the laws of India', // reads after "These terms are governed by"
 };
