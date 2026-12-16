@@ -400,8 +400,7 @@ ${d.faqs.map((x, i) => `          <details class="tl-faq" style="border-bottom:1
       <div style="background:#fff;border:1px solid #D3D2CD;padding:18px;display:flex;flex-direction:column;gap:12px">
         <span style="font-size:16px;font-weight:600">The Tuesday Table</span>
         <span style="font-size:13px;line-height:20px;color:#4D4D4D">One comparison table a week for engineering leads.</span>
-        <input placeholder="you@company.com" aria-label="Email address" style="height:36px;padding:0 10px;border:1px solid #D3D2CD;font:inherit;font-size:13px;outline:0">
-        <button type="button" style="height:36px;border:0;background:#121212;color:#fff;font:inherit;font-size:13px;font-weight:500;cursor:pointer">Subscribe</button>
+        <iframe src="https://thedevedit.substack.com/embed" title="Subscribe to TheDevEdit on Substack" width="100%" height="150" style="border:none;background:transparent;width:100%;max-width:520px" frameborder="0" scrolling="no"></iframe>
       </div>
     </aside>
   </div>
