@@ -7,7 +7,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - **Refresh** with `node tech-listicle-team/scripts/build-keywords.mjs` after new pages go live. It keeps everything already here and only fills gaps.
 - Edit any field by hand; hand edits are kept. Fan-out queries are separated by ` ; `.
 
-154 live pages, 73 scored. Built 2026-12-17.
+154 live pages, 93 scored. Built 2026-12-17.
 
 | Page | Primary keyword | Last score |
 |---|---|---|
@@ -31,22 +31,22 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 | [/langchain-alternatives/](#langchain-alternatives) | langchain alternatives | 85/100 (Strong) |
 | [/github-copilot-alternatives/](#github-copilot-alternatives) | github copilot alternatives | 85/100 (Strong) |
 | [/pinecone-alternatives/](#pinecone-alternatives) | pinecone alternatives | 84/100 (Good) |
-| [/cursor-vs-github-copilot/](#cursor-vs-github-copilot) | cursor vs github copilot | not scored yet |
-| [/chroma-vs-pinecone/](#chroma-vs-pinecone) | chroma vs pinecone | not scored yet |
-| [/cypress-vs-playwright/](#cypress-vs-playwright) | cypress vs playwright | not scored yet |
-| [/docker-vs-podman/](#docker-vs-podman) | docker vs podman | not scored yet |
-| [/jetbrains-vs-vs-code/](#jetbrains-vs-vs-code) | jetbrains vs vs code | not scored yet |
-| [/playwright-vs-selenium/](#playwright-vs-selenium) | playwright vs selenium | not scored yet |
-| [/grafana-k6-vs-jmeter/](#grafana-k6-vs-jmeter) | k6 vs jmeter | not scored yet |
-| [/datadog-vs-new-relic/](#datadog-vs-new-relic) | datadog vs new relic | not scored yet |
-| [/github-actions-vs-gitlab-ci/](#github-actions-vs-gitlab-ci) | github actions vs gitlab ci | not scored yet |
-| [/airbyte-vs-fivetran/](#airbyte-vs-fivetran) | airbyte vs fivetran | not scored yet |
-| [/bigquery-vs-snowflake/](#bigquery-vs-snowflake) | bigquery vs snowflake | not scored yet |
-| [/anydesk-vs-teamviewer/](#anydesk-vs-teamviewer) | anydesk vs teamviewer | not scored yet |
-| [/jamf-vs-kandji/](#jamf-vs-kandji) | jamf vs kandji | not scored yet |
-| [/jira-vs-linear/](#jira-vs-linear) | jira vs linear | not scored yet |
-| [/notion-vs-obsidian/](#notion-vs-obsidian) | notion vs obsidian | not scored yet |
-| [/miro-vs-mural/](#miro-vs-mural) | miro vs mural | not scored yet |
+| [/cursor-vs-github-copilot/](#cursor-vs-github-copilot) | cursor vs github copilot | 83/100 (Good) |
+| [/chroma-vs-pinecone/](#chroma-vs-pinecone) | chroma vs pinecone | 87/100 (Strong) |
+| [/cypress-vs-playwright/](#cypress-vs-playwright) | cypress vs playwright | 87/100 (Strong) |
+| [/docker-vs-podman/](#docker-vs-podman) | docker vs podman | 90/100 (Strong) |
+| [/jetbrains-vs-vs-code/](#jetbrains-vs-vs-code) | jetbrains vs vs code | 92/100 (Strong) |
+| [/playwright-vs-selenium/](#playwright-vs-selenium) | playwright vs selenium | 89/100 (Strong) |
+| [/grafana-k6-vs-jmeter/](#grafana-k6-vs-jmeter) | k6 vs jmeter | 88/100 (Strong) |
+| [/datadog-vs-new-relic/](#datadog-vs-new-relic) | datadog vs new relic | 86/100 (Strong) |
+| [/github-actions-vs-gitlab-ci/](#github-actions-vs-gitlab-ci) | github actions vs gitlab ci | 89/100 (Strong) |
+| [/airbyte-vs-fivetran/](#airbyte-vs-fivetran) | airbyte vs fivetran | 84/100 (Good) |
+| [/bigquery-vs-snowflake/](#bigquery-vs-snowflake) | bigquery vs snowflake | 89/100 (Strong) |
+| [/anydesk-vs-teamviewer/](#anydesk-vs-teamviewer) | anydesk vs teamviewer | 87/100 (Strong) |
+| [/jamf-vs-kandji/](#jamf-vs-kandji) | jamf vs kandji | 86/100 (Strong) |
+| [/jira-vs-linear/](#jira-vs-linear) | jira vs linear | 88/100 (Strong) |
+| [/notion-vs-obsidian/](#notion-vs-obsidian) | notion vs obsidian | 88/100 (Strong) |
+| [/miro-vs-mural/](#miro-vs-mural) | miro vs mural | 90/100 (Strong) |
 | [/siem-tools/](#siem-tools) | siem tools | not scored yet |
 | [/endpoint-security-software/](#endpoint-security-software) | endpoint security software | not scored yet |
 | [/application-security-tools/](#application-security-tools) | application security tools | not scored yet |
@@ -100,10 +100,10 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 | [/slack-review/](#slack-review) | slack review | 85/100 (Strong) |
 | [/confluence-review/](#confluence-review) | confluence review | 86/100 (Strong) |
 | [/miro-review/](#miro-review) | miro review | 82/100 (Good) |
-| [/crowdstrike-vs-sentinelone/](#crowdstrike-vs-sentinelone) | crowdstrike falcon vs sentinelone | not scored yet |
-| [/microsoft-sentinel-vs-splunk/](#microsoft-sentinel-vs-splunk) | microsoft sentinel vs splunk | not scored yet |
-| [/microsoft-entra-id-vs-okta/](#microsoft-entra-id-vs-okta) | microsoft entra id vs okta | not scored yet |
-| [/burp-suite-vs-owasp-zap/](#burp-suite-vs-owasp-zap) | burp suite vs owasp zap | not scored yet |
+| [/crowdstrike-vs-sentinelone/](#crowdstrike-vs-sentinelone) | crowdstrike falcon vs sentinelone | 88/100 (Strong) |
+| [/microsoft-sentinel-vs-splunk/](#microsoft-sentinel-vs-splunk) | microsoft sentinel vs splunk | 85/100 (Strong) |
+| [/microsoft-entra-id-vs-okta/](#microsoft-entra-id-vs-okta) | microsoft entra id vs okta | 89/100 (Strong) |
+| [/burp-suite-vs-owasp-zap/](#burp-suite-vs-owasp-zap) | burp suite vs owasp zap | 84/100 (Good) |
 | [/crowdstrike-alternatives/](#crowdstrike-alternatives) | crowdstrike alternatives | 84/100 (Good) |
 | [/splunk-alternatives/](#splunk-alternatives) | splunk alternatives | 88/100 (Strong) |
 | [/lastpass-alternatives/](#lastpass-alternatives) | lastpass alternatives | 85/100 (Strong) |
@@ -330,129 +330,129 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 
 - Page: [cursor-vs-github-copilot/index.html](../cursor-vs-github-copilot/index.html) · https://thedevedit.com/cursor-vs-github-copilot/
 - Primary: cursor vs github copilot
-- Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Secondary: cursor vs copilot pricing ; cursor vs github copilot for teams ; github copilot vs cursor
+- Fan-out: how much do cursor and github copilot cost ; is there a free plan for cursor and copilot ; which is cheaper for teams ; sso and admin controls ; privacy and compliance ; which editors are supported ; agent mode and multi-file edits ; do both review pull requests ; which models are available ; alternatives to both ; accuracy benchmarks ; which is better overall
+- Last score: 83/100 (Good) · 2026-12-17 · [score-2](scores/cursor-vs-github-copilot/score-2.md)
 
 ### /chroma-vs-pinecone/
 
 - Page: [chroma-vs-pinecone/index.html](../chroma-vs-pinecone/index.html) · https://thedevedit.com/chroma-vs-pinecone/
 - Primary: chroma vs pinecone
 - Secondary:
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: chroma vs pinecone pricing ; is chroma free ; does pinecone have a free tier ; can i self-host pinecone ; chroma vs pinecone performance ; chroma vs pinecone langchain
+- Last score: 87/100 (Strong) · 2026-12-17 · [score-2](scores/chroma-vs-pinecone/score-2.md)
 
 ### /cypress-vs-playwright/
 
 - Page: [cypress-vs-playwright/index.html](../cypress-vs-playwright/index.html) · https://thedevedit.com/cypress-vs-playwright/
 - Primary: cypress vs playwright
 - Secondary: playwright vs cypress, cypress or playwright, cypress vs playwright pricing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is playwright better than cypress ; is playwright faster than cypress ; cypress vs playwright flakiness ; cypress vs playwright browser support ; is cypress free ; cypress vs playwright parallel ci ; cypress vs playwright debugging ; cypress vs playwright component testing ; migrate cypress to playwright ; cypress vs playwright multiple tabs ; cypress vs playwright learning curve ; cypress vs playwright languages
+- Last score: 87/100 (Strong) · 2026-12-17 · [score-2](scores/cypress-vs-playwright/score-2.md)
 
 ### /docker-vs-podman/
 
 - Page: [docker-vs-podman/index.html](../docker-vs-podman/index.html) · https://thedevedit.com/docker-vs-podman/
 - Primary: docker vs podman
 - Secondary: podman vs docker, podman vs docker desktop, is podman better than docker, podman docker compatibility
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is podman better than docker ; is podman free for commercial use ; docker desktop pricing ; podman docker compose ; rootless vs daemonless ; podman on mac and windows ; local kubernetes docker vs podman ; docker sso admin controls ; docker vs podman performance ; migrate docker to podman
+- Last score: 90/100 (Strong) · 2026-12-17 · [score-2](scores/docker-vs-podman/score-2.md)
 
 ### /jetbrains-vs-vs-code/
 
 - Page: [jetbrains-vs-vs-code/index.html](../jetbrains-vs-vs-code/index.html) · https://thedevedit.com/jetbrains-vs-vs-code/
 - Primary: jetbrains vs vs code
 - Secondary: vs code vs jetbrains, intellij vs vs code, intellij idea vs vscode, is jetbrains better than vs code, jetbrains vs vscode pricing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is jetbrains better than vs code ; jetbrains pricing for teams ; is vs code free for commercial use ; jetbrains vs vs code for java ; jetbrains vs vs code performance ; intellij vs vs code refactoring ; jetbrains ai vs copilot free ; vs code in browser vs jetbrains remote development
+- Last score: 92/100 (Strong) · 2026-12-17 · [score-2](scores/jetbrains-vs-vs-code/score-2.md)
 
 ### /playwright-vs-selenium/
 
 - Page: [playwright-vs-selenium/index.html](../playwright-vs-selenium/index.html) · https://thedevedit.com/playwright-vs-selenium/
 - Primary: playwright vs selenium
 - Secondary: selenium vs playwright, playwright or selenium, is playwright better than selenium, playwright vs selenium for testing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is playwright better than selenium ; playwright vs selenium pricing ; playwright vs selenium languages ; playwright safari support ; playwright selenium grid ; selenium driver download ; playwright vs selenium mobile testing ; playwright vs selenium speed ; migrate selenium to playwright
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/playwright-vs-selenium/score-2.md)
 
 ### /grafana-k6-vs-jmeter/
 
 - Page: [grafana-k6-vs-jmeter/index.html](../grafana-k6-vs-jmeter/index.html) · https://thedevedit.com/grafana-k6-vs-jmeter/
 - Primary: k6 vs jmeter
 - Secondary: grafana k6 vs jmeter, jmeter vs k6, k6 or jmeter, k6 vs jmeter performance testing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: k6 vs jmeter pricing ; k6 vs jmeter protocols ; k6 vs jmeter browser testing ; k6 vs jmeter ci cd ; jmeter vs k6 resource usage ; migrate jmeter to k6 ; k6 license ; k6 vs jmeter learning curve
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-2](scores/grafana-k6-vs-jmeter/score-2.md)
 
 ### /datadog-vs-new-relic/
 
 - Page: [datadog-vs-new-relic/index.html](../datadog-vs-new-relic/index.html) · https://thedevedit.com/datadog-vs-new-relic/
 - Primary: datadog vs new relic
 - Secondary: new relic vs datadog, datadog vs new relic pricing, datadog or new relic, is datadog better than new relic, datadog vs new relic apm
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: datadog vs new relic pricing ; datadog vs new relic free tier ; is datadog better than new relic ; datadog vs new relic apm ; datadog vs new relic log pricing ; datadog vs new relic integrations ; datadog vs new relic opentelemetry ; datadog vs new relic sso compliance ; datadog vs new relic eu data residency ; datadog vs new relic data retention ; datadog and new relic alternatives ; datadog vs new relic ease of use
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/datadog-vs-new-relic/score-2.md)
 
 ### /github-actions-vs-gitlab-ci/
 
 - Page: [github-actions-vs-gitlab-ci/index.html](../github-actions-vs-gitlab-ci/index.html) · https://thedevedit.com/github-actions-vs-gitlab-ci/
 - Primary: github actions vs gitlab ci
 - Secondary: gitlab ci vs github actions, github actions vs gitlab ci/cd, github actions vs gitlab ci pricing, gitlab ci or github actions, github actions vs gitlab runners
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: github actions vs gitlab ci pricing ; github actions vs gitlab free tier minutes ; is github actions better than gitlab ci ; github actions vs gitlab self-hosted runners ; github actions vs gitlab windows macos runners ; github actions vs gitlab sso compliance ; github actions vs gitlab larger runner billing ; gitlab-ci.yml vs github workflow syntax ; github marketplace vs gitlab ci/cd catalog ; migrate gitlab ci to github actions ; github actions alternatives
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/github-actions-vs-gitlab-ci/score-2.md)
 
 ### /airbyte-vs-fivetran/
 
 - Page: [airbyte-vs-fivetran/index.html](../airbyte-vs-fivetran/index.html) · https://thedevedit.com/airbyte-vs-fivetran/
 - Primary: airbyte vs fivetran
 - Secondary: fivetran vs airbyte, airbyte or fivetran, airbyte vs fivetran pricing, is airbyte better than fivetran, airbyte cloud vs fivetran
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: airbyte vs fivetran pricing ; airbyte free tier ; fivetran free plan ; airbyte self-hosted ; airbyte vs fivetran connectors ; airbyte vs fivetran security sso ; airbyte vs fivetran sync frequency ; reverse etl airbyte fivetran ; fivetran dbt ; is airbyte open source ; airbyte vs fivetran cost at volume ; migrate fivetran to airbyte
+- Last score: 84/100 (Good) · 2026-12-17 · [score-2](scores/airbyte-vs-fivetran/score-2.md)
 
 ### /bigquery-vs-snowflake/
 
 - Page: [bigquery-vs-snowflake/index.html](../bigquery-vs-snowflake/index.html) · https://thedevedit.com/bigquery-vs-snowflake/
 - Primary: bigquery vs snowflake
 - Secondary: snowflake vs bigquery, bigquery vs snowflake pricing, bigquery vs snowflake cost, is bigquery better than snowflake
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: bigquery vs snowflake pricing ; is there a free tier for bigquery or snowflake ; can bigquery run on aws or azure ; bigquery vs snowflake security and sso ; bigquery vs snowflake ai features
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/bigquery-vs-snowflake/score-2.md)
 
 ### /anydesk-vs-teamviewer/
 
 - Page: [anydesk-vs-teamviewer/index.html](../anydesk-vs-teamviewer/index.html) · https://thedevedit.com/anydesk-vs-teamviewer/
 - Primary: anydesk vs teamviewer
 - Secondary: teamviewer vs anydesk, anydesk or teamviewer, is anydesk better than teamviewer, anydesk vs teamviewer pricing, anydesk vs teamviewer security
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: anydesk vs teamviewer pricing ; anydesk vs teamviewer free version ; anydesk on-premises vs teamviewer ; anydesk vs teamviewer security ; anydesk vs teamviewer iphone ; anydesk vs teamviewer sso ; anydesk vs teamviewer speed ; anydesk vs teamviewer linux
+- Last score: 87/100 (Strong) · 2026-12-17 · [score-2](scores/anydesk-vs-teamviewer/score-2.md)
 
 ### /jamf-vs-kandji/
 
 - Page: [jamf-vs-kandji/index.html](../jamf-vs-kandji/index.html) · https://thedevedit.com/jamf-vs-kandji/
 - Primary: jamf vs kandji
 - Secondary: kandji vs jamf, jamf vs iru, kandji pricing, jamf pricing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: jamf pricing ; kandji pricing ; does jamf manage windows ; kandji iru rename ; migrate jamf to kandji ; jamf vs kandji trial ; jamf vs kandji security ; jamf vs kandji ease of use
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/jamf-vs-kandji/score-2.md)
 
 ### /jira-vs-linear/
 
 - Page: [jira-vs-linear/index.html](../jira-vs-linear/index.html) · https://thedevedit.com/jira-vs-linear/
 - Primary: jira vs linear
 - Secondary: linear vs jira, linear or jira, is linear better than jira, linear app vs jira, jira vs linear pricing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: jira vs linear pricing ; free plan limits ; which is better ; sso scim audit enterprise ; self-hosting ; migrate jira to linear ; ai features billing ; integrations ; reporting and dashboards ; ease of use for non-engineering teams
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-2](scores/jira-vs-linear/score-2.md)
 
 ### /notion-vs-obsidian/
 
 - Page: [notion-vs-obsidian/index.html](../notion-vs-obsidian/index.html) · https://thedevedit.com/notion-vs-obsidian/
 - Primary: notion vs obsidian
 - Secondary: obsidian vs notion, notion or obsidian, is obsidian better than notion, notion vs obsidian for teams
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: notion vs obsidian pricing ; notion vs obsidian for teams ; obsidian sso ; notion offline ; move notes from notion to obsidian ; notion vs obsidian ai
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-2](scores/notion-vs-obsidian/score-2.md)
 
 ### /miro-vs-mural/
 
 - Page: [miro-vs-mural/index.html](../miro-vs-mural/index.html) · https://thedevedit.com/miro-vs-mural/
 - Primary: miro vs mural
 - Secondary: mural vs miro, miro or mural, miro vs mural pricing, is miro better than mural
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: miro vs mural pricing ; miro free plan limits ; is miro better than mural ; miro vs mural sso and security ; miro vs mural data residency ; miro vs mural templates ; miro vs mural integrations
+- Last score: 90/100 (Strong) · 2026-12-17 · [score-2](scores/miro-vs-mural/score-2.md)
 
 ### /siem-tools/
 
@@ -884,31 +884,31 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: crowdstrike falcon vs sentinelone
 - Secondary: crowdstrike vs sentinelone, sentinelone vs crowdstrike pricing
 - Fan-out:
-- Last score: not scored yet
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-2](scores/crowdstrike-vs-sentinelone/score-2.md)
 
 ### /microsoft-sentinel-vs-splunk/
 
 - Page: [microsoft-sentinel-vs-splunk/index.html](../microsoft-sentinel-vs-splunk/index.html) · https://thedevedit.com/microsoft-sentinel-vs-splunk/
 - Primary: microsoft sentinel vs splunk
 - Secondary: splunk vs microsoft sentinel, sentinel vs splunk pricing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: is microsoft sentinel cheaper than splunk ; splunk pricing model ; can splunk run on-premises ; does microsoft sentinel need e5 ; splunk soar vs sentinel automation ; kql vs spl ; migrate from splunk to microsoft sentinel ; sentinel vs splunk ueba
+- Last score: 85/100 (Strong) · 2026-12-17 · [score-2](scores/microsoft-sentinel-vs-splunk/score-2.md)
 
 ### /microsoft-entra-id-vs-okta/
 
 - Page: [microsoft-entra-id-vs-okta/index.html](../microsoft-entra-id-vs-okta/index.html) · https://thedevedit.com/microsoft-entra-id-vs-okta/
 - Primary: microsoft entra id vs okta
 - Secondary: okta vs entra id, entra id vs okta pricing
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: microsoft entra id vs okta pricing ; does okta have a free plan ; okta vs entra conditional access ; okta vs entra id active directory sync ; migrate okta to entra id ; okta vs entra scim provisioning
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/microsoft-entra-id-vs-okta/score-2.md)
 
 ### /burp-suite-vs-owasp-zap/
 
 - Page: [burp-suite-vs-owasp-zap/index.html](../burp-suite-vs-owasp-zap/index.html) · https://thedevedit.com/burp-suite-vs-owasp-zap/
 - Primary: burp suite vs owasp zap
 - Secondary: owasp zap vs burp suite, burp suite or zap
-- Fan-out:
-- Last score: not scored yet
+- Fan-out: burp suite price ; is burp suite free ; can zap run in ci/cd ; zap api scanning ; burp suite dast sso ; who maintains zap ; burp suite alternatives
+- Last score: 84/100 (Good) · 2026-12-17 · [score-2](scores/burp-suite-vs-owasp-zap/score-2.md)
 
 ### /crowdstrike-alternatives/
 
