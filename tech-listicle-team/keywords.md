@@ -7,7 +7,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - **Refresh** with `node tech-listicle-team/scripts/build-keywords.mjs` after new pages go live. It keeps everything already here and only fills gaps.
 - Edit any field by hand; hand edits are kept. Fan-out queries are separated by ` ; `.
 
-154 live pages, 73 scored. Built 2026-12-16.
+154 live pages, 73 scored. Built 2026-12-17.
 
 | Page | Primary keyword | Last score |
 |---|---|---|
@@ -28,9 +28,9 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 | [/pinecone-review/](#pinecone-review) | pinecone review | 88/100 (Strong) |
 | [/langchain-review/](#langchain-review) | langchain review | 85/100 (Strong) |
 | [/ollama-review/](#ollama-review) | ollama review | 88/100 (Strong) |
-| [/langchain-alternatives/](#langchain-alternatives) | langchain alternatives | 59/100 (Needs work) |
-| [/github-copilot-alternatives/](#github-copilot-alternatives) | github copilot alternatives | 59/100 (Needs work) |
-| [/pinecone-alternatives/](#pinecone-alternatives) | pinecone alternatives | 59/100 (Needs work) |
+| [/langchain-alternatives/](#langchain-alternatives) | langchain alternatives | 85/100 (Strong) |
+| [/github-copilot-alternatives/](#github-copilot-alternatives) | github copilot alternatives | 85/100 (Strong) |
+| [/pinecone-alternatives/](#pinecone-alternatives) | pinecone alternatives | 84/100 (Good) |
 | [/cursor-vs-github-copilot/](#cursor-vs-github-copilot) | cursor vs github copilot | not scored yet |
 | [/chroma-vs-pinecone/](#chroma-vs-pinecone) | chroma vs pinecone | not scored yet |
 | [/cypress-vs-playwright/](#cypress-vs-playwright) | cypress vs playwright | not scored yet |
@@ -104,11 +104,11 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 | [/microsoft-sentinel-vs-splunk/](#microsoft-sentinel-vs-splunk) | microsoft sentinel vs splunk | not scored yet |
 | [/microsoft-entra-id-vs-okta/](#microsoft-entra-id-vs-okta) | microsoft entra id vs okta | not scored yet |
 | [/burp-suite-vs-owasp-zap/](#burp-suite-vs-owasp-zap) | burp suite vs owasp zap | not scored yet |
-| [/crowdstrike-alternatives/](#crowdstrike-alternatives) | crowdstrike alternatives | 59/100 (Needs work) |
-| [/splunk-alternatives/](#splunk-alternatives) | splunk alternatives | 59/100 (Needs work) |
-| [/lastpass-alternatives/](#lastpass-alternatives) | lastpass alternatives | 59/100 (Needs work) |
-| [/okta-alternatives/](#okta-alternatives) | okta alternatives | 59/100 (Needs work) |
-| [/browserstack-alternatives/](#browserstack-alternatives) | — | 59/100 (Needs work) |
+| [/crowdstrike-alternatives/](#crowdstrike-alternatives) | crowdstrike alternatives | 84/100 (Good) |
+| [/splunk-alternatives/](#splunk-alternatives) | splunk alternatives | 88/100 (Strong) |
+| [/lastpass-alternatives/](#lastpass-alternatives) | lastpass alternatives | 85/100 (Strong) |
+| [/okta-alternatives/](#okta-alternatives) | okta alternatives | 86/100 (Strong) |
+| [/browserstack-alternatives/](#browserstack-alternatives) | browserstack alternatives | 59/100 (Needs work) |
 | [/ai-agent-builders/](#ai-agent-builders) | ai agent builders | not scored yet |
 | [/code-editors/](#code-editors) | code editors | not scored yet |
 | [/android-emulators/](#android-emulators) | android emulators | not scored yet |
@@ -147,24 +147,24 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 | [/team-chat-apps/](#team-chat-apps) | team chat apps | not scored yet |
 | [/whiteboard-tools/](#whiteboard-tools) | whiteboard tools | not scored yet |
 | [/documentation-tools/](#documentation-tools) | documentation tools | not scored yet |
-| [/docker-alternatives/](#docker-alternatives) | docker alternatives | 59/100 (Needs work) |
-| [/vs-code-alternatives/](#vs-code-alternatives) | vs code alternatives | 85/100 (Strong) |
+| [/docker-alternatives/](#docker-alternatives) | docker alternatives | 87/100 (Strong) |
+| [/vs-code-alternatives/](#vs-code-alternatives) | vs code alternatives | 86/100 (Strong) |
 | [/bluestacks-alternatives/](#bluestacks-alternatives) | bluestacks alternatives | 89/100 (Strong) |
-| [/cypress-alternatives/](#cypress-alternatives) | cypress alternatives | 83/100 (Good) |
-| [/selenium-alternatives/](#selenium-alternatives) | selenium alternatives | 82/100 (Good) |
-| [/postman-alternatives/](#postman-alternatives) | postman alternatives | 85/100 (Strong) |
-| [/datadog-alternatives/](#datadog-alternatives) | datadog alternatives | 83/100 (Good) |
-| [/pagerduty-alternatives/](#pagerduty-alternatives) | pagerduty alternatives | 85/100 (Strong) |
-| [/jenkins-alternatives/](#jenkins-alternatives) | jenkins alternatives | 81/100 (Good) |
+| [/cypress-alternatives/](#cypress-alternatives) | cypress alternatives | 86/100 (Strong) |
+| [/selenium-alternatives/](#selenium-alternatives) | selenium alternatives | 87/100 (Strong) |
+| [/postman-alternatives/](#postman-alternatives) | postman alternatives | 89/100 (Strong) |
+| [/datadog-alternatives/](#datadog-alternatives) | datadog alternatives | 89/100 (Strong) |
+| [/pagerduty-alternatives/](#pagerduty-alternatives) | pagerduty alternatives | 89/100 (Strong) |
+| [/jenkins-alternatives/](#jenkins-alternatives) | jenkins alternatives | 88/100 (Strong) |
 | [/fivetran-alternatives/](#fivetran-alternatives) | fivetran alternatives | 87/100 (Strong) |
-| [/tableau-alternatives/](#tableau-alternatives) | tableau alternatives | 83/100 (Good) |
-| [/snowflake-alternatives/](#snowflake-alternatives) | snowflake alternatives | 83/100 (Good) |
-| [/teamviewer-alternatives/](#teamviewer-alternatives) | teamviewer alternatives | 83/100 (Good) |
-| [/jamf-alternatives/](#jamf-alternatives) | jamf alternatives | 59/100 (Needs work) |
-| [/servicenow-alternatives/](#servicenow-alternatives) | servicenow alternatives | 59/100 (Needs work) |
-| [/notion-alternatives/](#notion-alternatives) | notion alternatives | 83/100 (Good) |
-| [/jira-alternatives/](#jira-alternatives) | jira alternatives | 59/100 (Needs work) |
-| [/confluence-alternatives/](#confluence-alternatives) | confluence alternatives | 85/100 (Strong) |
+| [/tableau-alternatives/](#tableau-alternatives) | tableau alternatives | 89/100 (Strong) |
+| [/snowflake-alternatives/](#snowflake-alternatives) | snowflake alternatives | 87/100 (Strong) |
+| [/teamviewer-alternatives/](#teamviewer-alternatives) | teamviewer alternatives | 86/100 (Strong) |
+| [/jamf-alternatives/](#jamf-alternatives) | jamf alternatives | 88/100 (Strong) |
+| [/servicenow-alternatives/](#servicenow-alternatives) | servicenow alternatives | 86/100 (Strong) |
+| [/notion-alternatives/](#notion-alternatives) | notion alternatives | 85/100 (Strong) |
+| [/jira-alternatives/](#jira-alternatives) | jira alternatives | 86/100 (Strong) |
+| [/confluence-alternatives/](#confluence-alternatives) | confluence alternatives | 88/100 (Strong) |
 
 ### /ai-tools/
 
@@ -308,15 +308,15 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: langchain alternatives
 - Secondary: alternatives to langchain, langgraph alternatives, ai agent framework, llm framework
 - Fan-out: best langchain alternative ; why switch from langchain ; langgraph vs langchain alternatives ; langchain alternative for typescript ; langchain alternative for c# .net or java ; best langchain alternative for rag ; free open source langchain alternatives ; best multi-agent framework instead of langchain ; langsmith alternative for tracing and evals ; low-code langchain alternatives ; how to choose a langchain alternative ; langchain alternative with sso or self-hosting
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/langchain-alternatives/score-1.md)
+- Last score: 85/100 (Strong) · 2026-12-17 · [score-2](scores/langchain-alternatives/score-2.md)
 
 ### /github-copilot-alternatives/
 
 - Page: [github-copilot-alternatives/index.html](../github-copilot-alternatives/index.html) · https://thedevedit.com/github-copilot-alternatives/
 - Primary: github copilot alternatives
 - Secondary: copilot alternative, best ai coding assistant, free github copilot alternative
-- Fan-out:
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/github-copilot-alternatives/score-1.md)
+- Fan-out: best github copilot alternative ; best free github copilot alternative ; copilot alternatives pricing ; is cursor better than github copilot ; self-hosted copilot alternative ; copilot alternative for vs code and jetbrains ; how to choose a copilot alternative ; copilot alternative for enterprise ; bring your own model keys coding assistant ; why switch from github copilot ; open source copilot alternative
+- Last score: 85/100 (Strong) · 2026-12-17 · [score-2](scores/github-copilot-alternatives/score-2.md)
 
 ### /pinecone-alternatives/
 
@@ -324,7 +324,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: pinecone alternatives
 - Secondary: pinecone alternative open source, self-hosted pinecone alternative, cheaper pinecone alternative
 - Fan-out: best pinecone alternative ; open source pinecone alternative ; self-hosted pinecone alternative ; free or cheapest pinecone alternative ; why teams leave pinecone ; pinecone alternatives compared side by side ; how to choose a vector database ; pgvector postgres instead of pinecone ; pinecone alternative with sso rbac soc 2 ; migrate from pinecone ; pinecone alternative with hybrid search and reranking ; pinecone alternative for very large indexes
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/pinecone-alternatives/score-1.md)
+- Last score: 84/100 (Good) · 2026-12-17 · [score-2](scores/pinecone-alternatives/score-2.md)
 
 ### /cursor-vs-github-copilot/
 
@@ -916,7 +916,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: crowdstrike alternatives
 - Secondary: crowdstrike falcon alternative, crowdstrike competitors, cheaper alternative to crowdstrike
 - Fan-out: best crowdstrike alternative ; cheapest crowdstrike alternative ; why switch from crowdstrike ; closest alternative to crowdstrike falcon ; crowdstrike alternatives pricing and deployment ; crowdstrike alternatives with mdr ; crowdstrike alternative with on-prem console ; crowdstrike alternative for small business ; crowdstrike alternatives for linux and macos ; how to trial a crowdstrike replacement ; crowdstrike alternatives soc 2 iso 27001 ; how to choose a crowdstrike alternative
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/crowdstrike-alternatives/score-1.md)
+- Last score: 84/100 (Good) · 2026-12-17 · [score-2](scores/crowdstrike-alternatives/score-2.md)
 
 ### /splunk-alternatives/
 
@@ -924,7 +924,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: splunk alternatives
 - Secondary: splunk alternative open source, cheaper splunk alternative, splunk siem alternatives
 - Fan-out: best splunk alternative ; why teams switch from splunk ; open source or free splunk alternative ; cheaper splunk alternative ; splunk alternative pricing models ; self-hosted splunk alternative ; siem with longest data retention ; how to migrate from splunk ; splunk alternatives with soar ; how to choose a splunk alternative ; splunk alternatives for log management ; soc 2 compliant splunk alternatives
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/splunk-alternatives/score-1.md)
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-2](scores/splunk-alternatives/score-2.md)
 
 ### /lastpass-alternatives/
 
@@ -932,7 +932,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: lastpass alternatives
 - Secondary: lastpass alternative open source, self-hosted lastpass alternative, free lastpass alternative
 - Fan-out: what is the best lastpass alternative ; best free lastpass alternative ; is lastpass still safe after the breach ; how to move passwords from lastpass ; lastpass alternative for business teams ; self-hosted lastpass alternative ; open source lastpass alternative ; lastpass alternatives pricing ; lastpass alternative with sso and scim ; password manager with soc 2 or iso 27001 ; lastpass alternative for linux and mac ; lastpass alternative for families
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/lastpass-alternatives/score-1.md)
+- Last score: 85/100 (Strong) · 2026-12-17 · [score-2](scores/lastpass-alternatives/score-2.md)
 
 ### /okta-alternatives/
 
@@ -940,15 +940,15 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: okta alternatives
 - Secondary: okta competitors, open source okta alternative, cheaper alternative to okta, sso provider
 - Fan-out: best okta alternative ; cheapest okta alternative ; open-source self-hosted okta alternative ; why teams leave okta ; okta alternative for microsoft 365 ; okta pricing and minimum contract ; okta alternatives with free tier or trial ; okta alternative for customer identity ciam ; okta alternative for on-prem fedramp regulated ; how to migrate from okta ; okta alternatives soc 2 iso 27001 ; okta vs microsoft entra id
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/okta-alternatives/score-1.md)
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/okta-alternatives/score-2.md)
 
 ### /browserstack-alternatives/
 
 - Page: [browserstack-alternatives/index.html](../browserstack-alternatives/index.html) · https://thedevedit.com/browserstack-alternatives/
-- Primary:
-- Secondary:
-- Fan-out:
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/browserstack-alternatives/score-1.md)
+- Primary: browserstack alternatives
+- Secondary: free browserstack alternative ; browserstack competitors ; cheaper alternative to browserstack ; sauce labs vs browserstack
+- Fan-out: best browserstack alternative ; free browserstack alternative ; browserstack pricing ; cheaper than browserstack ; browserstack alternative playwright cypress ; browserstack alternative mobile app testing ; pay per minute browser testing ; on-premise device cloud ; browserstack alternative eu data residency ; browserstack disadvantages ; sauce labs vs browserstack ; migrate selenium tests from browserstack
+- Last score: 59/100 (Needs work) · 2026-12-17 · [score-3](scores/browserstack-alternatives/score-3.md)
 
 ### /ai-agent-builders/
 
@@ -1260,15 +1260,15 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: docker alternatives
 - Secondary: docker desktop alternatives, free docker alternative, docker alternative for mac, docker alternative for windows
 - Fan-out: best docker desktop alternative ; free docker alternative for commercial use ; docker alternative for mac ; docker alternative for windows ; can docker alternatives run dockerfiles and compose files ; does docker license cover docker engine ; docker desktop pricing for companies ; rootless daemonless docker alternative ; docker alternative with local kubernetes cluster ; container runtime for production servers ; docker alternative with sso and compliance ; build container images in ci without docker
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-2](scores/docker-alternatives/score-2.md)
+- Last score: 87/100 (Strong) · 2026-12-17 · [score-3](scores/docker-alternatives/score-3.md)
 
 ### /vs-code-alternatives/
 
 - Page: [vs-code-alternatives/index.html](../vs-code-alternatives/index.html) · https://thedevedit.com/vs-code-alternatives/
 - Primary: vs code alternatives
 - Secondary: vscode alternatives (proposed), alternative to vs code (proposed), open source vs code alternative (proposed), vs code alternative with ai
-- Fan-out:
-- Last score: 85/100 (Strong) · 2026-12-16 · [score-1](scores/vs-code-alternatives/score-1.md)
+- Fan-out: best vs code alternative ; why developers leave vs code ; free open source vs code alternatives ; vs code without telemetry ; vs code alternative with ai ; are ai editors better than vs code ; lightweight vs code alternative ; full ide instead of vs code ; keep vs code extensions and settings ; vs code alternative in the browser ; vs code alternative without an account ; how to choose a vs code alternative
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/vs-code-alternatives/score-2.md)
 
 ### /bluestacks-alternatives/
 
@@ -1276,23 +1276,23 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: bluestacks alternatives
 - Secondary: bluestacks alternative for mac, android emulator for pc, bluestacks alternative without ads, android emulator for windows 11
 - Fan-out: best bluestacks alternative ; bluestacks alternative for gaming ; bluestacks alternative for app development ; bluestacks alternative for mac ; are bluestacks alternatives free ; bluestacks alternative without ads ; bluestacks alternative for low-end pc ; are android emulators safe ; can i install apks on bluestacks alternatives ; android emulator for windows 11 with hyper-v ; which android version do emulators run ; windows subsystem for android replacement
-- Last score: 89/100 (Strong) · 2026-12-16 · [score-2](scores/bluestacks-alternatives/score-2.md)
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/bluestacks-alternatives/score-2.md)
 
 ### /cypress-alternatives/
 
 - Page: [cypress-alternatives/index.html](../cypress-alternatives/index.html) · https://thedevedit.com/cypress-alternatives/
 - Primary: cypress alternatives
 - Secondary: playwright vs cypress, cypress alternative open source, free cypress alternative
-- Fan-out:
-- Last score: 83/100 (Good) · 2026-12-16 · [score-1](scores/cypress-alternatives/score-1.md)
+- Fan-out: best cypress alternative ; why teams leave cypress ; free open source cypress alternatives ; cypress cloud pricing ; playwright vs cypress ; cypress alternative for python or java ; cypress alternatives that test safari ; parallel tests without cypress cloud ; migrate from cypress ; how to choose a cypress alternative ; ai test authoring cypress alternative ; mobile emulation cypress alternative
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/cypress-alternatives/score-2.md)
 
 ### /selenium-alternatives/
 
 - Page: [selenium-alternatives/index.html](../selenium-alternatives/index.html) · https://thedevedit.com/selenium-alternatives/
 - Primary: selenium alternatives
 - Secondary: selenium alternative open source, playwright vs selenium, free selenium alternative
-- Fan-out:
-- Last score: 82/100 (Good) · 2026-12-16 · [score-1](scores/selenium-alternatives/score-1.md)
+- Fan-out: is playwright better than selenium ; free selenium alternative ; selenium alternative for python ; can i keep selenium grid ; cypress vs playwright
+- Last score: 87/100 (Strong) · 2026-12-17 · [score-2](scores/selenium-alternatives/score-2.md)
 
 ### /postman-alternatives/
 
@@ -1300,7 +1300,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: postman alternatives
 - Secondary: free postman alternative, open source postman alternative, postman alternative offline
 - Fan-out: best postman alternative ; free postman alternative for commercial use ; open source postman alternative ; postman alternative that works offline ; postman alternative in vs code ; import postman collections into another api client ; postman alternative with grpc and websocket support ; postman alternative with git version control ; self-hosted postman alternative ; postman alternative with sso and soc 2 ; why teams leave postman ; bruno vs insomnia vs thunder client vs postman
-- Last score: 85/100 (Strong) · 2026-12-16 · [score-1](scores/postman-alternatives/score-1.md)
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/postman-alternatives/score-2.md)
 
 ### /datadog-alternatives/
 
@@ -1308,23 +1308,23 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: datadog alternatives
 - Secondary: datadog alternative open source, cheaper datadog alternative, self-hosted datadog alternative, datadog competitors
 - Fan-out: best datadog alternative ; open source datadog alternative ; cheaper datadog alternative ; self-hosted datadog alternative ; datadog alternative in your own cloud account ; why teams leave datadog ; datadog alternative free tier ; opentelemetry native datadog alternative ; datadog alternative for enterprise sso soc 2 ; datadog alternative for kubernetes ; migrate from datadog
-- Last score: 83/100 (Good) · 2026-12-16 · [score-1](scores/datadog-alternatives/score-1.md)
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/datadog-alternatives/score-2.md)
 
 ### /pagerduty-alternatives/
 
 - Page: [pagerduty-alternatives/index.html](../pagerduty-alternatives/index.html) · https://thedevedit.com/pagerduty-alternatives/
 - Primary: pagerduty alternatives
 - Secondary: pagerduty alternative, pagerduty competitors, opsgenie alternatives, on-call management tools
-- Fan-out:
-- Last score: 85/100 (Strong) · 2026-12-16 · [score-1](scores/pagerduty-alternatives/score-1.md)
+- Fan-out: what is the best pagerduty alternative ; free pagerduty alternative ; are pagerduty alternatives cheaper ; open source pagerduty alternative ; opsgenie replacement ; pagerduty alternatives for slack and microsoft teams ; pagerduty alternative for datadog or grafana ; pagerduty alternatives with eu data residency ; pagerduty alternatives with sso scim soc 2 ; incident management with status pages and postmortems ; migrate from pagerduty ; how much does pagerduty cost
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/pagerduty-alternatives/score-2.md)
 
 ### /jenkins-alternatives/
 
 - Page: [jenkins-alternatives/index.html](../jenkins-alternatives/index.html) · https://thedevedit.com/jenkins-alternatives/
 - Primary: jenkins alternatives
 - Secondary: jenkins alternative open source, jenkins replacement, ci/cd tools like jenkins
-- Fan-out:
-- Last score: 81/100 (Good) · 2026-12-16 · [score-1](scores/jenkins-alternatives/score-1.md)
+- Fan-out: best jenkins alternative ; why teams move off jenkins ; open source or free jenkins alternatives ; jenkins alternatives on-premises ; do jenkins alternatives cost more than jenkins ; keep jenkins build machines as agents ; closest alternative to jenkinsfile ; how to choose a jenkins alternative ; should i stay with jenkins ; how to migrate from jenkins ; jenkins alternatives with sso audit logs soc 2
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-2](scores/jenkins-alternatives/score-2.md)
 
 ### /fivetran-alternatives/
 
@@ -1340,7 +1340,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: tableau alternatives
 - Secondary: tableau alternative open source, free tableau alternative, cheaper alternative to tableau
 - Fan-out:
-- Last score: 83/100 (Good) · 2026-12-16 · [score-1](scores/tableau-alternatives/score-1.md)
+- Last score: 89/100 (Strong) · 2026-12-17 · [score-2](scores/tableau-alternatives/score-2.md)
 
 ### /snowflake-alternatives/
 
@@ -1348,15 +1348,15 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: snowflake alternatives
 - Secondary: snowflake competitors, cheaper snowflake alternative, snowflake alternative free tier, multi-cloud data warehouse
 - Fan-out: best snowflake alternative ; free snowflake alternative ; are snowflake alternatives cheaper ; multi-cloud snowflake alternative ; microsoft equivalent of snowflake ; google equivalent of snowflake ; snowflake alternative for real-time streaming data ; snowflake alternatives with soc 2 iso 27001 hipaa ; snowflake alternatives with sso ; open-source or self-hosted snowflake alternative ; how to migrate off snowflake
-- Last score: 83/100 (Good) · 2026-12-16 · [score-1](scores/snowflake-alternatives/score-1.md)
+- Last score: 87/100 (Strong) · 2026-12-17 · [score-2](scores/snowflake-alternatives/score-2.md)
 
 ### /teamviewer-alternatives/
 
 - Page: [teamviewer-alternatives/index.html](../teamviewer-alternatives/index.html) · https://thedevedit.com/teamviewer-alternatives/
 - Primary: teamviewer alternatives
 - Secondary: teamviewer alternative free, open source teamviewer alternative, self-hosted teamviewer alternative, teamviewer competitors
-- Fan-out:
-- Last score: 83/100 (Good) · 2026-12-16 · [score-1](scores/teamviewer-alternatives/score-1.md)
+- Fan-out: best teamviewer alternative ; free teamviewer alternative for business use ; open source teamviewer alternative ; self-hosted teamviewer alternative ; why switch from teamviewer ; cheapest teamviewer alternative ; anydesk vs teamviewer ; chrome remote desktop vs teamviewer ; teamviewer alternative for msps with rmm ; teamviewer alternatives with sso and soc 2 ; teamviewer alternative that can control iphone ; what to look for in a teamviewer alternative
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/teamviewer-alternatives/score-2.md)
 
 ### /jamf-alternatives/
 
@@ -1364,7 +1364,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: jamf alternatives
 - Secondary: jamf competitors, jamf pro alternatives, mdm for mac, kandji vs jamf
 - Fan-out: best jamf alternative ; cheapest jamf alternative for small apple fleet ; jamf alternative for windows and mac ; kandji vs jamf ; why switch from jamf ; how to choose an mdm for mac ; how to migrate from jamf to another mdm ; fedramp mdm for government ; windows equivalent of jamf ; self-hosted jamf alternative ; jamf alternative with patching and endpoint security ; jamf alternative free trial
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-2](scores/jamf-alternatives/score-2.md)
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-3](scores/jamf-alternatives/score-3.md)
 
 ### /servicenow-alternatives/
 
@@ -1372,15 +1372,15 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: servicenow alternatives
 - Secondary: servicenow competitors, open source servicenow alternative, cheaper servicenow alternative
 - Fan-out: best servicenow alternative ; why switch from servicenow ; how to choose a servicenow alternative ; servicenow alternatives pricing ; open source servicenow alternative ; cheapest servicenow alternative ; servicenow alternatives on premises ; jira service management vs servicenow ; servicenow alternatives soc 2 iso 27001 ; migrate from servicenow ; servicenow alternatives with ai agents ; servicenow alternative data residency
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/servicenow-alternatives/score-1.md)
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/servicenow-alternatives/score-2.md)
 
 ### /notion-alternatives/
 
 - Page: [notion-alternatives/index.html](../notion-alternatives/index.html) · https://thedevedit.com/notion-alternatives/
 - Primary: notion alternatives
 - Secondary: notion alternative free, open source notion alternative, self-hosted notion alternative, notion alternatives for teams
-- Fan-out:
-- Last score: 83/100 (Good) · 2026-12-16 · [score-1](scores/notion-alternatives/score-1.md)
+- Fan-out: what is the best notion alternative ; free notion alternative ; open source notion alternative ; can i self-host a notion alternative ; notion alternative for teams with sso ; why do teams leave notion ; offline local-first notion alternative ; how to move from notion to another tool ; notion alternative for microsoft 365 users ; notion alternative with databases ; notion alternative with ai ; notion vs obsidian
+- Last score: 85/100 (Strong) · 2026-12-17 · [score-2](scores/notion-alternatives/score-2.md)
 
 ### /jira-alternatives/
 
@@ -1388,7 +1388,7 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: jira alternatives
 - Secondary: open source jira alternative, free jira alternative, self-hosted jira alternative, jira alternatives for software teams
 - Fan-out:
-- Last score: 59/100 (Needs work) · 2026-12-16 · [score-1](scores/jira-alternatives/score-1.md)
+- Last score: 86/100 (Strong) · 2026-12-17 · [score-2](scores/jira-alternatives/score-2.md)
 
 ### /confluence-alternatives/
 
@@ -1396,4 +1396,4 @@ One block per live page: its primary and secondary keywords, fan-out queries (th
 - Primary: confluence alternatives
 - Secondary: confluence alternative open source, self-hosted confluence alternative, free confluence alternative, confluence data center alternative
 - Fan-out: best confluence alternative ; best free confluence alternative ; open source self-hosted confluence alternative ; migrate from confluence to another wiki ; why teams leave confluence ; how to choose a confluence alternative ; confluence data center end of life alternative ; confluence alternatives pricing ; confluence alternative for technical documentation ; confluence alternative eu data residency sso ; confluence alternative that works with jira ; confluence vs notion
-- Last score: 85/100 (Strong) · 2026-12-16 · [score-1](scores/confluence-alternatives/score-1.md)
+- Last score: 88/100 (Strong) · 2026-12-17 · [score-2](scores/confluence-alternatives/score-2.md)

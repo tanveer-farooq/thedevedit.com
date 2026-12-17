@@ -1,9 +1,9 @@
 # Article score: The 6 best BlueStacks alternatives for 2026
 
-Source: bluestacks-alternatives/index.html (https://thedevedit.com/bluestacks-alternatives/, working copy with uncommitted edits) · Type: alternatives · Primary query: bluestacks alternatives (given) · Scored: 2026-12-16 · Rubric v1 · Cycle 2
+Source: bluestacks-alternatives/index.html (https://thedevedit.com/bluestacks-alternatives/, committed in d83c8a5) · Type: alternatives · Primary query: bluestacks alternatives (given) · Scored: 2026-12-17 (re-run of cycle 2) · Rubric v1 · Cycle 2
 
 ## Overall: 89/100 (Strong)
-No veto applies. All 10 spot-checked claims are Correct, including the 3 facts added since score 1.
+No veto applies. All 9 claims re-checked live on 2026-12-17 are Correct. The page is unchanged since the 2026-12-16 cycle 2 run (same text, committed in d83c8a5), so every item rating carries over; none of the cycle 2 fixes has been applied yet.
 Eligibility: BLOCKED BY CHOICE. Only the house `noindex` blocks the page: no search engine or AI answer engine can show or cite it until `noindex` is removed. robots.txt allows Googlebot, Bingbot and every AI crawler checked, the canonical points at the page, and all 3,001 main words are in the raw HTML.
 
 ## Scorecard
@@ -30,7 +30,7 @@ None.
 - V5: none of the 6 tools, nor BlueStacks, is in `excluded-vendors.md` (signals: "Excluded vendors: none").
 - V6: /authors/sameer-misger/ exists. Nothing shows the persona is invented.
 
-Watch item (unchanged from score 1, now 15 days away): the title-level year "for 2026" in the H1, meta description and JSON-LD headline goes stale on 2027-01-01. After that, H1 and F5 fail and V4 ("the wrong year") caps the page at 59. [NEEDS HUMAN INPUT: re-check prices in early January and change the year together with a real content update, not a date bump.]
+Watch item (unchanged from score 1, now 14 days away): the title-level year "for 2026" in the H1, meta description and JSON-LD headline goes stale on 2027-01-01. After that, H1 and F5 fail and V4 ("the wrong year") caps the page at 59. [NEEDS HUMAN INPUT: re-check prices in early January and change the year together with a real content update, not a date bump.]
 
 ## 3 fastest wins
 Only one S fix is left; the other two are the next-best M fixes.
@@ -81,20 +81,21 @@ After fix 1: about 90. After all three: about 91.
 | Sources | 5 | 6 | 2 | 8 | 5.3 | One sentence with no links |
 
 ## Claims spot-checked
+Re-checked live on 2026-12-17 with curl (LDPlayer through WebFetch).
+
 | # | Claim (article) | Source says | Source | Status |
 |---|---|---|---|---|
-| 1 | BlueStacks: "Prime $7.99/mo, billed monthly" (Switching card) | "the regular $7.99 monthly price" | https://www.bluestacks.com/blog/bluestacks-exclusives/thanksgiving-black-friday-2026-offer-en.html (bluestacks-prime.html now 301s to now.gg) | Correct |
-| 2 | Android Emulator (#1): "Google lists 16 GB of RAM as the minimum for Android Studio with the emulator (32 GB recommended)" | "Studio & Emulator: 16GB 32GB" | https://developer.android.com/studio/install | Correct |
-| 3 | MuMu (#2): ad-free membership "$10.00 every 30 days (standard price: $12.00)" | "Monthly: $10.00 every 30 days (standard price: $12.00), equivalent to $10.00 per month" | https://www.mumuplayer.com/help/win/membership-benefits.html | Correct |
-| 4 | MuMu (new): "On Windows, MuMu recommends Windows 7 or later and 4 GB of RAM or more" | "Recommended computer configurations for MuMuPlayer OS: Win7 or above … Memory: 4GB or more" | https://www.mumuplayer.com/ | Correct |
-| 5 | Genymotion (#3, new): "Business $479.99/year per user"; "Premium is contact sales"; Individual "$239.99 a year per computer" | "Business Companies and Employees $479.99 / year per user* & workstation"; Premium "Contact sales"; Individual "$239.99 / year per computer" | https://www.genymotion.com/pricing/ | Correct |
-| 6 | Genymotion (new): "Needs 16 GB of RAM and Windows 11 on PCs, per its requirements page" | "RAM Memory 16GB or more"; "Windows (x86_64) Supported versions: Windows 11" | https://docs.genymotion.com/desktop/Get_started/Requirements/ | Correct |
-| 7 | LDPlayer (#4): March 2026 release "fully compatible with Hyper-V"; "14.0.39.0 shipped on Nov 26, 2026" | "released its new version on March 5, 2026, fully compatible with Hyper-V"; release notes list 14.0.39.0 dated 26 Nov 2026 (14.0.40.0, Dec 8, is newer and does not contradict the page) | https://www.ldplayer.net/support/ldplayer-hyper-v-compatible-version.html, https://www.ldplayer.net/other/version-history-and-release-notes.html (read through WebFetch) | Correct |
-| 8 | LDPlayer: "Android 14 build is still labelled beta" | Home page lists "LDPlayer 14" with "Beta" beneath it as a download option | https://www.ldplayer.net/ (WebFetch). Press coverage calls the June 2026 launch "official", but the vendor's own label is still Beta | Correct |
-| 9 | MEmu (#5): "MEmu 9.5.9 is dated 2026-11-19 in its release notes" | "MEmu 9.5.9 is officially released!" (2026-11-19), the newest release post | https://www.memuplay.com/blog/category/release-notes (WebFetch) | Correct |
-| 10 | Google Play Games (#6): "Needs an SSD and 8 GB of RAM"; FAQ: works with "Windows Hypervisor Platform" | "Solid state drive (SSD) with 10 GB of available storage space"; "8 GB of RAM"; "During installation, you might be asked to turn on Windows Hypervisor Platform." | https://support.google.com/googleplaygamesonpc/answer/11358071 | Correct |
+| 1 | BlueStacks: "Prime $7.99/mo, billed monthly" (Switching card) | "renews at the regular price of $7.99 per month" | https://www.bluestacks.com/blog/bluestacks-exclusives/thanksgiving-black-friday-2026-offer-en.html | Correct |
+| 2 | Android Emulator (#1): "16 GB of RAM as the minimum ... (32 GB recommended)" | "Studio & Emulator: 16GB 32GB" | https://developer.android.com/studio/install | Correct |
+| 3 | MuMu (#2): ad-free "$10.00 every 30 days (standard price: $12.00)" | "Monthly: $10.00 every 30 days (standard price: $12.00), equivalent to $10.00 per month" | https://www.mumuplayer.com/help/win/membership-benefits.html | Correct |
+| 4 | MuMu: "Windows 7 or later and 4 GB of RAM or more" | "OS: Win7 or above ... Memory: 4GB or more" | https://www.mumuplayer.com/ | Correct |
+| 5 | Genymotion (#3): "Business ... $479.99 a year per user and workstation" | Business "Companies and Employees" $479.99 (price split across tags in the raw HTML) | https://www.genymotion.com/pricing/ | Correct |
+| 6 | Genymotion: "Needs 16 GB of RAM and Windows 11 on PCs" | "RAM Memory 16GB or more"; "Supported versions: Windows 11" | https://docs.genymotion.com/desktop/Get_started/Requirements/ | Correct |
+| 7 | LDPlayer (#4): March 2026 release "fully compatible with Hyper-V" | "LDPlayer released its new version on March 5, 2026, fully compatible with Hyper-V." | https://www.ldplayer.net/support/ldplayer-hyper-v-compatible-version.html | Correct |
+| 8 | MEmu (#5): "MEmu 9.5.9 is dated 2026-11-19 in its release notes" | "MEmu 9.5.9 is officially released! 2026-11-19". Note: "MEmu 9.6.0 is officially released! 2026-12-17" is now newest | https://www.memuplay.com/blog/category/release-notes | Correct (watch: the card's "updated often" proof is one release behind as of today) |
+| 9 | Google Play Games (#6): "8 GB of RAM"; FAQ: "Windows Hypervisor Platform" | "8 GB of RAM"; "you might be asked to turn on Windows Hypervisor Platform" | https://support.google.com/googleplaygamesonpc/answer/11358071 | Correct |
 
-Correct 10 · Wrong 0 · Outdated 0 · Unsupported 0 · Unknown 0. Spread: #1 to #6 and BlueStacks itself. MEmu's "2 GB of RAM" and "Android 12" were not re-checked (its home page lists no specs).
+Correct 9 · Wrong 0 · Outdated 0 · Unsupported 0 · Unknown 0. Spread: #1 to #6 and BlueStacks. Not re-checked: LDPlayer "14.0.39.0" and Android 14 beta label, MEmu "2 GB of RAM" (checked Correct on 2026-12-16).
 
 ## Area details
 ### 1. Trust and accuracy: 8.0/10
@@ -182,7 +183,7 @@ Correct 10 · Wrong 0 · Outdated 0 · Unsupported 0 · Unknown 0. Spread: #1 to
 |---|---|---|---|
 | F1 Visible updated date | Pass | "Updated DEC 16, 2026" | G |
 | F2 Matches JSON-LD dateModified | Pass | signals: "JSON-LD dateModified 2026-12-16 (match: yes)" | G |
-| F3 Within 90 days | Pass | 0 days | S |
+| F3 Within 90 days | Pass | 1 day | S |
 | F4 Prices checked date | Pass | "Prices checked Dec 16, 2026 on each vendor's pricing, download or help pages, in USD." | H |
 | F5 No stale year | Pass | "for 2026" current until 2027-01-01 | G |
 
@@ -218,11 +219,13 @@ Source: the keyword memory's Fan-out (12 queries, from the cycle 1 search); used
 Score: 9.5 of 12 = 79% (Pass).
 
 ## Off-page (not scored)
-- Reputation: `"thedevedit" -site:thedevedit.com` and `"Sameer Misger" thedevedit` returned nothing about the site or author. Under the rater guidelines 3.3.5, no reputation information for a small site is neutral.
+- Reputation (from the 2026-12-16 run, not repeated): `"thedevedit" -site:thedevedit.com` and `"Sameer Misger" thedevedit` returned nothing about the site or author. Under the rater guidelines 3.3.5, no reputation information for a small site is neutral.
 - Rankings and AI citations: not measurable while the page is `noindex`. Ahrefs not called.
 - Ranking pages (alternativeto, beebom, techpoint.africa, mspoweruser) lead with NoxPlayer and GameLoop. This page names neither and doesn't say why; the "tools considered" fix (row 3) would cover that.
 
 ## Changes since the last score
+Compared with score-1 (2026-12-05). Against the 2026-12-16 run of this cycle, nothing changed: same page, same ratings, 89.
+
 | Area | Previous | New | Change |
 |---|---|---|---|
 | 1 Trust and accuracy | 8.0 | 8.0 | 0 |
