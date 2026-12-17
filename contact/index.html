@@ -35,21 +35,13 @@
     <sc-if value="{{ s.isDraft }}" hint-placeholder-val="{{ false }}"><div class="in-draft"><strong>Draft, not ready to publish.</strong> Missing from SITE in content.js: {{ s.missing }}.</div></sc-if>
   </header>
   <div class="in-w in-lay">
-    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#general">General questions</a><a href="#corrections">Report a mistake</a><a href="#list-a-tool">Get your tool listed</a><a href="#advertising">Advertising</a><a href="#privacy">Privacy requests</a><a href="#legal">Legal and copyright</a></nav>
+    <nav class="in-toc" aria-label="On this page"><span class="in-kick">ON THIS PAGE</span><a href="#editorial">Editorial</a><a href="#advertising">Advertising</a></nav>
     <main class="in-card">
-<section id="general"><h2>General questions</h2>
-<p>Email <a href="{{ s.mail }}">{{ s.email }}</a>.</p></section>
-<section id="corrections"><h2>Report a mistake</h2>
-<p>Email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address, what is wrong and a link to a source. An official pricing page, document or changelog works best.</p></section>
-<section id="list-a-tool"><h2>Get your tool listed</h2>
-<p>Listing is free. Every submission is reviewed against the same rubric as the rest of the list, and not every tool makes the cut. Use the <a href="/submit-a-tool/">submit a tool</a> form, or email <a href="{{ s.mail }}">{{ s.email }}</a> with:</p>
-<ul><li>The tool’s name and website.</li><li>The list or category you think it fits.</li><li>Links to public pricing and documentation.</li><li>Your role at the company, if you work there.</li></ul></section>
+<section id="editorial"><h2>Editorial</h2>
+<p>Email <a href="{{ s.mail }}">{{ s.email }}</a> for anything about our content:</p>
+<ul><li><strong>Questions</strong> about a page or a tool.</li><li><strong>Mistakes:</strong> send the page address, what is wrong and a link to a source, such as an official pricing page or changelog.</li><li><strong>Tool listings:</strong> listing is free, or use the <a href="/submit-a-tool/">submit a tool</a> form.</li><li><strong>Privacy requests</strong> to see, correct or delete your data. See our <a href="/privacy-policy/">privacy policy</a>.</li><li><strong>Copyright concerns:</strong> include the page address and the material involved.</li></ul></section>
 <section id="advertising"><h2>Advertising</h2>
-<p>See <a href="/advertise/">Advertise with us</a>, or email <a href="{{ s.adsMail }}">{{ s.adsEmail }}</a>.</p></section>
-<section id="privacy"><h2>Privacy requests</h2>
-<p>To see, correct or delete personal data we hold about you, email <a href="{{ s.mail }}">{{ s.email }}</a>. Our <a href="/privacy-policy/">privacy policy</a> explains your rights.</p></section>
-<section id="legal"><h2>Legal and copyright</h2>
-<p>If you think something here infringes your rights, email <a href="{{ s.mail }}">{{ s.email }}</a> with the page address, the material involved, proof that you own it or act for the owner, and your contact details.</p></section>
+<p>For sponsorships and ads, email <a href="{{ s.adsMail }}">{{ s.adsEmail }}</a> or see <a href="/advertise/">Advertise with us</a>.</p></section>
     </main>
   </div>
   <dc-import name="Site Footer" hint-size="100%,640px"></dc-import>
